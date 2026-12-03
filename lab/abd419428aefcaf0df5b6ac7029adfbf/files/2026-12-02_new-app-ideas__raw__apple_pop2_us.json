@@ -1,0 +1,573 @@
+{
+  "country": "US",
+  "granularity": "monthly",
+  "app_id_scope": "6842145992",
+  "keywords": [
+    {
+      "keyword": "tabata",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 7
+      }
+    },
+    {
+      "keyword": "hiit",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "round timer",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "boxing timer",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "stopwatch",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "flash cards",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "EDUCATION",
+        "other_genres": [],
+        "pop_1to100": 51,
+        "pop_in_genre": 64,
+        "rank_in_genre": 467,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-09",
+            52
+          ],
+          [
+            "2026-10",
+            51
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "study cards",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "ai study",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "splitwise",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 64,
+        "pop_in_genre": 75,
+        "rank_in_genre": 117,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-08",
+            66
+          ],
+          [
+            "2026-09",
+            65
+          ],
+          [
+            "2026-10",
+            64
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "tip",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "medisafe",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "medication tracker",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "stickers",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "PRODUCTIVITY_UTILITIES",
+        "other_genres": [],
+        "pop_1to100": 62,
+        "pop_in_genre": 68,
+        "rank_in_genre": 337,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-08",
+            62
+          ],
+          [
+            "2026-09",
+            62
+          ],
+          [
+            "2026-10",
+            62
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "sticker",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "teleprompter pro",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "voice memos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "transcribe voice memos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "journal app",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    }
+  ],
+  "sources": {
+    "insights": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query",
+      "status": 200,
+      "time_range": {
+        "start": "2026-08-01",
+        "end": "2026-11-30",
+        "granularity": "MONTHLY"
+      },
+      "latest_period": "2026-10"
+    },
+    "suggest": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/suggestions/keywords/query",
+      "status": 200,
+      "suggestions": [
+        {
+          "text": "timer sport",
+          "popularity": 46
+        },
+        {
+          "text": "timer",
+          "popularity": 38
+        },
+        {
+          "text": "interval timer",
+          "popularity": 38
+        },
+        {
+          "text": "tabata timer gratuit",
+          "popularity": 34
+        },
+        {
+          "text": "skrill",
+          "popularity": 33
+        },
+        {
+          "text": "tabata timer kostenlos",
+          "popularity": 31
+        },
+        {
+          "text": "tabata timer gratis",
+          "popularity": 28
+        },
+        {
+          "text": "timer ejercicio",
+          "popularity": 25
+        },
+        {
+          "text": "cronometro para ejercicio",
+          "popularity": 23
+        },
+        {
+          "text": "tabata timer interval timer",
+          "popularity": 22
+        },
+        {
+          "text": "temporizador de intervalos",
+          "popularity": 22
+        },
+        {
+          "text": "tabata timer interval timer free",
+          "popularity": 20
+        },
+        {
+          "text": "intervall timer",
+          "popularity": 17
+        },
+        {
+          "text": "hiit intervall timer",
+          "popularity": 17
+        },
+        {
+          "text": "ticktick",
+          "popularity": 17
+        },
+        {
+          "text": "tabata gratuit",
+          "popularity": 16
+        },
+        {
+          "text": "free tabata timer",
+          "popularity": 16
+        },
+        {
+          "text": "easyjet",
+          "popularity": 15
+        },
+        {
+          "text": "chrono tabata",
+          "popularity": 14
+        },
+        {
+          "text": "인터벌 타이머 무료",
+          "popularity": 13
+        },
+        {
+          "text": "timers for circuit training",
+          "popularity": 12
+        },
+        {
+          "text": "sport timer kostenlos",
+          "popularity": 12
+        },
+        {
+          "text": "crono crossfit",
+          "popularity": 12
+        },
+        {
+          "text": "crossfit timer",
+          "popularity": 11
+        },
+        {
+          "text": "seconds interval timer",
+          "popularity": 11
+        },
+        {
+          "text": "타이머플러스",
+          "popularity": 11
+        },
+        {
+          "text": "timer app sport kostenlos",
+          "popularity": 10
+        },
+        {
+          "text": "vueling airlines",
+          "popularity": 10
+        },
+        {
+          "text": "workout timer free",
+          "popularity": 9
+        },
+        {
+          "text": "gym timer",
+          "popularity": 9
+        },
+        {
+          "text": "fitness timer",
+          "popularity": 9
+        },
+        {
+          "text": "tabata timer free",
+          "popularity": 9
+        },
+        {
+          "text": "timmer",
+          "popularity": 9
+        },
+        {
+          "text": "exercise timer",
+          "popularity": 8
+        },
+        {
+          "text": "timer plus",
+          "popularity": 8
+        },
+        {
+          "text": "tabata workout",
+          "popularity": 8
+        },
+        {
+          "text": "hiit timer",
+          "popularity": 8
+        },
+        {
+          "text": "neteller",
+          "popularity": 8
+        },
+        {
+          "text": "timer tabata hiit",
+          "popularity": 8
+        },
+        {
+          "text": "workout timer",
+          "popularity": 7
+        },
+        {
+          "text": "tabata pro",
+          "popularity": 7
+        },
+        {
+          "text": "헬스 타이머",
+          "popularity": 7
+        },
+        {
+          "text": "wod timer",
+          "popularity": 7
+        },
+        {
+          "text": "tabata",
+          "popularity": 7
+        },
+        {
+          "text": "타이머 운동",
+          "popularity": 7
+        },
+        {
+          "text": "emom timer",
+          "popularity": 7
+        },
+        {
+          "text": "timer tabata",
+          "popularity": 6
+        },
+        {
+          "text": "tabata allenamento",
+          "popularity": 6
+        },
+        {
+          "text": "free interval timer workout timer",
+          "popularity": 6
+        },
+        {
+          "text": "time sport",
+          "popularity": 6
+        },
+        {
+          "text": "smartwod timer",
+          "popularity": 6
+        },
+        {
+          "text": "hiit timer gratuit",
+          "popularity": 6
+        },
+        {
+          "text": "인터벌타이머",
+          "popularity": 6
+        },
+        {
+          "text": "free timer",
+          "popularity": 5
+        },
+        {
+          "text": "intervalos timer",
+          "popularity": 5
+        },
+        {
+          "text": "timer per allenamento",
+          "popularity": 5
+        },
+        {
+          "text": "seconds",
+          "popularity": 5
+        },
+        {
+          "text": "tabata timer",
+          "popularity": 5
+        },
+        {
+          "text": "temporizador crossfit",
+          "popularity": 5
+        },
+        {
+          "text": "wifiman",
+          "popularity": 5
+        },
+        {
+          "text": "타바타 운동",
+          "popularity": 5
+        },
+        {
+          "text": "skrill wallet app",
+          "popularity": 5
+        },
+        {
+          "text": "adp",
+          "popularity": 5
+        },
+        {
+          "text": "인터벌 운동 타이머",
+          "popularity": 5
+        },
+        {
+          "text": "sporttimer kostenlos",
+          "popularity": 5
+        },
+        {
+          "text": "timer training",
+          "popularity": 5
+        },
+        {
+          "text": "tabata gratis",
+          "popularity": 5
+        },
+        {
+          "text": "timer workout",
+          "popularity": 5
+        },
+        {
+          "text": "free workout timer",
+          "popularity": 5
+        },
+        {
+          "text": "timerplus",
+          "popularity": 5
+        },
+        {
+          "text": "cronometro crossfit",
+          "popularity": 5
+        },
+        {
+          "text": "hiit tabata",
+          "popularity": 5
+        },
+        {
+          "text": "stoppuhr timer intervall",
+          "popularity": 5
+        }
+      ]
+    }
+  }
+}

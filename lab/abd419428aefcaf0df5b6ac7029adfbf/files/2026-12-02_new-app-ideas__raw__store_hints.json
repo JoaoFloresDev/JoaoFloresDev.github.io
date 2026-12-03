@@ -1,0 +1,324 @@
+{
+ "br:significado dos sonhos": {
+  "state": "not-verified",
+  "first_prefix": null,
+  "position": null,
+  "calls": 1
+ },
+ "br:interpretação de sonhos": {
+  "state": "not-verified",
+  "first_prefix": null,
+  "position": null,
+  "calls": 1
+ },
+ "br:sonhos": {
+  "state": "not-verified",
+  "first_prefix": null,
+  "position": null,
+  "calls": 1
+ },
+ "br:diário de sonhos": {
+  "state": "not-verified",
+  "first_prefix": null,
+  "position": null,
+  "calls": 1
+ },
+ "br:dividir conta": {
+  "state": "not-verified",
+  "first_prefix": null,
+  "position": null,
+  "calls": 1
+ },
+ "br:transcrever audio": {
+  "state": "not-verified",
+  "first_prefix": null,
+  "position": null,
+  "calls": 1
+ },
+ "br:transcrever aula": {
+  "state": "ok",
+  "first_prefix": "transcrever au",
+  "position": 5,
+  "calls": 8,
+  "chars": 14,
+  "of_len": 16
+ },
+ "br:gravar aula": {
+  "state": "not-verified",
+  "first_prefix": null,
+  "position": null,
+  "calls": 4
+ },
+ "br:timer cozinha": {
+  "state": "not-verified",
+  "first_prefix": null,
+  "position": null,
+  "calls": 1
+ },
+ "br:temporizador": {
+  "state": "not-verified",
+  "first_prefix": null,
+  "position": null,
+  "calls": 1
+ },
+ "br:lembrete de remédio": {
+  "state": "not-verified",
+  "first_prefix": null,
+  "position": null,
+  "calls": 1
+ },
+ "br:alarme remédio": {
+  "state": "ok",
+  "first_prefix": null,
+  "position": null,
+  "calls": 7
+ },
+ "br:historias para dormir": {
+  "state": "ok",
+  "first_prefix": "historias pa",
+  "position": 2,
+  "calls": 7,
+  "chars": 12,
+  "of_len": 21
+ },
+ "br:nomes de bebê": {
+  "state": "ok",
+  "first_prefix": null,
+  "position": null,
+  "calls": 7
+ },
+ "br:teleprompter": {
+  "state": "ok",
+  "first_prefix": "tel",
+  "position": 2,
+  "calls": 1,
+  "chars": 3,
+  "of_len": 12
+ },
+ "br:flashcards": {
+  "state": "ok",
+  "first_prefix": "fla",
+  "position": 8,
+  "calls": 1,
+  "chars": 3,
+  "of_len": 10
+ },
+ "br:cronometro": {
+  "state": "ok",
+  "first_prefix": "cro",
+  "position": 4,
+  "calls": 1,
+  "chars": 3,
+  "of_len": 10
+ },
+ "br:tabata": {
+  "state": "ok",
+  "first_prefix": "tab",
+  "position": 7,
+  "calls": 1,
+  "chars": 3,
+  "of_len": 6
+ },
+ "br:oratória": {
+  "state": "ok",
+  "first_prefix": null,
+  "position": null,
+  "calls": 4
+ },
+ "br:legenda ao vivo": {
+  "state": "ok",
+  "first_prefix": "legenda ao",
+  "position": 1,
+  "calls": 6,
+  "chars": 10,
+  "of_len": 15
+ },
+ "br:receitas com o que tenho": {
+  "state": "ok",
+  "first_prefix": null,
+  "position": null,
+  "calls": 12
+ },
+ "br:resumo de aula": {
+  "state": "ok",
+  "first_prefix": null,
+  "position": null,
+  "calls": 7
+ },
+ "us:dream interpretation": {
+  "state": "ok",
+  "first_prefix": "dream in",
+  "position": 1,
+  "calls": 4,
+  "chars": 8,
+  "of_len": 20
+ },
+ "us:dream journal": {
+  "state": "ok",
+  "first_prefix": "dream ",
+  "position": 6,
+  "calls": 3,
+  "chars": 6,
+  "of_len": 13
+ },
+ "us:dream meaning": {
+  "state": "ok",
+  "first_prefix": "dream me",
+  "position": 3,
+  "calls": 4,
+  "chars": 8,
+  "of_len": 13
+ },
+ "us:split bill": {
+  "state": "ok",
+  "first_prefix": "split ",
+  "position": 5,
+  "calls": 3,
+  "chars": 6,
+  "of_len": 10
+ },
+ "us:bill splitter": {
+  "state": "ok",
+  "first_prefix": "bill s",
+  "position": 3,
+  "calls": 4,
+  "chars": 6,
+  "of_len": 13
+ },
+ "us:tip calculator": {
+  "state": "ok",
+  "first_prefix": "tip",
+  "position": 2,
+  "calls": 1,
+  "chars": 3,
+  "of_len": 14
+ },
+ "us:multi timer": {
+  "state": "ok",
+  "first_prefix": "multi ",
+  "position": 10,
+  "calls": 3,
+  "chars": 6,
+  "of_len": 11
+ },
+ "us:kitchen timer": {
+  "state": "ok",
+  "first_prefix": "kitchen ti",
+  "position": 1,
+  "calls": 6,
+  "chars": 10,
+  "of_len": 13
+ },
+ "us:cooking timer": {
+  "state": "ok",
+  "first_prefix": "cooking ti",
+  "position": 1,
+  "calls": 6,
+  "chars": 10,
+  "of_len": 13
+ },
+ "us:pill reminder": {
+  "state": "ok",
+  "first_prefix": "pil",
+  "position": 9,
+  "calls": 1,
+  "chars": 3,
+  "of_len": 13
+ },
+ "us:medication reminder": {
+  "state": "ok",
+  "first_prefix": "medic",
+  "position": 3,
+  "calls": 2,
+  "chars": 5,
+  "of_len": 19
+ },
+ "us:live captions": {
+  "state": "ok",
+  "first_prefix": "live captions",
+  "position": 1,
+  "calls": 8,
+  "chars": 13,
+  "of_len": 13
+ },
+ "us:live transcribe": {
+  "state": "ok",
+  "first_prefix": "live t",
+  "position": 2,
+  "calls": 4,
+  "chars": 6,
+  "of_len": 15
+ },
+ "us:bedtime stories": {
+  "state": "ok",
+  "first_prefix": "bedti",
+  "position": 9,
+  "calls": 2,
+  "chars": 5,
+  "of_len": 15
+ },
+ "us:story generator": {
+  "state": "ok",
+  "first_prefix": "story ge",
+  "position": 1,
+  "calls": 4,
+  "chars": 8,
+  "of_len": 15
+ },
+ "us:recipe generator": {
+  "state": "ok",
+  "first_prefix": "recipe g",
+  "position": 2,
+  "calls": 4,
+  "chars": 8,
+  "of_len": 16
+ },
+ "us:baby names": {
+  "state": "ok",
+  "first_prefix": "baby",
+  "position": 10,
+  "calls": 2,
+  "chars": 4,
+  "of_len": 10
+ },
+ "us:flashcards": {
+  "state": "ok",
+  "first_prefix": "flash",
+  "position": 8,
+  "calls": 2,
+  "chars": 5,
+  "of_len": 10
+ },
+ "us:ai flashcards": {
+  "state": "ok",
+  "first_prefix": "ai fl",
+  "position": 7,
+  "calls": 2,
+  "chars": 5,
+  "of_len": 13
+ },
+ "us:teleprompter": {
+  "state": "ok",
+  "first_prefix": "tel",
+  "position": 7,
+  "calls": 1,
+  "chars": 3,
+  "of_len": 12
+ },
+ "us:interval timer": {
+  "state": "ok",
+  "first_prefix": "int",
+  "position": 9,
+  "calls": 1,
+  "chars": 3,
+  "of_len": 14
+ },
+ "us:lecture recorder": {
+  "state": "ok",
+  "first_prefix": "lec",
+  "position": 9,
+  "calls": 1,
+  "chars": 3,
+  "of_len": 16
+ }
+}

@@ -1,0 +1,1528 @@
+{
+  "country": "BR",
+  "granularity": "monthly",
+  "app_id_scope": "6842145992",
+  "keywords": [
+    {
+      "keyword": "teleprompter",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "PHOTO_VIDEO",
+        "other_genres": [],
+        "pop_1to100": 68,
+        "pop_in_genre": 76,
+        "rank_in_genre": 26,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-08",
+            68
+          ],
+          [
+            "2026-09",
+            68
+          ],
+          [
+            "2026-10",
+            68
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 60
+      }
+    },
+    {
+      "keyword": "teleprompter gratis",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "PHOTO_VIDEO",
+        "other_genres": [],
+        "pop_1to100": 56,
+        "pop_in_genre": 62,
+        "rank_in_genre": 124,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            55
+          ],
+          [
+            "2026-09",
+            55
+          ],
+          [
+            "2026-10",
+            56
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 32
+      }
+    },
+    {
+      "keyword": "teleprompter para video",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "prompter",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 5
+      }
+    },
+    {
+      "keyword": "ler texto gravando",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "dividir conta",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "divisão de conta",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "rachar conta",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "calculadora de gorjeta",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "dividir conta restaurante",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "gravar aula",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "gravador de aula",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "resumo de aula",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "transcrever aula",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "anotações de aula",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "transcrever audio",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "transcrição de audio",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "audio para texto",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "voz para texto",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "transcrição",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "transcrever",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "legenda ao vivo",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "transcrição em tempo real",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "surdo",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "legendas",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "historias para dormir",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "historinhas infantis",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "histórias infantis",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "historia para dormir",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "gerador de historias",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "significado dos sonhos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "sonhos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "interpretação de sonhos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "diário de sonhos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "sonhar",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "flashcards",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "EDUCATION",
+        "other_genres": [],
+        "pop_1to100": 51,
+        "pop_in_genre": 66,
+        "rank_in_genre": 145,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            53
+          ],
+          [
+            "2026-09",
+            53
+          ],
+          [
+            "2026-10",
+            51
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "flashcard",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "quiz",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "GAMES",
+        "other_genres": [],
+        "pop_1to100": 55,
+        "pop_in_genre": 64,
+        "rank_in_genre": 319,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            55
+          ],
+          [
+            "2026-09",
+            55
+          ],
+          [
+            "2026-10",
+            55
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "estudar",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "EDUCATION",
+        "other_genres": [],
+        "pop_1to100": 45,
+        "pop_in_genre": 58,
+        "rank_in_genre": 395,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            46
+          ],
+          [
+            "2026-09",
+            47
+          ],
+          [
+            "2026-10",
+            45
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "resumo",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "receitas com o que tenho",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "receitas",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "FOOD_DRINK",
+        "other_genres": [],
+        "pop_1to100": 46,
+        "pop_in_genre": 50,
+        "rank_in_genre": 204,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            47
+          ],
+          [
+            "2026-09",
+            47
+          ],
+          [
+            "2026-10",
+            46
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "o que cozinhar",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "gerador de receitas",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "receitas faceis",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "lembrete de remédio",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "alarme remédio",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "lembrete de medicamento",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "remédio",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "timer cozinha",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "temporizador",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "timer",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "HEALTH_FITNESS",
+        "other_genres": [],
+        "pop_1to100": 55,
+        "pop_in_genre": 71,
+        "rank_in_genre": 140,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            53
+          ],
+          [
+            "2026-09",
+            53
+          ],
+          [
+            "2026-10",
+            55
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "cronômetro",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "timer treino",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "tabata",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "HEALTH_FITNESS",
+        "other_genres": [],
+        "pop_1to100": 47,
+        "pop_in_genre": 60,
+        "rank_in_genre": 497,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-10",
+            47
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "cronometro treino",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "timer hiit",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "onde estacionei",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "estacionamento",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "legendas para fotos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "legenda para instagram",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "frases para fotos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "nomes de bebê",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "nome de bebe",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "significado de nomes",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "diário",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "diario pessoal",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "diário com senha",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "diario de gratidão",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "oratória",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "falar em público",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "lista de compras",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "lista de mercado",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "lista de supermercado",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "tradutor",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "EDUCATION",
+        "other_genres": [],
+        "pop_1to100": 66,
+        "pop_in_genre": 85,
+        "rank_in_genre": 11,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-08",
+            66
+          ],
+          [
+            "2026-09",
+            66
+          ],
+          [
+            "2026-10",
+            66
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "tradutor offline",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "tradutor de voz",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "figurinhas",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "PRODUCTIVITY_UTILITIES",
+        "other_genres": [],
+        "pop_1to100": 65,
+        "pop_in_genre": 69,
+        "rank_in_genre": 125,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-08",
+            65
+          ],
+          [
+            "2026-09",
+            65
+          ],
+          [
+            "2026-10",
+            65
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "criar figurinhas",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "figurinhas whatsapp",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "PRODUCTIVITY_UTILITIES",
+        "other_genres": [],
+        "pop_1to100": 74,
+        "pop_in_genre": 78,
+        "rank_in_genre": 43,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-08",
+            74
+          ],
+          [
+            "2026-09",
+            74
+          ],
+          [
+            "2026-10",
+            74
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "sticker maker",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "BUSINESS",
+        "other_genres": [],
+        "pop_1to100": 55,
+        "pop_in_genre": 70,
+        "rank_in_genre": 124,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            53
+          ],
+          [
+            "2026-09",
+            53
+          ],
+          [
+            "2026-10",
+            55
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "ata de reunião",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "gravar reunião",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "gravador de voz",
+      "insights": {
+        "state": "ok",
+        "period": "2026-10",
+        "genre": "PRODUCTIVITY_UTILITIES",
+        "other_genres": [],
+        "pop_1to100": 65,
+        "pop_in_genre": 68,
+        "rank_in_genre": 149,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-08",
+            65
+          ],
+          [
+            "2026-09",
+            65
+          ],
+          [
+            "2026-10",
+            65
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "resumir texto",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "resumo de texto",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "cartão de visita",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    }
+  ],
+  "sources": {
+    "insights": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query",
+      "status": 200,
+      "time_range": {
+        "start": "2026-08-01",
+        "end": "2026-11-30",
+        "granularity": "MONTHLY"
+      },
+      "latest_period": "2026-10"
+    },
+    "suggest": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/suggestions/keywords/query",
+      "status": 200,
+      "suggestions": [
+        {
+          "text": "teleprompter",
+          "popularity": 60
+        },
+        {
+          "text": "prompteur gratuit",
+          "popularity": 41
+        },
+        {
+          "text": "프롬프트",
+          "popularity": 35
+        },
+        {
+          "text": "teleprompter gratis",
+          "popularity": 32
+        },
+        {
+          "text": "cookidoo",
+          "popularity": 31
+        },
+        {
+          "text": "leer texto mientras grabas",
+          "popularity": 30
+        },
+        {
+          "text": "teleprompteur gratuit",
+          "popularity": 30
+        },
+        {
+          "text": "promptsmart pro",
+          "popularity": 29
+        },
+        {
+          "text": "youmeal",
+          "popularity": 29
+        },
+        {
+          "text": "bigvu",
+          "popularity": 28
+        },
+        {
+          "text": "telepronter for video",
+          "popularity": 28
+        },
+        {
+          "text": "telepronter",
+          "popularity": 27
+        },
+        {
+          "text": "프롬프터",
+          "popularity": 26
+        },
+        {
+          "text": "teleprompter kostenlos",
+          "popularity": 25
+        },
+        {
+          "text": "real estate au",
+          "popularity": 25
+        },
+        {
+          "text": "grabar video con texto",
+          "popularity": 23
+        },
+        {
+          "text": "promptsmart",
+          "popularity": 23
+        },
+        {
+          "text": "yorker",
+          "popularity": 23
+        },
+        {
+          "text": "leer mientras grabas",
+          "popularity": 22
+        },
+        {
+          "text": "텔레프롬프터",
+          "popularity": 22
+        },
+        {
+          "text": "プロンプター",
+          "popularity": 21
+        },
+        {
+          "text": "teleprompteur",
+          "popularity": 19
+        },
+        {
+          "text": "prompteur pour vidéo",
+          "popularity": 19
+        },
+        {
+          "text": "てれぷろんぷたー",
+          "popularity": 19
+        },
+        {
+          "text": "teletrompteur",
+          "popularity": 16
+        },
+        {
+          "text": "neewer teleprompter",
+          "popularity": 16
+        },
+        {
+          "text": "pronter",
+          "popularity": 16
+        },
+        {
+          "text": "프롬포터",
+          "popularity": 13
+        },
+        {
+          "text": "we transfer",
+          "popularity": 13
+        },
+        {
+          "text": "autocue teleprompter",
+          "popularity": 13
+        },
+        {
+          "text": "テレプロンプター",
+          "popularity": 13
+        },
+        {
+          "text": "カンペ 動画",
+          "popularity": 12
+        },
+        {
+          "text": "autocue",
+          "popularity": 12
+        },
+        {
+          "text": "무료 프롬프터",
+          "popularity": 11
+        },
+        {
+          "text": "프롬포트",
+          "popularity": 10
+        },
+        {
+          "text": "bigvu teleprompter",
+          "popularity": 9
+        },
+        {
+          "text": "プロンプター 無料",
+          "popularity": 9
+        },
+        {
+          "text": "video teleprompter",
+          "popularity": 9
+        },
+        {
+          "text": "teleprompter pro",
+          "popularity": 9
+        },
+        {
+          "text": "telepromter",
+          "popularity": 9
+        },
+        {
+          "text": "teleprompter floating notes",
+          "popularity": 9
+        },
+        {
+          "text": "parrot teleprompter",
+          "popularity": 9
+        },
+        {
+          "text": "promoteur",
+          "popularity": 8
+        },
+        {
+          "text": "суфлер",
+          "popularity": 8
+        },
+        {
+          "text": "teleprompter for video",
+          "popularity": 8
+        },
+        {
+          "text": "followmeter",
+          "popularity": 7
+        },
+        {
+          "text": "télé prompteur gratuit",
+          "popularity": 7
+        },
+        {
+          "text": "teleprompter app",
+          "popularity": 7
+        },
+        {
+          "text": "teleprompter com",
+          "popularity": 7
+        },
+        {
+          "text": "unfollow checker for instagram",
+          "popularity": 7
+        },
+        {
+          "text": "телесуфлер",
+          "popularity": 6
+        },
+        {
+          "text": "teleprompt",
+          "popularity": 6
+        },
+        {
+          "text": "detail",
+          "popularity": 6
+        },
+        {
+          "text": "teleprompter for video free",
+          "popularity": 6
+        },
+        {
+          "text": "open claw",
+          "popularity": 6
+        },
+        {
+          "text": "テレプロンプター 無料",
+          "popularity": 5
+        },
+        {
+          "text": "teleprompter free",
+          "popularity": 5
+        },
+        {
+          "text": "提词器",
+          "popularity": 5
+        },
+        {
+          "text": "free teleprompter",
+          "popularity": 5
+        },
+        {
+          "text": "realestate com au",
+          "popularity": 5
+        },
+        {
+          "text": "garden plate",
+          "popularity": 5
+        },
+        {
+          "text": "pop guide",
+          "popularity": 5
+        },
+        {
+          "text": "speakflow",
+          "popularity": 5
+        },
+        {
+          "text": "script reader",
+          "popularity": 5
+        },
+        {
+          "text": "prompteur",
+          "popularity": 5
+        },
+        {
+          "text": "prompter",
+          "popularity": 5
+        },
+        {
+          "text": "free teleprompter and script reader apps",
+          "popularity": 5
+        },
+        {
+          "text": "speakflow teleprompter",
+          "popularity": 5
+        },
+        {
+          "text": "prompter for video",
+          "popularity": 5
+        },
+        {
+          "text": "real estate australia",
+          "popularity": 5
+        },
+        {
+          "text": "telepromoter for video",
+          "popularity": 5
+        },
+        {
+          "text": "teleprompter automatic",
+          "popularity": 5
+        },
+        {
+          "text": "free teleprompter app",
+          "popularity": 5
+        }
+      ]
+    }
+  }
+}
