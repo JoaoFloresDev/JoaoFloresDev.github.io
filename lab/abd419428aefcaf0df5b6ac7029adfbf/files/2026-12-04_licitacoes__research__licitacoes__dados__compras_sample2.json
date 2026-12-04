@@ -1,0 +1,222 @@
+{
+ "gestao_legislativa": [
+  {
+   "compra": "07221699000169-1-000008/2026",
+   "fornecedor": "HOSTSINOP INFORMATICA LTDA",
+   "contrato": 17800.0,
+   "estimado": 26934.88,
+   "homologado": 17800.0,
+   "modalidade": "Dispensa",
+   "amparo": "Lei 14.133/2021, Art. 75, II",
+   "srp": false
+  },
+  {
+   "compra": "23697840000150-1-000010/2026",
+   "fornecedor": "M S REBOUCAS",
+   "contrato": 24700.0,
+   "estimado": 25249.99,
+   "homologado": 24700.0,
+   "modalidade": "Dispensa",
+   "amparo": "Lei 14.133/2021, Art. 75, II",
+   "srp": false
+  }
+ ],
+ "merenda": [
+  {
+   "compra": "07707680000127-1-000016/2024",
+   "fornecedor": "INTERPUBLICA ASSESSORIA E CONSULTORIA MU",
+   "contrato": 110760.0,
+   "estimado": 285037.08,
+   "homologado": 186360.0,
+   "modalidade": "Pregão - Eletrônico",
+   "amparo": "Lei 14.133/2021, Art. 28, I",
+   "srp": false
+  },
+  {
+   "compra": "63386627000142-1-000047/2026",
+   "fornecedor": "S & S INFORMATICA ASSESSORIA E CONSULTOR",
+   "contrato": 11550.0,
+   "estimado": 101640.0,
+   "homologado": 101640.0,
+   "modalidade": "Pregão - Eletrônico",
+   "amparo": "Lei 14.133/2021, Art. 28, I",
+   "srp": false
+  }
+ ],
+ "ojs_revistas": [
+  {
+   "compra": "34023077000107-1-000054/2026",
+   "fornecedor": "STNT TECNOLOGIA DA INFORMACAO LTDA",
+   "contrato": 11187.0,
+   "estimado": 12740.0,
+   "homologado": 11187.0,
+   "modalidade": "Dispensa",
+   "amparo": "Lei 14.133/2021, Art. 75, II",
+   "srp": false
+  },
+  {
+   "compra": "74704636000150-1-000043/2026",
+   "fornecedor": "LEPIDUS TECNOLOGIA LTDA ME",
+   "contrato": 6216.0,
+   "estimado": 6309.96,
+   "homologado": 6216.0,
+   "modalidade": "Pregão - Eletrônico",
+   "amparo": "Lei 14.133/2021, Art. 28, I",
+   "srp": false
+  }
+ ],
+ "portal_transparencia": [
+  {
+   "compra": "04477642000137-1-000060/2025",
+   "fornecedor": "DPA - CONTABILIDADE LTDA",
+   "contrato": 21600.0,
+   "estimado": 21600.0,
+   "homologado": 21600.0,
+   "modalidade": "Dispensa",
+   "amparo": "Lei 14.133/2021, Art. 75, VIII",
+   "srp": false
+  },
+  {
+   "compra": "05121991000184-1-000074/2026",
+   "fornecedor": "INFORMATICA DE MUNICIPIOS ASSOCIADOS S/A",
+   "contrato": 447824.08,
+   "estimado": 447824.08,
+   "homologado": 447824.08,
+   "modalidade": "Dispensa",
+   "amparo": "Lei 14.133/2021, Art. 75, IX",
+   "srp": false
+  }
+ ],
+ "senhas_filas": [
+  {
+   "compra": "07673114000141-1-000041/2026",
+   "fornecedor": "SMART OBRAS SOLUTIONS LTDA",
+   "contrato": 51644.0,
+   "estimado": 52203.37,
+   "homologado": 51644.0,
+   "modalidade": "Dispensa",
+   "amparo": "Lei 14.133/2021, Art. 75, II",
+   "srp": false
+  },
+  {
+   "compra": "01974088000105-1-000102/2026",
+   "fornecedor": "LOBUS SOFTWARE LTDA",
+   "contrato": 356223.52,
+   "estimado": 356223.52,
+   "homologado": 356223.52,
+   "modalidade": "Inexigibilidade",
+   "amparo": "Lei 14.133/2021, Art. 74, I",
+   "srp": false
+  }
+ ],
+ "site_institucional": [
+  {
+   "compra": "01612574000183-1-000003/2026",
+   "fornecedor": "EFEX CONSTRUTORA LTDA",
+   "contrato": 381000.0,
+   "estimado": 385000.0,
+   "homologado": 381000.0,
+   "modalidade": "Concorrência - Eletrônica",
+   "amparo": "Lei 14.133/2021, Art. 28, II ",
+   "srp": false
+  },
+  {
+   "compra": "82925652000100-1-000052/2026",
+   "fornecedor": "SC SUL CONSTRUTORA LTDA",
+   "contrato": 327379.0,
+   "estimado": 375519.42,
+   "homologado": 327379.0,
+   "modalidade": "Concorrência - Eletrônica",
+   "amparo": "Lei 14.133/2021, Art. 28, II ",
+   "srp": false
+  }
+ ],
+ "stata": [
+  {
+   "compra": "00394460000141-1-000429/2026",
+   "fornecedor": "TIMBERLAKE ANALYTICS SOFTWARE LTDA",
+   "contrato": 41245.0,
+   "estimado": 41245.0,
+   "homologado": 41245.0,
+   "modalidade": "Inexigibilidade",
+   "amparo": "Lei 14.133/2021, Art. 74, I",
+   "srp": false
+  },
+  {
+   "compra": "00038166000105-1-000267/2026",
+   "fornecedor": "TIMBERLAKE ANALYTICS SOFTWARE LTDA",
+   "contrato": 643150.0,
+   "estimado": 643150.0,
+   "homologado": 643150.0,
+   "modalidade": "Inexigibilidade",
+   "amparo": "Lei 14.133/2021, Art. 74, I",
+   "srp": false
+  }
+ ],
+ "vaf_ipm": [
+  {
+   "compra": "87876801000101-1-000197/2026",
+   "fornecedor": "ESSENCIAL ASSESSORIA TRIBUTARIA LTDA - E",
+   "contrato": 75900.0,
+   "estimado": 76235.38,
+   "homologado": 75900.0,
+   "modalidade": "Pregão - Eletrônico",
+   "amparo": "Lei 14.133/2021, Art. 28, I",
+   "srp": false
+  },
+  {
+   "compra": "92411974000186-1-000100/2026",
+   "fornecedor": "FERNANDO NAVROSKI - ME",
+   "contrato": 31200.0,
+   "estimado": 31200.0,
+   "homologado": 31200.0,
+   "modalidade": "Dispensa",
+   "amparo": "Lei 14.133/2021, Art. 75, II",
+   "srp": false
+  }
+ ],
+ "webgis": [
+  {
+   "compra": "88368386000130-1-000188/2026",
+   "fornecedor": "IMAGEM GEOSISTEMAS E COMERCIO LTDA",
+   "contrato": 28335.35,
+   "estimado": 28335.35,
+   "homologado": 28335.35,
+   "modalidade": "Inexigibilidade",
+   "amparo": "Lei 14.133/2021, Art. 74, I",
+   "srp": false
+  },
+  {
+   "compra": "56901275000150-1-000003/2026",
+   "fornecedor": "VERTEX SERVIÇOS E CONSTRUCOES LTDA",
+   "contrato": 214669.88,
+   "estimado": 258889.96,
+   "homologado": 214669.88,
+   "modalidade": "Dispensa",
+   "amparo": "Lei 14.133/2021, Art. 75, VIII",
+   "srp": false
+  }
+ ],
+ "whatsapp_atendimento": [
+  {
+   "compra": "00509018000113-1-001850/2024",
+   "fornecedor": "OMNICENTRAL TECNOLOGIA LTDA",
+   "contrato": 198000.0,
+   "estimado": 48982068.37,
+   "homologado": 30407340.0,
+   "modalidade": "Pregão - Eletrônico",
+   "amparo": "Lei 14.133/2021, Art. 28, I",
+   "srp": true
+  },
+  {
+   "compra": "43316907000177-1-000005/2026",
+   "fornecedor": "INSTANT SOLUTIONS TECNOLOGIA E INFORMATI",
+   "contrato": 22400.0,
+   "estimado": 83688.0,
+   "homologado": 22400.0,
+   "modalidade": "Pregão - Eletrônico",
+   "amparo": "Lei 14.133/2021, Art. 28, I",
+   "srp": false
+  }
+ ]
+}

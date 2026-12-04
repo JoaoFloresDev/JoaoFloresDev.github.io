@@ -1,0 +1,761 @@
+{
+ "airdraw-gambitstudio|joaoFlores.AR-Draw": {
+  "groups": [
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "22",
+      "impactedUsersCount": "13",
+      "sessionsCount": "22",
+      "impactedSessionsCount": "22",
+      "totalUsersCount": "192",
+      "totalSessionsCount": "642",
+      "crashFreeUsersPercentage": 93.22917,
+      "crashFreeSessionsPercentage": 96.57321
+     }
+    ],
+    "issue": {
+     "id": "5d9ec04bc481992fdd4a2a2def8d4b73",
+     "title": "[Draw In Air] AVAssetWriterInput.h - MetalVideoRecorder.init(outputURL:size:)",
+     "subtitle": "NSInvalidArgumentException - *** -[AVAssetWriterInput initWithMediaType:outputSettings:sourceFormatHint:] AVVideoSettings dictionary must specify a positive width",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/718386304834/apps/1:718386304834:ios:b85a34032cfb5b28dcdadb/events/8e0fe082918b4d039faceb86ece071c3_2293867972998245831",
+     "uri": "https://console.firebase.google.com/v1/appid/project/airdraw-gambitstudio/crashlytics/app/1:718386304834:ios:b85a34032cfb5b28dcdadb/issues/5d9ec04bc481992fdd4a2a2def8d4b73?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "28",
+     "lastSeenVersion": "28",
+     "state": "OPEN",
+     "name": "projects/718386304834/apps/1:718386304834:ios:b85a34032cfb5b28dcdadb/issues/5d9ec04bc481992fdd4a2a2def8d4b73"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "3",
+      "impactedUsersCount": "3",
+      "sessionsCount": "3",
+      "impactedSessionsCount": "3",
+      "totalUsersCount": "192",
+      "totalSessionsCount": "642",
+      "crashFreeUsersPercentage": 98.4375,
+      "crashFreeSessionsPercentage": 99.532715
+     }
+    ],
+    "issue": {
+     "id": "6c720f0a80bd99aa9ff42c5a3e338225",
+     "title": "[Draw In Air] VertBrush.swift - VertBrush.addPoint(_:radius:color:splitLine:)",
+     "subtitle": "EXC_BAD_ACCESS (KERN_PROTECTION_FAILURE)",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/718386304834/apps/1:718386304834:ios:b85a34032cfb5b28dcdadb/events/febdfd6e07ed40d386fcadea2d219c40_2275234983736138504",
+     "uri": "https://console.firebase.google.com/v1/appid/project/airdraw-gambitstudio/crashlytics/app/1:718386304834:ios:b85a34032cfb5b28dcdadb/issues/6c720f0a80bd99aa9ff42c5a3e338225?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "28",
+     "lastSeenVersion": "28",
+     "state": "OPEN",
+     "name": "projects/718386304834/apps/1:718386304834:ios:b85a34032cfb5b28dcdadb/issues/6c720f0a80bd99aa9ff42c5a3e338225"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "1",
+      "impactedUsersCount": "1",
+      "sessionsCount": "1",
+      "impactedSessionsCount": "1",
+      "totalUsersCount": "192",
+      "totalSessionsCount": "642",
+      "crashFreeUsersPercentage": 99.47917,
+      "crashFreeSessionsPercentage": 99.84424
+     }
+    ],
+    "issue": {
+     "id": "e328c5b10cd249143c0846f18587c92f",
+     "title": "[UIKitCore] -[UIPopoverPresentationController presentationTransitionWillBegin]",
+     "subtitle": "NSGenericException - Your application has presented a UIAlertController (<UIAlertController: <address>>) of style UIAlertControllerStyleActionSheet from Draw_In_Air.ViewController (<Draw_In_Air.ViewController: <address>>). The modalPresentationStyle of a UIAlertController ",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/718386304834/apps/1:718386304834:ios:b85a34032cfb5b28dcdadb/events/fea2aace3d394e7cbf3e243fe9d989fd_2278587586304284515",
+     "uri": "https://console.firebase.google.com/v1/appid/project/airdraw-gambitstudio/crashlytics/app/1:718386304834:ios:b85a34032cfb5b28dcdadb/issues/e328c5b10cd249143c0846f18587c92f?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "22",
+     "lastSeenVersion": "22",
+     "state": "OPEN",
+     "name": "projects/718386304834/apps/1:718386304834:ios:b85a34032cfb5b28dcdadb/issues/e328c5b10cd249143c0846f18587c92f"
+    }
+   }
+  ],
+  "name": "projects/718386304834/apps/1:718386304834:ios:b85a34032cfb5b28dcdadb/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "walk-gambitstudio|mockApp.mockSteps": {
+  "name": "projects/1077972274399/apps/1:1077972274399:ios:6e15b875965da0ccd8ad6a/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "meus-gastos-8fc37|com.gambit.meusgastos.meusGastos": {
+  "groups": [
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "193",
+      "impactedUsersCount": "15",
+      "sessionsCount": "20",
+      "impactedSessionsCount": "20",
+      "totalUsersCount": "80",
+      "totalSessionsCount": "196",
+      "crashFreeUsersPercentage": 81.25,
+      "crashFreeSessionsPercentage": 89.79591
+     }
+    ],
+    "issue": {
+     "id": "627d6069a66d0ebc626e73a5fd81852b",
+     "title": "dart:core - List.insert",
+     "subtitle": "FlutterError - RangeError: Invalid value: Not in inclusive range 0..1: -1. Error thrown .",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/events/26be78ec2db54ad3b5aae78d4ed69edc_2293353121964010689",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/627d6069a66d0ebc626e73a5fd81852b?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.4.0",
+     "lastSeenVersion": "45.4.0",
+     "signals": [
+      {
+       "signal": "SIGNAL_REPETITIVE",
+       "description": "The crashes events for this issue happened 13 times per user on average."
+      }
+     ],
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/627d6069a66d0ebc626e73a5fd81852b"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "32",
+      "impactedUsersCount": "1",
+      "sessionsCount": "7",
+      "impactedSessionsCount": "7",
+      "totalUsersCount": "80",
+      "totalSessionsCount": "196",
+      "crashFreeUsersPercentage": 98.75,
+      "crashFreeSessionsPercentage": 96.42857
+     }
+    ],
+    "issue": {
+     "id": "3beb366fcd87e116621de2ac7f9c3d3a",
+     "title": "package:flutter/src/rendering/debug_overflow_indicator.dart - DebugOverflowIndicatorMixin._reportOverflow",
+     "subtitle": "FlutterError - A RenderFlex overflowed by 320 pixels on the right.. Error thrown during layout.",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/events/efb7ed1823a6467ab972a16980c30c5e_2261298721147709121",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/3beb366fcd87e116621de2ac7f9c3d3a?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.4.0",
+     "lastSeenVersion": "45.4.0",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/3beb366fcd87e116621de2ac7f9c3d3a"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "15",
+      "impactedUsersCount": "4",
+      "sessionsCount": "15",
+      "impactedSessionsCount": "15",
+      "totalUsersCount": "80",
+      "totalSessionsCount": "196",
+      "crashFreeUsersPercentage": 95,
+      "crashFreeSessionsPercentage": 92.34694
+     }
+    ],
+    "issue": {
+     "id": "a9c6f5806caae350b38646c92d2cdf60",
+     "title": "[libobjc.A.dylib] _objc_terminate()",
+     "subtitle": "SIGABRT (ABORT) - demangling_terminate_handler()",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/events/c17b33984988444dbbff4099b7c8d016_2282468566473273670",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/a9c6f5806caae350b38646c92d2cdf60?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.4.0",
+     "lastSeenVersion": "45.4.0",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/a9c6f5806caae350b38646c92d2cdf60"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "15",
+      "impactedUsersCount": "15",
+      "sessionsCount": "15",
+      "impactedSessionsCount": "15",
+      "totalUsersCount": "80",
+      "totalSessionsCount": "196",
+      "crashFreeUsersPercentage": 81.25,
+      "crashFreeSessionsPercentage": 92.34694
+     }
+    ],
+    "issue": {
+     "id": "e445dc0a70a93edef8463ff31c86cf49",
+     "title": "package:in_app_purchase_storekit/src/sk2_pigeon.g.dart - InAppPurchase2API.purchase",
+     "subtitle": "FlutterError - PlatformException(storekit2_purchase_cancelled, This transaction has been cancelled by the user., Product ID : yearly.pro, null)",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/events/335b7afda0ea44e895864375222c26c4_2289868212472111065",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/e445dc0a70a93edef8463ff31c86cf49?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.4.0",
+     "lastSeenVersion": "45.4.0",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/e445dc0a70a93edef8463ff31c86cf49"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "11",
+      "impactedUsersCount": "6",
+      "sessionsCount": "6",
+      "impactedSessionsCount": "6",
+      "totalUsersCount": "80",
+      "totalSessionsCount": "196",
+      "crashFreeUsersPercentage": 92.5,
+      "crashFreeSessionsPercentage": 96.938774
+     }
+    ],
+    "issue": {
+     "id": "0e1f012b7e4a6fd04fcff6e00652a847",
+     "title": "package:in_app_purchase_storekit/src/sk2_pigeon.g.dart - InAppPurchase2API.startListeningToTransactions",
+     "subtitle": "FlutterError - PlatformException(channel-error, Unable to establish connection on channel: \"dev.flutter.pigeon.in_app_purchase_storekit.InAppPurchase2API.startListeningToTransactions\"., null, null)",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/events/e9d3983aabb143359f056608c8143c88_2292147459871589217",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/0e1f012b7e4a6fd04fcff6e00652a847?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.4.0",
+     "lastSeenVersion": "45.4.0",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/0e1f012b7e4a6fd04fcff6e00652a847"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "10",
+      "impactedUsersCount": "5",
+      "sessionsCount": "5",
+      "impactedSessionsCount": "5",
+      "totalUsersCount": "80",
+      "totalSessionsCount": "196",
+      "crashFreeUsersPercentage": 93.75,
+      "crashFreeSessionsPercentage": 97.44898
+     }
+    ],
+    "issue": {
+     "id": "142a0e60770779f5e73d5fe556288623",
+     "title": "package:in_app_purchase_storekit/src/sk2_pigeon.g.dart - InAppPurchase2API.stopListeningToTransactions",
+     "subtitle": "FlutterError - PlatformException(channel-error, Unable to establish connection on channel: \"dev.flutter.pigeon.in_app_purchase_storekit.InAppPurchase2API.stopListeningToTransactions\"., null, null)",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/events/e9d3983aabb143359f056608c8143c88_2292147545770935137",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/142a0e60770779f5e73d5fe556288623?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.4.0",
+     "lastSeenVersion": "45.4.0",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/142a0e60770779f5e73d5fe556288623"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "6",
+      "impactedUsersCount": "3",
+      "sessionsCount": "4",
+      "impactedSessionsCount": "4",
+      "totalUsersCount": "80",
+      "totalSessionsCount": "196",
+      "crashFreeUsersPercentage": 96.25,
+      "crashFreeSessionsPercentage": 97.95918
+     }
+    ],
+    "issue": {
+     "id": "c20c4994b4a87df6989deef79bb0164b",
+     "title": "dart:collection - ListBase.firstWhere",
+     "subtitle": "FlutterError - Bad state: No element",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/events/8479b0c4efac4e629471f864db5b65f2_2270792434253173547",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/c20c4994b4a87df6989deef79bb0164b?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.4.0",
+     "lastSeenVersion": "45.4.0",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/c20c4994b4a87df6989deef79bb0164b"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "2",
+      "impactedUsersCount": "1",
+      "sessionsCount": "1",
+      "impactedSessionsCount": "1",
+      "totalUsersCount": "80",
+      "totalSessionsCount": "196",
+      "crashFreeUsersPercentage": 98.75,
+      "crashFreeSessionsPercentage": 99.4898
+     }
+    ],
+    "issue": {
+     "id": "3fd136ef0658f0f8b690eeac1ed612ec",
+     "title": "package:meus_gastos/controllers/Dashboards/ViewComponents/monthInsights/MonthInsightsViewModel.dart - MonthInsightsViewModel.buildGroupedPhrases",
+     "subtitle": "FlutterError - Unsupported operation: Infinity or NaN toInt. Error thrown .",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/events/4acb51ffdbfc4d5db63b198ae070a23a_2285897788835025877",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/3fd136ef0658f0f8b690eeac1ed612ec?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.4.0",
+     "lastSeenVersion": "45.4.0",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/3fd136ef0658f0f8b690eeac1ed612ec"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "2",
+      "impactedUsersCount": "2",
+      "sessionsCount": "2",
+      "impactedSessionsCount": "2",
+      "totalUsersCount": "80",
+      "totalSessionsCount": "196",
+      "crashFreeUsersPercentage": 97.5,
+      "crashFreeSessionsPercentage": 98.97959
+     }
+    ],
+    "issue": {
+     "id": "7a70bcae9b1d99fd27b4f1e92005397d",
+     "title": "package:in_app_purchase_storekit/src/sk2_pigeon.g.dart - InAppPurchase2API.restorePurchases",
+     "subtitle": "FlutterError - PlatformException(channel-error, Unable to establish connection on channel: \"dev.flutter.pigeon.in_app_purchase_storekit.InAppPurchase2API.restorePurchases\"., null, null)",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/events/ac181fc1be46476a87289af1278d9808_2268004810268812852",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/7a70bcae9b1d99fd27b4f1e92005397d?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.4.0",
+     "lastSeenVersion": "45.4.0",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/7a70bcae9b1d99fd27b4f1e92005397d"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "2",
+      "impactedUsersCount": "2",
+      "sessionsCount": "2",
+      "impactedSessionsCount": "2",
+      "totalUsersCount": "80",
+      "totalSessionsCount": "196",
+      "crashFreeUsersPercentage": 97.5,
+      "crashFreeSessionsPercentage": 98.97959
+     }
+    ],
+    "issue": {
+     "id": "e385f7ceb2219a9d99bdaa18bd93e7c6",
+     "title": "package:in_app_purchase_storekit/src/sk2_pigeon.g.dart - InAppPurchase2API.canMakePayments",
+     "subtitle": "FlutterError - PlatformException(channel-error, Unable to establish connection on channel: \"dev.flutter.pigeon.in_app_purchase_storekit.InAppPurchase2API.canMakePayments\"., null, null)",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/events/777ec28dc6b044e2a45cab337275ec6c_2274970465879293144",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/e385f7ceb2219a9d99bdaa18bd93e7c6?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.4.0",
+     "lastSeenVersion": "45.4.0",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/issues/e385f7ceb2219a9d99bdaa18bd93e7c6"
+    }
+   }
+  ],
+  "nextPageToken": "EgIxMBoMCLSOzdgGELjblvkB",
+  "name": "projects/984231457254/apps/1:984231457254:ios:73e7c03c80bd6f4409a627/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "meus-gastos-8fc37|com.gambit.meusgastos": {
+  "groups": [
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "1",
+      "impactedUsersCount": "1",
+      "sessionsCount": "1",
+      "impactedSessionsCount": "1",
+      "totalUsersCount": "307",
+      "totalSessionsCount": "1542",
+      "crashFreeUsersPercentage": 99.67426,
+      "crashFreeSessionsPercentage": 99.93515
+     }
+    ],
+    "issue": {
+     "id": "0f65c6d0417ba7c267159bf4b678bcc5",
+     "title": "package:flutter/src/widgets/heroes.dart - Hero._allHeroesFor.inviteHero.<fn>",
+     "subtitle": "FlutterError - There are multiple heroes that share the same tag within a subtree.\nWithin each subtree for which heroes are to be animated (i.e. a PageRoute subtree), each Hero must have a unique non-null tag.\nIn this case, multiple heroes had the following tag: Default ",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:778dd66f18381add09a627/events/6c44f67818514b6485042e4e6d64d127_2270256806161386020",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:778dd66f18381add09a627/issues/0f65c6d0417ba7c267159bf4b678bcc5?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.3.0",
+     "lastSeenVersion": "45.4.0",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:778dd66f18381add09a627/issues/0f65c6d0417ba7c267159bf4b678bcc5"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "1",
+      "impactedUsersCount": "1",
+      "sessionsCount": "1",
+      "impactedSessionsCount": "1",
+      "totalUsersCount": "307",
+      "totalSessionsCount": "1542",
+      "crashFreeUsersPercentage": 99.67426,
+      "crashFreeSessionsPercentage": 99.93515
+     }
+    ],
+    "issue": {
+     "id": "447c9779124504b731192207b2282f23",
+     "title": "package:in_app_purchase_storekit/src/sk2_pigeon.g.dart - (null)._extractReplyValueOrThrow",
+     "subtitle": "FlutterError - PlatformException(unknown, StoreKitError, Stacktrace: [\"0   in_app_purchase_storekit            <address> $s24in_app_purchase_storekit9wrapError33_CF6CCC08C73378072972A2095532E3CFLLySayypSgGypF + 596\", \"1   in_app_purchase_storekit            <address>",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:778dd66f18381add09a627/events/c8968eac57e54df7ade1018ade5bbd8a_2292836373765408499",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:778dd66f18381add09a627/issues/447c9779124504b731192207b2282f23?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.3.1",
+     "lastSeenVersion": "45.3.1",
+     "signals": [
+      {
+       "signal": "SIGNAL_FRESH",
+       "description": "This issue first appeared 3 days ago."
+      }
+     ],
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:778dd66f18381add09a627/issues/447c9779124504b731192207b2282f23"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "1",
+      "impactedUsersCount": "1",
+      "sessionsCount": "1",
+      "impactedSessionsCount": "1",
+      "totalUsersCount": "307",
+      "totalSessionsCount": "1542",
+      "crashFreeUsersPercentage": 99.67426,
+      "crashFreeSessionsPercentage": 99.93515
+     }
+    ],
+    "issue": {
+     "id": "49554b28f853ea85a17130caeebbdb8d",
+     "title": "package:flutter/src/widgets/framework.dart - State.setState",
+     "subtitle": "FlutterError - Null check operator used on a null value",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/984231457254/apps/1:984231457254:ios:778dd66f18381add09a627/events/0561895566184534a5a2bbaf4b51ec2f_2288762516716341855",
+     "uri": "https://console.firebase.google.com/v1/appid/project/meus-gastos-8fc37/crashlytics/app/1:984231457254:ios:778dd66f18381add09a627/issues/49554b28f853ea85a17130caeebbdb8d?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "45.3.1",
+     "lastSeenVersion": "45.3.1",
+     "state": "OPEN",
+     "name": "projects/984231457254/apps/1:984231457254:ios:778dd66f18381add09a627/issues/49554b28f853ea85a17130caeebbdb8d"
+    }
+   }
+  ],
+  "name": "projects/984231457254/apps/1:984231457254:ios:778dd66f18381add09a627/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "meus-gastos-8fc37|meus_gastos.my_expenses": {
+  "_http": 404,
+  "_body": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"Requested entity was not found.\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n"
+ },
+ "hair-gambitstudio|com.gambitstudio.cronogramaCapilar": {
+  "groups": [
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "35",
+      "impactedUsersCount": "33",
+      "sessionsCount": "34",
+      "impactedSessionsCount": "34",
+      "totalUsersCount": "1519",
+      "totalSessionsCount": "8206",
+      "crashFreeUsersPercentage": 97.827515,
+      "crashFreeSessionsPercentage": 99.58567
+     }
+    ],
+    "issue": {
+     "id": "1c585c7328f9213f78127e219a828629",
+     "title": "[CronogramaCapilar] RatingGateService.swift - RatingGateService.requestNativeReview()",
+     "subtitle": "NSInvalidArgumentException - Attempt to insert non-property list object ArraySlice([2026-09-06 05:59:11 +0000]) for key gck.gate.nativePromptDates",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/264317328811/apps/1:264317328811:ios:2ae08422b8b7898249c6ee/events/0bb8fafdc81544e4baf026d331d1ac66_2285852670743716975",
+     "uri": "https://console.firebase.google.com/v1/appid/project/hair-gambitstudio/crashlytics/app/1:264317328811:ios:2ae08422b8b7898249c6ee/issues/1c585c7328f9213f78127e219a828629?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "1.1.0",
+     "lastSeenVersion": "1.1.0",
+     "state": "OPEN",
+     "name": "projects/264317328811/apps/1:264317328811:ios:2ae08422b8b7898249c6ee/issues/1c585c7328f9213f78127e219a828629"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "5",
+      "impactedUsersCount": "5",
+      "sessionsCount": "5",
+      "impactedSessionsCount": "5",
+      "totalUsersCount": "1519",
+      "totalSessionsCount": "8206",
+      "crashFreeUsersPercentage": 99.67083,
+      "crashFreeSessionsPercentage": 99.939064
+     }
+    ],
+    "issue": {
+     "id": "181010225a8f7695edf124ff32b9c406",
+     "title": "[CoreFoundation] -[__NSDictionaryM setObject:forKeyedSubscript:]",
+     "subtitle": "NSInvalidArgumentException - *** -[__NSDictionaryM setObject:forKeyedSubscript:]: key cannot be nil",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/264317328811/apps/1:264317328811:ios:2ae08422b8b7898249c6ee/events/e943b12e0e3949daa85f6d4bf45b7890_2269223283642550742",
+     "uri": "https://console.firebase.google.com/v1/appid/project/hair-gambitstudio/crashlytics/app/1:264317328811:ios:2ae08422b8b7898249c6ee/issues/181010225a8f7695edf124ff32b9c406?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "1.1.0",
+     "lastSeenVersion": "1.1.0",
+     "state": "OPEN",
+     "name": "projects/264317328811/apps/1:264317328811:ios:2ae08422b8b7898249c6ee/issues/181010225a8f7695edf124ff32b9c406"
+    }
+   }
+  ],
+  "name": "projects/264317328811/apps/1:264317328811:ios:2ae08422b8b7898249c6ee/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "college-gambitstudio|joaoFlores.dispensado": {
+  "groups": [
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "3",
+      "impactedUsersCount": "3",
+      "sessionsCount": "3",
+      "impactedSessionsCount": "3",
+      "totalUsersCount": "665",
+      "totalSessionsCount": "5746",
+      "crashFreeUsersPercentage": 99.548874,
+      "crashFreeSessionsPercentage": 99.94779
+     }
+    ],
+    "issue": {
+     "id": "181010225a8f7695edf124ff32b9c406",
+     "title": "[CoreFoundation] -[__NSDictionaryM setObject:forKeyedSubscript:]",
+     "subtitle": "NSInvalidArgumentException - *** -[__NSDictionaryM setObject:forKeyedSubscript:]: key cannot be nil",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/911862832037/apps/1:911862832037:ios:010729360e2f72d57e664c/events/6dccc26684a84ca5bb98305d3f81c1ce_2269225701032085100",
+     "uri": "https://console.firebase.google.com/v1/appid/project/college-gambitstudio/crashlytics/app/1:911862832037:ios:010729360e2f72d57e664c/issues/181010225a8f7695edf124ff32b9c406?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "24",
+     "lastSeenVersion": "24",
+     "state": "OPEN",
+     "name": "projects/911862832037/apps/1:911862832037:ios:010729360e2f72d57e664c/issues/181010225a8f7695edf124ff32b9c406"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "1",
+      "impactedUsersCount": "1",
+      "sessionsCount": "1",
+      "impactedSessionsCount": "1",
+      "totalUsersCount": "665",
+      "totalSessionsCount": "5746",
+      "crashFreeUsersPercentage": 99.849625,
+      "crashFreeSessionsPercentage": 99.9826
+     }
+    ],
+    "issue": {
+     "id": "1563d8b18ce0c2018b38ecc2124f9ac4",
+     "title": "[College] <compiler-generated> - CalendarViewController.tableView(_:cellForRowAt:)",
+     "subtitle": "EXC_BREAKPOINT",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/911862832037/apps/1:911862832037:ios:010729360e2f72d57e664c/events/406d515dd55f4adcb6b0836b93f7c51b_2276295441134017451",
+     "uri": "https://console.firebase.google.com/v1/appid/project/college-gambitstudio/crashlytics/app/1:911862832037:ios:010729360e2f72d57e664c/issues/1563d8b18ce0c2018b38ecc2124f9ac4?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "24",
+     "lastSeenVersion": "24",
+     "state": "OPEN",
+     "name": "projects/911862832037/apps/1:911862832037:ios:010729360e2f72d57e664c/issues/1563d8b18ce0c2018b38ecc2124f9ac4"
+    }
+   }
+  ],
+  "name": "projects/911862832037/apps/1:911862832037:ios:010729360e2f72d57e664c/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "wtmp-gambitstudio|com.gambitstudio.wtmp": {
+  "groups": [
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "1",
+      "impactedUsersCount": "1",
+      "sessionsCount": "1",
+      "impactedSessionsCount": "1",
+      "totalUsersCount": "504",
+      "totalSessionsCount": "1543",
+      "crashFreeUsersPercentage": 99.80159,
+      "crashFreeSessionsPercentage": 99.93519
+     }
+    ],
+    "issue": {
+     "id": "181010225a8f7695edf124ff32b9c406",
+     "title": "[CoreFoundation] -[__NSDictionaryM setObject:forKeyedSubscript:]",
+     "subtitle": "NSInvalidArgumentException - *** -[__NSDictionaryM setObject:forKeyedSubscript:]: key cannot be nil",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/484708109546/apps/1:484708109546:ios:e00eb94325cf9f58fb9b93/events/6dd666f453764d52956f802ebed2c482_2269208954407002644",
+     "uri": "https://console.firebase.google.com/v1/appid/project/wtmp-gambitstudio/crashlytics/app/1:484708109546:ios:e00eb94325cf9f58fb9b93/issues/181010225a8f7695edf124ff32b9c406?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "1.0.0",
+     "lastSeenVersion": "1.0.0",
+     "state": "OPEN",
+     "name": "projects/484708109546/apps/1:484708109546:ios:e00eb94325cf9f58fb9b93/issues/181010225a8f7695edf124ff32b9c406"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "1",
+      "impactedUsersCount": "1",
+      "sessionsCount": "1",
+      "impactedSessionsCount": "1",
+      "totalUsersCount": "504",
+      "totalSessionsCount": "1543",
+      "crashFreeUsersPercentage": 99.80159,
+      "crashFreeSessionsPercentage": 99.93519
+     }
+    ],
+    "issue": {
+     "id": "1c585c7328f9213f78127e219a828629",
+     "title": "[WTMP] RatingGateService.swift - RatingGateService.requestNativeReview()",
+     "subtitle": "NSInvalidArgumentException - Attempt to insert non-property list object ArraySlice([2026-09-07 02:31:53 +0000]) for key gck.gate.nativePromptDates",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/484708109546/apps/1:484708109546:ios:e00eb94325cf9f58fb9b93/events/8175eb037f504274b69d750e9fcd04a9_2261061110216676549",
+     "uri": "https://console.firebase.google.com/v1/appid/project/wtmp-gambitstudio/crashlytics/app/1:484708109546:ios:e00eb94325cf9f58fb9b93/issues/1c585c7328f9213f78127e219a828629?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "1.0.0",
+     "lastSeenVersion": "1.0.0",
+     "state": "OPEN",
+     "name": "projects/484708109546/apps/1:484708109546:ios:e00eb94325cf9f58fb9b93/issues/1c585c7328f9213f78127e219a828629"
+    }
+   }
+  ],
+  "name": "projects/484708109546/apps/1:484708109546:ios:e00eb94325cf9f58fb9b93/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "wtmp-gambitstudio|com.gambitstudio.voiceteleprompter": {
+  "_http": 404,
+  "_body": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"Requested entity was not found.\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n"
+ },
+ "iphotos-gambitstudio|joaoflores.IPhotosEditor": {
+  "_http": 404,
+  "_body": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"Requested entity was not found.\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n"
+ },
+ "devlingo-gambitstudio|com.gambitstudio.soninho": {
+  "groups": [
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "3",
+      "impactedUsersCount": "3",
+      "sessionsCount": "3",
+      "impactedSessionsCount": "3",
+      "totalUsersCount": "505",
+      "totalSessionsCount": "3781",
+      "crashFreeUsersPercentage": 99.40594,
+      "crashFreeSessionsPercentage": 99.920654
+     }
+    ],
+    "issue": {
+     "id": "688a28c0984aa8e10db925a747b28a4c",
+     "title": "[soninho] SleepSoundMonitor.swift - SleepSoundMonitor.startEngine()",
+     "subtitle": "com.apple.coreaudio.avfaudio - Failed to create tap due to format mismatch, <AVAudioFormat <address>:  1 ch,  48000 Hz, Float32>",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/702873047352/apps/1:702873047352:ios:bd6045f3b8fa30b4f331cd/events/7fc39ad316644089bc981e2ef41cbefe_2266614282090961112",
+     "uri": "https://console.firebase.google.com/v1/appid/project/devlingo-gambitstudio/crashlytics/app/1:702873047352:ios:bd6045f3b8fa30b4f331cd/issues/688a28c0984aa8e10db925a747b28a4c?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "1.3.0",
+     "lastSeenVersion": "1.3.0",
+     "state": "OPEN",
+     "name": "projects/702873047352/apps/1:702873047352:ios:bd6045f3b8fa30b4f331cd/issues/688a28c0984aa8e10db925a747b28a4c"
+    }
+   },
+   {
+    "metrics": [
+     {
+      "startTime": "2026-09-05T00:00:00Z",
+      "endTime": "2026-12-04T23:59:59Z",
+      "eventsCount": "1",
+      "impactedUsersCount": "1",
+      "sessionsCount": "1",
+      "impactedSessionsCount": "1",
+      "totalUsersCount": "505",
+      "totalSessionsCount": "3781",
+      "crashFreeUsersPercentage": 99.80198,
+      "crashFreeSessionsPercentage": 99.97356
+     }
+    ],
+    "issue": {
+     "id": "181010225a8f7695edf124ff32b9c406",
+     "title": "[CoreFoundation] -[__NSDictionaryM setObject:forKeyedSubscript:]",
+     "subtitle": "NSInvalidArgumentException - *** -[__NSDictionaryM setObject:forKeyedSubscript:]: key cannot be nil",
+     "errorType": "FATAL",
+     "sampleEvent": "projects/702873047352/apps/1:702873047352:ios:bd6045f3b8fa30b4f331cd/events/5373bdb970684bffa11fb5e5ded0a816_2269214292411717260",
+     "uri": "https://console.firebase.google.com/v1/appid/project/devlingo-gambitstudio/crashlytics/app/1:702873047352:ios:bd6045f3b8fa30b4f331cd/issues/181010225a8f7695edf124ff32b9c406?&time=1788566400000:1796428799000",
+     "firstSeenVersion": "1.3.0",
+     "lastSeenVersion": "1.3.0",
+     "state": "OPEN",
+     "name": "projects/702873047352/apps/1:702873047352:ios:bd6045f3b8fa30b4f331cd/issues/181010225a8f7695edf124ff32b9c406"
+    }
+   }
+  ],
+  "name": "projects/702873047352/apps/1:702873047352:ios:bd6045f3b8fa30b4f331cd/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "devlingo-gambitstudio|com.gambitstudio.devlingo": {
+  "_http": 404,
+  "_body": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"Requested entity was not found.\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n"
+ },
+ "blw-gambitstudio|com.bemestar.POC": {
+  "_http": 404,
+  "_body": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"Requested entity was not found.\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "gen-lang-client-0441829018|joaoFlores.Sueca": {
+  "name": "projects/386124439886/apps/1:386124439886:ios:1f2558f872a61093847e1f/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "gen-lang-client-0441829018|com.gambitstudio.philos": {
+  "_http": 404,
+  "_body": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"Requested entity was not found.\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n"
+ },
+ "gen-lang-client-0441829018|com.joao.HighPerformance": {
+  "_http": 404,
+  "_body": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"Requested entity was not found.\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n"
+ },
+ "gen-lang-client-0441829018|com.gambitstudio.contractiontimer": {
+  "name": "projects/386124439886/apps/1:386124439886:ios:80d78ec37f5ed45c847e1f/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "gen-lang-client-0441829018|com.gambitstudio.simuladocnh": {
+  "name": "projects/386124439886/apps/1:386124439886:ios:bc8070dda32d3efc847e1f/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "gen-lang-client-0441829018|com.gambitstudio.moonphases": {
+  "name": "projects/386124439886/apps/1:386124439886:ios:c2b215507b16a11d847e1f/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ },
+ "gen-lang-client-0441829018|com.gambitstudio.impostor": {
+  "name": "projects/386124439886/apps/1:386124439886:ios:cb5bed57ed963a94847e1f/reports/topIssues",
+  "displayName": "Top Issues",
+  "usage": "Returns aggregate metrics, grouped by issue. Issue groups are sorted by event count, in descending order. For mobile apps, totalUsersCount and totalSessionsCount represent the total distinct active users and sessions across the entire app for the filtered interval, rather than per issue. These totals are computed only from Crashlytics SDKs that support crash-free metrics (excluding Google Analytics), and are only populated for issues with events that occurred in sessions starting within the interval. For web apps, crashFreeUsersPercentage and crashFreeSessionsPercentage are not populated."
+ }
+}

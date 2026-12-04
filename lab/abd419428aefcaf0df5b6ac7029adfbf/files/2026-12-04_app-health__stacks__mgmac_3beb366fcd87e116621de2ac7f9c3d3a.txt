@@ -1,0 +1,61 @@
+version {'displayVersion': '45.4.0', 'buildVersion': '41', 'displayName': '45.4.0 (41)'} device MacBookPro16,1 os {'displayVersion': '26.6.2', 'os': 'MACOS', 'modificationState': 'UNMODIFIED', 'type': 'MACOS', 'deviceType': 'DESKTOP', 'displayName': 'macOS (26.6.2)'}
+EXC FlutterError A RenderFlex overflowed by 320 pixels on the right.. Error thrown during layout.
+    None FirebaseCrashlytics.recordError package:firebase_crashlytics/src/firebase_crashlytics.dart 119
+    None FirebaseCrashlytics.recordFlutterError package:firebase_crashlytics/src/firebase_crashlytics.dart 147
+    None FirebaseCrashlytics.recordFlutterFatalError package:firebase_crashlytics/src/firebase_crashlytics.dart 162
+    None FlutterError.reportError package:flutter/src/foundation/assertions.dart 1203
+    None DebugOverflowIndicatorMixin._reportOverflow package:flutter/src/rendering/debug_overflow_indicator.dart 259
+    None DebugOverflowIndicatorMixin.paintOverflowIndicator package:flutter/src/rendering/debug_overflow_indicator.dart 329
+    None RenderFlex.paint.<fn> package:flutter/src/rendering/flex.dart 1364
+    None RenderFlex.paint package:flutter/src/rendering/flex.dart 1372
+    None RenderObject._paintWithContext package:flutter/src/rendering/object.dart 3436
+    None PaintingContext.paintChild package:flutter/src/rendering/object.dart 261
+    None _RenderColoredBox.paint package:flutter/src/widgets/basic.dart 8443
+    None RenderObject._paintWithContext package:flutter/src/rendering/object.dart 3436
+    None PaintingContext.paintChild package:flutter/src/rendering/object.dart 261
+    None RenderProxyBoxMixin.paint package:flutter/src/rendering/proxy_box.dart 140
+    None _RenderInkFeatures.paint package:flutter/src/material/material.dart 634
+    None RenderObject._paintWithContext package:flutter/src/rendering/object.dart 3436
+    None PaintingContext.paintChild package:flutter/src/rendering/object.dart 261
+    None RenderProxyBoxMixin.paint package:flutter/src/rendering/proxy_box.dart 140
+    None RenderPhysicalModel.paint.<fn> package:flutter/src/rendering/proxy_box.dart 2184
+    None PaintingContext.pushClipRRect package:flutter/src/rendering/object.dart 622
+    None RenderPhysicalModel.paint package:flutter/src/rendering/proxy_box.dart 2171
+    None RenderObject._paintWithContext package:flutter/src/rendering/object.dart 3436
+    None PaintingContext.paintChild package:flutter/src/rendering/object.dart 261
+    None RenderProxyBoxMixin.paint package:flutter/src/rendering/proxy_box.dart 140
+    None PaintingContext.pushClipRRect.<fn> package:flutter/src/rendering/object.dart 635
+THREAD None None
+    FirebaseCrashlytics FIRCLSProcessGetThreadState None None
+    FirebaseCrashlytics FIRCLSProcessRecordThread None None
+    FirebaseCrashlytics FIRCLSProcessRecordAllThreads None None
+    FirebaseCrashlytics FIRCLSHandler None None
+    FirebaseCrashlytics FIRCLSExceptionRecordOnDemand None None
+    FirebaseCrashlytics FIRCLSExceptionRecordOnDemandModel None None
+    FirebaseCrashlytics -[FIRCLSOnDemandModel recordOnDemandExceptionWithModel:] None None
+    FirebaseCrashlytics -[FIRCLSOnDemandModel recordOnDemandExceptionIfQuota:withDataCollectionEnabled:usingExistingReportManager:] None None
+    FirebaseCrashlytics -[FIRCrashlytics recordOnDemandExceptionModel:] None None
+    My expenses.debug.dylib -[FLTFirebaseCrashlyticsPlugin recordError:withMethodCallResult:] None None
+    My expenses.debug.dylib -[FLTFirebaseCrashlyticsPlugin handleMethodCall:result:] None None
+    FlutterMacOS __45-[FlutterMethodChannel setMethodCallHandler:]_block_invoke None None
+    FlutterMacOS -[FlutterEngine engineCallbackOnPlatformMessage:] None None
+    FlutterMacOS std::_fl::__function::__func<FlutterEngineInitialize::$_3, std::_fl::allocator<FlutterEngineInitialize::$_3>, void (std::_fl::unique_ptr<flutter::PlatformMessage, std::_fl::default_delete<flutter::PlatformMessage>>)>::operator()(std::_fl::unique_ptr<flutter::PlatformMessage, std::_fl::default_delete<flutter::PlatformMessage>>&&) None None
+    FlutterMacOS flutter::PlatformViewEmbedder::HandlePlatformMessage(std::_fl::unique_ptr<flutter::PlatformMessage, std::_fl::default_delete<flutter::PlatformMessage>>) None None
+    FlutterMacOS std::_fl::__function::__func<fml::internal::CopyableLambda<flutter::PlatformViewEmbedder::EmbedderPlatformMessageHandler::HandlePlatformMessage(std::_fl::unique_ptr<flutter::PlatformMessage, std::_fl::default_delete<flutter::PlatformMessage>>)::'lambda'()>, std::_fl::allocator<fml::internal::CopyableLambda<flutter::PlatformViewEmbedder::EmbedderPlatformMessageHandler::HandlePlatformMessage(std::_fl::unique_ptr<flutter::PlatformMessage, std::_fl::default_delete<flutter::PlatformMessage>>)::'lambda'()>>, void ()>::operator()() None None
+    FlutterMacOS flutter::EmbedderTaskRunner::PostTask(unsigned long long) None None
+    FlutterMacOS flutter::EmbedderEngine::RunTask(FlutterTask const*) None None
+    FlutterMacOS FlutterEngineRunTask None None
+    FlutterMacOS __60-[FlutterEngine postMainThreadTask:targetTimeInNanoseconds:]_block_invoke None None
+    FlutterMacOS $sIeyB_Ieg_TR None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopC19performExpiredTasks33_D4CDF1FCA38C25E611593B39D16A3F51LLyyF None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopCACyc33_D4CDF1FCA38C25E611593B39D16A3F51LlfcySvSgcfU_ None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopCACyc33_D4CDF1FCA38C25E611593B39D16A3F51LlfcySvSgcfU_To None None
+    CoreFoundation __CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE0_PERFORM_FUNCTION__ None None
+    CoreFoundation __CFRunLoopDoSource0 None None
+    CoreFoundation __CFRunLoopDoSources0 None None
+    CoreFoundation __CFRunLoopRun None None
+    CoreFoundation _CFRunLoopRunSpecificWithOptions None None
+    HIToolbox RunCurrentEventLoopInMode None None
+logs [{"logTime": "2026-09-07T17:53:54.132Z", "message": "debugCreator: Row \u2190 ColoredBox \u2190 Container \u2190 DefaultTextStyle \u2190 AnimatedDefaultTextStyle \u2190 _InkFeatures-[GlobalKey#ca56e ink renderer] \u2190 NotificationListener<LayoutChangedNotification> \u2190 PhysicalModel \u2190 AnimatedPhysicalModel \u2190 Material \u2190 LinearPercentIndicator \u2190 ClipRRect \u2190 \u22ef\nThe overflowing RenderFlex has an orientation of Axis.horizontal.\nThe edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and black striped pattern. This is usually caused by the contents being too big for the RenderFlex.\nConsider applying a flex factor (e.g. using an Expanded widget) to force the children of the RenderFlex to fit within the available space inst
+breadcrumbs [{"eventTime": "2026-09-07T17:53:47.401Z", "title": "screen_view", "params": {"firebase_screen": "transactions"}}, {"eventTime": "2026-09-07T17:53:54.130Z", "title": "screen_view", "params": {"firebase_screen": "dashboards"}}]
+customKeys {"flutter_error_exception": "A RenderFlex overflowed by 320 pixels on the right.", "flutter_error_reason": "thrown A RenderFlex overflowed by 320 pixels on the right.. Error thrown during layout."}

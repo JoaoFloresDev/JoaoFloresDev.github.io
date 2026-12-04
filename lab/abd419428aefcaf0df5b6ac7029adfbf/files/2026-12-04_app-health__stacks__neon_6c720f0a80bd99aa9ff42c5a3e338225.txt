@@ -1,0 +1,23 @@
+version {'displayVersion': '28', 'buildVersion': '28', 'displayName': '28 (28)'} device iPad13,16 os {'displayVersion': '26.6.1', 'os': 'IPADOS', 'modificationState': 'UNMODIFIED', 'type': 'IPADOS', 'deviceType': 'TABLET', 'displayName': 'iPadOS (26.6.1)'}
+THREAD None EXC_BAD_ACCESS
+    Draw In Air VertBrush.addPoint(_:radius:color:splitLine:) VertBrush.swift 45
+    Draw In Air specialized ViewController.renderer(_:updateAtTime:) ViewController.swift 1366
+    Draw In Air @objc ViewController.renderer(_:updateAtTime:) <compiler-generated> 4307464024
+    SceneKit -[SCNRenderer _update:] None None
+    SceneKit -[SCNRenderer _drawSceneWithNewRenderer:] None None
+    SceneKit -[SCNRenderer _drawScene:] None None
+    SceneKit -[SCNRenderer _drawAtTime:] None None
+    SceneKit -[SCNView _drawAtTime:] None None
+    SceneKit __83-[NSObject(SCN_DisplayLinkExtensions) SCN_setupDisplayLinkWithQueue:screen:policy:]_block_invoke None None
+    SceneKit -[SCNDisplayLink _displayLinkCallbackReturningImmediately] None None
+    libdispatch.dylib _dispatch_client_callout None None
+    libdispatch.dylib _dispatch_continuation_pop None None
+    libdispatch.dylib _dispatch_source_latch_and_call None None
+    libdispatch.dylib _dispatch_source_invoke None None
+    libdispatch.dylib _dispatch_lane_serial_drain None None
+    libdispatch.dylib _dispatch_lane_invoke None None
+    libdispatch.dylib _dispatch_root_queue_drain_deferred_wlh None None
+    libdispatch.dylib _dispatch_workloop_worker_thread None None
+    libsystem_pthread.dylib _pthread_wqthread None None
+    libsystem_pthread.dylib start_wqthread None None
+breadcrumbs [{"eventTime": "2026-10-15T07:05:10.868Z", "title": "screen_view", "params": {"firebase_screen_class": "ViewController"}}, {"eventTime": "2026-10-15T07:05:13.019Z", "title": "draw_stroke", "params": {"firebase_screen_class": "ViewController"}}, {"eventTime": "2026-10-15T07:05:13.024Z", "title": "core_action", "params": {"kind": "draw_stroke", "first": "false", "firebase_screen_class": "ViewController"}}, {"eventTime": "2026-10-15T07:05:25.957Z", "title": "draw_stroke", "params": {"firebase_screen_class": "ViewController"}}, {"eventTime": "2026-10-15T07:05:25.963Z", "title": "core_action", "params": {"kind": "draw_stroke", "first": "false", "firebase_screen_class": "ViewController"}}, {"eventTime": "2026-10-15T07:05:26.473Z", "title": "draw_stroke", "params": {"firebase_screen_class": "View

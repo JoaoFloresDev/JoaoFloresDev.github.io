@@ -1,0 +1,24 @@
+version {'displayVersion': '24', 'buildVersion': '29', 'displayName': '24 (29)'} device iPhone18,3 os {'displayVersion': '26.6.0', 'os': 'IOS', 'modificationState': 'UNMODIFIED', 'type': 'IOS', 'deviceType': 'MOBILE', 'displayName': 'iOS (26.6.0)'}
+THREAD None EXC_BREAKPOINT
+    College CalendarViewController.tableView(_:cellForRowAt:) <compiler-generated> 4375949784
+    College @objc CalendarViewController.tableView(_:cellForRowAt:) <compiler-generated> 4375949916
+    UIKitCore -[UITableView _createPreparedCellForGlobalRow:withIndexPath:willDisplay:] None None
+    UIKitCore -[UITableView _prefetchCellAtGlobalRow:aboveVisibleRange:] None None
+    UIKitCore __48-[UITableView _configureCellPrefetchingHandlers]_block_invoke None None
+    UIKitCore -[_UITableViewPrefetchContext updateVisibleIndexRange:withContentOffset:] None None
+    UIKitCore -[UITableView _updateCycleIdleUntil:] None None
+    UIKitCore ___UIUpdateCycleNotifyIdle_block_invoke None None
+    libdispatch.dylib _dispatch_call_block_and_release None None
+    libdispatch.dylib _dispatch_client_callout None None
+    libdispatch.dylib _dispatch_main_queue_drain.cold.6 None None
+    libdispatch.dylib _dispatch_main_queue_drain None None
+    libdispatch.dylib _dispatch_main_queue_callback_4CF None None
+    CoreFoundation __CFRUNLOOP_IS_SERVICING_THE_MAIN_DISPATCH_QUEUE__ None None
+    CoreFoundation __CFRunLoopRun None None
+    CoreFoundation _CFRunLoopRunSpecificWithOptions None None
+    GraphicsServices GSEventRunModal None None
+    UIKitCore -[UIApplication _run] None None
+    UIKitCore UIApplicationMain None None
+    College main AppDelegate.swift 14
+    None None None None
+breadcrumbs [{"eventTime": "2026-10-18T03:42:32.478Z", "title": "screen_view", "params": {"firebase_screen_class": "SubjectTableController"}}, {"eventTime": "2026-10-18T03:42:35.406Z", "title": "screen_view", "params": {"firebase_screen_class": "CalendarViewController"}}, {"eventTime": "2026-10-18T03:42:35.854Z", "title": "screen_view", "params": {"firebase_screen_class": "SubjectTableController"}}, {"eventTime": "2026-10-18T03:42:36.154Z", "title": "screen_view", "params": {"firebase_screen_class": "CalendarViewController"}}, {"eventTime": "2026-10-18T03:42:36.856Z", "title": "screen_view", "params": {"firebase_screen_class": "CustomAlertViewController"}}, {"eventTime": "2026-10-18T03:42:36.863Z", "title": "screen_view", "params": {"firebase_screen_class": "SubjectTableController"}}, {"eventTime": "2

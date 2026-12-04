@@ -1,0 +1,60 @@
+version {'displayVersion': '45.4.0', 'buildVersion': '41', 'displayName': '45.4.0 (41)'} device Mac17,5 os {'displayVersion': '26.6.2', 'os': 'MACOS', 'modificationState': 'UNMODIFIED', 'type': 'MACOS', 'deviceType': 'DESKTOP', 'displayName': 'macOS (26.6.2)'}
+EXC FlutterError Unsupported operation: Infinity or NaN toInt. Error thrown .
+    None MonthInsightsViewModel.buildGroupedPhrases package:meus_gastos/controllers/Dashboards/ViewComponents/monthInsights/MonthInsightsViewModel.dart None
+    None MonthInsightsScreenState.build package:meus_gastos/controllers/Dashboards/ViewComponents/monthInsights/MonthInsightsScreen.dart 39
+    None StatefulElement.build package:flutter/src/widgets/framework.dart 5934
+    None ComponentElement.performRebuild package:flutter/src/widgets/framework.dart 5820
+    None StatefulElement.performRebuild package:flutter/src/widgets/framework.dart 5985
+    None Element.rebuild package:flutter/src/widgets/framework.dart 5532
+    None StatefulElement.update package:flutter/src/widgets/framework.dart 6010
+    None Element.updateChild package:flutter/src/widgets/framework.dart 4037
+    None SingleChildRenderObjectElement.update package:flutter/src/widgets/framework.dart 7125
+    None Element.updateChild package:flutter/src/widgets/framework.dart 4037
+    None SingleChildRenderObjectElement.update package:flutter/src/widgets/framework.dart 7125
+    None Element.updateChild package:flutter/src/widgets/framework.dart 4037
+    None Element.updateChildren package:flutter/src/widgets/framework.dart 4194
+    None MultiChildRenderObjectElement.update package:flutter/src/widgets/framework.dart 7302
+    None Element.updateChild package:flutter/src/widgets/framework.dart 4037
+    None SingleChildRenderObjectElement.update package:flutter/src/widgets/framework.dart 7125
+    None Element.updateChild package:flutter/src/widgets/framework.dart 4037
+    None SingleChildRenderObjectElement.update package:flutter/src/widgets/framework.dart 7125
+    None Element.updateChild package:flutter/src/widgets/framework.dart 4037
+    None SingleChildRenderObjectElement.update package:flutter/src/widgets/framework.dart 7125
+    None Element.updateChild package:flutter/src/widgets/framework.dart 4037
+    None SingleChildRenderObjectElement.update package:flutter/src/widgets/framework.dart 7125
+    None Element.updateChild package:flutter/src/widgets/framework.dart 4037
+    None SingleChildRenderObjectElement.update package:flutter/src/widgets/framework.dart 7125
+    None Element.updateChild package:flutter/src/widgets/framework.dart 4037
+THREAD None None
+    FirebaseCrashlytics FIRCLSProcessRecordAllThreads None None
+    FirebaseCrashlytics FIRCLSProcessRecordAllThreads None None
+    FirebaseCrashlytics FIRCLSHandler None None
+    FirebaseCrashlytics FIRCLSExceptionRecordOnDemand None None
+    FirebaseCrashlytics FIRCLSExceptionRecordOnDemandModel None None
+    FirebaseCrashlytics -[FIRCLSOnDemandModel recordOnDemandExceptionWithModel:] None None
+    FirebaseCrashlytics -[FIRCLSOnDemandModel recordOnDemandExceptionIfQuota:withDataCollectionEnabled:usingExistingReportManager:] None None
+    FirebaseCrashlytics -[FIRCrashlytics recordOnDemandExceptionModel:] None None
+    My expenses None None None
+    My expenses None None None
+    FlutterMacOS $s20InternalFlutterSwift18ResizeSynchronizerCMa None None
+    FlutterMacOS None None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS None None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopC7perform10afterDelay5blockySd_yyctF None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopC5timer33_D4CDF1FCA38C25E611593B39D16A3F51LLSo05CFRunE8TimerRefaSgvpfi None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopC5timer33_D4CDF1FCA38C25E611593B39D16A3F51LLSo05CFRunE8TimerRefaSgvpfi None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopC5timer33_D4CDF1FCA38C25E611593B39D16A3F51LLSo05CFRunE8TimerRefaSgvpfi None None
+    CoreFoundation __CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE0_PERFORM_FUNCTION__ None None
+    CoreFoundation __CFRunLoopDoSource0 None None
+    CoreFoundation __CFRunLoopDoSources0 None None
+    CoreFoundation __CFRunLoopRun None None
+    CoreFoundation _CFRunLoopRunSpecificWithOptions None None
+    HIToolbox RunCurrentEventLoopInMode None None
+    HIToolbox ReceiveNextEventCommon None None
+breadcrumbs [{"eventTime": "2026-11-13T00:50:01.329Z", "title": "transaction_add", "params": {"is_recurrent": "true", "firebase_screen": "add_transaction", "category": "Academia"}}, {"eventTime": "2026-11-13T00:50:01.330Z", "title": "transaction_add", "params": {"is_recurrent": "true", "firebase_screen": "add_transaction", "category": "Home"}}, {"eventTime": "2026-11-13T00:50:01.330Z", "title": "transaction_add", "params": {"is_recurrent": "true", "firebase_screen": "add_transaction", "category": "Education"}}, {"eventTime": "2026-11-13T00:50:01.330Z", "title": "core_action", "params": {"is_recurrent": "true", "kind": "transaction_logged", "firebase_screen": "add_transaction", "first": "false"}}, {"eventTime": "2026-11-13T00:50:01.330Z", "title": "core_action", "params": {"is_recurrent": "true", "kind
+customKeys {"flutter_error_exception": "Unsupported operation: Infinity or NaN toInt", "flutter_error_reason": "thrown Unsupported operation: Infinity or NaN toInt. Error thrown ."}

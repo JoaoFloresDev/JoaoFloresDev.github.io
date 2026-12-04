@@ -1,0 +1,1604 @@
+{
+ "app_cidadao": {
+  "editais_12m": 50,
+  "orgaos": 42,
+  "municipal": 0.98,
+  "srp": 0.02,
+  "mods": {
+   "pregão": 21,
+   "dispensa": 20,
+   "outra": 2,
+   "inexig.": 7
+  },
+  "v_n": 41,
+  "p25": 41065,
+  "med": 87000,
+  "p75": 389625,
+  "ufs": 16,
+  "ex": [
+   {
+    "c": "06554844000160-1-000048/2026",
+    "dt": "2026-12-01",
+    "org": "MUNICIPIO DE ELESBAO VELOSO",
+    "v": null,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada na prestação de serviços técnicos de implantação, hospedagem em nuvem e gerenciamento do Prontuário Eletrônico do Cidadão (e-SUS APS PEC) e de seus aplicativos complementares, incluindo painel de indicadores, painel el"
+   },
+   {
+    "c": "18712174000142-1-000174/2026",
+    "dt": "2026-11-27",
+    "org": "MUNICIPIO DE CAMPANHA",
+    "v": 141545.25,
+    "mod": "Pregão - Eletrônico",
+    "d": "[Portal de Compras Públicas] - contratação de empresa especializada para prestação de serviços de licenciamento, por prazo determinado locação, de Sistema de Gestão Eletrônica de Documentos Processo Digital, Portal de Serviços, Domicílio Eletrônico do Cidadão "
+   },
+   {
+    "c": "45699626000176-1-000596/2026",
+    "dt": "2026-11-17",
+    "org": "MUNICIPIO DE CAMPOS DO JORDAO",
+    "v": 63500.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, IMPLANTAÇÃO E CONSULTORIA DE SOLUÇÃO EM FORMATO SaaS (SOFTWARE AS A SERVICE) P/ DIVULGAÇÃO DE INFORMAÇÕES OFICIAIS, SERVIÇOS AO CIDADÃO E TRANSPARÊNCIA MUNICIPAL, ENGLOBANDO O DESENVOLVIMENTO E GESTÃO DE "
+   },
+   {
+    "c": "01613123000160-1-000135/2026",
+    "dt": "2026-11-10",
+    "org": "MUNICIPIO DE SAO SEBASTIAO DO ANTA",
+    "v": null,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada para a locação de licença de uso de sistema integrado de gestão pública municipal, compreendendo a implantação, configuração, migração de dados, treinamento, suporte técnico e manutenção, quando aplicáveis, dos módulos de C"
+   },
+   {
+    "c": "02262368000153-1-000165/2026",
+    "dt": "2026-11-10",
+    "org": "MUNICIPIO DE ANICUNS",
+    "v": 160066.68,
+    "mod": "Pregão - Eletrônico",
+    "d": "SOLICITA CONTRATAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS PARA FORNECIMENTO DE LICENÇA DE USO TEMPORÁRIO DE SISTEMA INFORMATIZADO INTEGRADO PARA GESTÃO E CONFORNIDADE FISCAL MUNICIPAL NA NUVEM(SaaS), COMTEMPLANDO INTELIGÊNCIA FISCAL, PAINÉS EXECUTIVOS, VALIDADO"
+   },
+   {
+    "c": "12768835000175-1-000015/2026",
+    "dt": "2026-11-09",
+    "org": "CONSORCIO PUBLICO DE SAUDE INTERFEDERATIVO DO VALE DO CURU - CISVALE",
+    "v": 578040.04,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada em Tecnologia da Informação e Gestão Arquivística para a prestação de serviços continuados de Licenciamento do Direito de Uso de Plataforma de Gestão em Saúde Consorciada (SaaS), Aplicativo Móvel do Cidadão e Software de Ge"
+   },
+   {
+    "c": "01613123000160-1-000133/2026",
+    "dt": "2026-10-26",
+    "org": "MUNICIPIO DE SAO SEBASTIAO DO ANTA",
+    "v": null,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada para a locação de licença de uso de sistema integrado de gestão pública municipal, compreendendo a implantação, configuração, migração de dados, treinamento, suporte técnico e manutenção, quando aplicáveis, dos módulos de C"
+   },
+   {
+    "c": "01613123000160-1-000130/2026",
+    "dt": "2026-10-19",
+    "org": "MUNICIPIO DE SAO SEBASTIAO DO ANTA",
+    "v": null,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada para a locação de licença de uso de sistema integrado de gestão pública municipal, compreendendo a implantação, configuração, migração de dados, treinamento, suporte técnico e manutenção, quando aplicáveis, dos módulos de C"
+   },
+   {
+    "c": "01067479000146-1-000210/2026",
+    "dt": "2026-09-21",
+    "org": "MUNICIPIO DE ANAPOLIS",
+    "v": 15624.43,
+    "mod": "Dispensa",
+    "d": "Aquisição de 01 (um) computador portátil do tipo notebook, da linha Apple MacBook Air, com tela mínima de 13 polegadas, arquitetura Apple Silicon, equipado com chip Apple M5, memória unificada de 24 GB e armazenamento SSD mínimo de 1 TB, com garantia mínima de"
+   },
+   {
+    "c": "46596151000155-1-001283/2026",
+    "dt": "2026-08-06",
+    "org": "MUNICIPIO DA ESTANCIA TURISTICA DE OLIMPIA",
+    "v": 540000.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DIRETA, POR DISPENSA DE LICITAÇÃO, PESSOA JURÍDICA DE DIREITO PRIVADO ASSIST SOLUCOES EM TI LTDA, INSCRITA NO CNPJ: 01.401.233/0001-69, PARA, CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LICENCIAMENTO DE USO DE SOFTWARE, COMPR"
+   },
+   {
+    "c": "46634309000134-1-000209/2026",
+    "dt": "2026-07-28",
+    "org": "PREFEITURA MUNICIPAL DE PARANAPANEMA",
+    "v": 63780.0,
+    "mod": "Dispensa",
+    "d": "Contratacao de empresa especializada para fornecimento de licenca de uso de plataforma digital no modelo SaaS Software como Servico para disponibilizacao de aplicativo movel institucional de noticias comunicacao e servicos publicos incluindo implantacao hosped"
+   },
+   {
+    "c": "08294662000123-1-000069/2026",
+    "dt": "2026-07-24",
+    "org": "MUNICIPIO DE ASSU",
+    "v": 135328.08,
+    "mod": "Pregão - Eletrônico",
+    "d": "[Portal de Compras Públicas] - O presente objeto trata-se contratação de pessoa Jurídica para cessão de direito de uso de Sistemas Integrados de Recursos Humanos e Folha de pagamento e Censo Pessoal e Funcional e Aplicativo Mobile Integrado de atendimento e ge"
+   }
+  ]
+ },
+ "frequencia_escolar": {
+  "editais_12m": 12,
+  "orgaos": 10,
+  "municipal": 0.75,
+  "srp": 0.42,
+  "mods": {
+   "dispensa": 2,
+   "pregão": 10
+  },
+  "v_n": 10,
+  "p25": 233161,
+  "med": 465144,
+  "p75": 2211873,
+  "ufs": 7,
+  "ex": [
+   {
+    "c": "28168515000114-1-000012/2026",
+    "dt": "2026-11-18",
+    "org": "CONSORCIO INTERMUNICIPAL DE SAUDE DA REGIAO DE ALMENARA",
+    "v": 13770119.98,
+    "mod": "Pregão - Eletrônico",
+    "d": "Registro de preços para futura e eventual contratação de empresa especializada para disponibilização, implantação, operação, sustentação e evolução do Ecossistema Digital Inteligente para Gestão Escolar – EDIGE, solução integrada de gestão acadêmica, pedagógic"
+   },
+   {
+    "c": "09073271000141-1-000019/2026",
+    "dt": "2026-10-22",
+    "org": "MUNICIPIO DE CAMALAU",
+    "v": 53835.84,
+    "mod": "Dispensa",
+    "d": "[Portal de Compras Públicas] - Contratação de solução integrada de gestão escolar, compreendendo sistema informatizado, implantação, migração e integração de dados, capacitação, suporte, manutenção, atualizações e disponibilização de equipamentos para reconhec"
+   },
+   {
+    "c": "13128780003389-1-000017/2026",
+    "dt": "2026-10-21",
+    "org": "MUNICIPIO DE ARACAJU",
+    "v": 7288000.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO EMERGENCIAL, POR DISPENSA DE LICITAÇÃO COM FUNDAMENTO NO ART. 75, INCISO VIII, DA LEI Nº 14.133/2021, DE SOLUÇÃO DE REGISTRO AUTOMATIZADO DE FREQUÊNCIA ESCOLAR POR IDENTIFICAÇÃO BIOMÉTRICA FACIAL EM AMBIENTE DE AULA, COMPREENDENDO A LOCAÇÃO DOS TER"
+   },
+   {
+    "c": "18443577000133-1-000023/2026",
+    "dt": "2026-09-15",
+    "org": "CONSORCIO INTERMUNICIPAL BRASIL CENTRAL/GO",
+    "v": 86618150.43,
+    "mod": "Pregão - Eletrônico",
+    "d": "Registro de preços para futura e eventual contratação de solução tecnológica integrada de gestão de informações gerenciais educacionais e de frequência escolar, em modelo SaaS (Software as a Service), incluindo implantação, capacitação, manutenção, atualização"
+   },
+   {
+    "c": "18443577000133-1-000020/2026",
+    "dt": "2026-08-28",
+    "org": "CONSORCIO INTERMUNICIPAL BRASIL CENTRAL/GO",
+    "v": null,
+    "mod": "Pregão - Eletrônico",
+    "d": "contratação de solução tecnológica de gestão de frequência escolar e de informações gerenciais educacionais, em modelo de software como serviço (SaaS) ou equivalente, compreendendo a disponibilização, implantação, configuração, operação assistida, capacitação,"
+   },
+   {
+    "c": "06138366000108-1-000023/2026",
+    "dt": "2026-08-07",
+    "org": "MUNICIPIO DE PRESIDENTE DUTRA",
+    "v": 308683.2,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada para a implantação de sistema de controle de acesso e monitoramento de frequência escolar por reconhecimento facial, destinado a atender todas as unidades de ensino (Zonas Urbana e Rural) da Secretaria Municipal de Educação"
+   },
+   {
+    "c": "18296681000142-1-000179/2026",
+    "dt": "2026-08-05",
+    "org": "MUNICIPIO DE POMPEU",
+    "v": 1405303.15,
+    "mod": "Pregão - Eletrônico",
+    "d": "Registro de preços visando à contratação de empresa especializada para o fornecimento, implantação, manutenção e suporte técnico de solução tecnológica integrada voltada à gestão de frequência escolar e à segurança institucional nas unidades educacionais da re"
+   },
+   {
+    "c": "76995463000100-1-000049/2026",
+    "dt": "2026-06-18",
+    "org": "MUNICIPIO DE VITORINO",
+    "v": 285589.26,
+    "mod": "Pregão - Eletrônico",
+    "d": "CONTRATAÇÃO DE SOLUÇÃO TECNOLÓGICA DE CONTROLE DE ACESSO E FREQUÊNCIA ESCOLAR COM VALIDAÇÃO BIOMÉTRICA PARA ATENDIMENTO DAS 05 (CINCO) UNIDADES ESCOLARES DA REDE MUNICIPAL."
+   },
+   {
+    "c": "00236968000111-1-000061/2025",
+    "dt": "2026-05-07",
+    "org": "MUNICIPIO DE NOVA CRIXAS",
+    "v": 621605.08,
+    "mod": "Pregão - Presencial",
+    "d": "AQUISIÇÃO DE SOFTWARE E DISPOSITIVOS ELETRÔNICOS PARA IMPLEMENTAÇÃO DE UM SISTEMA DE FREQUÊNCIA DIGITAL ESCOLAR POR RECONHECIMENTO FACIAL, DESTINADO ÀS UNIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DE NOVA CRIXÁS – GO, VISANDO MODERNIZAR O PROCESSO DE REGISTRO "
+   },
+   {
+    "c": "17694852000129-1-000033/2026",
+    "dt": "2026-04-30",
+    "org": "MUNICIPIO DE BUENOPOLIS",
+    "v": 215685.15,
+    "mod": "Pregão - Eletrônico",
+    "d": "[Portal de Compras Públicas] - Aviso de Remarcação de Data – Pregão Eletrônico 04/2026 A Prefeitura Municipal de Buenópolis torna pública a remarcação da data de realização da sessão pública do Processo Licitatório nº 22/2026, Pregão Eletrônico 04/2026, cujo o"
+   },
+   {
+    "c": "17694852000129-1-000025/2026",
+    "dt": "2026-03-27",
+    "org": "MUNICIPIO DE BUENOPOLIS",
+    "v": 215685.15,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de solução tecnológica integrada para gestão educacional e controle de frequência escolar mediante tecnologia de reconhecimento facial, destinada às unidades da rede municipal de ensino, compreendendo o fornecimento de equipamentos eletrônicos, lic"
+   },
+   {
+    "c": "30499757000132-1-000005/2026",
+    "dt": "2026-03-17",
+    "org": "FUNDO MUNICIPAL DE EDUCACAO DE CAMPO ALEGRE- FME CAMPO ALEGRE",
+    "v": 2480729.46,
+    "mod": "Pregão - Eletrônico",
+    "d": "CONTRATAÇÃO DE SOLUÇÃO INTEGRADA PARA GESTÃO DE FREQUÊNCIA ESCOLAR COM RECONHECIMENTO FACIAL"
+   }
+  ]
+ },
+ "merenda": {
+  "editais_12m": 21,
+  "orgaos": 20,
+  "municipal": 0.95,
+  "srp": 0.1,
+  "mods": {
+   "dispensa": 10,
+   "pregão": 9,
+   "inexig.": 2
+  },
+  "v_n": 20,
+  "p25": 1211,
+  "med": 29506,
+  "p75": 72124,
+  "ufs": 10,
+  "ex": [
+   {
+    "c": "07782840000100-1-000142/2026",
+    "dt": "2026-12-01",
+    "org": "MUNICIPIO DE MORADA NOVA",
+    "v": 64040.04,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE CONSULTORIA E ASSESSORIA TÉCNICA PRÁTICA, PARA OPERACIONALIZAÇÃO DA PLATAFORMA BB GESTÃO ÁGIL, VISANDO À REGULARIZAÇÃO ACOMPANHAMENTO E EXECUÇÃO DA PRESTAÇÃO DE CONTAS DO PROGRAMA NACIONAL DE ALIMENTAÇÃO ESC"
+   },
+   {
+    "c": "75963256000101-1-000249/2026",
+    "dt": "2026-11-30",
+    "org": "MUNICIPIO DE RIO AZUL",
+    "v": 31489.2,
+    "mod": "Pregão - Eletrônico",
+    "d": "CONTRATAÇÃO DA EMPRESA DO RAMO DE TECNOLOGIA DA INFORMAÇÃO PARA A PRESTAÇÃO DE SERVIÇOS DE CESSÃO DE USO DE SOFTWARE DESTINADO À GESTÃO DA ALIMENTAÇÃO ESCOLAR NO MUNICÍPIO DE RIO AZUL - PR, EM CONFORMIDADE COM AS DIRETRIZES DO PROGRAMA NACIONAL DE ALIMENTAÇÃO "
+   },
+   {
+    "c": "44318534000136-1-000168/2026",
+    "dt": "2026-11-23",
+    "org": "FUNDO MUNICIPAL DE EDUCACAO - FME",
+    "v": 690.0,
+    "mod": "Dispensa",
+    "d": "SERVIÇOS PARA A LICENÇA DO SOFTWARE DE GESTÃO DA ALIMENTAÇÃO ESCOLAR NUTRICASE"
+   },
+   {
+    "c": "88227756000119-1-000152/2026",
+    "dt": "2026-10-27",
+    "org": "MUNICIPIO DE JULIO DE CASTILHOS",
+    "v": 597.0,
+    "mod": "Dispensa",
+    "d": "Contratacao de plataforma digital especializada em gestao da alimentacao escolar desenvolvida para atender as exigencias do Programa Nacional de Alimentacao Escolar PNAE . Conforme Processo Adm. n 489 2026."
+   },
+   {
+    "c": "10572022000180-1-000641/2026",
+    "dt": "2026-10-07",
+    "org": "SECRETARIA DE ADMINISTRACAO",
+    "v": 12315176.3,
+    "mod": "Pregão - Eletrônico",
+    "d": "Formação de registro de preços para o fornecimento eventual de equipamentos de cozinha industrial: REFRIGERADOR 450L DUPLEX E REFRIGERADOR INDUSTRIAL 4 PORTAS 800L , BALANÇA PLATAFORMA E TERMÔMETRO DIGITAL , visando atender às necessidades do Programa Nacional"
+   },
+   {
+    "c": "13906789000196-1-000114/2026",
+    "dt": "2026-08-28",
+    "org": "MUNICIPIO DE BARRA DO CHOCA",
+    "v": 30789.44,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada visando a locação de software com funcionamento em plataforma online, destinado ao auxílio na execução do Programa Nacional de Alimentação Escolar - PNAE, no âmbito da Secretaria Municipal de Educação do Município de Barra "
+   },
+   {
+    "c": "45227337000174-1-000058/2026",
+    "dt": "2026-08-25",
+    "org": "MUNICIPIO DE CAJURU",
+    "v": 22413.15,
+    "mod": "Pregão - Eletrônico",
+    "d": "SERVIÇOS DE SOFTWARE (IMPLANTAÇÃO, LOCAÇÃO E SUPORTE) PARA O GERENCIAMENTO DE PROGRAMA ON-LINE DAS ETAPAS DA NUTRIÇÃO ESCOLAR PARA AUXÍLIO AOS NUTRICIONISTAS E GESTORES DA ALIMENTAÇÃO ESCOLAR."
+   },
+   {
+    "c": "63761902000160-1-000105/2026",
+    "dt": "2026-08-13",
+    "org": "MUNICIPIO DE CANDEIAS DO JAMARI",
+    "v": 890.0,
+    "mod": "Inexigibilidade",
+    "d": "[LICITANET] - Contratação de empresa especializada para o fornecimento de produto/serviço digital – Plataforma NUTALE (SOFTWARE DE ALIMENTAÇÃO ESCOLAR), mediante disponibilização de 01 (uma) licença de uso, por assinatura anual, com acesso para até 02 (dois) u"
+   },
+   {
+    "c": "63386627000142-1-000047/2026",
+    "dt": "2026-08-12",
+    "org": "MUNICIPIO DE CHORO",
+    "v": 101640.0,
+    "mod": "Pregão - Eletrônico",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO E MANUTENÇÃO DE SISTEMAS DE FOLHA DE PAGAMENTO, CONTRACHEQUE ONLINE, ALMOXARIFADO, VEÍCULOS, PATRIMÔNIO, SOFTWARE INTEGRADO DE ALIMENTAÇÃO ESCOLAR E SOFTWARE INTEGRADO PARA CONTROLE DE DOAÇÃO DE RESPONSABILIDAD"
+   },
+   {
+    "c": "63386627000142-1-000040/2026",
+    "dt": "2026-07-16",
+    "org": "MUNICIPIO DE CHORO",
+    "v": 96375.0,
+    "mod": "Pregão - Eletrônico",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO E MANUTENÇÃO DE SISTEMAS DE FOLHA DE PAGAMENTO, CONTRA CHEQUE ONLINE, ALMOXARIFADO, VEÍCULOS, PATRIMÔNIO, SOFTWARE INTEGRADO DE ALIMENTAÇÃO ESCOLAR E SOFTWARE INTEGRADO PARA CONTROLE DE DOAÇÃO DE RESPONSABILIDA"
+   },
+   {
+    "c": "76978881000181-1-000060/2026",
+    "dt": "2026-05-15",
+    "org": "MUNICIPIO DE TERRA RICA",
+    "v": 4002.24,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de solução tecnológica (software) com treinamento, visando estruturar, padronizar e garantir a conformidade técnica dos processos de planejamento de cardápios e fichas técnicas da alimentação escolar, em atendimento às exigências do Programa Nacion"
+   },
+   {
+    "c": "13691811000128-1-000050/2026",
+    "dt": "2026-05-06",
+    "org": "MUNICIPIO DE CASA NOVA",
+    "v": 275916.35,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa, por meio de sistema de registro de preço, para a aquisição de Utensílios e Equipamentos de Apoio – Alimentação Escolar, visando o atendimento às demandas existentes na Secretaria Municipal de Educação do município de Casa Nova – BA."
+   }
+  ]
+ },
+ "agendamento_saude": {
+  "editais_12m": 18,
+  "orgaos": 15,
+  "municipal": 0.83,
+  "srp": 0.0,
+  "mods": {
+   "dispensa": 14,
+   "pregão": 3,
+   "inexig.": 1
+  },
+  "v_n": 16,
+  "p25": 26044,
+  "med": 54520,
+  "p75": 70730,
+  "ufs": 8,
+  "ex": [
+   {
+    "c": "02319394000170-1-000089/2026",
+    "dt": "2026-11-10",
+    "org": "CISALP-CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE A MICRO-REGIAO DO ALTO PARANAIBA",
+    "v": 259410.0,
+    "mod": "Pregão - Eletrônico",
+    "d": "[LICITANET] - Contratação de empresa especializada para disponibilização de sistema informatizado de agendamento de consultas, exames e procedimentos de saúde (Sistema de Agendamentos), mediante licenciamento de uso, incluindo hospedagem, implantação, treiname"
+   },
+   {
+    "c": "45276128000110-1-003430/2026",
+    "dt": "2026-10-07",
+    "org": "MUNICIPIO DE ARARAQUARA",
+    "v": 62471.44,
+    "mod": "Dispensa",
+    "d": "SERVICOS DE SUPORTE TECNICO (REVISOES, MELHORAMENTOS, CUSTOMIZACOES OU TRABALHOS DERIVADOS DELES) - SOFTWARE DE SISTEMA DE AGENDAMENTO ONLINE (BASE DE DADOS DE AGENDAMENTO ONLINE PARA REDE INTEGRADA POR TODAS AS UNIDADES DA SECRETARIA MUNICIPAL DE SAUDE E SIST"
+   },
+   {
+    "c": "11850969000178-1-000057/2026",
+    "dt": "2026-10-06",
+    "org": "FUNDO MUNICIPAL DE SAUDE DE NOSSA SENHORA DA GLORIA",
+    "v": 64800.0,
+    "mod": "Dispensa",
+    "d": "Contratação de serviço de cessão de uso de sistema de serviços de inspeção municipal e sistema para pré agendamento de exames da rede municipal de saúde."
+   },
+   {
+    "c": "87297271000139-1-000113/2026",
+    "dt": "2026-09-16",
+    "org": "MUNICIPIO DE ARROIO DO MEIO",
+    "v": 11124.96,
+    "mod": "Dispensa",
+    "d": "[Portal de Compras Públicas] - Contratação de empresa para desenvolvimento, licenciamento de uso de programa de computador, implantação, treinamento dos prestadores de serviços e funcionários, suporte técnico operacional do sistema para agendamento de exames c"
+   },
+   {
+    "c": "07734148000107-1-000036/2026",
+    "dt": "2026-09-15",
+    "org": "MUNICIPIO DE PACUJA",
+    "v": 49599.96,
+    "mod": "Dispensa",
+    "d": "Contratação de pessoa jurídica especializada para locação de sistema informatizado em nuvem, destinado à gestão eletrônica de agendamentos de consultas e exames, com funcionalidades de organização de agendas, controle de filas prioritárias, gestão de vagas por"
+   },
+   {
+    "c": "07833463000183-1-000054/2026",
+    "dt": "2026-09-11",
+    "org": "CONSORCIO REGIONAL INTERMUNICIPAL DE SAUDE",
+    "v": 2500.0,
+    "mod": "Dispensa",
+    "d": "PROJETO SISTEMA DE AGENDAMENTO DE CONSULTAS E PROCEDIMENTOS MÉDICOS"
+   },
+   {
+    "c": "46585964000140-1-000145/2026",
+    "dt": "2026-07-31",
+    "org": "MUNICIPIO DE JUQUIA",
+    "v": 2900.0,
+    "mod": "Dispensa",
+    "d": "Instalação de sistema informatizado para o agendamento de veículos e pacientes da Secretaria Municipal de Saúde."
+   },
+   {
+    "c": "89971758000180-1-000861/2026",
+    "dt": "2026-07-20",
+    "org": "MUNICIPIO DE SAO MIGUEL DAS MISSOES",
+    "v": 88520.0,
+    "mod": "Inexigibilidade",
+    "d": ", AUTORIZA, nos termos do artigo 74, inciso III, da Lei 14.133/21, a contratação de ESCOLA DE EDUCAÇÃO PROFISSIONAL BIG MASTER LTDA, inscrita no CNPJ nº 02.370.766/0001-49, para contratação de empresa especializada em soluções tecnológicas para a área da saúde"
+   },
+   {
+    "c": "07598709000180-1-000094/2026",
+    "dt": "2026-07-01",
+    "org": "MUNICIPIO DE GROAIRAS",
+    "v": 44364.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE APOIO OPERACIONAL E SUPORTE TÉCNICO PARA GESTÃO ELETRÔNICA DE AGENDAMENTOS DE CONSULTAS E EXAMES, COM DISPONIBILIZAÇÃO DE SISTEMA INFORMATIZADO EM NUVEM, VISANDO ATENDER ÀS NECESSIDADES DA SECR"
+   },
+   {
+    "c": "07598600000142-1-000111/2026",
+    "dt": "2026-06-05",
+    "org": "MUNICIPIO DE CARIRE",
+    "v": 45063.96,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA PARA DISPONIBILIZAÇÃO, POR MEIO DE LOCAÇÃO, DE SISTEMA INFORMATIZADO EM NUVEM PARA GESTÃO ELETRÔNICA DE AGENDAMENTOS DE CONSULTAS E EXAMES, INCLUINDO ORGANIZAÇÃO DE AGENDAS, CONTROLE DE FILAS COM PRIORIDADE, ACOMPANHAMENTO DO PACIENTE E "
+   },
+   {
+    "c": "00394502000144-1-004602/2026",
+    "dt": "2026-05-18",
+    "org": "COMANDO DA MARINHA",
+    "v": null,
+    "mod": "Dispensa",
+    "d": "Software para Gestão Laboratorial com licença por 12 meses, em análises clinicas, com ferramentas para os processos de Agendamento, Recepção, Coleta, Triagem (por cliente, por código de barras ou por lote), Digitação, Conferencia, Liberação, Impressão, Entrega"
+   },
+   {
+    "c": "13922588000182-1-000064/2026",
+    "dt": "2026-05-04",
+    "org": "MUNICIPIO DE IBICOARA",
+    "v": 31017.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para fornecimento de licença de uso mensal, implantação, suporte técnico, manutenção e atualização de sistemas informatizados, em ambiente web, destinados à Secretaria Municipal de Saúde, compreendendo sistema integrado de "
+   }
+  ]
+ },
+ "turismo": {
+  "editais_12m": 18,
+  "orgaos": 17,
+  "municipal": 0.89,
+  "srp": 0.17,
+  "mods": {
+   "inexig.": 5,
+   "outra": 1,
+   "dispensa": 8,
+   "pregão": 4
+  },
+  "v_n": 16,
+  "p25": 26469,
+  "med": 58800,
+  "p75": 130819,
+  "ufs": 8,
+  "ex": [
+   {
+    "c": "18715458000192-1-000032/2026",
+    "dt": "2026-11-26",
+    "org": "MUNICIPIO DE SANTANA DO RIACHO",
+    "v": 21000.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM CONSULTORIA E PROJETOS DE MARKETING DIGITAL, COMPROMETE-SE A REALIZAR OS SERVIÇOS DE LANÇAMENTO E DIVULGAÇÃO DIGITAL DA PLATAFORMA TURISMO SANTANA DO RIACHO 360º"
+   },
+   {
+    "c": "24134488000108-1-000208/2026",
+    "dt": "2026-11-26",
+    "org": "UNIVERSIDADE FEDERAL DE PERNAMBUCO",
+    "v": 400000.0,
+    "mod": "Dispensa",
+    "d": "Contratação da FADE/UFPE para a realização do Projeto \"Desenvolvimento de soluções inovadoras para gestão e reordenamento de polos turísticos - Plataforma de Gestão de Turismo - GTUR-4.0\""
+   },
+   {
+    "c": "24134488000108-1-000200/2026",
+    "dt": "2026-11-11",
+    "org": "UNIVERSIDADE FEDERAL DE PERNAMBUCO",
+    "v": 373831.78,
+    "mod": "Dispensa",
+    "d": "Contratação da FADE/UFPE para a realização do Projeto \"Desenvolvimento de soluções inovadoras para gestão e reordenamento de polos turísticos - Plataforma de Gestão de Turismo - GTUR-4.0\""
+   },
+   {
+    "c": "45111952000110-1-000027/2026",
+    "dt": "2026-09-21",
+    "org": "MUNICIPIO DE UCHOA",
+    "v": 11490.12,
+    "mod": "Inexigibilidade",
+    "d": "Contratação de empresa especializada para disponibilização de licença de uso da Plataforma Destinos Inteligentes, compreendendo painel de gestão do turismo, aplicativo para dispositivos móveis Android e iOS, website institucional, suporte técnico, manutenção, "
+   },
+   {
+    "c": "08923971000115-1-000094/2026",
+    "dt": "2026-09-14",
+    "org": "MUNICIPIO DE CAJAZEIRAS",
+    "v": 100000.0,
+    "mod": "Pregão - Eletrônico",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM CONSULTORIA TURÍSTICA PARA ELABORAÇÃO DO PLANO MUNICIPAL DE TURISMO, INCLUINDO MAPEAMENTO, ESTRUTURAÇÃO DE ROTAS, PLATAFORMA GEORREFERENCIADA, INVENTÁRIO DA OFERTA LOCAL E DEFINIÇÃO DE AÇÕES ESTRATÉGICAS PARA O DESENVOLV"
+   },
+   {
+    "c": "18659334000137-1-000525/2026",
+    "dt": "2026-09-09",
+    "org": "MUNICIPIO DE CAMPO BELO",
+    "v": null,
+    "mod": "Pregão - Eletrônico",
+    "d": "AQUISIÇÃO DE PREMIAÇÃO ESPORTIVA PARA ATENDER AS DEMANDAS DA SECRETARIA DE ESPORTE CULTURA E TURISMO PARA EVENTOS ESPORTIVOS PROMOVIDOS PELA SECRETARIA , ATRAVÉS DO SISTEMA DE REGISTRO DE PREÇOS."
+   },
+   {
+    "c": "75688366000102-1-000080/2026",
+    "dt": "2026-09-08",
+    "org": "MUNICIPIO DE PORTO VITORIA",
+    "v": 59000.0,
+    "mod": "Concorrência - Eletrônica",
+    "d": "Contratação, por meio de técnica e preço, de empresa especializada para elaboração do Inventário Turístico do Município de Porto Vitória, compreendendo o levantamento, diagnóstico, sistematização e análise das informações relacionadas à oferta turística local,"
+   },
+   {
+    "c": "46578506000183-1-000055/2026",
+    "dt": "2026-08-07",
+    "org": "MUNICIPIO DE MONGAGUA",
+    "v": 60382.96,
+    "mod": "Dispensa",
+    "d": "Contratação de licença de uso de plataforma integrada de turismo municipal."
+   },
+   {
+    "c": "76208859000152-1-000083/2026",
+    "dt": "2026-07-17",
+    "org": "MUNICIPIO DE NOVA AURORA",
+    "v": 26400.01,
+    "mod": "Dispensa",
+    "d": "Constitui objeto da presente contratação, por meio de Dispensa de Licitação, a prestação de serviços técnicos especializados de tecnologia da informação, em regime de licenciamento de uso (modelo SaaS – Software as a Service), compreendendo o fornecimento, a i"
+   },
+   {
+    "c": "92122712000100-1-000177/2026",
+    "dt": "2026-06-01",
+    "org": "MUNICIPIO DE TUPANDI",
+    "v": 26492.04,
+    "mod": "Inexigibilidade",
+    "d": "PLATAFORMA DE TURISMO DIGITAL"
+   },
+   {
+    "c": "46596151000155-1-000841/2026",
+    "dt": "2026-05-20",
+    "org": "MUNICIPIO DA ESTANCIA TURISTICA DE OLIMPIA",
+    "v": 38198.95,
+    "mod": "Inexigibilidade",
+    "d": "CONTRATAÇÃO DIRETA, POR INEXIGIBILIDADE DE LICITAÇÃO, DA PESSOA JURÍDICA DE DIREITO PRIVADO DESTINOS INTELIGENTES TI LTDA EPP, INSCRITA NO CNPJ Nº 31.423.720/0001-93, PARA SERVIÇOS DE LICENCIAMENTO DE USO/SAAS E IMPLANTAÇÃO DE PLATAFORMA DE GESTÃO INTELIGENTE "
+   },
+   {
+    "c": "05263116000137-1-000023/2026",
+    "dt": "2026-03-20",
+    "org": "MUNICIPIO DE ALTAMIRA",
+    "v": 58600.0,
+    "mod": "Inexigibilidade",
+    "d": "[LICITANET] - Contratação de pessoa jurídica para fornecimento, implantação e suporte de um sistema digital personalizado, com foco em modernização, padronização e automação do ambiente interno de trabalho, bem como a criação do “VISIT ALTAMIRA” (portal e apli"
+   }
+  ]
+ },
+ "transporte": {
+  "editais_12m": 34,
+  "orgaos": 31,
+  "municipal": 0.94,
+  "srp": 0.21,
+  "mods": {
+   "dispensa": 10,
+   "inexig.": 7,
+   "outra": 2,
+   "pregão": 15
+  },
+  "v_n": 31,
+  "p25": 30108,
+  "med": 64500,
+  "p75": 153571,
+  "ufs": 13,
+  "ex": [
+   {
+    "c": "89848949000150-1-001377/2026",
+    "dt": "2026-11-23",
+    "org": "MUNICIPIO DE FARROUPILHA",
+    "v": 26616.72,
+    "mod": "Pregão - Eletrônico",
+    "d": "O objeto da presente licitação é a escolha da proposta mais vantajosa para aquisição de licença de uso de software de gestão de transporte escolar (SaaS) e prestação de serviços de assessoramento técnico especializado, contemplando o Sistema Informatizado de C"
+   },
+   {
+    "c": "13825492000104-1-000122/2026",
+    "dt": "2026-11-16",
+    "org": "MUNICIPIO DE LAJE",
+    "v": 59000.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para serviços técnicos integrados de diagnóstico, georreferenciamento e revisão presencial das rotas, apoio à gestão e fiscalização do transporte escolar e implantação, parametrização, operacionalização e acompanhamento do "
+   },
+   {
+    "c": "03944082000110-1-000045/2026",
+    "dt": "2026-10-15",
+    "org": "AGENCIA ESTADUAL DE REGULACAO DOS SERVICOS PUBLICOS DELEGADOS - AGER",
+    "v": null,
+    "mod": "Dispensa",
+    "d": "LICENÇA DE USO DE SOFTWARE EM NUVEM (SAAS) DESTINADA AO PLANEJAMENTO E MONITORAMENTO TÉCNICO-OPERACIONAL DO TRANSPORTE COLETIVO RODOVIÁRIO INTERMUNICIPAL, CONTEMPLANDO GESTÃO DE DADOS (GTFS), PROCESSAMENTO DE DADOS DE GPS, PAINEL DE BUSINESS INTELLIGENCE (BI),"
+   },
+   {
+    "c": "10186138000180-1-000069/2026",
+    "dt": "2026-10-08",
+    "org": "MUNICIPIO DE CATENDE",
+    "v": 63959.76,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO DE RASTREAMENTO E MONITORAMENTO VEICULAR VIA SATÉLITE POR GPS/GSM/GPRS POR MENSALIDADE, COMPREENDENDO A INSTALAÇÃO DE EQUIPAMENTOS DE LOCALIZAÇÃO VEICULAR EM 30 (TRINTA) VEÍCULOS PERTECENTES À FROTA "
+   },
+   {
+    "c": "49032506000171-1-000040/2026",
+    "dt": "2026-09-29",
+    "org": "FUNDO MUNICIPAL DE EDUCACAO DE PINHEIRAL - FME",
+    "v": 98741.0,
+    "mod": "Inexigibilidade",
+    "d": "Nº SEI (PNH-020813/000169/2026). Contratação de empresa para implantação, manutenção e hospedagem de Software de Gestão do Transporte Escolar para atender à demanda da Secretaria Municipal de Educação e Inovação e Unidades Educacionais."
+   },
+   {
+    "c": "07615750000117-1-000111/2026",
+    "dt": "2026-09-28",
+    "org": "MUNICIPIO DE JAGUARUANA",
+    "v": 64500.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE SOLUÇÃO TECNOLÓGICA, SOB A FORMA DE LICENCIAMENTO DE USO DE SOFTWARE, PARA GERENCIAMENTO E ROTEIRIZAÇÃO DAS ROTAS DO TRANSPORTE ESCOLAR, DESTINADA À ORGANIZAÇÃO DOS ITINERÁRIOS, DEFINIÇÃO DE PERCURSOS E APOIO À OPERACIONALIZAÇÃO DO SERVIÇO."
+   },
+   {
+    "c": "76178037000176-1-000240/2026",
+    "dt": "2026-09-18",
+    "org": "MUNICIPIO DE GUARAPUAVA",
+    "v": 9900.0,
+    "mod": "Inexigibilidade",
+    "d": "Contratação direta, por inexigibilidade de licitação, de licença de uso do Sistema de Fiscalização e Cálculo do Transporte Escolar - FICATESWEB, Módulo Cálculo, pelo período de 12 (doze) meses, incluindo suporte técnico, treinamento dos usuários e atualizações"
+   },
+   {
+    "c": "03944082000110-1-000041/2026",
+    "dt": "2026-09-15",
+    "org": "AGENCIA ESTADUAL DE REGULACAO DOS SERVICOS PUBLICOS DELEGADOS - AGER",
+    "v": 67266.6,
+    "mod": "Dispensa",
+    "d": "LICENÇA DE USO DE SOFTWARE EM NUVEM (SAAS) DESTINADA AO PLANEJAMENTO E MONITORAMENTO TÉCNICO-OPERACIONAL DO TRANSPORTE COLETIVO RODOVIÁRIO INTERMUNICIPAL, CONTEMPLANDO GESTÃO DE DADOS (GTFS), PROCESSAMENTO DE DADOS DE GPS, PAINEL DE BUSINESS INTELLIGENCE (BI),"
+   },
+   {
+    "c": "16780795000138-1-000048/2026",
+    "dt": "2026-09-09",
+    "org": "MUNICIPIO DE PESCARIA BRAVA",
+    "v": 6000.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa autorizada/revendedora da plataforma Lovable para disponibilização de 02 (dois) usuários/licenças de acesso à plataforma, destinados ao desenvolvimento, gerenciamento, manutenção e atualização do aplicativo do Projeto Bravinha – Transpor"
+   },
+   {
+    "c": "31178434000100-1-000025/2026",
+    "dt": "2026-09-09",
+    "org": "FUNDO MUNICIPAL PARA GESTAO DA MOVIMENTACAO DOS RECURSOS DO FUNDEB",
+    "v": 8574751.68,
+    "mod": "Inexigibilidade",
+    "d": "[LICITANET] - Contratação de pessoas físicas ou jurídicas para a prestação de serviços de transporte escolar terrestre e fluvial, destinados ao atendimento dos alunos regularmente matriculados no Sistema Municipal de Ensino, no âmbito da Secretaria Municipal d"
+   },
+   {
+    "c": "98661366000106-1-000492/2026",
+    "dt": "2026-09-03",
+    "org": "MUNICIPIO DE VERA CRUZ",
+    "v": 53100.72,
+    "mod": "Pregão - Eletrônico",
+    "d": "Aquisição e instalação de sistema de monitoramento interno destinado aos veículos do transporte escolar"
+   },
+   {
+    "c": "97229181000164-1-000379/2026",
+    "dt": "2026-08-20",
+    "org": "MUNICIPIO DE SAO SEPE",
+    "v": 2500.0,
+    "mod": "Inexigibilidade",
+    "d": "Contratação de suporte técnico para averiguação de planilhas de custo, geradas pelo software FICATES - Sistema de Fiscalização e Cálculo do Transporte Escolar."
+   }
+  ]
+ },
+ "ouvidoria": {
+  "editais_12m": 221,
+  "orgaos": 191,
+  "municipal": 0.91,
+  "srp": 0.07,
+  "mods": {
+   "dispensa": 130,
+   "pregão": 76,
+   "inexig.": 12,
+   "outra": 3
+  },
+  "v_n": 203,
+  "p25": 21864,
+  "med": 48457,
+  "p75": 108000,
+  "ufs": 21,
+  "ex": [
+   {
+    "c": "40893778000191-1-000090/2026",
+    "dt": "2026-12-04",
+    "org": "MUNICIPIO DE LAGOA DO CARRO",
+    "v": 55750.8,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE CESSÃO DE LICENÇA DE USO INDIVIDUAL DE SOFTWARE DE PORTAL DA TRANSPARÊNCIA, E-SIC (SISTEMA ELETRÔNICO DE INFORMAÇÃO AO CIDADÃO), OUVIDORIA MUNICIPAL, DISPONÍVEL EM ENDEREÇO ELETRÔNICO HTTP://TRA"
+   },
+   {
+    "c": "13654421000188-1-000038/2026",
+    "dt": "2026-12-04",
+    "org": "MUNICIPIO DE ANGICAL",
+    "v": 45916.32,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para prestação de serviços de tecnologia da informação e comunicação (hospedagem; gestão de domínio; bancos de dados; webmail institucional; tratamento e processamento de dados), manutenção e sustentação do portal instituci"
+   },
+   {
+    "c": "03452307000111-1-000114/2026",
+    "dt": "2026-12-04",
+    "org": "MUNICIPIO DE ANASTACIO",
+    "v": 125995.8,
+    "mod": "Dispensa",
+    "d": "Contratação de solução tecnológica integrada, disponibilizada em ambiente de nuvem, na modalidade Software como Serviço (SaaS), destinada à digitalização, automatização, gerenciamento e tramitação eletrônica de fluxos e processos administrativos, bem como à di"
+   },
+   {
+    "c": "77774495000130-1-000016/2026",
+    "dt": "2026-11-26",
+    "org": "GUARAPUAVA CAMARA DE VEREADORES",
+    "v": 377259.6,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada para cessão de direito de uso (locação) de solução integrada de gestão legislativa e administrativa em nuvem (SaaS - Software as a Service), composta por dois lotes com prazos distintos, incluindo: módulo legislativo comple"
+   },
+   {
+    "c": "08088254000115-1-000149/2026",
+    "dt": "2026-11-23",
+    "org": "MUNICIPIO DE CARNAUBA DOS DANTAS",
+    "v": 7591.56,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE HOSPEDAGEM MENSAL E SUPORTE DO WEBSITE, MANUTENÇÃO DO GERENCIADOR DO CONTEUDO E SUPORTE TECNICO, MANUTENÇÃO DOS SISTEMAS E-SIC, LICITAÇÕES E OUVIDORIA"
+   },
+   {
+    "c": "31787922000114-1-000026/2026",
+    "dt": "2026-11-23",
+    "org": "JAGUARE CAMARA MUNICIPAL",
+    "v": 64860.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para prestação de serviços continuados de tecnologia da informação, mediante solução integrada para gestão institucional e legislativa eletrônica, compreendendo portais, sistemas de tramitação de processos, sessões e votaçã"
+   },
+   {
+    "c": "83102509000172-1-000098/2026",
+    "dt": "2026-11-19",
+    "org": "MUNICIPIO DE MAFRA",
+    "v": 90000.0,
+    "mod": "Dispensa",
+    "d": "Contratação, em caráter emergencial, de empresa para locação de sistema web (SaaS) de comunicação oficial interna e externa, protocolo e processo administrativo eletrônico, com assinatura eletrônica, acesso à informação (e-SIC/LAI) e ouvidoria, mantidas as fun"
+   },
+   {
+    "c": "02186708000104-1-000177/2026",
+    "dt": "2026-11-19",
+    "org": "MUNICIPIO DE BOM JARDIM DE GOIAS",
+    "v": 132300.0,
+    "mod": "Pregão - Presencial",
+    "d": "SOLICITAÇÃO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM IMPLANTAÇÃO E PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE SOFTWARES WEB COM ACESSO A QUAISQUER DISPOSITIVOS ELETRÔNICOS COM INTERNET (CELULAR, TABLET, ETC) EM QUAISQUER LUGARES DO PAÍS, QUE ATENDAM LEGISLAÇÕES E"
+   },
+   {
+    "c": "45693777000702-1-000189/2026",
+    "dt": "2026-11-18",
+    "org": "URBANIZADORA MUNICIPAL SA URBAM",
+    "v": 67656.0,
+    "mod": "Concorrência - Eletrônica",
+    "d": "Contratação de empresa especializada para a prestação de serviços de implantação, disponibilização e operação assistida de solução integrada de Ouvidoria e Canal de Denúncias em ambiente web (SaaS)"
+   },
+   {
+    "c": "08783003000150-1-000002/2026",
+    "dt": "2026-11-17",
+    "org": "JOAO ALFREDO CAMARA MUNICIPAL",
+    "v": 48456.96,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE SERVIÇOS CONTÍNUOS E ESPECIALIZADOS DE DESENVOLVIMENTO, IMPLANTAÇÃO, HOSPEDAGEM, SUSTENTAÇÃO E MANUTENÇÃO DO SÍTIO ELETRÔNICO OFICIAL DA CÂMARA MUNICIPAL DE JOÃO ALFREDO, BEM COMO DE CESSÃO DE LICENÇA DE USO INDIVIDUAL DE SOFTWARE PARA O PORTAL "
+   },
+   {
+    "c": "45699626000176-1-000596/2026",
+    "dt": "2026-11-17",
+    "org": "MUNICIPIO DE CAMPOS DO JORDAO",
+    "v": 63500.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, IMPLANTAÇÃO E CONSULTORIA DE SOLUÇÃO EM FORMATO SaaS (SOFTWARE AS A SERVICE) P/ DIVULGAÇÃO DE INFORMAÇÕES OFICIAIS, SERVIÇOS AO CIDADÃO E TRANSPARÊNCIA MUNICIPAL, ENGLOBANDO O DESENVOLVIMENTO E GESTÃO DE "
+   },
+   {
+    "c": "01300094000187-1-000004/2025",
+    "dt": "2026-11-16",
+    "org": "MUNICIPIO DE RIANAPOLIS",
+    "v": 141804.6,
+    "mod": "Pregão - Presencial",
+    "d": "Contratação de Empresa especializada em implantação e prestação de serviços de locação de Softwares Web com acesso a quaisquer dispositivos eletrônicos com internet (Celular, Tablet, etc) em quaisquer lugares do país, que atendam legislações específicas, bem c"
+   }
+  ]
+ },
+ "senhas_filas": {
+  "editais_12m": 53,
+  "orgaos": 49,
+  "municipal": 0.89,
+  "srp": 0.04,
+  "mods": {
+   "dispensa": 37,
+   "pregão": 13,
+   "inexig.": 3
+  },
+  "v_n": 46,
+  "p25": 20000,
+  "med": 47859,
+  "p75": 63941,
+  "ufs": 13,
+  "ex": [
+   {
+    "c": "06554737000132-1-000056/2026",
+    "dt": "2026-11-26",
+    "org": "MUNICIPIO DE VALENCA DO PIAUI",
+    "v": 63766.66,
+    "mod": "Dispensa",
+    "d": "[Portal de Compras Públicas] - Contratação de empresa especializada para a disponibilização, ativação e implantação de Sistema para Gestão de Filas de Atendimento, com totem de impressão de senhas e chamador por TV, para 6 (seis) guichês, compreendendo 1 (um) "
+   },
+   {
+    "c": "07725138000105-1-000145/2026",
+    "dt": "2026-11-16",
+    "org": "MUNICIPIO DE SANTA QUITERIA",
+    "v": 50313.29,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LICENCIAMENTO DE USO, IMPLANTAÇÃO, CONFIGURAÇÃO, MANUTENÇÃO, SUPORTE TÉCNICO, SISTEMA DE GERENCIAMENTO DO CENTRO DE ATENDIMENTO À CASA AMIGA DA CRIANÇA – CAC, EM AMBIENTE WEB, DESTINADO À GESTÃ"
+   },
+   {
+    "c": "11355483000163-1-000103/2026",
+    "dt": "2026-11-06",
+    "org": "FUNDO MUNICIPAL DE SAUDE DE INDAIAL",
+    "v": 64259.33,
+    "mod": "Pregão - Eletrônico",
+    "d": "contratação de empresa especializada para implantação e locação mensal de sistema informatizado de automação de mensagens via WhatsApp, integrado à Inteligência Artificial, permitindo a gestão de filas de atendimento entre múltiplos operadores, triagem automat"
+   },
+   {
+    "c": "11355483000163-1-000102/2026",
+    "dt": "2026-11-06",
+    "org": "FUNDO MUNICIPAL DE SAUDE DE INDAIAL",
+    "v": 64259.33,
+    "mod": "Pregão - Eletrônico",
+    "d": "contratação de empresa especializada para implantação e locação mensal de sistema informatizado de automação de mensagens via WhatsApp, integrado à Inteligência Artificial, permitindo a gestão de filas de atendimento entre múltiplos operadores, triagem automat"
+   },
+   {
+    "c": "82911249000113-1-000276/2026",
+    "dt": "2026-10-23",
+    "org": "MUNICIPIO DE ARARANGUA",
+    "v": 3645.0,
+    "mod": "Dispensa",
+    "d": "REFERENTE A CONTRATAÇÃO DE HORAS TÉCNICAS PARA CONFIGURAÇÃO E PERSONALIZAÇÃO DO SISTEMA DE SENHAS DESTA PREVEITURA."
+   },
+   {
+    "c": "82777251000141-1-000060/2026",
+    "dt": "2026-10-02",
+    "org": "MUNICIPIO DE TREZE TILIAS",
+    "v": 125203.2,
+    "mod": "Pregão - Eletrônico",
+    "d": "[Portal de Compras Públicas] - Contratação de empresa especializada para fornecimento, implantação, configuração, treinamento, suporte e manutenção (corretiva, adaptativa e evolutiva) de solução integrada de comunicação em plataforma multicanal de atendimento "
+   },
+   {
+    "c": "11473865000191-1-000035/2026",
+    "dt": "2026-09-21",
+    "org": "SANTA CRUZ DO CAPIBARIBE CAMARA MUNICIPAL",
+    "v": 10500.0,
+    "mod": "Dispensa",
+    "d": "Prestação de serviços para desenvolvimento personalizado, manutenção, comodato de equipamentos e licença de uso de sistema local de gestão de filas, projetado para otimizar o gerenciamento do fluxo operacional da Câmara Municipal de Santa Cruz do Capibaribe - "
+   },
+   {
+    "c": "06554737000132-1-000043/2026",
+    "dt": "2026-09-15",
+    "org": "MUNICIPIO DE VALENCA DO PIAUI",
+    "v": null,
+    "mod": "Dispensa",
+    "d": "[Portal de Compras Públicas] - Contratação de empresa especializada para a disponibilização, ativação e implantação de Sistema para Gestão de Filas de Atendimento com totem de impressão de senhas e chamador por TV para: 6 Guichês (1 Totem de impressão de senha"
+   },
+   {
+    "c": "08418353000118-1-000039/2026",
+    "dt": "2026-09-14",
+    "org": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - FMAS",
+    "v": 20000.0,
+    "mod": "Dispensa",
+    "d": "abertura de procedimento administrativo para a contratação de empresa especializada na prestação de serviços de plataforma de atendimento digital, com gestão de filas, envio e recebimento de mensagens, cadastro de banco de contatos, e criação de automações de "
+   },
+   {
+    "c": "08418330000103-1-000050/2026",
+    "dt": "2026-09-14",
+    "org": "FUNDO MUNICIPAL DE SAUDE - FMS",
+    "v": 20000.0,
+    "mod": "Dispensa",
+    "d": "Abertura de procedimento administrativo para contratação de empresa especializada na prestação de serviços de plataforma de atendimento digital, com gestão de filas, envio e recebimento de mensagens, cadastro de banco de contatos, e criação de automações de re"
+   },
+   {
+    "c": "75771279000106-1-000097/2026",
+    "dt": "2026-09-10",
+    "org": "MUNICIPIO DE CALIFORNIA",
+    "v": 12663.96,
+    "mod": "Pregão - Eletrônico",
+    "d": "Licença de uso de software para sistema de senhas e mídias afim de organizar o atendimento na UBS Pe Tito Cerasoli no município de Califórnia/PR."
+   },
+   {
+    "c": "45767829000152-1-000098/2026",
+    "dt": "2026-09-02",
+    "org": "MUNICIPIO DE CACONDE",
+    "v": 49550.76,
+    "mod": "Inexigibilidade",
+    "d": "CONTRATAÇÃO DE SERVIÇO DE LOCAÇÃO MENSAL DE USO DE SOFTWARE INTEGRADO À INTELIGÊNCIA ARTIFICIAL (I.A.) DO CHATGPT, DE FORMA PASSIVA COM AUTOMAÇÃO DE MENSAGENS VIA WHATSAPP, PERMITINDO A GESTÃO DE FILAS DE ATENDIMENTO ENTRE MÚLTIPLOS OPERADORES, ALÉM DO RECEBIM"
+   }
+  ]
+ },
+ "whatsapp": {
+  "editais_12m": 324,
+  "orgaos": 285,
+  "municipal": 0.61,
+  "srp": 0.03,
+  "mods": {
+   "pregão": 80,
+   "dispensa": 206,
+   "inexig.": 38
+  },
+  "v_n": 290,
+  "p25": 19631,
+  "med": 51813,
+  "p75": 135192,
+  "ufs": 27,
+  "ex": [
+   {
+    "c": "01616520000196-1-000154/2026",
+    "dt": "2026-12-04",
+    "org": "MUNICIPIO DE AGUAS LINDAS DE GOIAS",
+    "v": 3387600.0,
+    "mod": "Pregão - Eletrônico",
+    "d": "[Portal de Compras Públicas] - Registro de Preços para futura e eventual contratação de empresa especializada na prestação de serviços de locação de sistema integrado de gestão educacional, planejamento pedagógico e administrativo, com reconhecimento facial e "
+   },
+   {
+    "c": "13307527000105-1-000052/2026",
+    "dt": "2026-12-04",
+    "org": "FUNDO ESTADUAL DE APOIO AO EMPREENDEDORISMO - FUNDO EMPREENDER PB.",
+    "v": 62958.12,
+    "mod": "Dispensa",
+    "d": "SERVIÇOS DE DISPONIBILIZAÇÃO, PARAMETRIZAÇÃO E SUPORTE DE PLATAFORMA DE ATENDIMENTO AUTOMATIZADO VIA API OFICIAL DO WHATSAPP (BUSINESS ACCOUNT)"
+   },
+   {
+    "c": "87990800000185-1-000421/2026",
+    "dt": "2026-12-04",
+    "org": "MUNICIPIO DE CACHOEIRINHA",
+    "v": 1237457.52,
+    "mod": "Inexigibilidade",
+    "d": "Contratação de empresa especializada para implantação, disponibilização e operação de solução tecnológica de atendimento inteligente para a Central de Vagas e Matrículas da Secretaria Municipal de Educação - SMED do Município de Cachoeirinha/RS, integrada ao W"
+   },
+   {
+    "c": "80911936000103-1-000154/2026",
+    "dt": "2026-12-03",
+    "org": "MUNICIPIO DE SAO JOAO DO OESTE",
+    "v": 40782.45,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada para fornecimento de licença de uso de sistema informatizado de gestão da Assistência Social, em ambiente web, no modelo de software como serviço (SaaS), com hospedagem em servidor virtual (datacenter) sob responsabilidade "
+   },
+   {
+    "c": "57054793000149-1-000026/2026",
+    "dt": "2026-12-03",
+    "org": "CAMARA MUNICIPAL DE CAPAO BONITO",
+    "v": 50253.21,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para fornecimento de plataforma de atendimento institucional integrada a api oficial do whatsapp business, em modelo Saas (software as a service), incluindo implantação, treinamento, suporte técnico, hospedagem e manutenção"
+   },
+   {
+    "c": "01450804000155-1-000031/2026",
+    "dt": "2026-12-01",
+    "org": "SERVICO SOCIAL AUTONOMO PARANACIDADE",
+    "v": 9718.92,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada no fornecimento de solução de envio de e-mail transacional (SMTP Relay + API + MX), em nuvem, com franquia mensal de até 5.000.000 (cinco milhões) de e-mails, IP dedicado com DNS reverso personalizado, domínios de remetente"
+   },
+   {
+    "c": "61697546000138-1-000065/2026",
+    "dt": "2026-11-30",
+    "org": "CONSELHO REGIONAL DE ODONTOLOGIA DE SAO PAULO",
+    "v": 58554.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para o fornecimento de solução tecnológica de atendimento Omnichannel, compreendendo a licença de uso de plataforma de gerenciamento multicanal (WhatsApp Business API Oficial, Telegram, Instagram Direct, Facebook Messenger "
+   },
+   {
+    "c": "44407989000128-1-000041/2026",
+    "dt": "2026-11-30",
+    "org": "CONSELHO REGIONAL DE NUTRICIONISTAS 3 REGIAO",
+    "v": 828158.96,
+    "mod": "Pregão - Eletrônico",
+    "d": "Licenciamento mensal de plataforma de atendimento multicanal com inteligência artificial generativa, atendimento em linguagem natural, integração com o WhatsApp Business Platform, utilização por até 30 (trinta) atendentes, franquia de 10.000 (dez mil) atendime"
+   },
+   {
+    "c": "05054960000158-1-000074/2026",
+    "dt": "2026-11-27",
+    "org": "PARA MINISTERIO PUBLICO",
+    "v": 428443.8098,
+    "mod": "Dispensa",
+    "d": "Contratação de Serviços de Tecnologia da Informação, sob a modalidade de SaaS, compreendendo o fornecimento de Identidade funcional digital (ProID), canal oficial de comunicação e mensageria (WhatsApp Business via API) e serviços avançados de mitigação de ataq"
+   },
+   {
+    "c": "75101873000190-1-000647/2026",
+    "dt": "2026-11-26",
+    "org": "UNIVERSIDADE TECNOLOGICA FEDERAL DO PARANA",
+    "v": 29777.72,
+    "mod": "Dispensa",
+    "d": "Contratação de serviços de solução WhatsApp Business para comunicação institucional, por 12 meses."
+   },
+   {
+    "c": "21040001000130-1-000257/2026",
+    "dt": "2026-11-26",
+    "org": "UNIVERSIDADE FEDERAL DE ITAJUBA",
+    "v": 59039.0688,
+    "mod": "Dispensa",
+    "d": "Contratação de Chatbot com interação de Inteligência Artificial (IA) e WhatsApp Business"
+   },
+   {
+    "c": "88243688000181-1-000102/2026",
+    "dt": "2026-11-25",
+    "org": "RIO GRANDE DO SUL ASSEMBLEIA LEGISLATIVA",
+    "v": 6267999.99,
+    "mod": "Pregão - Eletrônico",
+    "d": "Formalização de Registro de Preços (SRP) com vistas à contratação de pessoa jurídica especializada para fornecimento de Plataforma Integrada de Atendimento e Participação Cidadã, composta por 9 (nove) módulos integrados — Canal WhatsApp com IA Generativa; Pain"
+   }
+  ]
+ },
+ "legislativo": {
+  "editais_12m": 303,
+  "orgaos": 266,
+  "municipal": 0.97,
+  "srp": 0.02,
+  "mods": {
+   "pregão": 66,
+   "dispensa": 210,
+   "inexig.": 26,
+   "outra": 1
+  },
+  "v_n": 286,
+  "p25": 27540,
+  "med": 48850,
+  "p75": 64663,
+  "ufs": 24,
+  "ex": [
+   {
+    "c": "49890148000138-1-000001/2027",
+    "dt": "2026-12-04",
+    "org": "CAMARA MUNICIPAL DE CAFELANDIA",
+    "v": 86082.96,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de solução integrada para modernização do processo legislativo da Câmara Municipal, mediante a locação mensal de software em ambiente web"
+   },
+   {
+    "c": "01591135000131-1-000018/2025",
+    "dt": "2026-12-04",
+    "org": "CAMARA MUNICIPAL DE BALSA NOVA",
+    "v": 54744.48,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para cessão de direito de uso (locação) de sistema web de votação eletrônica para plenário e comissões permanentes e temporárias da câmara municipal, com suporte técnico especializado."
+   },
+   {
+    "c": "01656027000108-1-000039/2026",
+    "dt": "2026-12-02",
+    "org": "CAMARA MUNICIPAL DE VEREADORES",
+    "v": 42000.0,
+    "mod": "Inexigibilidade",
+    "d": "Contratação de Empresa Especializada para assinatura Informativos Técnicos nas seguintes áreas de informação: 1.Servidor Público; 2. Estrutura Organizacional; 3. RPPS; 4. RGP; 5. Direito Tributário; 6. Compras, Licitações e Contratos; 7. Processo Legislativo; "
+   },
+   {
+    "c": "68326016000122-1-000026/2026",
+    "dt": "2026-12-02",
+    "org": "CAMARA MUNICIPAL DE SAO JOAQUIM DA BARRA",
+    "v": 100552.63,
+    "mod": "Pregão - Eletrônico",
+    "d": "CONTRATAÇÃO DE EMPRESA PARA LOCAÇÃO DE SOFTWARE PARA DESMATERIALIZAÇÃO DE DOCUMENTOS FÍSICOS; SISTEMA INTEGRADO PARA PROCESSO LEGISLATIVO ELETRÔNICO E DIGITAL EM PLATAFORMA WEB, SERVIÇOS DE MANUTENÇÃO CORRETIVA, EVOLUTIVA E ADAPTATIVA PARA ATENDER AS NECESSIDA"
+   },
+   {
+    "c": "00285654000109-1-000003/2026",
+    "dt": "2026-12-02",
+    "org": "TRINDADE CAMARA DE VEREADORES",
+    "v": 65699.66,
+    "mod": "Pregão - Eletrônico",
+    "d": "[Portal de Compras Públicas] - Aquisição de 01 (um) painel de LED indoor 3,00 m x 2,00 m, com processador de vídeo, estrutura, acessórios, instalação, configuração, treinamento e garantia, para o sistema de votação eletrônica do Plenário, conforme edital, e Te"
+   },
+   {
+    "c": "59052316000170-1-000035/2026",
+    "dt": "2026-12-01",
+    "org": "ITAPEVI CAMARA MUNICIPAL",
+    "v": 63066.96,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para prestação de serviços continuados de manutenção preventiva e corretiva do sistema de som da Câmara Municipal de Itapevi, abrangendo os equipamentos de áudio instalados no Plenário, na Galeria dos Emancipadores, na Área"
+   },
+   {
+    "c": "01775788000170-1-000024/2026",
+    "dt": "2026-12-01",
+    "org": "PLANALTINA DO PARANA CAMARA MUNICIPAL",
+    "v": 16800.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada na disponibilização de sistema legislativo e administrativo em plataforma web e ambiente de computação em nuvem, destinado à informatização, organização, tramitação, acompanhamento, controle e armazenamento das atividades l"
+   },
+   {
+    "c": "89201180000183-1-000093/2026",
+    "dt": "2026-11-30",
+    "org": "CACHOEIRA DO SUL CAMARA DE VEREADORES",
+    "v": 539838.5,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratacao de empresa especializada para fornecimento implantacao manutencao e suporte tecnico de sistema integrado de gestao legislativa em plataforma WEB SaaS incluindo migracao de dados atualizacoes adequacoes legais e treinamento de usuarios."
+   },
+   {
+    "c": "90161779000110-1-000043/2026",
+    "dt": "2026-11-30",
+    "org": "CAMARA MUNICIPAL DE VEREADORES DE SARANDI",
+    "v": 26400.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa para locação mensal do Sistema de Gestão Informatizado e Integrado nas áreas dos Sistemas do Processo Legislativo, Processo Administrativo e afins em plataforma WEB, em modalidade de software como serviço (SaaS)."
+   },
+   {
+    "c": "74043134000126-1-000017/2026",
+    "dt": "2026-11-30",
+    "org": "CAMARA MUNICIPAL DE INHAPIM",
+    "v": null,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de solução integrada de processo legislativo digital, painel eletrônico de votação para atender as necessidades desta Casa Legislativa"
+   },
+   {
+    "c": "12526216000174-1-000013/2026",
+    "dt": "2026-11-27",
+    "org": "MUNICIPIO DE MATINHA - CAMARA MUNICIPAL",
+    "v": 65032.5,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE SOFTWARE PARA SISTEMA INTEGRADO PARA PROCESSO LEGISLATIVO ELETRÔNICO E DIGITAL EM PLATAFORMA WEB COM PROTOCOLO WEB; VOTAÇÃO ELETRÔNICA; INCLUINDO A PRESTAÇÃO DE SERVIÇOS TÉCNICOS CORRELATOS, IMPLANTAÇÃO DO S"
+   },
+   {
+    "c": "77774495000130-1-000016/2026",
+    "dt": "2026-11-26",
+    "org": "GUARAPUAVA CAMARA DE VEREADORES",
+    "v": 377259.6,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada para cessão de direito de uso (locação) de solução integrada de gestão legislativa e administrativa em nuvem (SaaS - Software as a Service), composta por dois lotes com prazos distintos, incluindo: módulo legislativo comple"
+   }
+  ]
+ },
+ "portal_transparencia": {
+  "editais_12m": 176,
+  "orgaos": 158,
+  "municipal": 0.9,
+  "srp": 0.02,
+  "mods": {
+   "inexig.": 14,
+   "dispensa": 130,
+   "pregão": 32
+  },
+  "v_n": 164,
+  "p25": 13719,
+  "med": 27145,
+  "p75": 56340,
+  "ufs": 23,
+  "ex": [
+   {
+    "c": "02032762000103-1-000001/2026",
+    "dt": "2026-12-03",
+    "org": "CAMARA MUNICIPAL DE FLORESTOPOLIS",
+    "v": 12000.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS DE IMPLANTAÇÃO, HOSPEDAGEM, MANUTENÇÃO, ATUALIZAÇÃO, SUPORTE TÉCNICO E GERENCIAMENTO DO PORTAL DA TRANSPARÊNCIA, INCLUINDO A DISPONIBILIZAÇÃO, ORGANIZAÇÃO E PUBLICAÇÃO DE DADOS E INFORMAÇ"
+   },
+   {
+    "c": "46251021000180-1-000505/2026",
+    "dt": "2026-12-02",
+    "org": "SERVICO AUTONOMO DE AGUA E ESGOTOS",
+    "v": 33190.0,
+    "mod": "Inexigibilidade",
+    "d": "Contratação de empresa especializada para prestação de serviços de licença de uso de sistema de acesso a informação - Portal da Transparência."
+   },
+   {
+    "c": "18954809000118-1-000038/2026",
+    "dt": "2026-12-02",
+    "org": "CONSORCIO INTERMUNICIPAL DO OESTE DA BAHIA",
+    "v": 18480.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para prestação de serviços de criação, implantação, hospedagem, manutenção, suporte técnico e gerenciamento do Portal Institucional e Portal da Transparência do Consórcio Multifinalitário do Oeste da Bahia – CONSID, compree"
+   },
+   {
+    "c": "15344304000143-1-000034/2026",
+    "dt": "2026-12-02",
+    "org": "CONSORCIO INTERMUNICIPAL DA REGIAO NORDESTE",
+    "v": null,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de pessoa jurídica especializada na área de informática para prestação de serviços de implantação, instalação, conversão, testes, treinamentos, locação, manutenção e suporte técnico de programas de computador (softwares), com alterações legais, cor"
+   },
+   {
+    "c": "15344304000143-1-000033/2026",
+    "dt": "2026-12-02",
+    "org": "CONSORCIO INTERMUNICIPAL DA REGIAO NORDESTE",
+    "v": null,
+    "mod": "Pregão - Eletrônico",
+    "d": "[Portal de Compras Públicas] - Contratação de pessoa jurídica especializada na área de informática para prestação de serviços de implantação, instalação, conversão, testes, treinamentos, locação, manutenção e suporte técnico de programas de computador (softwar"
+   },
+   {
+    "c": "51254803000103-1-000031/2026",
+    "dt": "2026-12-01",
+    "org": "CAMARA MUNICIPAL DE SANTA ISABEL",
+    "v": 63600.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para prestação de serviços contínuos para desenvolvimento, hospedagem, gerenciamento, manutenção técnica, suporte operacional, administração, atualização de conteúdos e aprimoramento do sítio eletrônico oficial da Câmara Mu"
+   },
+   {
+    "c": "36402097000106-1-000010/2026",
+    "dt": "2026-11-26",
+    "org": "CAMARA MUNICIPAL DE JERONIMO MONTEIRO",
+    "v": 162212.0,
+    "mod": "Pregão - Presencial",
+    "d": "Contratação de empresa especializada para fornecimento, implantação, licenciamento, manutenção, suporte técnico, atualização tecnológica, hospedagem em datacenter, migração de dados, treinamento e cessão de direito de uso de sistemas informatizados de gestão p"
+   },
+   {
+    "c": "05461855000133-1-000005/2026",
+    "dt": "2026-11-25",
+    "org": "INSTITUTO DE PREVIDENCIA E ASSISTENCIA SOCIAL DOS SERVIDORES DE FORMOSO-GO",
+    "v": 12000.0,
+    "mod": "Dispensa",
+    "d": "SOLICITAÇÃO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLEMENTAÇÃO DE SITE INSTITUCIONAL E PORTAL DA TRANSPARÊNCIA PARA O REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL (RPPS) MUNICIPAL."
+   },
+   {
+    "c": "08865644000154-1-000056/2026",
+    "dt": "2026-11-25",
+    "org": "MUNICIPIO DE CAAPORA",
+    "v": 22100.04,
+    "mod": "Dispensa",
+    "d": "[Portal de Compras Públicas] - Serviços contínuos de hospedagem, manutenção e suporte técnico do website institucional e do Portal da Transparência, com correio eletrônico institucional (52 contas), por 12 (doze) meses."
+   },
+   {
+    "c": "06450191000170-1-000080/2026",
+    "dt": "2026-11-19",
+    "org": "MUNICIPIO DE ARAIOSES",
+    "v": 648000.0,
+    "mod": "Dispensa",
+    "d": "Contratação dos serviços de licença de uso de software de gerenciamento de dados, controle, portal da transparência e serviços técnicos de sistemas web e prestação de serviços técnicos de captação de dados e inserção de conteúdo nas ferramentas web."
+   },
+   {
+    "c": "01612370000142-1-000095/2026",
+    "dt": "2026-11-19",
+    "org": "MUNICIPIO DE CATAS ALTAS",
+    "v": null,
+    "mod": "Dispensa",
+    "d": "Contratacao de empresa especializada para prestacao de servicos por meio de solucao de Software como Servico SaaS para gerenciamento integrado do site institucional www.catasaltas.mg.gov.br Portal da Transparencia e estrutura de e mails institucionais vinculad"
+   },
+   {
+    "c": "00965152000129-1-000052/2026",
+    "dt": "2026-11-19",
+    "org": "MUNICIPIO DE CAMPINAPOLIS",
+    "v": 15600.0,
+    "mod": "Dispensa",
+    "d": "CONTRATACAO DE EMPRESA ESPECIALIZADA PARA PRESTACAO DE SERVIOS DE HOSPEDAGEM DO WEBSITE INTUTUCIONAL E DE E-MAILS, DISPONIBILIZACAO E MANUTENCAO DO SISTEMA DE OUVIDORIA INTEGRADO AO PORTAL DA TRANSPARENCIA, DESENVOLVIMENTO E ATUALIZACAO DO LAYOUT DO PORTAL, SU"
+   }
+  ]
+ },
+ "diario_oficial": {
+  "editais_12m": 144,
+  "orgaos": 130,
+  "municipal": 0.94,
+  "srp": 0.01,
+  "mods": {
+   "dispensa": 107,
+   "pregão": 23,
+   "inexig.": 14
+  },
+  "v_n": 137,
+  "p25": 7800,
+  "med": 22551,
+  "p75": 52500,
+  "ufs": 21,
+  "ex": [
+   {
+    "c": "13654421000188-1-000038/2026",
+    "dt": "2026-12-04",
+    "org": "MUNICIPIO DE ANGICAL",
+    "v": 45916.32,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para prestação de serviços de tecnologia da informação e comunicação (hospedagem; gestão de domínio; bancos de dados; webmail institucional; tratamento e processamento de dados), manutenção e sustentação do portal instituci"
+   },
+   {
+    "c": "88000906000157-1-000476/2026",
+    "dt": "2026-12-02",
+    "org": "MUNICIPIO DE ALVORADA",
+    "v": 32235.0,
+    "mod": "Inexigibilidade",
+    "d": "Serviço de Publicações no Diário Oficial Eletrônico do Estado do RS - DOE-e, dos atos do MUNICÍPIO, através do Sistema Diário Oficial Eletrônico - Sistema DOE, disponível no site http://www.diariooficial.rs.gov.br, seguindo as instruções constantes naquele loc"
+   },
+   {
+    "c": "18134122000136-1-000017/2026",
+    "dt": "2026-11-23",
+    "org": "FUNDACAO MUNICIPAL DE SAUDE DE TEIXEIRAS",
+    "v": 22550.88,
+    "mod": "Pregão - Eletrônico",
+    "d": "[Portal de Compras Públicas] - Contratação de empresa especializada na prestação de serviços integrados de tecnologia da informação e comunicação corporativa, em lote único, contemplando o licenciamento, a implantação e a hospedagem de Portal Institucional (si"
+   },
+   {
+    "c": "46137451000176-1-000433/2026",
+    "dt": "2026-11-23",
+    "org": "MUNICIPIO DE PIRATININGA",
+    "v": 3885.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE LICENÇA DE USO DE SISTEMA DE DIÁRIO OFICIAL ELETRÔNICO"
+   },
+   {
+    "c": "05277173000175-1-000037/2026",
+    "dt": "2026-11-18",
+    "org": "MUNICIPIO DE PASTOS BONS",
+    "v": 37600.0,
+    "mod": "Dispensa",
+    "d": "PRESTAÇÃO DE SERVIÇOS DE HOSPEDAGEM, DOMÍNIO,BANCO DE DADOS, TRATAMENTO E PROCESSAMENTO DE DADOS, IMPLANTAÇÃO, MANUTENÇÃO E LOCAÇÃO DE SISTEMAS DE PORTAL DA TRANSPARÊNCIA E DIÁRIO OFICIAL ELETRÔNICO, INCLUINDO MÓDULOS E FUNCIONALIDADES FUNCIONAMENTO TRANSPARÊN"
+   },
+   {
+    "c": "45699626000176-1-000596/2026",
+    "dt": "2026-11-17",
+    "org": "MUNICIPIO DE CAMPOS DO JORDAO",
+    "v": 63500.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, IMPLANTAÇÃO E CONSULTORIA DE SOLUÇÃO EM FORMATO SaaS (SOFTWARE AS A SERVICE) P/ DIVULGAÇÃO DE INFORMAÇÕES OFICIAIS, SERVIÇOS AO CIDADÃO E TRANSPARÊNCIA MUNICIPAL, ENGLOBANDO O DESENVOLVIMENTO E GESTÃO DE "
+   },
+   {
+    "c": "88830609000139-1-000668/2026",
+    "dt": "2026-11-12",
+    "org": "MUNICIPIO DE CAXIAS DO SUL",
+    "v": 322350.0,
+    "mod": "Dispensa",
+    "d": "Publicações no Diário Oficial Eletrônico do Estado do RS - DOE-e, dos atos do MUNICÍPIO, através do Sistema Diário Oficial Eletrônico - Sistema DOE, disponível no site http://www.diariooficial.rs.gov.br"
+   },
+   {
+    "c": "12200184000112-1-000045/2027",
+    "dt": "2026-11-06",
+    "org": "SECRETARIA DE ESTADO DO PLANEJAMENTO GESTAO E PATRIMONIO",
+    "v": 4329000.9088,
+    "mod": "Dispensa",
+    "d": "Contratação dos serviços de atualização tecnológica e manutenção corretiva, preventiva e adaptativa dos sistemas que compõem a solução Digital da Vida Funcional dos Servidores Públicos do Estado de Alagoas, constituído pelos sistemas de Publicação de Eventos F"
+   },
+   {
+    "c": "16448870000168-1-000114/2026",
+    "dt": "2026-10-29",
+    "org": "MUNICIPIO DE ANDORINHA",
+    "v": 255672.04,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada para a prestação integrada de serviços de transparência pública, compreendendo o licenciamento de software para publicação de atos oficiais em Diário Oficial próprio, a manutenção, suporte e atualização de Portal da Transpa"
+   },
+   {
+    "c": "01618430000134-1-000010/2026",
+    "dt": "2026-10-26",
+    "org": "CAMARA MUNICIPAL DE MARATAIZES",
+    "v": 492236.08,
+    "mod": "Pregão - Eletrônico",
+    "d": "[Portal de Compras Públicas] - 1.1. O objeto da presente licitação é a contratação de empresa especializada para licenciar, implantar, sustentar e evoluir solução tecnológica integrada destinada à Câmara Municipal de Marataízes/ES, composta por: I. Plataforma "
+   },
+   {
+    "c": "77003424000134-1-000359/2026",
+    "dt": "2026-10-19",
+    "org": "MUNICIPIO DE PRUDENTOPOLIS",
+    "v": 2300.0,
+    "mod": "Dispensa",
+    "d": "contratação de empresa especializada para disponibilização de 01 (uma) licença do software Adobe InDesign, destinado à diagramação e publicação do Diário Oficial do Município."
+   },
+   {
+    "c": "87246120000151-1-000210/2026",
+    "dt": "2026-10-15",
+    "org": "MUNICIPIO DE ESTRELA",
+    "v": 30000.04,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para a prestação de serviços de publicação dos atos oficiais do Município no Diário Oficial Eletrônico do Estado do Rio Grande do Sul - DOE-e, por meio do Sistema Diário Oficial Eletrônico - Sistema DOE, conforme condições "
+   }
+  ]
+ },
+ "cemiterio": {
+  "editais_12m": 36,
+  "orgaos": 32,
+  "municipal": 1.0,
+  "srp": 0.06,
+  "mods": {
+   "pregão": 20,
+   "outra": 1,
+   "inexig.": 6,
+   "dispensa": 9
+  },
+  "v_n": 34,
+  "p25": 31966,
+  "med": 101956,
+  "p75": 137775,
+  "ufs": 11,
+  "ex": [
+   {
+    "c": "24772287000136-1-000215/2026",
+    "dt": "2026-12-01",
+    "org": "MUNICIPIO DE CAMPO NOVO DO PARECIS",
+    "v": 31754.78,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada para locação, manutenção e suporte técnico de software de gestão cemiterial com geolocalização e mapeamento virtual, englobando o fornecimento de solução informatizada que permita o controle, organização e administração das"
+   },
+   {
+    "c": "01612476000146-1-000072/2026",
+    "dt": "2026-11-25",
+    "org": "MUNICIPIO DE JAPONVAR",
+    "v": 64719.9996,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para prestação de serviços de licenciamento de uso de software de gestão para cemitérios públicos, incluindo implantação, configuração, parametrização, migração de dados, treinamento de usuários, suporte técnico contínuo, a"
+   },
+   {
+    "c": "02186708000104-1-000177/2026",
+    "dt": "2026-11-19",
+    "org": "MUNICIPIO DE BOM JARDIM DE GOIAS",
+    "v": 132300.0,
+    "mod": "Pregão - Presencial",
+    "d": "SOLICITAÇÃO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM IMPLANTAÇÃO E PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE SOFTWARES WEB COM ACESSO A QUAISQUER DISPOSITIVOS ELETRÔNICOS COM INTERNET (CELULAR, TABLET, ETC) EM QUAISQUER LUGARES DO PAÍS, QUE ATENDAM LEGISLAÇÕES E"
+   },
+   {
+    "c": "01300094000187-1-000004/2025",
+    "dt": "2026-11-16",
+    "org": "MUNICIPIO DE RIANAPOLIS",
+    "v": 141804.6,
+    "mod": "Pregão - Presencial",
+    "d": "Contratação de Empresa especializada em implantação e prestação de serviços de locação de Softwares Web com acesso a quaisquer dispositivos eletrônicos com internet (Celular, Tablet, etc) em quaisquer lugares do país, que atendam legislações específicas, bem c"
+   },
+   {
+    "c": "27174101000135-1-000079/2026",
+    "dt": "2026-11-10",
+    "org": "MUNICIPIO DE ALEGRE",
+    "v": 59400.0,
+    "mod": "Dispensa",
+    "d": "CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE USO DE SOFTWARE ESPECIALIZADO EM GESTÃO CEMITERIAL PARA O MUNICÍPIO DE ALEGRE/ES."
+   },
+   {
+    "c": "45301652000102-1-000585/2026",
+    "dt": "2026-10-29",
+    "org": "MUNICIPIO DE BRODOWSKI",
+    "v": null,
+    "mod": "Concorrência - Eletrônica",
+    "d": "Contratação, em lotes tecnicamente correlatos, de empresa ou empresas especializadas para execução de serviços de mapeamento georreferenciado, vetorização, cadastramento digital, fornecimento e instalação de placas de identificação, revisão normativa e modelag"
+   },
+   {
+    "c": "00007914000184-1-000155/2026",
+    "dt": "2026-10-28",
+    "org": "MUNICIPIO DE ARENOPOLIS",
+    "v": 150580.56,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de Empresa especializada em implantação e prestação de serviços de locação de Softwares Web com acesso a quaisquer dispositivos eletrônicos com internet (Celular, Tablet, etc) em quaisquer lugares do país, que atendam legislações específicas, bem c"
+   },
+   {
+    "c": "22678874000135-1-000434/2026",
+    "dt": "2026-10-15",
+    "org": "MUNICIPIO DE MONTES CLAROS",
+    "v": null,
+    "mod": "Pregão - Eletrônico",
+    "d": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LICENCIAMENTO DE USO DE SISTEMAS INTEGRADOS PARA USO DA GESTÃO PÚBLICA NO MUNICÍPIO DE MONTES CLAROS-MG, NAS ÁREAS ADMINISTRATIVA, FINANCEIRA, FISCAL, DE RECURSOS HUMANOS, DE PROCESSOS DIGITAIS E DE CEMITÉRIOS, QUE SEJ"
+   },
+   {
+    "c": "88224712000135-1-000111/2026",
+    "dt": "2026-10-15",
+    "org": "MUNICIPIO DE MUCUM",
+    "v": 28304.0,
+    "mod": "Inexigibilidade",
+    "d": "Contratação da empresa TECNOSWEB - TECNOLOGIA DE GESTÃO LTDA., inscrita no CNPJ nº 09.310.477/0001-48, para fornecimento, implantação, parametrização, integração, treinamento, manutenção, suporte técnico e hospedagem dos módulos de Gerenciamento do Cemitério M"
+   },
+   {
+    "c": "44723740000121-1-000080/2026",
+    "dt": "2026-09-24",
+    "org": "MUNICIPIO DE ELIAS FAUSTO",
+    "v": 32600.0,
+    "mod": "Inexigibilidade",
+    "d": "Contratação de empresa especializada para o fornecimento de licença de uso de software de gestão de cemitérios em plataforma web e aplicativo móvel (CemiCloud), compreendendo os serviços integrados de implantação, migração de dados históricos, levantamento cad"
+   },
+   {
+    "c": "75392019000120-1-000065/2026",
+    "dt": "2026-09-21",
+    "org": "MUNICIPIO DE SANTA MARIANA",
+    "v": 20134.92,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de empresa especializada para disponibilização e locação de software de gestão de cemitérios, munido de geolocalização, mapeamento virtual, registro fotográfico de covas, plataforma web e aplicativos para sistemas iOS e Android destinados à populaç"
+   },
+   {
+    "c": "01611213000112-1-000047/2026",
+    "dt": "2026-09-15",
+    "org": "MUNICIPIO DE OUROESTE",
+    "v": 27000.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para o fornecimento de licença de uso de software de gestão de cemitérios, em plataforma web e aplicativo móvel, incluindo serviços de levantamento de campo por aerofotogrametria, implantação, migração de dados, treinamento"
+   }
+  ]
+ },
+ "chatbot": {
+  "editais_12m": 131,
+  "orgaos": 114,
+  "municipal": 0.66,
+  "srp": 0.02,
+  "mods": {
+   "dispensa": 80,
+   "pregão": 39,
+   "inexig.": 11,
+   "outra": 1
+  },
+  "v_n": 111,
+  "p25": 22690,
+  "med": 54203,
+  "p75": 123356,
+  "ufs": 23,
+  "ex": [
+   {
+    "c": "21040001000130-1-000257/2026",
+    "dt": "2026-11-26",
+    "org": "UNIVERSIDADE FEDERAL DE ITAJUBA",
+    "v": 59039.0688,
+    "mod": "Dispensa",
+    "d": "Contratação de Chatbot com interação de Inteligência Artificial (IA) e WhatsApp Business"
+   },
+   {
+    "c": "46362661000168-1-002488/2026",
+    "dt": "2026-11-25",
+    "org": "MUNICIPIO DE LEME",
+    "v": 29868.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para o fornecimento, implantação, configuração e manutenção de chatbot automatizado para atendimento via WhatsApp"
+   },
+   {
+    "c": "15126437000305-1-004813/2026",
+    "dt": "2026-11-23",
+    "org": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+    "v": 5920.0,
+    "mod": "Pregão - Eletrônico",
+    "d": "Contratação de API de modelo de linguagem de grande escala (LLM), para desenvolvimento e disponibilização de um sistema de chatbot inteligente, no âmbito do projeto de pesquisa Acesso-Fácil-HU, a ser implementado no ambiente do Hospital Escola da UFPEL"
+   },
+   {
+    "c": "89814693000160-1-000327/2026",
+    "dt": "2026-11-18",
+    "org": "MUNICIPIO DE SAO LEOPOLDO",
+    "v": 387896.76,
+    "mod": "Dispensa",
+    "d": "Contratação da solução BB Gov 360, software na modalidade Software como Serviço (SaaS), para relacionamento digital com o contribuinte. A solução reúne cadastro central com enriquecimento de dados, comunicação por WhatsApp, SMS, e-mail e domicílio eletrônico, "
+   },
+   {
+    "c": "38145157000188-1-000031/2026",
+    "dt": "2026-11-16",
+    "org": "CONSELHO REGIONAL DE CORRETORES DE IMOVEIS - 25 REGIAO/TO",
+    "v": 48200.0,
+    "mod": "Dispensa",
+    "d": "Contratação de solução tecnológica de WhatsApp integrada ao sistema Conselho.NET já utilizado pelo CRECI/TO, contemplando chatbot, recursos de inteligência artificial e envio de mensagens pela API Oficial do WhatsApp/Meta, para comunicação institucional e aten"
+   },
+   {
+    "c": "14222574000119-1-000133/2026",
+    "dt": "2026-11-12",
+    "org": "MUNICIPIO DE CONCEICAO DO JACUIPE",
+    "v": 313300.12,
+    "mod": "Pregão - Eletrônico",
+    "d": "[LICITANET] - Contratação de empresa especializada em serviço de licenciamento ou cessão de uso de sistemas WEB integrados contemplando os módulos de gestão tributária, declaração fiscal eletrônica, declaração fiscal eletrônica de instituição financeira – DES-"
+   },
+   {
+    "c": "22988000000184-1-000053/2026",
+    "dt": "2026-11-12",
+    "org": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+    "v": 662938.75,
+    "mod": "Pregão - Eletrônico",
+    "d": "[Portal de Compras Públicas] - Constitui objeto do presente processo Contratação de empresa para fornecimento de licença de uso de sistemas informatizados para Gestão do Saneamento, Leitura com Impressão Simultânea, Ordem de Serviço, LGPD e Chatbot de Atendime"
+   },
+   {
+    "c": "83536870000107-1-000087/2026",
+    "dt": "2026-11-11",
+    "org": "RIO NEGRINHO CAMARA DE VEREADORES",
+    "v": 700.0,
+    "mod": "Dispensa",
+    "d": "Caixa de som inteligente com assistente virtual integrado, com conexão à internet via Wi-Fi, reconhecimento de comandos de voz em português, permitindo a interação por meio de assistente virtual para execução de tarefas e consulta de informações. Deverá possui"
+   },
+   {
+    "c": "42498600000171-1-004861/2026",
+    "dt": "2026-11-11",
+    "org": "ESTADO DO RIO DE JANEIRO",
+    "v": 26493.84,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para a prestação de serviços de automação de mensagens e chatbot no WhatsApp, permitindo a gestão de atendimentos por múltiplos operadores por meio de plataforma virtual SaaS, conforme necessidades da Fundação de Previdênci"
+   },
+   {
+    "c": "04214217000155-1-000113/2026",
+    "dt": "2026-11-10",
+    "org": "MUNICIPIO DE JUNDIA",
+    "v": 42022.48,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada para a prestação de serviços de gestão estratégica e arquivística de processos administrativos, mediante licença de uso de software web, contemplando serviços inteligentes multicanal de atendimento por meio de assistente vi"
+   },
+   {
+    "c": "11944899000117-1-000023/2026",
+    "dt": "2026-11-06",
+    "org": "INSTITUTO DE RECURSOS HUMANOS DE PERNAMBUCO - IRH-PE",
+    "v": 100463.0,
+    "mod": "Dispensa",
+    "d": "Contratação de empresa especializada na prestação de serviços de licenciamento, suporte, customização e treinamento a sistema de Assistente Virtual Inteligente via WebChat e WhatsApp."
+   },
+   {
+    "c": "11355483000163-1-000103/2026",
+    "dt": "2026-11-06",
+    "org": "FUNDO MUNICIPAL DE SAUDE DE INDAIAL",
+    "v": 64259.33,
+    "mod": "Pregão - Eletrônico",
+    "d": "contratação de empresa especializada para implantação e locação mensal de sistema informatizado de automação de mensagens via WhatsApp, integrado à Inteligência Artificial, permitindo a gestão de filas de atendimento entre múltiplos operadores, triagem automat"
+   }
+  ]
+ }
+}
