@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T18:50:06.930196+00:00",
+  "generated": "2026-12-08T02:26:07.367042+00:00",
   "territories": [
     "USA",
     "BRA",
@@ -2353,6 +2353,281 @@
         }
       ],
       "iaps": [],
+      "errors": []
+    },
+    {
+      "app_id": "6842145992",
+      "name": "Jogo do Impostor Offline",
+      "bundle_id": "com.gambitstudio.impostor",
+      "subscriptions": [
+        {
+          "id": "6842648014",
+          "group": "Impostor Premium",
+          "name": "Premium Monthly",
+          "product_id": "com.gambitstudio.impostor.pro.monthly",
+          "state": "APPROVED",
+          "period": "ONE_MONTH",
+          "group_level": 2,
+          "prices": {
+            "BRA": {
+              "customer_price": "16.9",
+              "proceeds": "13.86",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "21500.0",
+              "proceeds": "15357.14",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "5.99",
+              "proceeds": "4.28",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "5.99",
+              "proceeds": "4.2",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "4.99",
+              "proceeds": "3.52",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "99.0",
+              "proceeds": "71.31",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "49.0",
+              "proceeds": "35.91",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "7900.0",
+              "proceeds": "6246.51",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "249.9",
+              "proceeds": "168.16",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "4.99",
+              "proceeds": "4.24",
+              "start_date": "",
+              "preserved": false
+            }
+          },
+          "intro_offers": []
+        },
+        {
+          "id": "6842146495",
+          "group": "Impostor Premium",
+          "name": "Premium Weekly",
+          "product_id": "com.gambitstudio.impostor.pro.weekly",
+          "state": "APPROVED",
+          "period": "ONE_WEEK",
+          "group_level": 2,
+          "prices": {
+            "BRA": {
+              "customer_price": "14.99",
+              "proceeds": "12.3",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "24900.0",
+              "proceeds": "17785.71",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "5.99",
+              "proceeds": "4.28",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "5.99",
+              "proceeds": "4.2",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "4.99",
+              "proceeds": "3.52",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "100.0",
+              "proceeds": "72.03",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "49.0",
+              "proceeds": "35.91",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "7900.0",
+              "proceeds": "6246.51",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "249.99",
+              "proceeds": "168.22",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "4.99",
+              "proceeds": "4.24",
+              "start_date": "",
+              "preserved": false
+            }
+          },
+          "intro_offers": []
+        },
+        {
+          "id": "6842146505",
+          "group": "Impostor Premium",
+          "name": "Premium Yearly",
+          "product_id": "com.gambitstudio.impostor.pro.yearly",
+          "state": "APPROVED",
+          "period": "ONE_YEAR",
+          "group_level": 1,
+          "prices": {
+            "BRA": {
+              "customer_price": "99.99",
+              "proceeds": "82.02",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "129900.0",
+              "proceeds": "92785.71",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "34.99",
+              "proceeds": "24.99",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "34.99",
+              "proceeds": "24.52",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "29.99",
+              "proceeds": "21.18",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "600.0",
+              "proceeds": "432.2",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "299.0",
+              "proceeds": "219.09",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "49900.0",
+              "proceeds": "39455.81",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "1499.99",
+              "proceeds": "1009.37",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "29.99",
+              "proceeds": "25.49",
+              "start_date": "",
+              "preserved": false
+            }
+          },
+          "intro_offers": []
+        }
+      ],
+      "iaps": [
+        {
+          "id": "6842168201",
+          "name": "Premium Lifetime",
+          "productId": "com.gambitstudio.impostor.pro.lifetime",
+          "inAppPurchaseType": "NON_CONSUMABLE",
+          "state": "APPROVED",
+          "prices": {
+            "BRA": {
+              "customer_price": "199.9",
+              "proceeds": "163.97"
+            },
+            "COL": {
+              "customer_price": "229900.0",
+              "proceeds": "164214.29"
+            },
+            "DEU": {
+              "customer_price": "69.99",
+              "proceeds": "49.99"
+            },
+            "ESP": {
+              "customer_price": "69.99",
+              "proceeds": "49.06"
+            },
+            "GBR": {
+              "customer_price": "59.99",
+              "proceeds": "42.37"
+            },
+            "IND": {
+              "customer_price": "1200.0",
+              "proceeds": "864.41"
+            },
+            "MEX": {
+              "customer_price": "599.0",
+              "proceeds": "438.92"
+            },
+            "NGA": {
+              "customer_price": "99900.0",
+              "proceeds": "78990.7"
+            },
+            "TUR": {
+              "customer_price": "3999.99",
+              "proceeds": "2691.66"
+            },
+            "USA": {
+              "customer_price": "59.99",
+              "proceeds": "50.99"
+            }
+          }
+        }
+      ],
       "errors": []
     },
     {
@@ -5180,281 +5455,6 @@
       "errors": []
     },
     {
-      "app_id": "6842145992",
-      "name": "Quem é o Impostor? Jogo BR",
-      "bundle_id": "com.gambitstudio.impostor",
-      "subscriptions": [
-        {
-          "id": "6842648014",
-          "group": "Impostor Premium",
-          "name": "Premium Monthly",
-          "product_id": "com.gambitstudio.impostor.pro.monthly",
-          "state": "APPROVED",
-          "period": "ONE_MONTH",
-          "group_level": 2,
-          "prices": {
-            "BRA": {
-              "customer_price": "16.9",
-              "proceeds": "13.86",
-              "start_date": "",
-              "preserved": false
-            },
-            "COL": {
-              "customer_price": "21500.0",
-              "proceeds": "15357.14",
-              "start_date": "",
-              "preserved": false
-            },
-            "DEU": {
-              "customer_price": "5.99",
-              "proceeds": "4.28",
-              "start_date": "",
-              "preserved": false
-            },
-            "ESP": {
-              "customer_price": "5.99",
-              "proceeds": "4.2",
-              "start_date": "",
-              "preserved": false
-            },
-            "GBR": {
-              "customer_price": "4.99",
-              "proceeds": "3.52",
-              "start_date": "",
-              "preserved": false
-            },
-            "IND": {
-              "customer_price": "99.0",
-              "proceeds": "71.31",
-              "start_date": "",
-              "preserved": false
-            },
-            "MEX": {
-              "customer_price": "49.0",
-              "proceeds": "35.91",
-              "start_date": "",
-              "preserved": false
-            },
-            "NGA": {
-              "customer_price": "7900.0",
-              "proceeds": "6246.51",
-              "start_date": "",
-              "preserved": false
-            },
-            "TUR": {
-              "customer_price": "249.9",
-              "proceeds": "168.16",
-              "start_date": "",
-              "preserved": false
-            },
-            "USA": {
-              "customer_price": "4.99",
-              "proceeds": "4.24",
-              "start_date": "",
-              "preserved": false
-            }
-          },
-          "intro_offers": []
-        },
-        {
-          "id": "6842146495",
-          "group": "Impostor Premium",
-          "name": "Premium Weekly",
-          "product_id": "com.gambitstudio.impostor.pro.weekly",
-          "state": "APPROVED",
-          "period": "ONE_WEEK",
-          "group_level": 2,
-          "prices": {
-            "BRA": {
-              "customer_price": "14.99",
-              "proceeds": "12.3",
-              "start_date": "",
-              "preserved": false
-            },
-            "COL": {
-              "customer_price": "24900.0",
-              "proceeds": "17785.71",
-              "start_date": "",
-              "preserved": false
-            },
-            "DEU": {
-              "customer_price": "5.99",
-              "proceeds": "4.28",
-              "start_date": "",
-              "preserved": false
-            },
-            "ESP": {
-              "customer_price": "5.99",
-              "proceeds": "4.2",
-              "start_date": "",
-              "preserved": false
-            },
-            "GBR": {
-              "customer_price": "4.99",
-              "proceeds": "3.52",
-              "start_date": "",
-              "preserved": false
-            },
-            "IND": {
-              "customer_price": "100.0",
-              "proceeds": "72.03",
-              "start_date": "",
-              "preserved": false
-            },
-            "MEX": {
-              "customer_price": "49.0",
-              "proceeds": "35.91",
-              "start_date": "",
-              "preserved": false
-            },
-            "NGA": {
-              "customer_price": "7900.0",
-              "proceeds": "6246.51",
-              "start_date": "",
-              "preserved": false
-            },
-            "TUR": {
-              "customer_price": "249.99",
-              "proceeds": "168.22",
-              "start_date": "",
-              "preserved": false
-            },
-            "USA": {
-              "customer_price": "4.99",
-              "proceeds": "4.24",
-              "start_date": "",
-              "preserved": false
-            }
-          },
-          "intro_offers": []
-        },
-        {
-          "id": "6842146505",
-          "group": "Impostor Premium",
-          "name": "Premium Yearly",
-          "product_id": "com.gambitstudio.impostor.pro.yearly",
-          "state": "APPROVED",
-          "period": "ONE_YEAR",
-          "group_level": 1,
-          "prices": {
-            "BRA": {
-              "customer_price": "99.99",
-              "proceeds": "82.02",
-              "start_date": "",
-              "preserved": false
-            },
-            "COL": {
-              "customer_price": "129900.0",
-              "proceeds": "92785.71",
-              "start_date": "",
-              "preserved": false
-            },
-            "DEU": {
-              "customer_price": "34.99",
-              "proceeds": "24.99",
-              "start_date": "",
-              "preserved": false
-            },
-            "ESP": {
-              "customer_price": "34.99",
-              "proceeds": "24.52",
-              "start_date": "",
-              "preserved": false
-            },
-            "GBR": {
-              "customer_price": "29.99",
-              "proceeds": "21.18",
-              "start_date": "",
-              "preserved": false
-            },
-            "IND": {
-              "customer_price": "600.0",
-              "proceeds": "432.2",
-              "start_date": "",
-              "preserved": false
-            },
-            "MEX": {
-              "customer_price": "299.0",
-              "proceeds": "219.09",
-              "start_date": "",
-              "preserved": false
-            },
-            "NGA": {
-              "customer_price": "49900.0",
-              "proceeds": "39455.81",
-              "start_date": "",
-              "preserved": false
-            },
-            "TUR": {
-              "customer_price": "1499.99",
-              "proceeds": "1009.37",
-              "start_date": "",
-              "preserved": false
-            },
-            "USA": {
-              "customer_price": "29.99",
-              "proceeds": "25.49",
-              "start_date": "",
-              "preserved": false
-            }
-          },
-          "intro_offers": []
-        }
-      ],
-      "iaps": [
-        {
-          "id": "6842168201",
-          "name": "Premium Lifetime",
-          "productId": "com.gambitstudio.impostor.pro.lifetime",
-          "inAppPurchaseType": "NON_CONSUMABLE",
-          "state": "APPROVED",
-          "prices": {
-            "BRA": {
-              "customer_price": "199.9",
-              "proceeds": "163.97"
-            },
-            "COL": {
-              "customer_price": "229900.0",
-              "proceeds": "164214.29"
-            },
-            "DEU": {
-              "customer_price": "69.99",
-              "proceeds": "49.99"
-            },
-            "ESP": {
-              "customer_price": "69.99",
-              "proceeds": "49.06"
-            },
-            "GBR": {
-              "customer_price": "59.99",
-              "proceeds": "42.37"
-            },
-            "IND": {
-              "customer_price": "1200.0",
-              "proceeds": "864.41"
-            },
-            "MEX": {
-              "customer_price": "599.0",
-              "proceeds": "438.92"
-            },
-            "NGA": {
-              "customer_price": "99900.0",
-              "proceeds": "78990.7"
-            },
-            "TUR": {
-              "customer_price": "3999.99",
-              "proceeds": "2691.66"
-            },
-            "USA": {
-              "customer_price": "59.99",
-              "proceeds": "50.99"
-            }
-          }
-        }
-      ],
-      "errors": []
-    },
-    {
       "app_id": "6767075189",
       "name": "SafeDoc: Document Vault & PDF",
       "bundle_id": "tistao.MacroChalleng",
@@ -5675,7 +5675,7 @@
           "group": "Simulado CNH Premium",
           "name": "Premium Monthly",
           "product_id": "com.gambitstudio.simuladocnh.pro.monthly",
-          "state": "WAITING_FOR_REVIEW",
+          "state": "APPROVED",
           "period": "ONE_MONTH",
           "group_level": 3,
           "prices": {
@@ -5819,7 +5819,7 @@
           "group": "Simulado CNH Premium",
           "name": "Premium Yearly",
           "product_id": "com.gambitstudio.simuladocnh.pro.yearly",
-          "state": "WAITING_FOR_REVIEW",
+          "state": "APPROVED",
           "period": "ONE_YEAR",
           "group_level": 1,
           "prices": {
@@ -6242,7 +6242,7 @@
           "group": "Voice Scroll Pro",
           "name": "Pro Monthly",
           "product_id": "com.gambitstudio.voiceteleprompter.pro.monthly",
-          "state": "READY_TO_SUBMIT",
+          "state": "APPROVED",
           "period": "ONE_MONTH",
           "group_level": 2,
           "prices": {
@@ -6314,7 +6314,7 @@
           "group": "Voice Scroll Pro",
           "name": "Pro Yearly",
           "product_id": "com.gambitstudio.voiceteleprompter.pro.yearly",
-          "state": "READY_TO_SUBMIT",
+          "state": "APPROVED",
           "period": "ONE_YEAR",
           "group_level": 1,
           "prices": {
