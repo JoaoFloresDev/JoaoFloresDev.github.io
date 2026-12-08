@@ -1,0 +1,1671 @@
+{
+ "iPhotos": {
+  "custom_dims": [
+   "error_code",
+   "exception_type",
+   "feature",
+   "first_error",
+   "had_prices",
+   "prices_state",
+   "product",
+   "reason",
+   "result",
+   "signal",
+   "source",
+   "step"
+  ],
+  "custom_metrics": [],
+  "events28": {
+   "screen_view": {
+    "count": 8082,
+    "users": 459
+   },
+   "user_engagement": {
+    "count": 6691,
+    "users": 587
+   },
+   "onboarding_step": {
+    "count": 1949,
+    "users": 480
+   },
+   "feature_opened": {
+    "count": 1067,
+    "users": 256
+   },
+   "edit_tool_used": {
+    "count": 925,
+    "users": 85
+   },
+   "session_start": {
+    "count": 828,
+    "users": 586
+   },
+   "feature_used": {
+    "count": 705,
+    "users": 256
+   },
+   "layout_family_picked": {
+    "count": 556,
+    "users": 141
+   },
+   "layout_family_viewed": {
+    "count": 444,
+    "users": 80
+   },
+   "layout_selected": {
+    "count": 423,
+    "users": 45
+   },
+   "paywall_shown": {
+    "count": 406,
+    "users": 330
+   },
+   "core_action": {
+    "count": 336,
+    "users": 96
+   },
+   "carousel_template": {
+    "count": 305,
+    "users": 34
+   },
+   "photo_saved": {
+    "count": 292,
+    "users": 89
+   },
+   "first_open": {
+    "count": 286,
+    "users": 286
+   },
+   "os_update": {
+    "count": 280,
+    "users": 267
+   },
+   "paywall_dismissed": {
+    "count": 263,
+    "users": 236
+   },
+   "export_format": {
+    "count": 255,
+    "users": 89
+   },
+   "app_update": {
+    "count": 183,
+    "users": 183
+   },
+   "purchase_started": {
+    "count": 100,
+    "users": 75
+   },
+   "photo_shared": {
+    "count": 44,
+    "users": 18
+   },
+   "carousel_saved": {
+    "count": 35,
+    "users": 23
+   },
+   "permission_result": {
+    "count": 35,
+    "users": 23
+   },
+   "rating_gate_shown": {
+    "count": 28,
+    "users": 28
+   },
+   "rating_gate_yes": {
+    "count": 10,
+    "users": 10
+   },
+   "restore_started": {
+    "count": 9,
+    "users": 5
+   },
+   "purchase_success": {
+    "count": 8,
+    "users": 8
+   },
+   "rating_gate_no": {
+    "count": 8,
+    "users": 8
+   },
+   "app_store_subscription_convert": {
+    "count": 3,
+    "users": 3
+   },
+   "purchase_failed": {
+    "count": 3,
+    "users": 3
+   },
+   "in_app_purchase": {
+    "count": 1,
+    "users": 1
+   },
+   "(not set)": {
+    "count": 0,
+    "users": 54
+   }
+  },
+  "events90": {
+   "screen_view": {
+    "count": 23122,
+    "users": 1103
+   },
+   "user_engagement": {
+    "count": 19587,
+    "users": 1486
+   },
+   "onboarding_step": {
+    "count": 5538,
+    "users": 1334
+   },
+   "feature_opened": {
+    "count": 3174,
+    "users": 602
+   },
+   "session_start": {
+    "count": 2503,
+    "users": 1478
+   },
+   "feature_used": {
+    "count": 1995,
+    "users": 601
+   },
+   "edit_tool_used": {
+    "count": 1812,
+    "users": 179
+   },
+   "layout_family_picked": {
+    "count": 1499,
+    "users": 286
+   },
+   "paywall_shown": {
+    "count": 1108,
+    "users": 873
+   },
+   "layout_selected": {
+    "count": 1023,
+    "users": 101
+   },
+   "core_action": {
+    "count": 1015,
+    "users": 208
+   },
+   "layout_family_viewed": {
+    "count": 1015,
+    "users": 172
+   },
+   "os_update": {
+    "count": 939,
+    "users": 819
+   },
+   "photo_saved": {
+    "count": 922,
+    "users": 197
+   },
+   "app_update": {
+    "count": 777,
+    "users": 774
+   },
+   "first_open": {
+    "count": 734,
+    "users": 734
+   },
+   "paywall_dismissed": {
+    "count": 729,
+    "users": 631
+   },
+   "carousel_template": {
+    "count": 631,
+    "users": 92
+   },
+   "export_format": {
+    "count": 592,
+    "users": 185
+   },
+   "purchase_started": {
+    "count": 281,
+    "users": 210
+   },
+   "photo_shared": {
+    "count": 94,
+    "users": 40
+   },
+   "rating_gate_shown": {
+    "count": 75,
+    "users": 68
+   },
+   "carousel_saved": {
+    "count": 72,
+    "users": 47
+   },
+   "permission_result": {
+    "count": 72,
+    "users": 47
+   },
+   "rating_gate_yes": {
+    "count": 40,
+    "users": 36
+   },
+   "purchase_success": {
+    "count": 33,
+    "users": 31
+   },
+   "restore_started": {
+    "count": 23,
+    "users": 15
+   },
+   "rating_gate_no": {
+    "count": 14,
+    "users": 14
+   },
+   "purchase_failed": {
+    "count": 10,
+    "users": 9
+   },
+   "app_store_subscription_convert": {
+    "count": 7,
+    "users": 7
+   },
+   "onboarding_step_viewed": {
+    "count": 7,
+    "users": 2
+   },
+   "in_app_purchase": {
+    "count": 2,
+    "users": 2
+   },
+   "app_store_subscription_renew": {
+    "count": 1,
+    "users": 1
+   },
+   "(not set)": {
+    "count": 0,
+    "users": 124
+   }
+  }
+ },
+ "BLW": {
+  "custom_dims": [
+   "error_code",
+   "exception_type",
+   "first_error",
+   "had_prices",
+   "name",
+   "outcome",
+   "plan",
+   "prices_state",
+   "reason",
+   "result",
+   "signal",
+   "source",
+   "step",
+   "tab",
+   "trigger"
+  ],
+  "custom_metrics": [],
+  "events28": {
+   "user_engagement": {
+    "count": 3245,
+    "users": 426
+   },
+   "screen_view": {
+    "count": 2178,
+    "users": 426
+   },
+   "food_log_saved": {
+    "count": 1256,
+    "users": 121
+   },
+   "core_action": {
+    "count": 1249,
+    "users": 120
+   },
+   "tab_viewed": {
+    "count": 1110,
+    "users": 255
+   },
+   "onboarding_step_viewed": {
+    "count": 1051,
+    "users": 328
+   },
+   "food_viewed": {
+    "count": 889,
+    "users": 161
+   },
+   "session_start": {
+    "count": 844,
+    "users": 425
+   },
+   "paywall_shown": {
+    "count": 401,
+    "users": 330
+   },
+   "first_open": {
+    "count": 330,
+    "users": 329
+   },
+   "paywall_dismissed": {
+    "count": 286,
+    "users": 225
+   },
+   "food_log_opened": {
+    "count": 256,
+    "users": 55
+   },
+   "onboarding_completed": {
+    "count": 241,
+    "users": 239
+   },
+   "recipe_viewed": {
+    "count": 161,
+    "users": 58
+   },
+   "food_log_deleted": {
+    "count": 103,
+    "users": 31
+   },
+   "purchase_started": {
+    "count": 94,
+    "users": 86
+   },
+   "rating_gate_shown": {
+    "count": 69,
+    "users": 66
+   },
+   "feature_used": {
+    "count": 66,
+    "users": 37
+   },
+   "purchase_abandoned": {
+    "count": 64,
+    "users": 59
+   },
+   "recipes_opened": {
+    "count": 58,
+    "users": 38
+   },
+   "os_update": {
+    "count": 57,
+    "users": 53
+   },
+   "post_abandon_outcome": {
+    "count": 47,
+    "users": 43
+   },
+   "rating_gate_dismissed": {
+    "count": 44,
+    "users": 43
+   },
+   "app_update": {
+    "count": 35,
+    "users": 35
+   },
+   "tips_opened": {
+    "count": 28,
+    "users": 21
+   },
+   "rating_gate_no": {
+    "count": 27,
+    "users": 27
+   },
+   "purchase_success": {
+    "count": 26,
+    "users": 25
+   },
+   "allergens_opened": {
+    "count": 25,
+    "users": 20
+   },
+   "rating_gate_yes": {
+    "count": 24,
+    "users": 22
+   },
+   "gallery_photo_viewed": {
+    "count": 9,
+    "users": 6
+   },
+   "pdf_exported": {
+    "count": 9,
+    "users": 5
+   },
+   "review_prompt_requested": {
+    "count": 6,
+    "users": 6
+   },
+   "app_store_subscription_convert": {
+    "count": 4,
+    "users": 4
+   },
+   "gallery_photo_added": {
+    "count": 2,
+    "users": 2
+   },
+   "app_store_subscription_renew": {
+    "count": 1,
+    "users": 1
+   },
+   "rating_gate_feedback": {
+    "count": 1,
+    "users": 1
+   }
+  },
+  "events90": {
+   "user_engagement": {
+    "count": 8776,
+    "users": 1126
+   },
+   "screen_view": {
+    "count": 5062,
+    "users": 1125
+   },
+   "food_log_saved": {
+    "count": 4820,
+    "users": 319
+   },
+   "core_action": {
+    "count": 4779,
+    "users": 316
+   },
+   "tab_viewed": {
+    "count": 3680,
+    "users": 674
+   },
+   "onboarding_step_viewed": {
+    "count": 3204,
+    "users": 1021
+   },
+   "session_start": {
+    "count": 3091,
+    "users": 1123
+   },
+   "food_viewed": {
+    "count": 2609,
+    "users": 435
+   },
+   "paywall_shown": {
+    "count": 1287,
+    "users": 1017
+   },
+   "first_open": {
+    "count": 1049,
+    "users": 1048
+   },
+   "paywall_dismissed": {
+    "count": 941,
+    "users": 716
+   },
+   "food_log_opened": {
+    "count": 881,
+    "users": 160
+   },
+   "onboarding_completed": {
+    "count": 780,
+    "users": 775
+   },
+   "recipe_viewed": {
+    "count": 491,
+    "users": 186
+   },
+   "food_log_deleted": {
+    "count": 329,
+    "users": 93
+   },
+   "purchase_started": {
+    "count": 299,
+    "users": 272
+   },
+   "rating_gate_shown": {
+    "count": 273,
+    "users": 268
+   },
+   "purchase_abandoned": {
+    "count": 204,
+    "users": 188
+   },
+   "recipes_opened": {
+    "count": 193,
+    "users": 131
+   },
+   "rating_gate_dismissed": {
+    "count": 173,
+    "users": 171
+   },
+   "post_abandon_outcome": {
+    "count": 144,
+    "users": 133
+   },
+   "os_update": {
+    "count": 142,
+    "users": 108
+   },
+   "rating_gate_no": {
+    "count": 121,
+    "users": 121
+   },
+   "tips_opened": {
+    "count": 99,
+    "users": 72
+   },
+   "rating_gate_yes": {
+    "count": 88,
+    "users": 86
+   },
+   "allergens_opened": {
+    "count": 87,
+    "users": 63
+   },
+   "purchase_success": {
+    "count": 80,
+    "users": 79
+   },
+   "app_update": {
+    "count": 66,
+    "users": 65
+   },
+   "feature_used": {
+    "count": 66,
+    "users": 37
+   },
+   "pdf_exported": {
+    "count": 51,
+    "users": 23
+   },
+   "gallery_photo_viewed": {
+    "count": 46,
+    "users": 19
+   },
+   "app_store_subscription_convert": {
+    "count": 12,
+    "users": 12
+   },
+   "app_store_subscription_renew": {
+    "count": 11,
+    "users": 3
+   },
+   "gallery_photo_added": {
+    "count": 7,
+    "users": 7
+   },
+   "review_prompt_requested": {
+    "count": 6,
+    "users": 6
+   },
+   "rating_gate_feedback": {
+    "count": 5,
+    "users": 5
+   }
+  }
+ },
+ "MG": {
+  "custom_dims": [
+   "days_since_install",
+   "error_code",
+   "exception_type",
+   "feature",
+   "first",
+   "first_error",
+   "format",
+   "had_prices",
+   "is_premium",
+   "kind",
+   "name",
+   "onboarding_version",
+   "origin",
+   "period",
+   "placement",
+   "prices_state",
+   "product_id",
+   "reason",
+   "result",
+   "signal",
+   "source",
+   "step",
+   "step_name",
+   "tab",
+   "trial",
+   "trigger"
+  ],
+  "custom_metrics": [],
+  "events28": {
+   "user_engagement": {
+    "count": 3441,
+    "users": 167
+   },
+   "screen_view": {
+    "count": 3041,
+    "users": 167
+   },
+   "transaction_add": {
+    "count": 772,
+    "users": 56
+   },
+   "session_start": {
+    "count": 528,
+    "users": 167
+   },
+   "onboarding_step": {
+    "count": 357,
+    "users": 133
+   },
+   "category_delete": {
+    "count": 190,
+    "users": 12
+   },
+   "paywall_view": {
+    "count": 155,
+    "users": 129
+   },
+   "onboarding_start": {
+    "count": 136,
+    "users": 133
+   },
+   "first_open": {
+    "count": 131,
+    "users": 131
+   },
+   "category_create": {
+    "count": 111,
+    "users": 29
+   },
+   "onboarding_complete": {
+    "count": 94,
+    "users": 94
+   },
+   "transaction_delete": {
+    "count": 70,
+    "users": 14
+   },
+   "transaction_edit": {
+    "count": 59,
+    "users": 20
+   },
+   "onboarding_skip": {
+    "count": 33,
+    "users": 33
+   },
+   "purchase_start": {
+    "count": 28,
+    "users": 22
+   },
+   "recurrent_add": {
+    "count": 21,
+    "users": 6
+   },
+   "os_update": {
+    "count": 17,
+    "users": 16
+   },
+   "app_update": {
+    "count": 11,
+    "users": 11
+   },
+   "recurrent_edit": {
+    "count": 5,
+    "users": 2
+   },
+   "purchase_success": {
+    "count": 3,
+    "users": 3
+   },
+   "app_exception": {
+    "count": 2,
+    "users": 2
+   },
+   "app_store_subscription_convert": {
+    "count": 2,
+    "users": 2
+   },
+   "app_store_subscription_renew": {
+    "count": 1,
+    "users": 1
+   },
+   "login": {
+    "count": 1,
+    "users": 1
+   },
+   "logout": {
+    "count": 1,
+    "users": 1
+   },
+   "recurrent_delete": {
+    "count": 1,
+    "users": 1
+   }
+  },
+  "events90": {
+   "user_engagement": {
+    "count": 11224,
+    "users": 454
+   },
+   "screen_view": {
+    "count": 10325,
+    "users": 454
+   },
+   "transaction_add": {
+    "count": 2431,
+    "users": 179
+   },
+   "session_start": {
+    "count": 1626,
+    "users": 454
+   },
+   "onboarding_step": {
+    "count": 1160,
+    "users": 432
+   },
+   "paywall_view": {
+    "count": 533,
+    "users": 419
+   },
+   "category_delete": {
+    "count": 493,
+    "users": 42
+   },
+   "onboarding_start": {
+    "count": 443,
+    "users": 432
+   },
+   "first_open": {
+    "count": 428,
+    "users": 428
+   },
+   "category_create": {
+    "count": 378,
+    "users": 96
+   },
+   "onboarding_complete": {
+    "count": 318,
+    "users": 318
+   },
+   "transaction_edit": {
+    "count": 243,
+    "users": 62
+   },
+   "transaction_delete": {
+    "count": 189,
+    "users": 53
+   },
+   "onboarding_skip": {
+    "count": 99,
+    "users": 98
+   },
+   "purchase_start": {
+    "count": 98,
+    "users": 88
+   },
+   "recurrent_add": {
+    "count": 71,
+    "users": 23
+   },
+   "os_update": {
+    "count": 42,
+    "users": 33
+   },
+   "recurrent_edit": {
+    "count": 24,
+    "users": 9
+   },
+   "purchase_success": {
+    "count": 23,
+    "users": 21
+   },
+   "app_update": {
+    "count": 13,
+    "users": 13
+   },
+   "export_share": {
+    "count": 8,
+    "users": 2
+   },
+   "login": {
+    "count": 8,
+    "users": 8
+   },
+   "recurrent_delete": {
+    "count": 7,
+    "users": 5
+   },
+   "app_store_subscription_convert": {
+    "count": 6,
+    "users": 6
+   },
+   "app_exception": {
+    "count": 4,
+    "users": 4
+   },
+   "onboarding_step_viewed": {
+    "count": 3,
+    "users": 1
+   },
+   "paywall_dismissed": {
+    "count": 3,
+    "users": 1
+   },
+   "paywall_shown": {
+    "count": 3,
+    "users": 1
+   },
+   "tab_viewed": {
+    "count": 3,
+    "users": 1
+   },
+   "purchase_abandoned": {
+    "count": 2,
+    "users": 1
+   },
+   "purchase_restore": {
+    "count": 2,
+    "users": 2
+   },
+   "purchase_started": {
+    "count": 2,
+    "users": 1
+   },
+   "app_store_subscription_renew": {
+    "count": 1,
+    "users": 1
+   },
+   "error_shown": {
+    "count": 1,
+    "users": 1
+   },
+   "in_app_purchase": {
+    "count": 1,
+    "users": 1
+   },
+   "logout": {
+    "count": 1,
+    "users": 1
+   },
+   "onboarding_completed": {
+    "count": 1,
+    "users": 1
+   },
+   "plan_selected": {
+    "count": 1,
+    "users": 1
+   },
+   "premium_gate_hit": {
+    "count": 1,
+    "users": 1
+   }
+  }
+ },
+ "Hair": {
+  "custom_dims": [
+   "answer",
+   "build_channel",
+   "code",
+   "days_since_install",
+   "error_code",
+   "exception_type",
+   "feature",
+   "first",
+   "first_error",
+   "format",
+   "granted",
+   "had_prices",
+   "kind",
+   "name",
+   "period",
+   "placement",
+   "prices_state",
+   "product_id",
+   "question",
+   "reason",
+   "result",
+   "screen",
+   "signal",
+   "source",
+   "step",
+   "step_name",
+   "tab",
+   "traffic_type",
+   "trial",
+   "trigger",
+   "variant"
+  ],
+  "custom_metrics": [],
+  "events28": {
+   "user_engagement": {
+    "count": 14310,
+    "users": 650
+   },
+   "screen_view": {
+    "count": 10725,
+    "users": 648
+   },
+   "feature_used": {
+    "count": 8700,
+    "users": 578
+   },
+   "tab_viewed": {
+    "count": 4113,
+    "users": 386
+   },
+   "session_start": {
+    "count": 2484,
+    "users": 648
+   },
+   "paywall_shown": {
+    "count": 952,
+    "users": 462
+   },
+   "onboarding_step_viewed": {
+    "count": 948,
+    "users": 473
+   },
+   "paywall_dismissed": {
+    "count": 777,
+    "users": 401
+   },
+   "core_action": {
+    "count": 566,
+    "users": 188
+   },
+   "empty_state_viewed": {
+    "count": 535,
+    "users": 217
+   },
+   "first_open": {
+    "count": 484,
+    "users": 484
+   },
+   "onboarding_completed": {
+    "count": 464,
+    "users": 464
+   },
+   "premium_gate_hit": {
+    "count": 454,
+    "users": 89
+   },
+   "permission_result": {
+    "count": 400,
+    "users": 399
+   },
+   "purchase_started": {
+    "count": 137,
+    "users": 112
+   },
+   "purchase_abandoned": {
+    "count": 121,
+    "users": 100
+   },
+   "os_update": {
+    "count": 107,
+    "users": 105
+   },
+   "review_prompt_requested": {
+    "count": 80,
+    "users": 80
+   },
+   "purchase_success": {
+    "count": 9,
+    "users": 8
+   },
+   "app_update": {
+    "count": 7,
+    "users": 7
+   },
+   "app_store_subscription_renew": {
+    "count": 6,
+    "users": 3
+   },
+   "app_store_subscription_convert": {
+    "count": 3,
+    "users": 3
+   },
+   "suggestion_card_shown": {
+    "count": 2,
+    "users": 2
+   },
+   "app_exception": {
+    "count": 1,
+    "users": 1
+   },
+   "feature_suggestion_opened": {
+    "count": 1,
+    "users": 1
+   },
+   "feature_suggestion_sent": {
+    "count": 1,
+    "users": 1
+   },
+   "onboarding_question_answered": {
+    "count": 1,
+    "users": 1
+   },
+   "rating_gate_shown": {
+    "count": 1,
+    "users": 1
+   },
+   "rating_gate_yes": {
+    "count": 1,
+    "users": 1
+   },
+   "(not set)": {
+    "count": 0,
+    "users": 499
+   }
+  },
+  "events90": {
+   "user_engagement": {
+    "count": 43023,
+    "users": 1620
+   },
+   "screen_view": {
+    "count": 33941,
+    "users": 1621
+   },
+   "feature_used": {
+    "count": 22688,
+    "users": 1474
+   },
+   "tab_viewed": {
+    "count": 13013,
+    "users": 1017
+   },
+   "session_start": {
+    "count": 7696,
+    "users": 1615
+   },
+   "onboarding_step_viewed": {
+    "count": 3351,
+    "users": 1486
+   },
+   "paywall_shown": {
+    "count": 2579,
+    "users": 1403
+   },
+   "paywall_dismissed": {
+    "count": 2136,
+    "users": 1238
+   },
+   "core_action": {
+    "count": 1698,
+    "users": 419
+   },
+   "first_open": {
+    "count": 1537,
+    "users": 1535
+   },
+   "onboarding_completed": {
+    "count": 1468,
+    "users": 1460
+   },
+   "empty_state_viewed": {
+    "count": 1392,
+    "users": 510
+   },
+   "permission_result": {
+    "count": 1189,
+    "users": 1146
+   },
+   "premium_gate_hit": {
+    "count": 1076,
+    "users": 216
+   },
+   "purchase_started": {
+    "count": 325,
+    "users": 265
+   },
+   "purchase_abandoned": {
+    "count": 277,
+    "users": 228
+   },
+   "os_update": {
+    "count": 240,
+    "users": 179
+   },
+   "review_prompt_requested": {
+    "count": 237,
+    "users": 234
+   },
+   "app_update": {
+    "count": 135,
+    "users": 135
+   },
+   "rating_gate_shown": {
+    "count": 55,
+    "users": 53
+   },
+   "app_exception": {
+    "count": 40,
+    "users": 37
+   },
+   "purchase_success": {
+    "count": 38,
+    "users": 36
+   },
+   "rating_gate_yes": {
+    "count": 36,
+    "users": 35
+   },
+   "app_store_subscription_renew": {
+    "count": 26,
+    "users": 7
+   },
+   "rating_gate_no": {
+    "count": 12,
+    "users": 12
+   },
+   "app_store_subscription_convert": {
+    "count": 6,
+    "users": 6
+   },
+   "rating_gate_dismissed": {
+    "count": 5,
+    "users": 5
+   },
+   "rating_gate_feedback": {
+    "count": 2,
+    "users": 2
+   },
+   "suggestion_card_shown": {
+    "count": 2,
+    "users": 2
+   },
+   "feature_suggestion_opened": {
+    "count": 1,
+    "users": 1
+   },
+   "feature_suggestion_sent": {
+    "count": 1,
+    "users": 1
+   },
+   "onboarding_question_answered": {
+    "count": 1,
+    "users": 1
+   },
+   "(not set)": {
+    "count": 0,
+    "users": 1247
+   }
+  }
+ },
+ "Walk": {
+  "custom_dims": [
+   "code",
+   "error_code",
+   "exception_type",
+   "feature",
+   "first",
+   "first_error",
+   "format",
+   "granted",
+   "had_prices",
+   "interval",
+   "kind",
+   "metric",
+   "name",
+   "period",
+   "placement",
+   "prices_state",
+   "product_id",
+   "progress_bucket",
+   "reason",
+   "result",
+   "screen",
+   "signal",
+   "source",
+   "step",
+   "step_id",
+   "trial",
+   "variant"
+  ],
+  "custom_metrics": [],
+  "events28": {
+   "user_engagement": {
+    "count": 3375,
+    "users": 292
+   },
+   "screen_view": {
+    "count": 2115,
+    "users": 293
+   },
+   "session_start": {
+    "count": 1311,
+    "users": 293
+   },
+   "feature_used": {
+    "count": 1245,
+    "users": 182
+   },
+   "core_action": {
+    "count": 1127,
+    "users": 195
+   },
+   "onboarding_step_viewed": {
+    "count": 577,
+    "users": 184
+   },
+   "paywall_shown": {
+    "count": 378,
+    "users": 215
+   },
+   "paywall_dismissed": {
+    "count": 348,
+    "users": 198
+   },
+   "permission_result": {
+    "count": 240,
+    "users": 184
+   },
+   "permission_prompted": {
+    "count": 216,
+    "users": 187
+   },
+   "first_open": {
+    "count": 191,
+    "users": 191
+   },
+   "onboarding_completed": {
+    "count": 170,
+    "users": 168
+   },
+   "onboarding_skipped": {
+    "count": 47,
+    "users": 38
+   },
+   "empty_state_viewed": {
+    "count": 45,
+    "users": 32
+   },
+   "os_update": {
+    "count": 42,
+    "users": 38
+   },
+   "app_update": {
+    "count": 34,
+    "users": 34
+   },
+   "purchase_started": {
+    "count": 33,
+    "users": 29
+   },
+   "purchase_abandoned": {
+    "count": 26,
+    "users": 25
+   },
+   "app_exception": {
+    "count": 21,
+    "users": 20
+   },
+   "rating_gate_shown": {
+    "count": 14,
+    "users": 13
+   },
+   "rating_gate_positive": {
+    "count": 10,
+    "users": 10
+   },
+   "rating_gate_store_prompted": {
+    "count": 10,
+    "users": 10
+   },
+   "rating_gate_yes": {
+    "count": 10,
+    "users": 10
+   },
+   "paywall_plan_selected": {
+    "count": 7,
+    "users": 5
+   },
+   "purchase_success": {
+    "count": 6,
+    "users": 6
+   },
+   "share_tapped": {
+    "count": 5,
+    "users": 3
+   },
+   "error_shown": {
+    "count": 3,
+    "users": 3
+   },
+   "rating_gate_dismissed": {
+    "count": 3,
+    "users": 3
+   },
+   "app_store_subscription_convert": {
+    "count": 2,
+    "users": 2
+   },
+   "rating_gate_negative": {
+    "count": 2,
+    "users": 2
+   },
+   "rating_gate_no": {
+    "count": 2,
+    "users": 2
+   },
+   "app_store_subscription_renew": {
+    "count": 1,
+    "users": 1
+   }
+  },
+  "events90": {
+   "user_engagement": {
+    "count": 13010,
+    "users": 920
+   },
+   "screen_view": {
+    "count": 7835,
+    "users": 919
+   },
+   "session_start": {
+    "count": 4590,
+    "users": 919
+   },
+   "feature_used": {
+    "count": 4420,
+    "users": 575
+   },
+   "core_action": {
+    "count": 3861,
+    "users": 605
+   },
+   "onboarding_step_viewed": {
+    "count": 2557,
+    "users": 810
+   },
+   "paywall_shown": {
+    "count": 1505,
+    "users": 824
+   },
+   "paywall_dismissed": {
+    "count": 1362,
+    "users": 739
+   },
+   "permission_result": {
+    "count": 1126,
+    "users": 812
+   },
+   "permission_prompted": {
+    "count": 971,
+    "users": 824
+   },
+   "first_open": {
+    "count": 863,
+    "users": 863
+   },
+   "onboarding_completed": {
+    "count": 724,
+    "users": 713
+   },
+   "onboarding_skipped": {
+    "count": 201,
+    "users": 172
+   },
+   "purchase_started": {
+    "count": 179,
+    "users": 133
+   },
+   "purchase_abandoned": {
+    "count": 153,
+    "users": 114
+   },
+   "os_update": {
+    "count": 124,
+    "users": 84
+   },
+   "empty_state_viewed": {
+    "count": 100,
+    "users": 59
+   },
+   "app_exception": {
+    "count": 86,
+    "users": 59
+   },
+   "paywall_plan_selected": {
+    "count": 65,
+    "users": 23
+   },
+   "rating_gate_shown": {
+    "count": 50,
+    "users": 38
+   },
+   "app_update": {
+    "count": 34,
+    "users": 34
+   },
+   "rating_gate_positive": {
+    "count": 25,
+    "users": 23
+   },
+   "rating_gate_store_prompted": {
+    "count": 25,
+    "users": 23
+   },
+   "rating_gate_yes": {
+    "count": 25,
+    "users": 23
+   },
+   "purchase_success": {
+    "count": 22,
+    "users": 21
+   },
+   "rating_gate_dismissed": {
+    "count": 17,
+    "users": 16
+   },
+   "share_tapped": {
+    "count": 13,
+    "users": 10
+   },
+   "rating_gate_negative": {
+    "count": 12,
+    "users": 11
+   },
+   "rating_gate_no": {
+    "count": 12,
+    "users": 11
+   },
+   "app_store_subscription_renew": {
+    "count": 10,
+    "users": 3
+   },
+   "error_shown": {
+    "count": 10,
+    "users": 10
+   },
+   "app_store_subscription_convert": {
+    "count": 5,
+    "users": 5
+   }
+  }
+ },
+ "Sunrise": {
+  "custom_dims": [
+   "error_code",
+   "exception_type",
+   "first_error",
+   "granted",
+   "had_prices",
+   "kind",
+   "name",
+   "prices_state",
+   "reason",
+   "result",
+   "signal",
+   "source"
+  ],
+  "custom_metrics": [],
+  "events28": {
+   "user_engagement": {
+    "count": 2431,
+    "users": 157
+   },
+   "screen_view": {
+    "count": 1364,
+    "users": 153
+   },
+   "session_start": {
+    "count": 649,
+    "users": 156
+   },
+   "tab_viewed": {
+    "count": 605,
+    "users": 79
+   },
+   "core_action": {
+    "count": 480,
+    "users": 84
+   },
+   "feature_used": {
+    "count": 446,
+    "users": 69
+   },
+   "onboarding_step_viewed": {
+    "count": 388,
+    "users": 123
+   },
+   "permission_result": {
+    "count": 170,
+    "users": 74
+   },
+   "paywall_shown": {
+    "count": 158,
+    "users": 120
+   },
+   "first_open": {
+    "count": 123,
+    "users": 123
+   },
+   "paywall_dismissed": {
+    "count": 122,
+    "users": 93
+   },
+   "onboarding_completed": {
+    "count": 93,
+    "users": 93
+   },
+   "purchase_started": {
+    "count": 22,
+    "users": 18
+   },
+   "purchase_abandoned": {
+    "count": 19,
+    "users": 16
+   },
+   "app_update": {
+    "count": 10,
+    "users": 9
+   },
+   "os_update": {
+    "count": 10,
+    "users": 8
+   },
+   "app_exception": {
+    "count": 3,
+    "users": 2
+   },
+   "review_prompt_requested": {
+    "count": 3,
+    "users": 3
+   },
+   "purchase_success": {
+    "count": 2,
+    "users": 2
+   }
+  },
+  "events90": {
+   "user_engagement": {
+    "count": 11810,
+    "users": 623
+   },
+   "screen_view": {
+    "count": 6799,
+    "users": 603
+   },
+   "tab_viewed": {
+    "count": 3543,
+    "users": 385
+   },
+   "session_start": {
+    "count": 3197,
+    "users": 621
+   },
+   "core_action": {
+    "count": 2630,
+    "users": 385
+   },
+   "onboarding_step_viewed": {
+    "count": 1841,
+    "users": 588
+   },
+   "feature_used": {
+    "count": 1813,
+    "users": 314
+   },
+   "permission_result": {
+    "count": 1547,
+    "users": 388
+   },
+   "first_open": {
+    "count": 609,
+    "users": 607
+   },
+   "paywall_shown": {
+    "count": 497,
+    "users": 364
+   },
+   "onboarding_completed": {
+    "count": 493,
+    "users": 493
+   },
+   "paywall_dismissed": {
+    "count": 375,
+    "users": 277
+   },
+   "rating_gate_shown": {
+    "count": 126,
+    "users": 126
+   },
+   "rating_gate_answered": {
+    "count": 100,
+    "users": 100
+   },
+   "purchase_started": {
+    "count": 98,
+    "users": 76
+   },
+   "purchase_abandoned": {
+    "count": 68,
+    "users": 55
+   },
+   "app_update": {
+    "count": 52,
+    "users": 47
+   },
+   "os_update": {
+    "count": 39,
+    "users": 31
+   },
+   "app_store_subscription_renew": {
+    "count": 31,
+    "users": 6
+   },
+   "purchase_success": {
+    "count": 26,
+    "users": 25
+   },
+   "review_prompt_requested": {
+    "count": 22,
+    "users": 22
+   },
+   "onboarding_skipped": {
+    "count": 11,
+    "users": 11
+   },
+   "app_exception": {
+    "count": 9,
+    "users": 6
+   },
+   "rating_gate_feedback_sent": {
+    "count": 5,
+    "users": 5
+   }
+  }
+ }
+}
