@@ -124,10 +124,11 @@
       "bundle_id": "com.bemestar.POC",
       "build": "31",
       "version": "1.6.1",
-      "commit": "d491410f6e4da7a7d621f3c25a2db060576bd4f3",
+      "commit": "d491410",
       "card": "new",
-      "state": "uploading",
-      "channel": "testflight-internal-only"
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "b22aa9c0-00cf-4ac2-8c32-3d3e3cdd9c0f"
     }
   ]
 }
