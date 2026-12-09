@@ -98,10 +98,11 @@
       "bundle_id": "com.gambitstudio.watereject",
       "build": "2",
       "version": "1.0.0",
-      "commit": "4ea41fc82d0b5383bc6dcc392ea786b9cc21476d",
+      "commit": "4ea41fc",
       "card": "new",
-      "state": "uploading",
-      "channel": "testflight-internal-only"
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "2406897f-e891-4159-9603-fb4764d9dd00"
     }
   ]
 }
