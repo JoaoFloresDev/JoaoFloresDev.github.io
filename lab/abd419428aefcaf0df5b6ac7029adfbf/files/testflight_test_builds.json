@@ -64,6 +64,19 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "9d732673-8a5c-463a-823f-755c5a048c97"
+    },
+    {
+      "registered_at": "2026-12-09T08:05:35Z",
+      "app_id": "1517929511",
+      "app": "iPhotos",
+      "bundle_id": "joaoflores.IPhotosEditor",
+      "build": "37",
+      "version": "30",
+      "commit": "fe5375301cd50075c9c1bb1bade6c07ff541e7e3",
+      "card": "new",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "e5e72621-475a-4d26-b5ae-a5a972cc2472"
     }
   ]
 }
