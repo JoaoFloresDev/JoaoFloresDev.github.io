@@ -176,7 +176,7 @@
       "bundle_id": "mockApp.mockSteps",
       "build": "18",
       "version": "7.4.0",
-      "commit": "ab3d62bf86123b1f9a58e20f30f0b47b482057a9",
+      "commit": "ab3d62b",
       "card": "411",
       "state": "VALID",
       "channel": "testflight-internal-only",
