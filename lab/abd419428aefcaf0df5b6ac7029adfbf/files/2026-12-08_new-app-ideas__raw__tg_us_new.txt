@@ -1,0 +1,279 @@
+us: 2300 rows, 278 released >= 2025-12-08
+Books          #6   6824464908  2026-10-31 Hushee: Novels You Rewrite                       | RIVEROLL LIMITED
+Books          #11  6756558351  2025-12-17 Scroll The Bible                                 | Gabriel Jacobson
+Books          #14  6818062526  2026-11-16 Marvel Comics                                    | WEBTOON ENTERTAINMENT INC.
+Books          #24  6755626127  2025-12-10 Shelfy: Book Tracker & TBR                       | Oleksandr Oleksandrovych Mur
+Books          #36  6761736440  2026-05-06 BibleWatch - Watch the Bible                     | Morfosis
+Books          #40  6760353881  2026-03-29 StoryPort: Romance & Fantasy                     | Leapvalley Technology Limite
+Books          #43  6762613708  2026-05-19 HealMusic: The Bible as Music                    | Aby Abraham
+Books          #55  6772875404  2026-05-27 NovelMist - Novels & Stories                     | 晓东 王
+Books          #60  6830165117  2026-11-17 LumRead - Stories                                | Pinread media Limited
+Books          #66  6754559689  2026-03-17 Ellatoria                                        | Novabeats Audiobook Limited
+Books          #70  6757423706  2026-01-22 NovelSlayer: Romance & Fiction                   | NexLight Tech Ltd.
+Books          #71  6763293288  2026-07-04 SlowRead: Book Tracker & TBR                     | Adrian Martinez Moreno
+Books          #75  6773306508  2026-06-04 FreeAudiobooks: Listen Now                       | Quillbound Studios Ltd
+Books          #79  6783672289  2026-09-14 KissNovel - Romance Stories                      | HONG KONG RUIJIU TECHNOLOGY 
+Books          #86  6756460808  2025-12-31 Storify - Read Books & Novels                    | 晓霞 吴
+Business       #75  6760585303  2026-04-08 Numeo - AI Dispatch                              | Bluejourney Inc
+Business       #90  6769749367  2026-05-31 Smart Printer for HP*                            | Camel Motion, Inc.
+DevTools       #2   6767085653  2026-06-28 Grok Build                                       | X Corp.
+DevTools       #5   6757859949  2026-01-21 Moshi: herdr/tmux on SSH/MOSH                    | Moshi Tech Ltd.
+DevTools       #17  6807388587  2026-09-21 DualMac: VNC Remote Desktop                      | MARIUS LABS
+DevTools       #20  6741714545  2026-02-09 Netli.fyi: Netlify Client                        | Fenrir Digital
+DevTools       #24  6768007081  2026-05-27 SUPAADMIN for Supabase                           | Sarfraz Ali Shaher Syed
+DevTools       #26  6757998015  2026-02-12 Digital Neon Night Clock                         | Rihlat Riasah
+DevTools       #28  6781989836  2026-09-25 Airswitch – Connect Quickly                      | TEHNOGRAD RM 014 DOO
+DevTools       #33  6821681438  2026-10-20 AI-HUB Desktop                                   | 昌益 罗
+DevTools       #36  6800266871  2026-09-07 LocationLab                                      | LocationLab Technologies Co.
+DevTools       #37  6821066394  2026-11-24 Antigravity: Mobile Editor                       | Salih Etka Akagunduz
+DevTools       #45  6759328000  2026-02-20 HTML Viewer : Editor & Creator                   | Hardik Khanesa
+DevTools       #50  6772132185  2026-05-29 GLab — Client for GitLab                         | Emil Karimov
+DevTools       #51  6760641934  2026-04-26 AI Content Detector, Humanizer                   | CAPPINATION LIMITED
+DevTools       #56  6761634572  2026-04-18 STL & STEP File Viewer - Mes3D                   | ONNEX YAZILIM ANONIM SIRKETI
+DevTools       #57  6755757771  2025-12-08 Clouder for Cloudflare                           | Layton Labs AB
+DevTools       #61  6760954732  2026-03-29 TDLiDAR                                          | ari lintzeris
+DevTools       #64  6786243862  2026-08-14 CastUp: Cast Phone to TV                         | GENERATIONZTECH LIMITED
+DevTools       #65  6760924403  2026-03-30 ClaudeWatch: Code Monitor                        | Alejandro Hernandez Mitre
+DevTools       #68  6789029918  2026-07-15 iRTSP                                            | Ryan Rudes
+DevTools       #74  6782706682  2026-07-25 Toplify: App Rankings                            | Chuta Dmytro
+DevTools       #76  6794280345  2026-08-30 AI Game Maker & Engine: Max2D                    | DREAMLOOP TECHNOLOGIES PRIVA
+DevTools       #77  6757701908  2026-01-28 Claude Code Notifier Companion                   | TouchTap
+DevTools       #79  6757588699  2026-02-04 Smart Chatbot & AI Assistant                     | Miczon LLC
+DevTools       #80  6760206636  2026-04-04 VibeKit - AI App Builder                         | Brian Boisjoli
+DevTools       #81  6792676995  2026-12-02 NAS Reborn                                       | Anders Borum ApS
+DevTools       #82  6760250429  2026-03-29 AppScout: Find & Build Apps                      | Elfarabey LLC
+DevTools       #83  6808476836  2026-09-11 Remote Terminal: SSH & Tmux                      | Danjel Durmo
+DevTools       #85  6756734020  2026-07-31 Snapp AI: Build Apps with AI                     | Sincapp Mobi LTD
+DevTools       #91  6830703602  2026-11-06 Fish Pocket: DSH Agent                           | 士浩 王
+DevTools       #92  6770150116  2026-05-28 DroidShell                                       | Jan Sallads
+DevTools       #94  6761858277  2026-06-19 Lovable AI App Builder Guide                     | Mats Vink
+DevTools       #96  6757998411  2026-02-02 AI Website Builder: Mobirise                     | Mobirise Ltd
+DevTools       #97  6759799457  2026-05-19 Love2D Launcher: Lua Game IDE                    | Mercurio Solutions
+DevTools       #98  6759552936  2026-03-15 AI App Builder - FlutterPilot                    | Abrar Malekji
+DevTools       #100 6760243963  2026-03-26 Remodex - Remote AI Coding                       | Emanuele Di Pietro
+Education      #53  6761459934  2026-04-02 IQ Evolve - Brain Training                       | 澳 董
+Education      #67  6806852882  2026-09-10 Speak City: Language Game                        | Mer-Tel Elektronik Iletisim 
+Education      #75  6762030901  2026-05-04 Talko: Learn English with AI                     | Soly Limited
+Education      #84  6761978211  2026-04-18 Scholarly - Swipe and Apply                      | NeedThat Studio LLC
+Education      #90  6761892518  2026-06-16 Master Stock Trading - Finrise                   | CODEWAY TECHNOLOGIES - FZCO
+Education      #93  6781227577  2026-07-21 Ziggy: Learn ASL Sign Language                   | OneDegree Labs
+Entertainment  #18  6758667154  2026-02-25 VibeShort: AI Short Dramas                       | AGILE QUADRANT MEDIA LIMITED
+Entertainment  #24  6770413766  2026-06-04 Whispy AI: Create Your Story                     | NEXBASE TECH PTE. LTD.
+Entertainment  #32  6761247061  2026-04-15 OOC: The Playable Anime                          | New AI Entertainment Inc.
+Entertainment  #35  6761748236  2026-04-10 Heyyyy: Stories that text back                   | heyyyyAI Inc.
+Entertainment  #52  6741796873  2026-06-03 TikTok Pro - Events                              | TikTok Ltd.
+Entertainment  #54  6780423105  2026-07-15 Afizzy: AI Interactive Stories                   | Sophos AI
+Entertainment  #60  6755754589  2026-01-09 DramaBox Lite - Mini Drama TV                    | STORYMATRIX PTE. LTD.
+Entertainment  #61  6817187484  2026-10-22 Untraced: Find the Suspect                       | XUAN TUNG NGO
+Entertainment  #62  6758563145  2026-04-22 HotDrama - Dramas & Reels                        | SKYWORK AI PTE LTD
+Entertainment  #65  6773333143  2026-06-08 Elseway: Into the Story                          | OffAtom Inc.
+Entertainment  #80  6820929686  2026-10-28 Leaked - Detective Story                         | CARA VN TRADE AND INVESTMENT
+Entertainment  #82  6784508010  2026-07-05 Mira - AI Chat & Companion                       | MINDZEN PTE. LTD.
+Entertainment  #86  6758488675  2026-03-25 EMOCHI World: AI Story Chat                      | MESORA PTE. LTD.
+Entertainment  #94  6761260959  2026-04-15 Cuddmi: AI Companion Chat                        | SOLARSPACE TECHNOLOGY PTE. L
+Entertainment  #99  6769364522  2026-05-29 Pixlure - AI Art Effects                         | Endless Flow Technologies In
+Finance        #21  6798433802  2026-09-02 Prediction Radar                                 | Quad Innovations Inc.
+Finance        #29  6788890577  2026-08-05 ServicePerks                                     | Srinjay Verma
+Finance        #32  6777478123  2026-06-30 Monbark: Budget & Money Track                    | MONBARK LLC
+Finance        #36  6812949147  2026-10-28 Blaire: Budget & Savings Goals                   | Timothy Iyere
+Finance        #43  6757760188  2026-03-25 Breakout: Prop Firm & Trading                    | Breakout Trading Group LLC
+Finance        #44  6757329492  2026-01-22 Rightfully - Claim Free Money                    | Lunar Software, LLC
+Finance        #48  6757743834  2026-01-31 MoneyPilot: Class Action                         | Bloom Processing LLC
+Finance        #66  6763444186  2026-06-01 Hammer Elite                                     | Hammer Media LLC
+Finance        #67  6770756969  2026-06-02 GetPaid: Find & Claim Money                      | Red Rock Tech, LLC
+Finance        #72  6782354938  2026-07-25 Bord: AI Budget & Bill Tracker                   | Bord LLC
+Finance        #100 6760328162  2026-03-18 Paycheck Budget - DaTrack                        | Quoc Phan
+Food&Drink     #3   6778126199  2026-06-12 Whipp: Meal Planner & Recipes                    | EVOY LTD
+Food&Drink     #4   6769601354  2026-07-17 TapCook: Budget Meal Plans                       | TestMaxx
+Food&Drink     #5   6783742855  2026-07-17 NeatEat Recipes & Meal Planner                   | Streamline Merch LLC
+Food&Drink     #7   6777471316  2026-06-10 mise - meal planner                              | TEGS LABS LTD
+Food&Drink     #8   6756440767  2025-12-29 Localize - Farmers Market                        | Localize LLC
+Food&Drink     #16  6778760884  2026-06-12 Potto - meal planner                             | Anete Ziedina
+Food&Drink     #21  6755009073  2026-08-27 MyRecipes                                        | People Inc. Group
+Food&Drink     #27  6775965172  2026-06-17 Farm To Table: Farmers Market                    | Viralyze LLP
+Food&Drink     #42  6811329112  2026-09-16 Yuma: Weekly Meal Planner                        | Adrien Long
+Food&Drink     #47  6779701143  2026-08-07 Daily Bite: Save Recipes                         | Jasper Arandela
+Food&Drink     #49  6807514592  2026-09-11 Chow: Meal Planner & Groceries                   | Flame Industries
+Food&Drink     #50  6760045661  2026-03-30 TablePass                                        | KARAN SINGH JAGGI
+Food&Drink     #51  6758783243  2026-02-19 RecipeVault: Recipe Saver                        | NutriLens Inc
+Food&Drink     #54  6800858599  2026-10-02 Bunlo: Meal Planner & Recipes                    | VLAD GHEORGHE TULITU
+Food&Drink     #55  6797476089  2026-08-05 Allrecipe app ®                                  | Aisha Syed
+Food&Drink     #56  6766358272  2026-07-15 RecipeLab - Healthy Recipes                      | NickKaz Fit LLC
+Food&Drink     #59  6791510261  2026-07-30 Ai System                                        | Granew LTD
+Food&Drink     #60  6766153085  2026-05-28 MyPlateGuard                                     | MyPlateGuard LLC
+Food&Drink     #66  6754413004  2026-01-09 TGB: Meal Planner & Recipes                      | The Good Bite
+Food&Drink     #70  6771623461  2026-07-29 FridgeWise: Pantry Inventory                     | TasteBot, LLC
+Food&Drink     #73  6777230233  2026-06-16 Herbi: Meal Planner + Recipes                    | Tempo Labs Creative Ltd
+Food&Drink     #75  6760693795  2026-04-20 BakeWay: AI Baking Assistant                     | PIXELCELL.LIMITED
+Food&Drink     #77  6751737898  2025-12-15 BarrelBook: Whiskey Collection                   | BarrelBook, LLC
+Food&Drink     #78  6746973263  2026-09-02 Foodie: Recipe Organizer                         | Foodie Plus LLC
+Food&Drink     #81  6763676080  2026-05-22 Freeze-Dry Buddy: Batch Log                      | BUILT BY FOUNDRY, INC.
+Food&Drink     #85  6776944264  2026-09-12 Scratch: Crafted Recipes                         | Charles Maki
+Food&Drink     #89  6753764883  2026-02-17 Spot: Get the table                              | Actually Useful Intelligence
+Food&Drink     #94  6775344653  2026-09-06 Reel Craft Pass                                  | Fan Raised LLC
+Graphics&Desig #18  6755591057  2026-01-23 AI Movie Maker - Filmit                          | XIANG GANG RADIANCE LIMITED
+Graphics&Desig #19  6751294549  2026-09-09 Google Flow                                      | Google
+Graphics&Desig #25  6756776435  2026-04-08 Provideo:Vlog & Video Maker                      | JEWEL LIMITED
+Graphics&Desig #32  6764781870  2026-05-18 Glabu                                            | Northbridge Labs Inc
+Graphics&Desig #39  6814438343  2026-09-30 Openart AI Art & Video Maker                     | Skaidrite Mezaraupe
+Graphics&Desig #45  6800568794  2026-08-25 RevReel: AI Car Edits                            | Applitude LLC
+Graphics&Desig #53  6761040759  2026-09-06 Meshy AI: 3D Print Model Maker                   | Meshy LLC
+Graphics&Desig #57  6763253422  2026-05-11 Wallpix: Live Wallpaper Maker                    | 秋芳 曹
+Graphics&Desig #62  6789399947  2026-07-24 VIXO: AI Video Generator                         | NAVIEMU PTE. LTD
+Graphics&Desig #67  6749606485  2026-08-20 Dreamina AI: Image&Video Maker                   | Bytedance Pte. Ltd
+Graphics&Desig #95  6814430315  2026-09-24 AI Car Mods: Modify & Designer                   | Neotota Technology Limited
+Graphics&Desig #99  6798560196  2026-09-17 AR Sketch:Trace & Paint app                      | developer@cloudleaplimited.c
+Graphics&Desig #100 6756040750  2025-12-24 ArtCoach:Learn to Draw & Paint                   | PIXELCELL.LIMITED
+Health&Fitness #59  6757347283  2026-01-28 Stella - Manifest Anything                       | Perl Productions LLC
+Health&Fitness #73  6760378459  2026-03-25 HealthPro: Blood Sugar                           | TickFlow
+Health&Fitness #87  6737156524  2026-01-12 MacroFactor Workouts: Tracker                    | Stronger By Science Technolo
+Health&Fitness #95  6753938721  2026-03-24 Slim – Calorie Tracker                           | Futuresoft sp.k
+Health&Fitness #98  6791916451  2026-07-22 SleepSense: Sleep Tracker                        | Dualstar Entertainment Group
+Lifestyle      #42  6762414154  2026-05-17 Military Benefits App                            | Military Benefits App LLC
+Lifestyle      #45  6807374312  2026-09-14 Phone Tracker: Family Finder                     | 博 毕
+Lifestyle      #61  6760641376  2026-03-27 Wello - Heart Health Monitor                     | Cozyverse
+Lifestyle      #62  6786586973  2026-08-01 FamiGuru                                         | 心怡 陈
+Lifestyle      #68  6758685096  2026-02-12 Hairify - AI Hairstyle Try On                    | Techbot Co., Limited
+Lifestyle      #69  6756178380  2025-12-15 That Girl: Become a Clean Girl                   | Adventure Labs d.o.o.
+Lifestyle      #77  6760181919  2026-03-18 Sports Card Scanner: Spoly                       | Scaling Engine Limited
+Lifestyle      #84  6757750161  2026-03-11 Core of the Heart Daily                          | Core Of The Heart
+Medical        #27  6772696579  2026-06-04 Prego: Pregnancy Baby Tracker                    | Zeeshan Aamir
+Medical        #28  429504851   2026-11-24 Johns Hopkins Antibiotic Guide                   | Unbound Medicine, Inc.
+Medical        #35  6743011008  2026-04-28 Eko Vet+                                         | Eko Health, Inc.
+Medical        #36  6765696708  2026-06-09 MSK Sono: Ultrasound Guide                       | The Bold Apps
+Medical        #83  6763389459  2026-07-06 ICU Advantage Rapid Reference                    | ICU Advantage LLC
+Music          #34  6777936893  2026-06-29 Music Creator - Make Songs                       | 韩兵 马
+Music          #63  6761820807  2026-04-12 Speaker Cleaner: Eject Water                     | WORLD LABS COMPANY LIMITED
+Music          #72  6758199236  2026-01-27 Pitch Trainer - Ear Training                     | Ear & Pitch Training Studios
+Music          #87  6756828162  2025-12-29 Music  : Cloud Music Streaming                   | Kyriakos Adamou
+Music          #97  6758337443  2026-03-20 Plastic: Vinyl, CD for Discogs                   | Andrii Liashchuk
+Navigation     #26  6766491630  2026-05-21 Ways Map : Open Street View                      | Vasundhara Infotech LLP
+Navigation     #27  6807456482  2026-09-14 TrucqXL Navigation: Smart GPS                    | MOR TOSBAA MOBIL COZUMLER AN
+Navigation     #31  6776157131  2026-07-08 CARFACE Car Widgets & Lyrics                     | Kain Suite Pte. Ltd.
+Navigation     #34  6758764858  2026-02-23 Stepin: Location Tracker Live                    | MOMENT OF EXCELLENCE j.d.o.o
+Navigation     #35  6774287184  2026-06-02 Wheelz - Social Drive Tracker                    | Vortac Labs Inc.
+Navigation     #36  6808460371  2026-09-23 Widget, Cast Video - CarScreen                   | SEAMOBI TECH PTE LTD
+Navigation     #37  6786178362  2026-09-14 GoGirl: Girly Maps                               | Retry Apps Yazılım Limited Ş
+Navigation     #45  6809984666  2026-09-15 Speed Alert LA: Speed Cameras                    | Oleg Ruban
+Navigation     #46  6822730153  2026-10-21 GeoShare : GPS Tracker                           | sojitra milan
+Navigation     #53  6823750834  2026-10-26 By Car: Video Player & Cast TV                   | YG TECT YAZILIM
+Navigation     #54  6758915466  2026-04-24 Rods: Corner & Road Alerts                       | Buildrhaus, MB
+Navigation     #57  6821392318  2026-11-05 PlayerMap: GPS for Gamers                        | Jiseop Han
+Navigation     #62  6761100688  2026-04-06 Speedometer GPS : MPH Tracker                    | WE DAO TECH LIMITED
+Navigation     #63  6768902424  2026-07-10 Breakpoint Fishing Intel                         | BlueCrest Group, LLC
+Navigation     #68  6757348457  2026-05-31 Exit51                                           | EZ RECURRING LLC
+Navigation     #72  6752644665  2026-05-19 Car Dashboard Widgets - HiCar                    | 88 Tech
+Navigation     #76  6761459822  2026-05-04 RockHoundR: Rockhounding Map                     | Ruby Glint Technologies Co.,
+Navigation     #77  6821454192  2026-11-03 Lantern - Safety                                 | W185 Holdings
+Navigation     #82  6756426522  2026-01-09 GPS Location Tracker & Find My                   | R&R STUDIO
+Navigation     #85  6788901440  2026-07-29 Towit | Roadside Assistance                      | MORALES WORKS LLC
+Navigation     #93  6764406364  2026-05-26 PermitPass App                                   | Permit Pass LLC
+News           #42  6780722710  2026-06-24 World Monitor: GlobeAlert                        | APPRICOTT DIJITAL TEKNOLOJI 
+News           #90  6754759318  2026-01-19 DarkShort:Dark&Mystery Stories                   | Mobile entertainment srl
+Photo&Video    #44  6761751034  2026-08-04 DanceHit: AI Dance Generator                     | SCALEUP YAZILIM HIZMETLERI
+Photo&Video    #50  6775648274  2026-08-17 CutAI - AI Video Editor                          | CUTAI LLC
+Photo&Video    #76  6758041184  2026-02-02 Dance AI - Video Generator                       | DeePix AI
+Photo&Video    #83  6773998773  2026-06-02 PictoGo: AI Motion Art Studio                    | ZHONG LIAN INDUSTRIAL HOLDIN
+Photo&Video    #96  6756965785  2026-01-23 AI Video Generator - Vixel                       | FENIX MOBILE YAZILIM A.S.
+Productivity   #8   6794501026  2026-08-11 Grok Bot                                         | X Corp.
+Productivity   #11  6760173601  2026-09-08 Muse from Meta                                   | Meta Platforms, Inc.
+Productivity   #45  6768545062  2026-05-14 TranslateAll: Live Translator                    | Aurora Borealis Culture Medi
+Productivity   #51  6757661674  2026-01-29 SocialLite-Block Reels&Shorts                    | Sociallite LLC
+Productivity   #79  6776005049  2026-07-13 Glacier App                                      | Security App LLC
+Productivity   #88  6757471107  2026-04-27 Lovable: Build Apps With AI                      | Lovable Labs Incorporated
+Productivity   #99  6761168714  2026-04-29 Vincen - Your Super AI Agent                     | Apptribe Dijital Hizmetler L
+Reference      #12  6755406222  2026-02-01 BibleScroll: Christian Focus                     | Screen Detox Inc
+Reference      #17  6795921981  2026-07-30 Bible Shorts: Watch & Study                      | Beijing Parabola Technology 
+Reference      #26  6753348682  2025-12-08 Lens AI & Reverse Image Search                   | HEYOS
+Reference      #36  6794259330  2026-08-13 Vessel: Bible Study & Notes                      | DUOMO APP LIMITED
+Reference      #49  6759298323  2026-02-27 Sacred Shorts: Bible Videos                      | Ian Marco Rodriguez
+Reference      #50  6807526508  2026-09-18 TCG Card Scanner - Stash                         | Troodon
+Reference      #53  6758356210  2026-02-11 Brickify: Collection Tracker                     | Brickify LLC
+Reference      #56  6772830132  2026-08-10 PokeNotify: TCG Restock Alerts                   | PokeNotify
+Reference      #57  6755657280  2025-12-11 WBuilds for Building Guide                       | Sagar Khurana
+Reference      #58  6798603074  2026-10-05 Arc Translate: Live Translator                   | CODEWAY TECHNOLOGIES - FZCO
+Reference      #65  6783354435  2026-06-29 ToyWorth: Scan & Value Toys                      | Next Vision Limited
+Reference      #67  6757691579  2026-02-16 Bible Voice: Audio&Abide                         | FunJoy Group
+Reference      #70  6775677639  2026-06-13 CarDex - Scan & Collect Cars                     | TalkUp LLC
+Reference      #72  6760676817  2026-03-31 Holy Bible Widget: Daily Verse                   | Orbit Studios
+Reference      #76  6774474282  2026-06-02 Diya - Daily Hindu Practice                      | Houdini Apps, LLC
+Reference      #83  6771628730  2026-06-14 Evo: TCG Card Grader & Scanner                   | Evo Collectibles Inc.
+Reference      #84  6835128504  2026-11-15 GTA 6 - The Unofficial Guide                     | Hernan Rosario
+Reference      #86  6796613427  2026-09-02 Theovia: Walk with God                           | ZenFiture Limited
+Reference      #91  6756209481  2025-12-24 Song Identifier: Hum to Search                   | Lb Mobil Teknoloji Ve Ticare
+Reference      #96  6780873558  2026-07-10 Belly Beat - Baby Heartbeat                      | Maksym Sutkovenko
+Shopping       #4   6762376278  2026-06-17 Package Tracker - TrackPack                      | EpicScale Inc
+Shopping       #7   6804930165  2026-09-21 Scavenger: Penny Deal Finder                     | Scale Ventures LLC
+Shopping       #9   6762069204  2026-04-30 Conscious - Spend Ethically.                     | Farran Ventures LLC
+Shopping       #12  6790490668  2026-08-19 Offload AI                                       | 100 Ideaz, LLC
+Shopping       #13  6759494054  2026-03-12 Double Holo: Card Scanner                        | Double Holo Inc.
+Shopping       #15  6762319872  2026-05-22 Penny: Deal Scanner & Alerts                     | Rogue Labs LLC (United State
+Shopping       #24  6799002491  2026-09-09 Hidden Clearances: Penny Deals                   | Rios LLC
+Shopping       #28  6808504126  2026-09-14 WhatPrice                                        | GOAT STEW LLC
+Shopping       #31  6758783772  2026-02-25 Value Scout - AI Value Scanner                   | Rhythm App, LLC
+Shopping       #35  6762892969  2026-06-18 Streaks: Open Real Packs                         | Rarity Labs
+Shopping       #36  6757320510  2026-02-08 DealHawk: Clearance Finder                       | DealHawk
+Shopping       #40  6756548932  2026-03-30 Scouter Pro: Deals & Discounts                   | Scouter Services
+Shopping       #47  6759458866  2026-03-11 Package Tracker: Parcels                         | Dripcode SP Z O O
+Shopping       #50  6762302637  2026-04-19 ResalePal - Resale Scanner                       | RESALEPAL, INC.
+Shopping       #51  6829070076  2026-11-27 Package Tracker: Parcel & Mail                   | Hey Apps
+Shopping       #58  6794956693  2026-08-12 DropSync                                         | Tori Elstrom
+Shopping       #59  6756802065  2026-01-26 Value AI: Resale Price Scanner                   | Carter Clark
+Shopping       #60  6760568455  2026-03-17 Thrift - Find & Scan                             | TAB Creative Studio LLC
+Shopping       #61  6805600030  2026-09-20 PriceHUD                                         | AutoQuill AI LLC
+Shopping       #64  6816220167  2026-11-05 Squish Alert for NeeDoh Stock                    | Squishworks Ltd
+Shopping       #65  6807969571  2026-10-08 Otto - AI Used Car Shopping                      | Appsolutely Software, LLC
+Shopping       #68  6794188884  2026-08-06 Drop: Clearance Finder                           | PlatePal
+Shopping       #69  6756645703  2026-01-14 Thrift AI Profit Identifier                      | AAB Creative Studio
+Shopping       #75  6783773586  2026-07-16 PixieCraft                                       | Submartingale Technology Co.
+Shopping       #78  6756319687  2025-12-12 Guppy: TCG Deals & Restocks                      | DropKit, Inc.
+Shopping       #84  6765746464  2026-05-08 Yardly - Find Garage Sales                       | PlatePal
+Shopping       #85  6757867446  2026-01-26 Thrifted: Scan & Price Clothes                   | Luke Tucich
+Shopping       #86  6762141650  2026-05-07 AutoGauge - Used Car Value                       | AutoGauge LLC
+Shopping       #88  6758423765  2026-02-23 Pocket Pricer - Thrift Scanner                   | Auto Keep
+Shopping       #89  6762083255  2026-04-28 Thrifty Joe                                      | Kimberly Lowry
+Shopping       #90  6765769630  2026-07-06 HeatSignal: Sneaker Intel                        | HeatSignal LLC
+Shopping       #91  6807485166  2026-10-06 ShopYourSeason: Color Match                      | SHOPYOURSEASON LLC
+Shopping       #94  6839189979  2026-11-25 YellowTagFinder                                  | Daniel Armendariz
+Shopping       #95  6757844507  2026-01-18 Jelly Tracker: Restock Alerts                    | THE BORING LAB LIMITED
+Social         #41  6791941005  2026-10-16 GTL｜Getting Out Messenger                        | Free Spoke Ltd
+Social         #91  6775422121  2026-09-10 BRB — Make new friends                           | Molvis Limited
+Sports         #26  6762001564  2026-05-08 Sports Card Scanner - Cardora                    | Troodon
+Sports         #73  6840182641  2026-11-29 Songdog: Coyote Hunting                          | Ryan Scheinman
+Sports         #81  6757358549  2026-02-10 Sports Card Scanner: SPcard                      | Core AI
+Sports         #87  6840244393  2026-11-30 Cupped: Duck Hunting Forecast                    | Ryan Scheinman
+Sports         #91  6760366949  2026-05-01 BRAWLER- Future of Boxing                        | Brawler LLC
+Travel         #5   6755132266  2026-01-12 ATC - Live Air Traffic Radio                     | Enhanced Radar
+Travel         #21  6759628645  2026-03-01 FlightDeck - Flight Tracker                      | Attracts
+Travel         #36  6809385362  2026-09-14 Mapsy: Live Earth Map & Cams                     | KRONIK APP YAZILIM
+Travel         #38  6759443026  2026-03-17 Plotline: Travel Map & Planner                   | Plotline Travel, Inc.
+Travel         #42  6815056131  2026-11-04 Travel Memento                                   | MIESCO, INC.
+Travel         #61  6752501722  2026-01-04 iReside: Tax Residency Tracker                   | Quinn Moran
+Travel         #63  6798393574  2026-08-15 Roam: Travel Packing Lists                       | Trevor Ringle
+Travel         #64  6761544101  2026-05-26 CruiseSignal - Price Tracker                     | Akinyemi & Co Ltd.
+Travel         #71  6754333812  2025-12-17 AwardTool                                        | AwardX LLC
+Travel         #73  6760207116  2026-08-26 AeroLOPA: Aircraft Seat Maps                     | AeroLOPA Ltd
+Travel         #74  6793443320  2026-09-20 Raylie - Flight View Guide                       | ooo.engineering Inc.
+Travel         #77  6805897875  2026-10-15 Flightsy: AI Flight Tracker                      | Flame Teknoloji Yatırımları 
+Travel         #82  6772989457  2026-06-23 RV Camping Planner: Camp Route                   | Scate
+Travel         #85  6758992473  2026-02-18 Country Days Tracker: Bounded                    | Wasl Apps
+Travel         #92  6758586511  2026-03-03 TripDeals - Cheap Flight Deals                   | MREI EDUCATION LTD
+Travel         #93  6781347945  2026-06-23 SeatMap: Flight Seat Info                        | TravelScript - Flights & Hot
+Travel         #97  6751111661  2026-02-09 Urbex - Abandoned World                          | Oleksii Shevchenko
+Travel         #98  6809173786  2026-09-30 FlyBud – Flight & Turbulence                     | Jaume Ros
+Utilities      #35  6759697123  2026-03-08 SmartClean AI: Storage Cleaner                   | AMOBEAR GROUP
+Utilities      #38  6757016336  2026-01-15 TV Remote Control · Universal                    | TrustOneApps L.L.C-FZ
+Utilities      #57  6816359797  2026-09-29 AreaMap: Land Area Measure                       | NATHAN LA MAR BURNETT
+Utilities      #77  6755528083  2026-02-11 Clean AI・Phone Storage Cleanup                   | BAO Apps
+Utilities      #79  6773911925  2026-06-10 CarConnect Digital Car Key                       | LOOP MOBILE FZCO
+Weather        #41  6781655348  2026-07-07 Weather Live Radar - NOAA                        | lighten
+Weather        #42  6831334462  2026-11-07 Thermal Lab Pro                                  | Wayward Ridge LLC
+Weather        #47  6827649633  2026-11-09 Powday: Snow Forecasts                           | Shredder Inc.
+Weather        #63  6756027933  2025-12-09 Tornado Tracker by TornadoPath                   | Ridge Labs LLC
+Weather        #65  6742032583  2026-02-18 Acme Weather                                     | Acme Weather
+Weather        #71  6756997829  2026-04-16 Temperature in Room +                            | Sinus Electric Ltd
+Weather        #78  6789207798  2026-08-19 NOAA Weather Radar & Live Map                    | EdgeAI
+Weather        #86  6807859090  2026-09-14 Bravo Weather: 16-Day Forecast                   | Andrew Barron
+Weather        #95  6761161978  2026-05-29 CloudPath                                        | Johannes Haushofer
+Weather        #97  6762553623  2026-07-21 Turbli+                                          | Turbli AB
+Weather        #98  6757721929  2026-04-29 Game Weather IRL                                 | Firat Tekin

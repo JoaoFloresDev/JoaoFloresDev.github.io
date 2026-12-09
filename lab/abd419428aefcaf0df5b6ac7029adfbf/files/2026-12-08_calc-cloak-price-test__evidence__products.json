@@ -1,0 +1,84 @@
+{
+ "Calc+": {
+  "groups": [
+   {
+    "id": "20916485",
+    "ref": "Calculator Notes Premium"
+   }
+  ],
+  "iaps": [
+   {
+    "id": "1520824362",
+    "name": "Lifetime Premium Package",
+    "productId": "NoAds.Calc",
+    "inAppPurchaseType": "NON_CONSUMABLE",
+    "state": "APPROVED"
+   }
+  ],
+  "subs": [
+   {
+    "id": "6473169855",
+    "name": "Premium Monthly Subscription",
+    "productId": "Calc.noads.mensal",
+    "state": "APPROVED",
+    "subscriptionPeriod": "ONE_MONTH",
+    "groupLevel": 1
+   },
+   {
+    "id": "6475559660",
+    "name": "Premium Yearly Subscription",
+    "productId": "calcanual",
+    "state": "APPROVED",
+    "subscriptionPeriod": "ONE_YEAR",
+    "groupLevel": 1
+   }
+  ]
+ },
+ "Cloak": {
+  "groups": [
+   {
+    "id": "21877355",
+    "ref": "Cloak Pro"
+   },
+   {
+    "id": "21847258",
+    "ref": "applock.pro"
+   }
+  ],
+  "iaps": [
+   {
+    "id": "6756283765",
+    "name": "Premium Version Lifelong",
+    "productId": "applocker.yearly.pro",
+    "inAppPurchaseType": "NON_CONSUMABLE",
+    "state": "MISSING_METADATA"
+   }
+  ],
+  "subs": [
+   {
+    "id": "6755984106",
+    "name": "applock.pro.monthly",
+    "productId": "applock.pro.monthly",
+    "state": "APPROVED",
+    "subscriptionPeriod": "ONE_MONTH",
+    "groupLevel": 2
+   },
+   {
+    "id": "6773122545",
+    "name": "applock.pro.weekly",
+    "productId": "applock.pro.weekly",
+    "state": "APPROVED",
+    "subscriptionPeriod": "ONE_WEEK",
+    "groupLevel": 1
+   },
+   {
+    "id": "6755983996",
+    "name": "applock.pro.yearly",
+    "productId": "applock.pro.yearly",
+    "state": "APPROVED",
+    "subscriptionPeriod": "ONE_YEAR",
+    "groupLevel": 1
+   }
+  ]
+ }
+}

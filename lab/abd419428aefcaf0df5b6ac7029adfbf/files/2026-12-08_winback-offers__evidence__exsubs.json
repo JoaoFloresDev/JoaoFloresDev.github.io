@@ -1,0 +1,587 @@
+{
+ "by_app": {
+  "iPhotos": {
+   "active": {
+    "monthly.iphotos.pro": 4,
+    "weekly.iphotos.pro": 3,
+    "annual.iphotos.proo": 21
+   },
+   "lapsed_total": {
+    "weekly.iphotos.pro": 8
+   },
+   "never_paid": {
+    "n": 16
+   },
+   "lapsed_paid_ge28d": {
+    "weekly.iphotos.pro": 1
+   },
+   "lapsed_paid_ge30d": {
+    "weekly.iphotos.pro": 1
+   },
+   "eligible_soon_lt1m": {
+    "weekly.iphotos.pro": 1
+   }
+  },
+  "BLW": {
+   "active": {
+    "BLW Pro Weekly": 7,
+    "BLW Pro Yearly": 24
+   },
+   "lapsed_total": {
+    "BLW Pro Weekly": 9
+   },
+   "never_paid": {
+    "n": 48
+   },
+   "lapsed_paid_ge28d": {
+    "BLW Pro Weekly": 1
+   },
+   "eligible_now_ge28d_1m": {
+    "BLW Pro Weekly": 1
+   }
+  },
+  "Walk": {
+   "never_paid": {
+    "n": 10
+   },
+   "lapsed_total": {
+    "Walk Premium Weekly": 8
+   },
+   "lapsed_paid_ge28d": {
+    "Walk Premium Weekly": 3
+   },
+   "lapsed_paid_ge30d": {
+    "Walk Premium Weekly": 2
+   },
+   "eligible_now_ge28d_1m": {
+    "Walk Premium Weekly": 2
+   },
+   "eligible_now_ge30d_1m": {
+    "Walk Premium Weekly": 2
+   },
+   "active": {
+    "Walk Premium Yearly": 4,
+    "Walk Premium Weekly": 2
+   },
+   "eligible_soon_lt1m": {
+    "Walk Premium Weekly": 1
+   }
+  },
+  "MG": {
+   "active": {
+    "yearly.pro": 7,
+    "monthly.pro": 2
+   },
+   "never_paid": {
+    "n": 19
+   },
+   "lapsed_total": {
+    "monthly.pro": 2
+   },
+   "lapsed_paid_ge28d": {
+    "monthly.pro": 2
+   },
+   "lapsed_paid_ge30d": {
+    "monthly.pro": 2
+   },
+   "eligible_soon_lt1m": {
+    "monthly.pro": 2
+   }
+  },
+  "Hair": {
+   "never_paid": {
+    "n": 13
+   },
+   "active": {
+    "Hair Premium Yearly": 5,
+    "Hair Premium Weekly": 5
+   },
+   "lapsed_total": {
+    "Hair Premium Weekly": 9
+   },
+   "lapsed_paid_ge28d": {
+    "Hair Premium Weekly": 2
+   },
+   "lapsed_paid_ge30d": {
+    "Hair Premium Weekly": 2
+   },
+   "eligible_soon_lt1m": {
+    "Hair Premium Weekly": 2
+   }
+  },
+  "Sunrise": {
+   "never_paid": {
+    "n": 14
+   },
+   "active": {
+    "Premium Yearly": 3,
+    "Premium Weekly": 1
+   },
+   "lapsed_total": {
+    "Premium Weekly": 2
+   }
+  }
+ },
+ "detail": [
+  {
+   "app": "iPhotos",
+   "product": "weekly.iphotos.pro",
+   "dur": "7 Days",
+   "paid_periods": 2,
+   "paid_days": 14,
+   "first_paid": "2026-08-15",
+   "expiry": "2026-09-04",
+   "months_since": 3.1,
+   "country": "US",
+   "refund": false
+  },
+  {
+   "app": "BLW",
+   "product": "BLW Pro Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-08-21",
+   "expiry": "2026-08-28",
+   "months_since": 3.4,
+   "country": "US",
+   "refund": false
+  },
+  {
+   "app": "iPhotos",
+   "product": "weekly.iphotos.pro",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-08-21",
+   "expiry": "2026-08-28",
+   "months_since": 3.4,
+   "country": "US",
+   "refund": false
+  },
+  {
+   "app": "BLW",
+   "product": "BLW Pro Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-09-05",
+   "expiry": "2026-09-12",
+   "months_since": 2.9,
+   "country": "BG",
+   "refund": false
+  },
+  {
+   "app": "Walk",
+   "product": "Walk Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 8,
+   "paid_days": 56,
+   "first_paid": "2026-09-09",
+   "expiry": "2026-11-04",
+   "months_since": 1.1,
+   "country": "PK",
+   "refund": false
+  },
+  {
+   "app": "iPhotos",
+   "product": "weekly.iphotos.pro",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-09-07",
+   "expiry": "2026-09-14",
+   "months_since": 2.8,
+   "country": "US",
+   "refund": false
+  },
+  {
+   "app": "Walk",
+   "product": "Walk Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 3,
+   "paid_days": 21,
+   "first_paid": "2026-09-13",
+   "expiry": "2026-10-04",
+   "months_since": 2.1,
+   "country": "DE",
+   "refund": false
+  },
+  {
+   "app": "BLW",
+   "product": "BLW Pro Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-09-13",
+   "expiry": "2026-09-20",
+   "months_since": 2.6,
+   "country": "GT",
+   "refund": false
+  },
+  {
+   "app": "MG",
+   "product": "monthly.pro",
+   "dur": "1 Month",
+   "paid_periods": 2,
+   "paid_days": 60,
+   "first_paid": "2026-09-14",
+   "expiry": "2026-11-13",
+   "months_since": 0.8,
+   "country": "FI",
+   "refund": false
+  },
+  {
+   "app": "Walk",
+   "product": "Walk Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 5,
+   "paid_days": 35,
+   "first_paid": "2026-09-16",
+   "expiry": "2026-10-28",
+   "months_since": 1.3,
+   "country": "CO",
+   "refund": false
+  },
+  {
+   "app": "BLW",
+   "product": "BLW Pro Weekly",
+   "dur": "7 Days",
+   "paid_periods": 4,
+   "paid_days": 28,
+   "first_paid": "2026-09-17",
+   "expiry": "2026-10-15",
+   "months_since": 1.8,
+   "country": "CA",
+   "refund": false
+  },
+  {
+   "app": "iPhotos",
+   "product": "weekly.iphotos.pro",
+   "dur": "7 Days",
+   "paid_periods": 10,
+   "paid_days": 70,
+   "first_paid": "2026-09-20",
+   "expiry": "2026-11-29",
+   "months_since": 0.3,
+   "country": "US",
+   "refund": false
+  },
+  {
+   "app": "MG",
+   "product": "monthly.pro",
+   "dur": "1 Month",
+   "paid_periods": 2,
+   "paid_days": 60,
+   "first_paid": "2026-09-26",
+   "expiry": "2026-11-27",
+   "months_since": 0.4,
+   "country": "AT",
+   "refund": false
+  },
+  {
+   "app": "BLW",
+   "product": "BLW Pro Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-09-27",
+   "expiry": "2026-10-04",
+   "months_since": 2.1,
+   "country": "BR",
+   "refund": false
+  },
+  {
+   "app": "iPhotos",
+   "product": "weekly.iphotos.pro",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-09-26",
+   "expiry": "2026-10-03",
+   "months_since": 2.2,
+   "country": "GB",
+   "refund": false
+  },
+  {
+   "app": "BLW",
+   "product": "BLW Pro Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-10-06",
+   "expiry": "2026-10-13",
+   "months_since": 1.8,
+   "country": "IL",
+   "refund": false
+  },
+  {
+   "app": "iPhotos",
+   "product": "weekly.iphotos.pro",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-10-05",
+   "expiry": "2026-10-12",
+   "months_since": 1.9,
+   "country": "GB",
+   "refund": false
+  },
+  {
+   "app": "Hair",
+   "product": "Hair Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 6,
+   "paid_days": 42,
+   "first_paid": "2026-10-12",
+   "expiry": "2026-11-30",
+   "months_since": 0.3,
+   "country": "PL",
+   "refund": false
+  },
+  {
+   "app": "Hair",
+   "product": "Hair Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-10-12",
+   "expiry": "2026-10-19",
+   "months_since": 1.6,
+   "country": "BR",
+   "refund": false
+  },
+  {
+   "app": "Hair",
+   "product": "Hair Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-11-18",
+   "expiry": "2026-11-25",
+   "months_since": 0.4,
+   "country": "BR",
+   "refund": false
+  },
+  {
+   "app": "BLW",
+   "product": "BLW Pro Weekly",
+   "dur": "7 Days",
+   "paid_periods": 3,
+   "paid_days": 21,
+   "first_paid": "2026-10-26",
+   "expiry": "2026-11-26",
+   "months_since": 0.4,
+   "country": "CO",
+   "refund": true
+  },
+  {
+   "app": "Walk",
+   "product": "Walk Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 2,
+   "paid_days": 14,
+   "first_paid": "2026-10-17",
+   "expiry": "2026-10-31",
+   "months_since": 1.2,
+   "country": "PH",
+   "refund": false
+  },
+  {
+   "app": "Hair",
+   "product": "Hair Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 3,
+   "paid_days": 21,
+   "first_paid": "2026-10-20",
+   "expiry": "2026-11-12",
+   "months_since": 0.9,
+   "country": "BR",
+   "refund": false
+  },
+  {
+   "app": "Walk",
+   "product": "Walk Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-10-19",
+   "expiry": "2026-10-26",
+   "months_since": 1.4,
+   "country": "US",
+   "refund": false
+  },
+  {
+   "app": "BLW",
+   "product": "BLW Pro Weekly",
+   "dur": "7 Days",
+   "paid_periods": 2,
+   "paid_days": 14,
+   "first_paid": "2026-10-21",
+   "expiry": "2026-11-04",
+   "months_since": 1.1,
+   "country": "US",
+   "refund": false
+  },
+  {
+   "app": "Hair",
+   "product": "Hair Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 3,
+   "paid_days": 21,
+   "first_paid": "2026-10-23",
+   "expiry": "2026-11-13",
+   "months_since": 0.8,
+   "country": "US",
+   "refund": false
+  },
+  {
+   "app": "Hair",
+   "product": "Hair Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-10-25",
+   "expiry": "2026-11-01",
+   "months_since": 1.2,
+   "country": "BR",
+   "refund": false
+  },
+  {
+   "app": "Hair",
+   "product": "Hair Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 5,
+   "paid_days": 35,
+   "first_paid": "2026-10-27",
+   "expiry": "2026-12-01",
+   "months_since": 0.2,
+   "country": "BR",
+   "refund": false
+  },
+  {
+   "app": "Walk",
+   "product": "Walk Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 4,
+   "paid_days": 28,
+   "first_paid": "2026-10-29",
+   "expiry": "2026-11-26",
+   "months_since": 0.4,
+   "country": "ES",
+   "refund": false
+  },
+  {
+   "app": "Hair",
+   "product": "Hair Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 2,
+   "paid_days": 14,
+   "first_paid": "2026-11-20",
+   "expiry": "2026-12-04",
+   "months_since": 0.1,
+   "country": "DO",
+   "refund": false
+  },
+  {
+   "app": "BLW",
+   "product": "BLW Pro Weekly",
+   "dur": "7 Days",
+   "paid_periods": 2,
+   "paid_days": 14,
+   "first_paid": "2026-11-04",
+   "expiry": "2026-11-18",
+   "months_since": 0.7,
+   "country": "UA",
+   "refund": false
+  },
+  {
+   "app": "iPhotos",
+   "product": "weekly.iphotos.pro",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-11-04",
+   "expiry": "2026-11-11",
+   "months_since": 0.9,
+   "country": "SK",
+   "refund": false
+  },
+  {
+   "app": "Sunrise",
+   "product": "Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-11-10",
+   "expiry": "2026-11-17",
+   "months_since": 0.7,
+   "country": "NL",
+   "refund": false
+  },
+  {
+   "app": "iPhotos",
+   "product": "weekly.iphotos.pro",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-11-09",
+   "expiry": "2026-11-16",
+   "months_since": 0.7,
+   "country": "ES",
+   "refund": false
+  },
+  {
+   "app": "Hair",
+   "product": "Hair Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 3,
+   "paid_days": 21,
+   "first_paid": "2026-11-12",
+   "expiry": "2026-12-03",
+   "months_since": 0.2,
+   "country": "US",
+   "refund": false
+  },
+  {
+   "app": "Walk",
+   "product": "Walk Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-11-17",
+   "expiry": "2026-11-24",
+   "months_since": 0.5,
+   "country": "US",
+   "refund": false
+  },
+  {
+   "app": "Walk",
+   "product": "Walk Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-11-20",
+   "expiry": "2026-11-27",
+   "months_since": 0.4,
+   "country": "BE",
+   "refund": false
+  },
+  {
+   "app": "Sunrise",
+   "product": "Premium Weekly",
+   "dur": "7 Days",
+   "paid_periods": 1,
+   "paid_days": 7,
+   "first_paid": "2026-11-21",
+   "expiry": "2026-11-28",
+   "months_since": 0.3,
+   "country": "CZ",
+   "refund": false
+  }
+ ],
+ "window": [
+  "2026-08-15",
+  "2026-12-07"
+ ]
+}

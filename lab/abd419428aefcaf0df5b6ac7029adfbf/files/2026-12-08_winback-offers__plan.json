@@ -1,0 +1,317 @@
+{
+ "_note": "Win-back dos 6 apps (pedido do João 08/12/2026). Preço = 40% do preço local em 31/12 (já com o Tier 1 novo). Só ex-assinantes; sem trial. iPhotos annual começa 01/02/2027 porque a oferta 6829302214 (50%, 6,49) vai até 31/01/2027.",
+ "offers": [
+  {
+   "app": "iPhotos",
+   "subscription": "6779026416",
+   "productId": "weekly.iphotos.pro",
+   "referenceName": "Winback iPhotos weekly 60pct 4w 2026_12",
+   "offerId": "winback.iphotos.weekly.2026_12",
+   "offerMode": "PAY_AS_YOU_GO",
+   "duration": "ONE_WEEK",
+   "periodCount": 4,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "iPhotos",
+   "subscription": "6747011071",
+   "productId": "annual.iphotos.proo",
+   "referenceName": "Winback iPhotos annual 60pct 1y 2026_12",
+   "offerId": "winback.iphotos.annual.2026_12",
+   "offerMode": "PAY_UP_FRONT",
+   "duration": "ONE_YEAR",
+   "periodCount": 1,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2027-02-01",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "BLW",
+   "subscription": "6780053806",
+   "productId": "com.bemestar.poc.pro.weekly",
+   "referenceName": "Winback BLW weekly 60pct 4w 2026_12",
+   "offerId": "winback.blw.weekly.2026_12",
+   "offerMode": "PAY_AS_YOU_GO",
+   "duration": "ONE_WEEK",
+   "periodCount": 4,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "BLW",
+   "subscription": "6822838129",
+   "productId": "com.bemestar.poc.pro.weekly.notrial",
+   "referenceName": "Winback BLW weekly_notrial 60pct 4w 2026_12",
+   "offerId": "winback.blw.weekly_notrial.2026_12",
+   "offerMode": "PAY_AS_YOU_GO",
+   "duration": "ONE_WEEK",
+   "periodCount": 4,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "BLW",
+   "subscription": "6780053808",
+   "productId": "com.bemestar.poc.pro.yearly",
+   "referenceName": "Winback BLW yearly 60pct 1y 2026_12",
+   "offerId": "winback.blw.yearly.2026_12",
+   "offerMode": "PAY_UP_FRONT",
+   "duration": "ONE_YEAR",
+   "periodCount": 1,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "MG",
+   "subscription": "6736405049",
+   "productId": "monthly.pro",
+   "referenceName": "Winback MG monthly 60pct 3m 2026_12",
+   "offerId": "winback.mg.monthly.2026_12",
+   "offerMode": "PAY_AS_YOU_GO",
+   "duration": "ONE_MONTH",
+   "periodCount": 3,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "MG",
+   "subscription": "6736345302",
+   "productId": "yearly.pro",
+   "referenceName": "Winback MG yearly 60pct 1y 2026_12",
+   "offerId": "winback.mg.yearly.2026_12",
+   "offerMode": "PAY_UP_FRONT",
+   "duration": "ONE_YEAR",
+   "periodCount": 1,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "Hair",
+   "subscription": "6805067557",
+   "productId": "com.gambitstudio.cronogramaCapilar.premium.week",
+   "referenceName": "Winback Hair weekly 60pct 4w 2026_12",
+   "offerId": "winback.hair.weekly.2026_12",
+   "offerMode": "PAY_AS_YOU_GO",
+   "duration": "ONE_WEEK",
+   "periodCount": 4,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "Hair",
+   "subscription": "6805067675",
+   "productId": "com.gambitstudio.cronogramaCapilar.premium.year",
+   "referenceName": "Winback Hair yearly 60pct 1y 2026_12",
+   "offerId": "winback.hair.yearly.2026_12",
+   "offerMode": "PAY_UP_FRONT",
+   "duration": "ONE_YEAR",
+   "periodCount": 1,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "Walk",
+   "subscription": "6780320148",
+   "productId": "mockApp.mockSteps.weekly",
+   "referenceName": "Winback Walk weekly 60pct 4w 2026_12",
+   "offerId": "winback.walk.weekly.2026_12",
+   "offerMode": "PAY_AS_YOU_GO",
+   "duration": "ONE_WEEK",
+   "periodCount": 4,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "Walk",
+   "subscription": "6780320401",
+   "productId": "mockApp.mockSteps.yearly",
+   "referenceName": "Winback Walk yearly 60pct 1y 2026_12",
+   "offerId": "winback.walk.yearly.2026_12",
+   "offerMode": "PAY_UP_FRONT",
+   "duration": "ONE_YEAR",
+   "periodCount": 1,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "Sunrise",
+   "subscription": "6816755248",
+   "productId": "com.gambitstudio.soninho.premium.weekly",
+   "referenceName": "Winback Sunrise weekly 60pct 4w 2026_12",
+   "offerId": "winback.sunrise.weekly.2026_12",
+   "offerMode": "PAY_AS_YOU_GO",
+   "duration": "ONE_WEEK",
+   "periodCount": 4,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  },
+  {
+   "app": "Sunrise",
+   "subscription": "6816755285",
+   "productId": "com.gambitstudio.soninho.premium.yearly",
+   "referenceName": "Winback Sunrise yearly 60pct 1y 2026_12",
+   "offerId": "winback.sunrise.yearly.2026_12",
+   "offerMode": "PAY_UP_FRONT",
+   "duration": "ONE_YEAR",
+   "periodCount": 1,
+   "price": {
+    "fraction": 0.4,
+    "of_price_on": "2026-12-31"
+   },
+   "eligibility": {
+    "paidMonths": 1,
+    "sinceMin": 1,
+    "sinceMax": 24,
+    "waitBetweenMonths": 6
+   },
+   "startDate": "2026-12-31",
+   "endDate": null,
+   "priority": "HIGH",
+   "promotionIntent": "NOT_PROMOTED"
+  }
+ ]
+}
