@@ -129,6 +129,18 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "b22aa9c0-00cf-4ac2-8c32-3d3e3cdd9c0f"
+    },
+    {
+      "registered_at": "2026-12-09T14:10:12Z",
+      "app_id": "6793906680",
+      "app": "WTMP",
+      "bundle_id": "com.gambitstudio.wtmp",
+      "build": "16",
+      "version": "1.1",
+      "commit": "03c8401cbaa732af27ff78f71e70279038481d79",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
