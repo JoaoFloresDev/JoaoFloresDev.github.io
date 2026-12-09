@@ -1,0 +1,87 @@
+TN3187: Migrating to the UIKit scene-based life cycle
+Update your app to receive scene-based life-cycle events and manage your user interface using scene objects and methods.
+
+## Overview
+
+A scene represents an instance of your app’s user interface. In a document-based app, such as a text editor, each open document can be displayed in its own scene, enabling users to work on multiple documents side by side.
+In iOS 18.4, iPadOS 18.4, Mac Catalyst 18.4, tvOS 18.4, visionOS 2.4 and later, UIKit logs the following message for apps that haven’t adopted the scene-based life-cycle:
+In iOS 26, iPadOS 26, Mac Catalyst 26, tvOS 26, visionOS 26 , the log message has been updated to:
+In the next major release following iOS 26, UIScene lifecycle will be required when building with the latest SDK; otherwise, your app won’t launch. While supporting multiple scenes is encouraged, only adoption of scene life-cycle is required.
+This guide will help you add scene support to your app so you can receive scene-specific life-cycle events from UIKit and manage your user interface using scene objects and methods. For more information about how to configure scene support, see [specifying-the-scenes-your-app-supports].
+
+## Determine if your app should migrate
+
+Migrate to the scene-based life-cycle if your app meets either of the following conditions:
+- The [UIApplicationSceneManifest] key is missing from your [Information-Property-List] or it has no specified configurations.
+- You haven’t implemented the [application(_:configurationForConnecting:options:)] method in your app delegate.
+
+
+## Understand the scene-based life-cycle
+
+A scene contains the windows and view controllers for presenting one instance of your UI. UIKit manages each instance of your app’s UI using a [UIWindowScene] object.
+You can specify a [UIWindowScene] object by including the class name for the scene in the `Info.plist` scene manifest.
+Alternatively, you can specify the class name when creating a [UISceneConfiguration] object in your app delegate’s `application(:configurationForConnecting:options:)` method. When the user interacts with your app, the system creates an appropriate scene object based on the configuration data you provided. To request a scene programmatically, call the [activateSceneSession(for:errorHandler:)] method of [UIApplication].
+In a scene-based app:
+- UIKit usually creates a `UIWindowScene` object instead of a [UIScene] object. When configuring your app’s scene support, specify `UIWindowScene` objects instead of `UIScene` objects.
+- Use [CPTemplateApplicationScene] if your app is adopting scenes for CarPlay. To learn how to add a CarPlay scene see [building-your-apps-initial-carplay-interface].
+- [UISceneSession] contains a unique identifier and the configuration details of the scene.
+- `UISceneDelegate` and [UIWindowSceneDelegate] both handle scene-specific life-cycle events.
+- `UISceneConfiguration` defines how to create and configure scenes.
+
+Unlike the `UIApplicationDelegate` object, which manages a single app-wide life-cycle, the scene-based life-cycle divides your app’s overall life cycle into two components:
+- The application life cycle, such as when your app process launches.
+- The life cycle of when an app has UI visible on screen, embodied by a scene.
+
+
+## Adopt the scene-based life cycle
+
+The simplest way to configure your app’s scenes is to add a `UIApplicationSceneManifest` key with a scene configuration in the `Info.plist` file.
+Apps that require dynamic scene configurations, such as supporting multiple scenes, customizing scenes based on user activities, or handling different scene roles can implement the `application(_:configurationForConnecting:options:)` method in the app delegate.
+
+## Configure the Info.plist for scene support
+
+To configure your `Info.plist` for scene support, you should add a `UIApplicationSceneManifest` key with a scene configuration:
+- Open your Xcode project.
+- Select your app target.
+- Navigate to the General settings for your app target.
+- Select “Scene manifest” in the Deployment Info section.
+- Edit the Info.plist file and add a `UIApplicationSceneManifest` key
+
+For example:
+Supporting multiple scenes is optional. Adopting multiple scenes may require restructuring your app to make your data model more scene-specific. Consider whether your app’s user experience would benefit from it before supporting multiple scenes.
+
+To support multiple scenes, include the [UIApplicationSupportsMultipleScenes] key with its `Boolean` value set to `true`, which indicates that the app supports two or more scenes simultaneously. Each `UISceneConfiguration` should have a unique configuration name when supporting multiple scenes.
+
+## Provide scene configurations from your app delegate for dynamic configuration
+
+Implement the `application(_:configurationForConnecting:options:)` method in your app delegate if you don’t include scene-configuration data in your app’s `Info.plist` file or if your app requires dynamic scene configuration—such as, loading different scenes based on user activity or session specific data.
+In this example, through the use of a unique [activityType], the app can distinguish which new scene to create.
+To learn more about how to configure your app for different scene types and customize scene behavior, see [specifying-the-scenes-your-app-supports], and for more information about how to create multiple windows programmatically, see [supporting-multiple-windows-on-ipad].
+If your root view controller is loaded from the storyboard, ensure that the storyboard name is provided in the `UISceneConfigurations` key in the `Info.plist` scene manifest. The system automatically configures your window scene and its root view controller.
+If your window’s root view controller is loaded programmatically, use [scene(_:willConnectTo:options:)] to create a `UIWindow` and associate it with the specified scene object.
+This example uses a [UIResponder] subclass conforming to the `UIWindowSceneDelegate` protocol called `SceneDelegate` to create the app’s primary window scene. For more information about how to prepare your app at launch time, see [responding-to-the-launch-of-your-app].
+
+## Support external display scenes
+
+When an [26] is connected and your app is running on the embedded display, the system may offer your app a scene with the [windowExternalDisplayNonInteractive] role.
+On [26] with extended display supported and enabled, the system presents your app’s scenes in windows on the external display. For iPhone and iPad models that don’t support extended displays, the system mirrors your app’s primary display on the external display.
+If your app doesn’t present custom content on an external display, you don’t need to provide a scene configuration for the `windowExternalDisplayNonInteractive` role. The system continues to mirror your app’s primary display automatically. For example:
+To present custom content on the external display, provide a scene configuration for the [windowExternalDisplayNonInteractive] role and attach a [UIWindow] to the scene the system provides. When your app presents content for the `windowExternalDisplayNonInteractive` scene, it spans the full screen. Attaching a window to the external display scene disables screen mirroring. To restore the system’s default behavior, either extended display or screen mirroring, set the `windowScene` property of that [UIWindow] to `nil`. For example:
+If your app needs to override the system’s screen mirroring or present custom content on the external display, provide a scene configuration for the `windowExternalDisplayNonInteractive` role in either of the following ways:
+- Add a [UIWindowSceneSessionRoleExternalDisplayNonInteractive] entry to `UISceneConfiguration` in your `Info.plist` file.
+- Inspect [Role-swift.struct] in [application(_:configurationForConnecting:options:)] and return a `UISceneConfiguration` configured for the `windowExternalDisplayNonInteractive` role.
+
+For more information about presenting content on connected displays, see [presenting-content-on-a-connected-display].
+
+## Migrate app life-cycle logic
+
+Move your app’s existing life-cycle methods from `UIApplicationDelegate` to `UISceneDelegate`:
+Migrating to a scene-based life-cycle modernizes your app and helps it to take full advantage of iOS multitasking features. After adopting scene-based life-cycle ensure to test your app in Split View, Slide Over, and Stage Manager on iPad.
+To learn how to respond to state transitions within your app, see [managing-your-app-s-life-cycle].
+
+## Revision History
+
+- 2026-03-16 Added information about supporting external display scenes.
+- 2025-06-23 Added information about the requirements in the major release following iOS 26.
+- 2025-05-05 First published.
+
