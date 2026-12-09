@@ -155,6 +155,19 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "5aa3b5b2-9c99-435a-9805-bd9e63c3bf49"
+    },
+    {
+      "registered_at": "2026-12-09T15:25:01Z",
+      "app_id": "6844891590",
+      "app": "Water Eject",
+      "bundle_id": "com.gambitstudio.watereject",
+      "build": "3",
+      "version": "1.0.0",
+      "commit": "65388379354e38253f0607d733c2bb7861d3e0c7",
+      "card": "new",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "58756dc6-2fcb-4bad-a8f1-e43e7d607d39"
     }
   ]
 }
