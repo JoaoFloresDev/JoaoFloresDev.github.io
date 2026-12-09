@@ -163,11 +163,24 @@
       "bundle_id": "com.gambitstudio.watereject",
       "build": "3",
       "version": "1.0.0",
-      "commit": "65388379354e38253f0607d733c2bb7861d3e0c7",
+      "commit": "6538837",
       "card": "new",
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "58756dc6-2fcb-4bad-a8f1-e43e7d607d39"
+    },
+    {
+      "registered_at": "2026-12-09T15:33:20Z",
+      "app_id": "6756285965",
+      "app": "Walk",
+      "bundle_id": "mockApp.mockSteps",
+      "build": "18",
+      "version": "7.4.0",
+      "commit": "ab3d62bf86123b1f9a58e20f30f0b47b482057a9",
+      "card": "411",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "c219787e-44fc-4334-a1f4-d27e3156cf05"
     }
   ]
 }
