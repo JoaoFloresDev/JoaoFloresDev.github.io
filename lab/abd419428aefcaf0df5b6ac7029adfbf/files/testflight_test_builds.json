@@ -103,6 +103,31 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "2406897f-e891-4159-9603-fb4764d9dd00"
+    },
+    {
+      "registered_at": "2026-12-09T13:33:30Z",
+      "app_id": "6842637665",
+      "app": "Voice Scroll",
+      "bundle_id": "com.gambitstudio.voiceteleprompter",
+      "build": "2",
+      "version": "1.0.1",
+      "commit": "289e7cd",
+      "card": "new",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "fec2986b-2c8d-4c37-b5dc-dda1692582be"
+    },
+    {
+      "registered_at": "2026-12-09T13:36:08Z",
+      "app_id": "6758321287",
+      "app": "BLW",
+      "bundle_id": "com.bemestar.POC",
+      "build": "31",
+      "version": "1.6.1",
+      "commit": "d491410f6e4da7a7d621f3c25a2db060576bd4f3",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
