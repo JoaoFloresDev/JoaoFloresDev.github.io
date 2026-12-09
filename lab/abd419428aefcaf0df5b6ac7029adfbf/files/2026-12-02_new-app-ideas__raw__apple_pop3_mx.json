@@ -1,0 +1,42 @@
+{
+  "country": "MX",
+  "granularity": "monthly",
+  "app_id_scope": "6842145992",
+  "keywords": [
+    {
+      "keyword": "transcribir audio",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 5
+      }
+    }
+  ],
+  "sources": {
+    "insights": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query",
+      "status": 200,
+      "time_range": {
+        "start": "2026-08-01",
+        "end": "2026-11-30",
+        "granularity": "MONTHLY"
+      },
+      "latest_period": null
+    },
+    "suggest": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/suggestions/keywords/query",
+      "status": 200,
+      "suggestions": [
+        {
+          "text": "transcribir audio",
+          "popularity": 5
+        }
+      ]
+    }
+  }
+}

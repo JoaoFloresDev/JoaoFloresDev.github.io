@@ -1,0 +1,1238 @@
+{
+ "Cloak": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 20,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 9,
+  "files": {
+   "SwiftUIAppMain": [
+    "App Locker/App Locker/App_LockerApp.swift"
+   ],
+   "State_init_assign": [
+    "App Locker/App Locker/App_LockerApp.swift",
+    "App Locker/App Locker/Views/Location/LocationPickerView.swift",
+    "App Locker/App Locker/Views/Groups/GroupDetailView.swift"
+   ],
+   "foregroundColor": [
+    "App Locker/App Locker/Views/Location/LocationPickerView.swift",
+    "App Locker/App Locker/Views/Location/LocationPermissionView.swift"
+   ]
+  },
+  "devfam": [
+   "1,2"
+  ],
+  "scene_manifest": true,
+  "scene_gen": true,
+  "udrc_main": [
+   "App Locker/App Lock Monitor Extension/Info.plist=true",
+   "App Locker/AppLockMonitor/Info.plist=true"
+  ]
+ },
+ "Calc+": {
+  "canOpenURL": 1,
+  "statusBarAccessors": 10,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 53,
+  "foregroundColor": 9,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 1,
+  "appDelegateWindow": 2,
+  "UIApplicationMain": 1,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 3,
+  "files": {
+   "UIScreen.main": [
+    "Calculator++/AssetsPickerViewController/AssetsPickerViewController/Classes/Picker/AssetsPickerConfig.swift",
+    "Calculator++/AssetsPickerViewController/AssetsPickerViewController/Classes/Photo/Controller/AssetsPhotoViewController+UI.swift",
+    "Calculator++/AssetsPickerViewController/AssetsPickerViewController/Classes/Photo/Controller/AssetsPreviewController.swift",
+    "Calculator++/AssetsPickerViewController/AssetsPickerViewController/Classes/Photo/View/AssetsPhotoLayout.swift",
+    "Calculator++/AssetsPickerViewController/AssetsPickerViewController/Classes/Utility/UIScreen+AssetsPickerViewController.swift",
+    "Calculator++/Calculator Notes/AppDelegate.swift",
+    "Calculator++/Calculator Notes/Scenes/Notes/ListNotesTableViewController.swift",
+    "Calculator++/Calculator Notes/Scenes/CollectionsController/Video/VideoCollectionViewController.swift",
+    "Calculator++/Calculator Notes/Scenes/CollectionsController/Gallery/CollectionViewController.swift",
+    "Calculator++/Calculator Notes/Scenes/CollectionsController/Models/BasicModels.swift",
+    "Calculator++/Calculator Notes/Scenes/Backup/BackupPhotosViewerController.swift",
+    "AssetsPickerViewController/AssetsPickerViewController/Classes/Picker/AssetsPickerConfig.swift",
+    "AssetsPickerViewController/AssetsPickerViewController/Classes/Photo/Controller/AssetsPhotoViewController+UI.swift",
+    "AssetsPickerViewController/AssetsPickerViewController/Classes/Photo/Controller/AssetsPreviewController.swift",
+    "AssetsPickerViewController/AssetsPickerViewController/Classes/Photo/View/AssetsPhotoLayout.swift",
+    "AssetsPickerViewController/AssetsPickerViewController/Classes/Utility/UIScreen+AssetsPickerViewController.swift"
+   ],
+   "statusBarAccessors": [
+    "Calculator++/AssetsPickerViewController/AssetsPickerViewController/Classes/Album/Controller/AssetsAlbumViewController.swift",
+    "Calculator++/AssetsPickerViewController/AssetsPickerViewController/Classes/Photo/Controller/AssetsPreviewController.swift",
+    "Calculator++/AssetsPickerViewController/AssetsPickerViewController/Classes/Photo/Controller/AssetsPhotoViewController.swift",
+    "AssetsPickerViewController/AssetsPickerViewController/Classes/Album/Controller/AssetsAlbumViewController.swift",
+    "AssetsPickerViewController/AssetsPickerViewController/Classes/Photo/Controller/AssetsPreviewController.swift",
+    "AssetsPickerViewController/AssetsPickerViewController/Classes/Photo/Controller/AssetsPhotoViewController.swift"
+   ],
+   "foregroundColor": [
+    "Calculator++/CalculatorV2/Scenes/Gallery/GalleryScreen.swift",
+    "Calculator++/CalculatorV2/Scenes/Gallery/FolderGridItemView.swift",
+    "Calculator++/CalculatorV2/Scenes/Gallery/PhotoGridItemView.swift",
+    "Calculator++/Calculator Notes/Scenes/AppHide/PickerView.swift"
+   ],
+   "appDelegateWindow": [
+    "Calculator++/Calculator Notes/AppDelegate.swift",
+    "Calculator++/Calculator Notes/SceneDelegate.swift"
+   ],
+   "UIApplicationMain": [
+    "Calculator++/Calculator Notes/AppDelegate.swift"
+   ],
+   "sceneWillConnect": [
+    "Calculator++/Calculator Notes/SceneDelegate.swift"
+   ],
+   "canOpenURL": [
+    "Calculator++/Calculator Notes/Scenes/CollectionsController/Services/cloud/FirebaseImageService.swift"
+   ],
+   "State_init_assign": [
+    "Calculator++/Calculator Notes/Scenes/AppHide/PickerView.swift"
+   ]
+  },
+  "devfam": [
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "Calculator++/FocusMonitorExtension/Info.plist=true",
+   "Calculator++/Calculator Notes/Info.plist=true"
+  ]
+ },
+ "College": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 3,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 1,
+  "sceneWillConnect": 1,
+  "appDelegateWindow": 2,
+  "UIApplicationMain": 1,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 4,
+  "State_init_assign": 0,
+  "files": {
+   "appDelegateWindow": [
+    "Dispensado/Dispensado/AppDelegate.swift",
+    "Dispensado/Dispensado/SceneDelegate.swift"
+   ],
+   "UIApplicationMain": [
+    "Dispensado/Dispensado/AppDelegate.swift"
+   ],
+   "configurationForConnecting": [
+    "Dispensado/Dispensado/SceneDelegate.swift"
+   ],
+   "sceneWillConnect": [
+    "Dispensado/Dispensado/SceneDelegate.swift"
+   ],
+   "glassEffect": [
+    "Dispensado/Dispensado/UIGuide/LiquidGlass.swift"
+   ],
+   "UIScreen.main": [
+    "Dispensado/Dispensado/Purchase/FloatingParticlesView.swift",
+    "Dispensado/Dispensado/Purchase/PurchaseViewController.swift"
+   ]
+  },
+  "devfam": [
+   "1,2"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "Dispensado/Dispensado/Info.plist=false"
+  ]
+ },
+ "MeusGastos(Flutter)": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {},
+  "devfam": [
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "meus_gastos/ios/MeusGastosQuickAdd/Info.plist=true",
+   "meus_gastos/ios/Runner/Info.plist=true"
+  ]
+ },
+ "Hair": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 2,
+  "files": {
+   "SwiftUIAppMain": [
+    "ios-native/CronogramaCapilar/App/CronogramaCapilarApp.swift"
+   ],
+   "State_init_assign": [
+    "ios-native/CronogramaCapilar/Presentation/Calendar/DayEditControls.swift",
+    "ios-native/CronogramaCapilar/Presentation/Procedure/LabelGuideSection.swift"
+   ]
+  },
+  "devfam": [
+   "1",
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "ios-native/CronogramaCapilar/Info.plist=true"
+  ]
+ },
+ "WTMP": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 1,
+  "UIScreen.main": 4,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 3,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 1,
+  "files": {
+   "openURL_noopts": [
+    "WTMP/WTMPUITests/StateTree/StateTreeKit.swift",
+    "WTMP/WTMP/Presentation/Settings/SettingsView.swift"
+   ],
+   "SwiftUIAppMain": [
+    "WTMP/WTMP/App/WTMPApp.swift"
+   ],
+   "UIApplication.windows/keyWindow": [
+    "WTMP/WTMP/Data/Services/SirenPlayer.swift"
+   ],
+   "State_init_assign": [
+    "WTMP/WTMP/Presentation/Settings/Components/PasscodeEntrySheet.swift"
+   ],
+   "UIScreen.main": [
+    "WTMP/WTMP/Presentation/Home/StealthOverlayView.swift"
+   ]
+  },
+  "devfam": [
+   "1",
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "WTMP/WTMP/Info.plist=true"
+  ]
+ },
+ "BLW(Flutter)": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {},
+  "devfam": [
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "blw/ios/Runner/Info.plist=true"
+  ]
+ },
+ "iPhotos": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 19,
+  "UIApplication.windows/keyWindow": 5,
+  "UIScreen.main": 11,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 1,
+  "UIApplicationMain": 1,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 8,
+  "State_init_assign": 1,
+  "files": {
+   "UIScreen.main": [
+    "AppDelegate.swift",
+    "Home/Banner.swift",
+    "OrganicGrid/OrganicGridEditorViewController.swift",
+    "Purchase/V2/FloatingParticlesView.swift",
+    "HeavenMemoirs/Tools/HKTools.swift",
+    "HeavenMemoirs/Controllers/ViewController3.swift",
+    "HeavenMemoirs/Controllers/HKSelectImageViewController.swift",
+    "HeavenMemoirs/Controllers/HKMemoirsViewController.swift"
+   ],
+   "appDelegateWindow": [
+    "AppDelegate.swift"
+   ],
+   "UIApplicationMain": [
+    "AppDelegate.swift"
+   ],
+   "glassEffect": [
+    "UI/GlassKit.swift"
+   ],
+   "statusBarAccessors": [
+    "Home/HomePageViewController+EditPhoto.swift",
+    "AR/ViewController.swift",
+    "HeavenMemoirs/Party/TZImagePickerController/TZVideoPlayerController.m",
+    "HeavenMemoirs/Party/TZImagePickerController/TZPhotoPickerController.m",
+    "HeavenMemoirs/Party/TZImagePickerController/TZImagePickerController.m",
+    "HeavenMemoirs/Party/TZImagePickerController/TZGifPhotoPreviewController.m",
+    "HeavenMemoirs/Party/HUD/UIView+ITTAdditions.m"
+   ],
+   "State_init_assign": [
+    "Composer/LayoutGalleryScreen.swift"
+   ],
+   "UIApplication.windows/keyWindow": [
+    "HeavenMemoirs/Party/TZImagePickerController/TZImagePickerController.m",
+    "HeavenMemoirs/Party/HUD/AMTumblrHud/LoadIngHUD.m",
+    "HeavenMemoirs/Controllers/ViewController3.swift",
+    "HeavenMemoirs/Controllers/HKMemoirsViewController.swift"
+   ]
+  },
+  "devfam": [
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "Info.plist=false"
+  ]
+ },
+ "Sunrise": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 8,
+  "State_init_assign": 1,
+  "files": {
+   "SwiftUIAppMain": [
+    "soninho/soninhoApp.swift"
+   ],
+   "State_init_assign": [
+    "soninho/soninhoApp.swift"
+   ],
+   "glassEffect": [
+    "soninho/Core/Theme/LiquidGlass.swift"
+   ]
+  },
+  "devfam": [
+   "1",
+   "1,2"
+  ],
+  "scene_manifest": true,
+  "scene_gen": true,
+  "udrc_main": [
+   "soninho/Info.plist=false"
+  ]
+ },
+ "Walk": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 1,
+  "UIScreen.main": 0,
+  "foregroundColor": 129,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 1,
+  "sceneWillConnect": 1,
+  "appDelegateWindow": 1,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 12,
+  "State_init_assign": 0,
+  "files": {
+   "foregroundColor": [
+    "mockSteps/Walk/Walk.swift",
+    "mockSteps/mockStepsWidget/mockStepsWidget.swift",
+    "mockSteps/mockApp.mockSteps.Walk/mockApp_mockSteps_Walk.swift",
+    "mockSteps/mockSteps/Scenes/Settings/SettingsView.swift",
+    "mockSteps/mockSteps/Scenes/Home/HomeView.swift",
+    "mockSteps/mockSteps/Scenes/Home/Components/LockedMetricBoxView.swift",
+    "mockSteps/mockSteps/Scenes/Home/Components/HeaderView.swift",
+    "mockSteps/mockSteps/Scenes/Home/Components/PermissionWarningBanner.swift",
+    "mockSteps/mockSteps/Scenes/Home/Components/MetricBoxView/MetricBoxView.swift",
+    "mockSteps/mockSteps/Scenes/Home/Components/BarGraphView/BarView.swift",
+    "mockSteps/mockSteps/Scenes/Onboarding/PersonalInfoStepView.swift",
+    "mockSteps/mockSteps/Scenes/Onboarding/OnboardingView.swift",
+    "mockSteps/mockSteps/Scenes/Onboarding/PermissionDeniedView.swift",
+    "mockSteps/mockSteps/Components/WalkLoader.swift",
+    "mockSteps/mockSteps/Components/LoadingOverlay.swift",
+    "mockSteps/mockSteps/Components/WalkLoadingScreen.swift"
+   ],
+   "glassEffect": [
+    "mockSteps/mockApp.mockSteps.Walk/mockApp_mockSteps_Walk.swift",
+    "mockSteps/mockSteps/Scenes/Settings/SettingsView.swift",
+    "mockSteps/mockSteps/UISettings/LiquidGlass.swift",
+    "mockSteps/mockSteps/UISettings/BackgroundModifiers.swift"
+   ],
+   "configurationForConnecting": [
+    "mockSteps/mockSteps/AppDelegate.swift"
+   ],
+   "sceneWillConnect": [
+    "mockSteps/mockSteps/SceneDelegate.swift"
+   ],
+   "appDelegateWindow": [
+    "mockSteps/mockSteps/SceneDelegate.swift"
+   ],
+   "UIApplication.windows/keyWindow": [
+    "mockSteps/mockSteps/Managers/AppReviewManager.swift"
+   ]
+  },
+  "devfam": [
+   "1",
+   "1,2"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "mockSteps/Walk/Info.plist=false",
+   "mockSteps/mockStepsWidget/Info.plist=false",
+   "mockSteps/mockSteps/Info.plist=false"
+  ]
+ },
+ "VoiceScroll": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 3,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 1,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 36,
+  "State_init_assign": 5,
+  "files": {
+   "UIScreen.main": [
+    "VoiceTeleprompterUITests/SettingsTour.swift",
+    "VoiceTeleprompterUITests/ScreenshotTour.swift",
+    "VoiceTeleprompterUITests/FramingGuideTour.swift"
+   ],
+   "openURL_noopts": [
+    "VoiceTeleprompterUITests/StateTree/StateTreeKit.swift"
+   ],
+   "SwiftUIAppMain": [
+    "VoiceTeleprompter/App/VoiceTeleprompterApp.swift"
+   ],
+   "glassEffect": [
+    "VoiceTeleprompter/Presentation/Prompter/Components/PrompterControls.swift",
+    "VoiceTeleprompter/Presentation/Prompter/Components/PrompterOverlays.swift",
+    "VoiceTeleprompter/Presentation/Prompter/Views/PrompterView.swift",
+    "VoiceTeleprompter/Presentation/Settings/Views/SettingsPageView.swift",
+    "VoiceTeleprompter/Presentation/Library/Views/LibraryView.swift",
+    "VoiceTeleprompter/Presentation/Edit/Components/EditSectionCards.swift",
+    "VoiceTeleprompter/Presentation/Edit/Components/EditExportViews.swift",
+    "VoiceTeleprompter/Presentation/Edit/Components/EditLogoCard.swift",
+    "VoiceTeleprompter/Presentation/Edit/Views/EditTakeView.swift",
+    "VoiceTeleprompter/Presentation/Review/Views/ReviewTakeView.swift",
+    "VoiceTeleprompter/Presentation/Editor/Views/AIRewriteSheet.swift",
+    "VoiceTeleprompter/Presentation/Editor/Views/ScriptEditorView.swift"
+   ],
+   "State_init_assign": [
+    "VoiceTeleprompter/Presentation/Prompter/Views/PrompterView.swift",
+    "VoiceTeleprompter/Presentation/Edit/Views/EditTakeView.swift",
+    "VoiceTeleprompter/Presentation/Review/Views/ReviewTakeView.swift",
+    "VoiceTeleprompter/Presentation/Editor/Views/AIRewriteSheet.swift",
+    "VoiceTeleprompter/Presentation/Editor/Views/ScriptEditorView.swift"
+   ]
+  },
+  "devfam": [
+   "1",
+   "1,2"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": []
+ },
+ "WaterEject": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 1,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 1,
+  "files": {
+   "SwiftUIAppMain": [
+    "WaterEject/App/WaterEjectApp.swift"
+   ],
+   "State_init_assign": [
+    "WaterEject/Presentation/Root/RootView.swift"
+   ],
+   "UIApplication.windows/keyWindow": [
+    "WaterEjectTests/PaywallScreenshotTests.swift"
+   ]
+  },
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "WaterEject/Info.plist=true",
+   "WaterEjectWidgets/Info.plist=true"
+  ]
+ },
+ "TVRemote": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 4,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 2,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 1,
+  "State_init_assign": 2,
+  "files": {
+   "openURL_noopts": [
+    "TVRemoteTests/SamsungClientEmulatedTests.swift",
+    "TVRemote/ViewModels/RemoteViewModel+Advanced.swift",
+    "TVRemote/ViewModels/RemoteViewModel+Apps.swift"
+   ],
+   "SwiftUIAppMain": [
+    "TVRemote/App/TVRemoteApp.swift",
+    "MacCompanion/TVRemoteMac/App/TVRemoteMacApp.swift"
+   ],
+   "State_init_assign": [
+    "TVRemote/App/TVRemoteApp.swift"
+   ],
+   "glassEffect": [
+    "TVRemote/Views/Components/Theme.swift"
+   ]
+  },
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "TVRemote/Info.plist=false"
+  ]
+ },
+ "Neon/AirDraw": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 18,
+  "UIApplication.windows/keyWindow": 5,
+  "UIScreen.main": 10,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 1,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 2,
+  "UIApplicationMain": 2,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {
+   "appDelegateWindow": [
+    "AirDraw/ARKitDrone-master/ARKitDrone/ARKitDrone/AppDelegate.swift",
+    "AirDraw/AirDraw/AppDelegate.swift"
+   ],
+   "UIApplicationMain": [
+    "AirDraw/ARKitDrone-master/ARKitDrone/ARKitDrone/AppDelegate.swift",
+    "AirDraw/AirDraw/AppDelegate.swift"
+   ],
+   "UIScreen.main": [
+    "AirDraw/ARKitDrone-master/ARKitDrone/ARKitDrone/Controllers/GameViewController.swift",
+    "AirDraw/ARKitDrone-master/ARKitDrone/ARKitDrone/Views/GameSceneView.swift",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Tools/HKTools.swift",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Party/PermissionScope/PermissionScope.swift",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Controllers/HKSelectImageViewController.swift",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Controllers/HKMemoirsViewController.swift",
+    "AirDraw/AirDraw/GalleryViewController.swift"
+   ],
+   "statusBarAccessors": [
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Party/TZImagePickerController/TZVideoPlayerController.m",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Party/TZImagePickerController/TZPhotoPickerController.m",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Party/TZImagePickerController/TZImagePickerController.m",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Party/TZImagePickerController/TZGifPhotoPreviewController.m",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Party/HUD/UIView+ITTAdditions.m",
+    "AirDraw/AirDraw/ViewController.swift"
+   ],
+   "UIApplication.windows/keyWindow": [
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Party/TZImagePickerController/TZImagePickerController.m",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Party/PermissionScope/PermissionScope.swift",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Party/HUD/AMTumblrHud/LoadIngHUD.m",
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Controllers/HKMemoirsViewController.swift"
+   ],
+   "openURL_noopts": [
+    "AirDraw/HeavenMemoirs-master/HeavenMemoirs/Party/PermissionScope/PermissionScope.swift"
+   ]
+  },
+  "devfam": [
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "AirDraw/AirDraw/Info.plist=true"
+  ]
+ },
+ "CalcDocs": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 2,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 4,
+  "files": {
+   "SwiftUIAppMain": [
+    "CalcDocs/App/CalcDocsApp.swift"
+   ],
+   "State_init_assign": [
+    "CalcDocs/Navigation/AppRouter.swift",
+    "CalcDocs/Presentation/DocumentDetail/Views/DocumentDetailView.swift",
+    "CalcDocs/Presentation/Vault/Views/FolderSheets.swift"
+   ],
+   "UIScreen.main": [
+    "CalcDocs/Presentation/Lock/Views/CalculatorKeypad.swift",
+    "CalcDocs/Presentation/Common/Modifiers/PressAnimation.swift"
+   ]
+  },
+  "devfam": [
+   "1",
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "CalcDocsShareExtension/Info.plist=true",
+   "CalcDocs/Info.plist=true"
+  ]
+ },
+ "DevLingo": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 1,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 5,
+  "files": {
+   "SwiftUIAppMain": [
+    "DevLingo/DevLingo/App/DevLingoApp.swift"
+   ],
+   "State_init_assign": [
+    "DevLingo/DevLingo/Presentation/Profile/Components/LanguagePickerSheet.swift",
+    "DevLingo/DevLingo/Presentation/Profile/Components/NotificationSettingsSheet.swift"
+   ],
+   "UIScreen.main": [
+    "DevLingo/DevLingoUITests/ScreenshotTests.swift"
+   ]
+  },
+  "devfam": [
+   "1",
+   "1,2"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "DevLingo/DevLingoWidget/Info.plist=true",
+   "DevLingo/DevLingo/Resources/Info.plist=true"
+  ]
+ },
+ "Cronos": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 1,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 1,
+  "UIApplicationMain": 1,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 2,
+  "State_init_assign": 0,
+  "files": {
+   "UIScreen.main": [
+    "Eisenhower High Performance/Calculator Notes/AppDelegate.swift"
+   ],
+   "appDelegateWindow": [
+    "Eisenhower High Performance/Calculator Notes/AppDelegate.swift"
+   ],
+   "UIApplicationMain": [
+    "Eisenhower High Performance/Calculator Notes/AppDelegate.swift"
+   ],
+   "glassEffect": [
+    "Eisenhower High Performance/Calculator Notes/Cronos/CronosGlass.swift"
+   ]
+  },
+  "devfam": [
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "Eisenhower High Performance/CronosWidget/Info.plist=false",
+   "Eisenhower High Performance/Calculator Notes/Info.plist=false"
+  ]
+ },
+ "Impostor": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 1,
+  "UIScreen.main": 2,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 1,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {
+   "SwiftUIAppMain": [
+    "Impostor/App/ImpostorApp.swift"
+   ],
+   "UIScreen.main": [
+    "ImpostorUITests/SuggestionBoxShotsTests.swift",
+    "ImpostorUITests/EndOfMatchShotsTests.swift"
+   ],
+   "openURL_noopts": [
+    "ImpostorUITests/StateTree/StateTreeKit.swift"
+   ],
+   "UIApplication.windows/keyWindow": [
+    "ImpostorTests/PaywallScreenshotTests.swift"
+   ]
+  },
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "Impostor/Info.plist=true"
+  ]
+ },
+ "MoonPhases": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 1,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 1,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {
+   "UIApplication.windows/keyWindow": [
+    "MoonPhasesTests/PaywallScreenshotTests.swift"
+   ],
+   "openURL_noopts": [
+    "MoonPhasesUITests/StateTree/StateTreeKit.swift"
+   ],
+   "SwiftUIAppMain": [
+    "MoonPhases/App/MoonPhasesApp.swift"
+   ]
+  },
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "MoonPhasesWidget/Info.plist=true",
+   "MoonPhases/Info.plist=true"
+  ]
+ },
+ "SetaCNH": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 1,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 1,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 1,
+  "files": {
+   "UIApplication.windows/keyWindow": [
+    "SimuladoCNHTests/PaywallScreenshotTests.swift"
+   ],
+   "openURL_noopts": [
+    "SimuladoCNHUITests/StateTree/StateTreeKit.swift"
+   ],
+   "SwiftUIAppMain": [
+    "SimuladoCNH/App/SimuladoCNHApp.swift"
+   ],
+   "State_init_assign": [
+    "SimuladoCNH/Presentation/Progress/Components/ProgressExamDateSheet.swift"
+   ]
+  },
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "SimuladoCNH/Info.plist=true"
+  ]
+ },
+ "Sueca": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 4,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 1,
+  "UIApplicationMain": 1,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {
+   "UIScreen.main": [
+    "sueca/Calculadora/AppDelegate.swift",
+    "sueca/Calculadora/Scenes/HomeScreen/PremiumParticlesView.swift",
+    "sueca/Calculadora/Scenes/MoreProbable/ZLSwipeableViewSwiftDemo/ZLSwipeableView.swift"
+   ],
+   "appDelegateWindow": [
+    "sueca/Calculadora/AppDelegate.swift"
+   ],
+   "UIApplicationMain": [
+    "sueca/Calculadora/AppDelegate.swift"
+   ]
+  },
+  "devfam": [
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "sueca/Calculadora/Info.plist=true"
+  ]
+ },
+ "Truco": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 2,
+  "UIApplication.windows/keyWindow": 1,
+  "UIScreen.main": 2,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 1,
+  "UIApplicationMain": 1,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {
+   "appDelegateWindow": [
+    "Truco marcador/Calculadora/AppDelegate.swift"
+   ],
+   "UIApplicationMain": [
+    "Truco marcador/Calculadora/AppDelegate.swift"
+   ],
+   "UIScreen.main": [
+    "Truco marcador/Calculadora/ads/BannerCarouselView.swift",
+    "Truco marcador/Calculadora/Utilities/KeyboardAvoiding.swift"
+   ],
+   "statusBarAccessors": [
+    "Truco marcador/Calculadora/Utilities/KeyboardAvoiding.swift"
+   ],
+   "UIApplication.windows/keyWindow": [
+    "Truco marcador/Calculadora/Utilities/KeyboardAvoiding.swift"
+   ]
+  },
+  "devfam": [
+   "1,2"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "Truco marcador/Calculadora/Info.plist=true"
+  ]
+ },
+ "BiblePills(Flutter)": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {},
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "bible_pills/bible_pills/ios/Runner/Info.plist=true"
+  ]
+ },
+ "Philos(Flutter)": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 0,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {},
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": false,
+  "scene_gen": false,
+  "udrc_main": [
+   "ios/Runner/Info.plist=true"
+  ]
+ },
+ "BookShelf": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {
+   "SwiftUIAppMain": [
+    "BookShelf/App/BookShelfApp.swift"
+   ]
+  },
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "BookShelf/Info.plist=true"
+  ]
+ },
+ "CarWidgets": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {
+   "SwiftUIAppMain": [
+    "CarWidgets/App/CarWidgetsApp.swift"
+   ]
+  },
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "CarWidgets/Info.plist=true"
+  ]
+ },
+ "DecibelMeter": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 0,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {
+   "SwiftUIAppMain": [
+    "DecibelMeter/App/DecibelMeterApp.swift"
+   ]
+  },
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "DecibelMeter/Info.plist=true"
+  ]
+ },
+ "GPSSpeedometer": {
+  "canOpenURL": 0,
+  "statusBarAccessors": 0,
+  "UIApplication.windows/keyWindow": 0,
+  "UIScreen.main": 3,
+  "foregroundColor": 0,
+  "NSBundleResourceRequest": 0,
+  "FileDocument": 0,
+  "MXMetricManager": 0,
+  "openURL_noopts": 0,
+  "UIWebView": 0,
+  "configurationForConnecting": 0,
+  "sceneWillConnect": 0,
+  "appDelegateWindow": 0,
+  "UIApplicationMain": 0,
+  "SwiftUIAppMain": 1,
+  "UIApplicationDelegateAdaptor": 0,
+  "glassEffect": 0,
+  "State_init_assign": 0,
+  "files": {
+   "SwiftUIAppMain": [
+    "GPSSpeedometer/App/GPSSpeedometerApp.swift"
+   ],
+   "UIScreen.main": [
+    "GPSSpeedometer/Presentation/HUD/HUDView.swift"
+   ]
+  },
+  "devfam": [
+   "1"
+  ],
+  "scene_manifest": true,
+  "scene_gen": false,
+  "udrc_main": [
+   "GPSSpeedometer/Info.plist=true"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+version {'displayVersion': '45.4.0', 'buildVersion': '41', 'displayName': '45.4.0 (41)'} device Mac16,12 os {'displayVersion': '15.6.0', 'os': 'MACOS', 'modificationState': 'UNMODIFIED', 'type': 'MACOS', 'deviceType': 'DESKTOP', 'displayName': 'macOS (15.6.0)'}
+EXC FlutterError PlatformException(storekit2_purchase_cancelled, This transaction has been cancelled by the user., Product ID : yearly.pro, null)
+    None InAppPurchase2API.purchase package:in_app_purchase_storekit/src/sk2_pigeon.g.dart 899
+    None SK2Product.purchase package:in_app_purchase_storekit/src/store_kit_2_wrappers/sk2_product_wrapper.dart 396
+    None InAppPurchaseStoreKitPlatform.buyNonConsumable package:in_app_purchase_storekit/src/in_app_purchase_storekit_platform.dart 178
+THREAD None None
+    FirebaseCrashlytics FIRCLSProcessRecordAllThreads None None
+    FirebaseCrashlytics FIRCLSProcessRecordAllThreads None None
+    FirebaseCrashlytics FIRCLSHandler None None
+    FirebaseCrashlytics FIRCLSExceptionRecordOnDemand None None
+    FirebaseCrashlytics FIRCLSExceptionRecordOnDemandModel None None
+    FirebaseCrashlytics -[FIRCLSOnDemandModel recordOnDemandExceptionWithModel:] None None
+    FirebaseCrashlytics -[FIRCLSOnDemandModel recordOnDemandExceptionIfQuota:withDataCollectionEnabled:usingExistingReportManager:] None None
+    FirebaseCrashlytics -[FIRCrashlytics recordOnDemandExceptionModel:] None None
+    My expenses None None None
+    My expenses None None None
+    FlutterMacOS $s20InternalFlutterSwift18ResizeSynchronizerCMa None None
+    FlutterMacOS None None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS InternalFlutterGpu_Texture_AsImage None None
+    FlutterMacOS None None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopC7perform10afterDelay5blockySd_yyctF None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopC5timer33_D4CDF1FCA38C25E611593B39D16A3F51LLSo05CFRunE8TimerRefaSgvpfi None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopC5timer33_D4CDF1FCA38C25E611593B39D16A3F51LLSo05CFRunE8TimerRefaSgvpfi None None
+    FlutterMacOS $s20InternalFlutterSwift0B7RunLoopC5timer33_D4CDF1FCA38C25E611593B39D16A3F51LLSo05CFRunE8TimerRefaSgvpfi None None
+    CoreFoundation __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__ None None
+    CoreFoundation __CFRunLoopDoTimer None None
+    CoreFoundation __CFRunLoopDoTimers None None
+    CoreFoundation __CFRunLoopRun None None
+    CoreFoundation CFRunLoopRunSpecific None None
+    HIToolbox RunCurrentEventLoopInMode None None
+    HIToolbox ReceiveNextEventCommon None None
+breadcrumbs [{"eventTime": "2026-11-23T17:37:56.019Z", "title": "onboarding_step_viewed", "params": {"step": "1"}}, {"eventTime": "2026-11-23T17:37:56.020Z", "title": "onboarding_step", "params": {"step": "1"}}, {"eventTime": "2026-11-23T17:37:57.078Z", "title": "onboarding_step_viewed", "params": {"step": "2"}}, {"eventTime": "2026-11-23T17:37:57.079Z", "title": "onboarding_step", "params": {"step": "2"}}, {"eventTime": "2026-11-23T17:37:58.327Z", "title": "onboarding_completed"}, {"eventTime": "2026-11-23T17:37:58.329Z", "title": "onboarding_complete"}, {"eventTime": "2026-11-23T17:37:58.363Z", "title": "paywall_shown", "params": {"source": "pro_modal"}}, {"eventTime": "2026-11-23T17:37:58.363Z", "title": "paywall_view", "params": {"source": "pro_modal"}}, {"eventTime": "2026-11-23T17:38:02.623Z", "
+customKeys {"flutter_error_exception": "PlatformException(storekit2_purchase_cancelled, This transaction has been cancelled by the user., Product ID : yearly.pro, null)"}

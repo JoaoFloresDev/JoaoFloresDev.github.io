@@ -1,0 +1,705 @@
+{
+ "iPhotos": {
+  "created": [],
+  "already": [
+   "kind",
+   "first"
+  ],
+  "failed": [],
+  "skipped": {
+   "seconds": "not sent (no source/kit emit; fix unpublished)",
+   "steps": "not sent",
+   "value": "not sent (only in unpublished hotfix/purchase-events)"
+  },
+  "property": "549954797",
+  "listing_dimensions": [
+   {
+    "parameterName": "feature",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "source",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "step",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "product",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "reason",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "first_error",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "had_prices",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "prices_state",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "exception_type",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "signal",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "error_code",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "result",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "kind",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "first",
+    "scope": "EVENT"
+   }
+  ],
+  "listing_metrics": [],
+  "event_dim_count": 14
+ },
+ "BLW": {
+  "created": [],
+  "already": [
+   "kind",
+   "first"
+  ],
+  "failed": [],
+  "skipped": {
+   "seconds": "not sent (Flutter analytics_service has no such param)",
+   "steps": "not sent",
+   "value": "not sent"
+  },
+  "property": "548962650",
+  "listing_dimensions": [
+   {
+    "parameterName": "plan",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "source",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "tab",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "step",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "trigger",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "outcome",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "reason",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "name",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "prices_state",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "error_code",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "signal",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "had_prices",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "exception_type",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "result",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "first_error",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "first",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "kind",
+    "scope": "EVENT"
+   }
+  ],
+  "listing_metrics": [],
+  "event_dim_count": 17
+ },
+ "MG": {
+  "created": [],
+  "already": [
+   "seconds",
+   "steps",
+   "value"
+  ],
+  "failed": [],
+  "skipped": {},
+  "property": "472020975",
+  "listing_dimensions": [
+   {
+    "parameterName": "first",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "trigger",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "reason",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "step",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "product_id",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "feature",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "step_name",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "is_premium",
+    "scope": "USER"
+   },
+   {
+    "parameterName": "days_since_install",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "format",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "placement",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "origin",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "name",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "source",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "trial",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "kind",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "tab",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "period",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "onboarding_version",
+    "scope": "USER"
+   },
+   {
+    "parameterName": "signal",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "first_error",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "prices_state",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "exception_type",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "error_code",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "had_prices",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "result",
+    "scope": "EVENT"
+   }
+  ],
+  "listing_metrics": [
+   {
+    "parameterName": "seconds",
+    "scope": "EVENT",
+    "unit": "SECONDS"
+   },
+   {
+    "parameterName": "value",
+    "scope": "EVENT",
+    "unit": "STANDARD"
+   },
+   {
+    "parameterName": "steps",
+    "scope": "EVENT",
+    "unit": "STANDARD"
+   }
+  ],
+  "event_dim_count": 24
+ },
+ "Hair": {
+  "created": [],
+  "already": [
+   "seconds",
+   "steps",
+   "value"
+  ],
+  "failed": [],
+  "skipped": {},
+  "property": "551648425",
+  "listing_dimensions": [
+   {
+    "parameterName": "trigger",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "step",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "feature",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "product_id",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "first",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "source",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "tab",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "screen",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "kind",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "name",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "period",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "trial",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "granted",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "traffic_type",
+    "scope": "USER"
+   },
+   {
+    "parameterName": "build_channel",
+    "scope": "USER"
+   },
+   {
+    "parameterName": "placement",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "code",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "question",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "answer",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "format",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "step_name",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "variant",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "reason",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "days_since_install",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "signal",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "first_error",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "prices_state",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "result",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "error_code",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "had_prices",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "exception_type",
+    "scope": "EVENT"
+   }
+  ],
+  "listing_metrics": [
+   {
+    "parameterName": "steps",
+    "scope": "EVENT",
+    "unit": "STANDARD"
+   },
+   {
+    "parameterName": "seconds",
+    "scope": "EVENT",
+    "unit": "SECONDS"
+   },
+   {
+    "parameterName": "value",
+    "scope": "EVENT",
+    "unit": "STANDARD"
+   }
+  ],
+  "event_dim_count": 29
+ },
+ "Walk": {
+  "created": [],
+  "already": [
+   "seconds",
+   "steps",
+   "value",
+   "plan"
+  ],
+  "failed": [],
+  "skipped": {},
+  "property": "551130312",
+  "listing_dimensions": [
+   {
+    "parameterName": "code",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "source",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "placement",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "metric",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "step",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "progress_bucket",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "interval",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "kind",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "period",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "format",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "granted",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "product_id",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "reason",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "name",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "first",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "feature",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "trial",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "step_id",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "variant",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "screen",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "result",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "had_prices",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "exception_type",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "first_error",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "prices_state",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "error_code",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "signal",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "plan",
+    "scope": "EVENT"
+   }
+  ],
+  "listing_metrics": [
+   {
+    "parameterName": "seconds",
+    "scope": "EVENT",
+    "unit": "SECONDS"
+   },
+   {
+    "parameterName": "value",
+    "scope": "EVENT",
+    "unit": "STANDARD"
+   },
+   {
+    "parameterName": "steps",
+    "scope": "EVENT",
+    "unit": "STANDARD"
+   }
+  ],
+  "event_dim_count": 28
+ },
+ "Sunrise": {
+  "created": [],
+  "already": [
+   "seconds",
+   "steps",
+   "value",
+   "product_id",
+   "period",
+   "trial",
+   "step",
+   "placement",
+   "trigger"
+  ],
+  "failed": [],
+  "skipped": {},
+  "property": "549968658",
+  "listing_dimensions": [
+   {
+    "parameterName": "granted",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "source",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "name",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "kind",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "prices_state",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "exception_type",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "reason",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "error_code",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "signal",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "result",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "first_error",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "had_prices",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "placement",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "step",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "product_id",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "period",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "trigger",
+    "scope": "EVENT"
+   },
+   {
+    "parameterName": "trial",
+    "scope": "EVENT"
+   }
+  ],
+  "listing_metrics": [
+   {
+    "parameterName": "seconds",
+    "scope": "EVENT",
+    "unit": "SECONDS"
+   },
+   {
+    "parameterName": "value",
+    "scope": "EVENT",
+    "unit": "STANDARD"
+   },
+   {
+    "parameterName": "steps",
+    "scope": "EVENT",
+    "unit": "STANDARD"
+   }
+  ],
+  "event_dim_count": 18
+ }
+}

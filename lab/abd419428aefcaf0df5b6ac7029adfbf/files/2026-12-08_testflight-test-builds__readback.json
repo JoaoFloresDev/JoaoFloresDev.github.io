@@ -1,0 +1,122 @@
+{
+  "Neon": {
+    "app_id": "1502280869",
+    "build_id": "8ac4b254-8483-4ee5-ba81-5de66cef2db6",
+    "build": "32",
+    "version": "30",
+    "processingState": "VALID",
+    "buildAudienceType": "INTERNAL_ONLY",
+    "usesNonExemptEncryption": false,
+    "expirationDate": "2027-03-08T16:43:29-08:00",
+    "internalBuildState": "IN_BETA_TESTING",
+    "group": {
+      "id": "7463a5a5-b8f3-4daa-8282-b19942a07f5c",
+      "name": "João",
+      "isInternalGroup": true,
+      "build_in_group": true,
+      "joao_in_group": true
+    },
+    "whatToTest": {
+      "en-US": "Neon: onboarding de 3 telas + paywall numa tela só (sem rolar, selo Melhor valor no anual, X discreto); fechar no X cai no desenho. Menu (…): Salvar desenho, Meus Desenhos, Desfazer, Limpar.\n\nGambitTestBadge b32 · build de teste, etiqueta b32 no ícone · nunca vai pra loja",
+      "pt-BR": "Neon: onboarding de 3 telas + paywall numa tela só (sem rolar, selo Melhor valor no anual, X discreto); fechar no X cai no desenho. Menu (…): Salvar desenho, Meus Desenhos, Desfazer, Limpar.\n\nGambitTestBadge b32 · build de teste, etiqueta b32 no ícone · nunca vai pra loja"
+    },
+    "read_at": "2026-12-08T22:01:52-0300",
+    "app": "Neon",
+    "commit": "b5b0eb148e341586076afc6e4a8bbee47d3a2b72",
+    "export_compliance": "plist",
+    "notification": "não enviado (409)",
+    "what_to_test_locales": [
+      "en-US",
+      "pt-BR"
+    ]
+  },
+  "iPhotos": {
+    "app_id": "1517929511",
+    "build_id": "8761eedc-49e7-4120-97dc-6e1a30dac496",
+    "build": "36",
+    "version": "30",
+    "processingState": "VALID",
+    "buildAudienceType": "INTERNAL_ONLY",
+    "usesNonExemptEncryption": false,
+    "expirationDate": "2027-03-08T17:18:47-08:00",
+    "internalBuildState": "IN_BETA_TESTING",
+    "group": {
+      "id": "6d3f3a10-f384-4267-ba8d-ad95ff78806c",
+      "name": "João",
+      "isInternalGroup": true,
+      "build_in_group": true,
+      "joao_in_group": true
+    },
+    "whatToTest": {
+      "en-US": "iPhotos 1.10.0 (onboarding/paywall) + correção do carrossel: testar o carrossel com uma panorama: abre inteira, slides nítidos\n\nGambitTestBadge b36 · build de teste, etiqueta b36 no ícone · nunca vai pra loja",
+      "pt-BR": "iPhotos 1.10.0 (onboarding/paywall) + correção do carrossel: testar o carrossel com uma panorama: abre inteira, slides nítidos\n\nGambitTestBadge b36 · build de teste, etiqueta b36 no ícone · nunca vai pra loja"
+    },
+    "read_at": "2026-12-08T22:29:08-0300",
+    "app": "iPhotos",
+    "commit": "40ffdc410fa1e34bf78f1baffcef03148891210f",
+    "export_compliance": "plist",
+    "notification": "não enviado (409)",
+    "what_to_test_locales": [
+      "en-US",
+      "pt-BR"
+    ]
+  },
+  "Hair Schedule": {
+    "app_id": "6771595616",
+    "build_id": "5416e480-e4f2-4512-88a7-500eeac15d71",
+    "build": "9",
+    "version": "1.3.0",
+    "processingState": "VALID",
+    "buildAudienceType": "INTERNAL_ONLY",
+    "usesNonExemptEncryption": false,
+    "expirationDate": "2027-03-08T17:50:57-08:00",
+    "internalBuildState": "IN_BETA_TESTING",
+    "group": {
+      "id": "59192786-c17d-4371-b7b3-d3044cc10d49",
+      "name": "João",
+      "isInternalGroup": true,
+      "build_in_group": true,
+      "joao_in_group": true
+    },
+    "whatToTest": {
+      "pt-BR": "Hair Schedule 1.3.0: onboarding de 2 telas → paywall fechável → questionário completo de 7 perguntas → dias de lavagem → cronograma; Meu cronograma sem rolagem horizontal\n\nGambitTestBadge b9 · build de teste, etiqueta b9 no ícone · nunca vai pra loja"
+    },
+    "read_at": "2026-12-08T22:53:15-0300",
+    "app": "Hair Schedule",
+    "commit": "de115f10ba2c935aee244bcd510479c7f2c6de4d",
+    "export_compliance": "plist",
+    "notification": "não enviado (409)",
+    "what_to_test_locales": [
+      "pt-BR"
+    ]
+  },
+  "WTMP": {
+    "app_id": "6793906680",
+    "build_id": "2e87bcd0-1d3c-41be-b7b3-5cdac8726520",
+    "build": "15",
+    "version": "1.1",
+    "processingState": "VALID",
+    "buildAudienceType": "INTERNAL_ONLY",
+    "usesNonExemptEncryption": false,
+    "expirationDate": "2027-03-08T18:38:31-08:00",
+    "internalBuildState": "IN_BETA_TESTING",
+    "group": {
+      "id": "94c6b947-d9fb-4047-906e-874ab1538b75",
+      "name": "João",
+      "isInternalGroup": true,
+      "build_in_group": true,
+      "joao_in_group": true
+    },
+    "whatToTest": {
+      "en-US": "WTMP 1.1: onboarding novo sem verde; foto do intruso com cadeado/Pro; vibração no alarme; pílula PRO\n\nGambitTestBadge b15 · build de teste, etiqueta b15 no ícone · nunca vai pra loja"
+    },
+    "read_at": "2026-12-08T23:40:10-0300",
+    "app": "WTMP",
+    "commit": "0d7d1ffc80e167dd754d8a844596087072e7b245",
+    "export_compliance": "plist",
+    "notification": "não enviado (403)",
+    "what_to_test_locales": [
+      "en-US"
+    ]
+  }
+}

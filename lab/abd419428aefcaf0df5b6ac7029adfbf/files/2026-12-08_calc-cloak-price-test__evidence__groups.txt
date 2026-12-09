@@ -1,0 +1,14 @@
+=== Calc+ · produto testado calcanual
+  TESTE Tier 1 (31): 30d US$ 479 (37%) · 90d US$ 1247 (32%) · US$/1k dl 30d 1211 / 90d 1097 · calcanual 30d US$ 253 / 90d US$ 579
+      pós-16/10 (53 d): dl 695 · pagantes 19 (27.3/1k) · anuais 13 (18.7/1k) → por 28 d: 6.9 anuais, 10.0 pagantes
+  CONTROLE LatAm hispânica (17): 30d US$ 268 (21%) · 90d US$ 796 (20%) · US$/1k dl 30d 1111 / 90d 938 · calcanual 30d US$ 139 / 90d US$ 440
+      pós-16/10 (53 d): dl 453 · pagantes 10 (22.1/1k) · anuais 6 (13.2/1k) → por 28 d: 3.2 anuais, 5.3 pagantes
+  BR (fica, controle 2): 30d US$ 544 (42%) · 90d US$ 1780 (46%) · US$/1k dl 30d 279 / 90d 280 · calcanual 30d US$ 222 / 90d US$ 864
+      pós-16/10 (53 d): dl 3685 · pagantes 40 (10.9/1k) · anuais 19 (5.2/1k) → por 28 d: 10.0 anuais, 21.1 pagantes
+=== Cloak · produto testado applock.pro.yearly
+  TESTE EUA: 30d US$ 463 (35%) · 90d US$ 1042 (33%) · US$/1k dl 30d 546 / 90d 495 · applock.pro.yearly 30d US$ 289 / 90d US$ 680
+      pós-16/10 (53 d): dl 1401 · pagantes 40 (28.6/1k) · anuais 31 (22.1/1k) → por 28 d: 16.4 anuais, 21.1 pagantes
+  CONTROLE resto do Tier 1 (27): 30d US$ 312 (23%) · 90d US$ 767 (24%) · US$/1k dl 30d 346 / 90d 256 · applock.pro.yearly 30d US$ 153 / 90d US$ 400
+      pós-16/10 (53 d): dl 1979 · pagantes 19 (9.6/1k) · anuais 13 (6.6/1k) → por 28 d: 6.9 anuais, 10.0 pagantes
+  fora (CN, VN, LatAm, BR, CA, AU, NZ...): 30d US$ 559 (42%) · 90d US$ 1349 (43%) · US$/1k dl 30d 224 / 90d 188 · applock.pro.yearly 30d US$ 284 / 90d US$ 725
+      pós-16/10 (53 d): dl 4411 · pagantes 36 (8.2/1k) · anuais 23 (5.2/1k) → por 28 d: 12.2 anuais, 19.0 pagantes

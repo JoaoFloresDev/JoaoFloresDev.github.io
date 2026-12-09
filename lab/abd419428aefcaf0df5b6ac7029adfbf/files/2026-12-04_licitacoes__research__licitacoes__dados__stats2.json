@@ -1,0 +1,290 @@
+{
+ "transporte": {
+  "n": 67,
+  "orgaos": 63,
+  "fornecedores": 60,
+  "p25": 18650,
+  "med": 63900,
+  "p75": 292555,
+  "top3": 0.13,
+  "top": [
+   {
+    "cnpj": "02310921000186",
+    "nome": "IEM-INSTITUTO DE ESTUDOS MUNICIPAIS",
+    "n": 5,
+    "orgaos": 5
+   },
+   {
+    "cnpj": "35516399000142",
+    "nome": "FROTUS SISTEMAS",
+    "n": 2,
+    "orgaos": 2
+   },
+   {
+    "cnpj": "10757529000108",
+    "nome": "MACIEL CONSULTORES S/S",
+    "n": 2,
+    "orgaos": 2
+   },
+   {
+    "cnpj": "03310881000216",
+    "nome": "TRANSPORTE COLETIVO SAO BENTO LTDA",
+    "n": 2,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "10548533000166",
+    "nome": "G&T CONTROLLER LTDA ME",
+    "n": 1,
+    "orgaos": 1
+   }
+  ],
+  "le_disp": 0.55,
+  "ex": [
+   "Contratação de empresa para locação de sistema informatizado, software de gestão educacional e planejamento pe",
+   "CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO E INSTALAÇÃO DE SISTEMA DE MONITORAMENTO INTERNO DESTINADO AOS VEÍCULOS ",
+   "Contratação da empresa Jacareí Transporte Urbano Ltda., inscrita no CNPJ sob o nº 61.318.333/0001-58, visando ",
+   "Contratação de sistema informatizado especializado, integrado e multifuncional para a gestão do Transporte Esc"
+  ]
+ },
+ "ouvidoria": {
+  "n": 72,
+  "orgaos": 72,
+  "fornecedores": 52,
+  "p25": 18600,
+  "med": 30000,
+  "p75": 60000,
+  "top3": 0.18,
+  "top": [
+   {
+    "cnpj": "12319369000140",
+    "nome": "WEBNETS SOLUCOES - EIRELI",
+    "n": 6,
+    "orgaos": 6
+   },
+   {
+    "cnpj": "19625833000176",
+    "nome": "1 DOC TECNOLOGIA S/A",
+    "n": 4,
+    "orgaos": 4
+   },
+   {
+    "cnpj": "29127642000138",
+    "nome": "CETASP CENTRO DE TECNOLOGIA E ASSESSORIA PUBLICA L",
+    "n": 3,
+    "orgaos": 3
+   },
+   {
+    "cnpj": "35785784000195",
+    "nome": "JULIO MATEUS DE OLIVEIRA GOIS 06075941444",
+    "n": 3,
+    "orgaos": 3
+   },
+   {
+    "cnpj": "07673796000192",
+    "nome": "WEBLINE SOFTWARE LTDA EPP",
+    "n": 3,
+    "orgaos": 3
+   }
+  ],
+  "le_disp": 0.79,
+  "ex": [
+   "CONTRATAÇÃO DE EMPRESA DO RAMO PERTINENTE PARA LOCAÇÃO DE SOFTWARE PARA CONTROLE DO PROCESSO LEGISLATIVO, ATRA",
+   "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA MANUTENÇÃO PREVENTIVA, CORRETIVA E ADAPTATIVA DE WEBSITE INSTITUCION",
+   "CONTRATAÇÃO DE SERVIÇOS DE LICENÇA E USO DE SISTEMA INFORMATIZADO DE FUNCIONAMENTO INTEGRADO, DE FORMA A ASSEG",
+   "SERVIÇOS DE CONSULTORIA TÉCNICA ESPECIALIZADA EM APOIO A OUVIDORIA DISPONDO DE SOFTWARE DE OUVIDORIA COM APLIC"
+  ]
+ },
+ "app_cidadao": {
+  "n": 21,
+  "orgaos": 20,
+  "fornecedores": 18,
+  "p25": 54452,
+  "med": 106000,
+  "p75": 540000,
+  "top3": 0.29,
+  "top": [
+   {
+    "cnpj": "40998734000126",
+    "nome": "TOP DOWN CONSULTORIA LTDA",
+    "n": 2,
+    "orgaos": 2
+   },
+   {
+    "cnpj": "59558411000140",
+    "nome": "COOPERATIVA UNIAO SERV DOS TAXISTAS AUTONOMOS DE S",
+    "n": 2,
+    "orgaos": 2
+   },
+   {
+    "cnpj": "79391157000145",
+    "nome": "MISERVI ADMINISTRADORA DE SERVICOS LTDA ME",
+    "n": 2,
+    "orgaos": 2
+   },
+   {
+    "cnpj": "53680309000136",
+    "nome": "PROSIPE TECHNOLOGY CORPORATION LTDA",
+    "n": 1,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "65099435000180",
+    "nome": "OCTON CONSULTORIA E SOLUCOES INTEGRADAS LTDA",
+    "n": 1,
+    "orgaos": 1
+   }
+  ],
+  "le_disp": 0.48,
+  "ex": [
+   "Contratação de pessoa jurídica para fornecimento de cessão de direito de uso do Aplicativo Mobby e Hospedagem ",
+   "Contratação de empresa para a prestação dos serviços de gestão estratégica arquivísticas de processos administ",
+   "CONTRATACAO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO IMPLANTACAO CONFIGURACAO E SUPORTE DE PLATAFORMA DIGITA",
+   "CONTRATAÇÃO DA EMPRESA GRIFON DIGITAL SERVIÇOS EPP, PARA FORNECIMENTO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE R"
+  ]
+ },
+ "frequencia_escolar": {
+  "n": 6,
+  "orgaos": 6,
+  "fornecedores": 6,
+  "p25": 3653,
+  "med": 111684,
+  "p75": 1585639,
+  "top3": 0.5,
+  "top": [
+   {
+    "cnpj": "39419358000199",
+    "nome": "JOEL VIEIRA DALBERTO 02502688094",
+    "n": 1,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "11723039000234",
+    "nome": "FLORI SOARES BRITO",
+    "n": 1,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "52625847000165",
+    "nome": "SMART EDU LTDA",
+    "n": 1,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "00950386000100",
+    "nome": "STELMAT TELEINFORMATICA LTDA",
+    "n": 1,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "08940383000190",
+    "nome": "ESCOLA DE GESTAO PUBLICA MUNICIPAL - EGEM",
+    "n": 1,
+    "orgaos": 1
+   }
+  ],
+  "le_disp": 0.5,
+  "ex": [
+   "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇO DE SISTEMA DIGITAL DE CHAMADA ESCOLAR PARA AS EMEIS E EMEBS DA",
+   "A aquisicao e necessaria para a substituicao imediata das baterias do onibus placa IXX 8054 Caminho da Escola ",
+   "Contratação de solução tecnológica integrada para gestão educacional e controle de frequência escolar mediante",
+   "CONTRATAÇÃO, POR MEIO DE ADESÃO À ATA DE REGISTRO DE PREÇOS DECORRENTE DO PREGÃO ELETRÔNICO/REGISTRO DE PREÇOS"
+  ]
+ },
+ "turismo": {
+  "n": 35,
+  "orgaos": 29,
+  "fornecedores": 31,
+  "p25": 7989,
+  "med": 19200,
+  "p75": 47950,
+  "top3": 0.2,
+  "top": [
+   {
+    "cnpj": "31423720000193",
+    "nome": "DESTINOS INTELIGENTES TI LTDA",
+    "n": 3,
+    "orgaos": 3
+   },
+   {
+    "cnpj": "13700314000149",
+    "nome": "AGRO FERRAGEM MANOTACO LTDA",
+    "n": 2,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "14769245000192",
+    "nome": "ASSESI BRASIL LTDA",
+    "n": 2,
+    "orgaos": 2
+   },
+   {
+    "cnpj": "20998254000158",
+    "nome": "EDMAR VIEIRA DE ALMEIDA",
+    "n": 1,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "18806639000124",
+    "nome": "SLM CONSTRUÇÕES E SERVIÇOS SUSTENTÁVEIS LTDA",
+    "n": 1,
+    "orgaos": 1
+   }
+  ],
+  "le_disp": 0.86,
+  "ex": [
+   "Contratação de empresa especializada para prestação de serviços de consultoria e elaboração de projetos para a",
+   "CONTRATAÇÃO DE EMPRESA PARA ELABORAÇÃO DE PROJETOS E EXECUÇÃO DO PORTAL TURÍSTICO DE TIMBÓ, SITUADO NA RODOVIA",
+   "Contratacao de empresa especializada para desenvolvimento, implantacao, licenciamento de uso, hospedagem e man",
+   "CONTRATAÇÃO DIRETA, POR INEXIGIBILIDADE DE LICITAÇÃO, DA PESSOA JURÍDICA DE DIREITO PRIVADO DESTINOS INTELIGEN"
+  ]
+ },
+ "agendamento_saude": {
+  "n": 7,
+  "orgaos": 7,
+  "fornecedores": 7,
+  "p25": 12943,
+  "med": 30000,
+  "p75": 37500,
+  "top3": 0.43,
+  "top": [
+   {
+    "cnpj": "03474672000127",
+    "nome": "MARIA DE FATIMA AGUIAR DOS SANTOS NEVES",
+    "n": 1,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "29551662000131",
+    "nome": "29.551.662 JOSE OTALICIO CATUNDA MAGALHAES",
+    "n": 1,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "27048712000137",
+    "nome": "MB ASSESSORIA E CONSULTORIA LTDA",
+    "n": 1,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "50363012000159",
+    "nome": "THE BUNKER DESENVOLVIMENTO E TECNOLOGIA LTDA",
+    "n": 1,
+    "orgaos": 1
+   },
+   {
+    "cnpj": "07517227000158",
+    "nome": "SGS GESTÃO EM INFORMÁTICA LTDA",
+    "n": 1,
+    "orgaos": 1
+   }
+  ],
+  "le_disp": 0.86,
+  "ex": [
+   "contratação de empresa especializada para fornecimento de licença de uso mensal, implantação, suporte técnico,",
+   "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE APOIO OPERACIONAL E SUPORTE TÉCNICO PARA GE",
+   "Contratação de empresa especializada para fornecimento de sistema informatizado online de gestão, controle e a",
+   "Contratação de pessoa jurídica especializada, detentora de exclusividade devidamente comprovada, para a presta"
+  ]
+ }
+}

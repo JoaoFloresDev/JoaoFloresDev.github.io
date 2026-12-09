@@ -1,0 +1,390 @@
+[
+ {
+  "contrato": "75904524000106-2-000152/2024",
+  "orgao": "MUNICIPIO DE CAMPO MOURAO",
+  "fornecedor": "BLUEWAYS - TECNOLOGIA DA INFORMAÇÃO LTDA",
+  "valor": 3500.0,
+  "ini": "2024-11-04",
+  "fim": "2026-02-02",
+  "obj": "SOLICITO ABERTURA DE CONTRATAÇÃO DE EMPRESA PARA CESSÃO DE USO DE LICENÇA DE PROGRAMA DE DIAGRAMAÇÃO DE SINALIZAÇÃO VERTICAL, PLACAPRO, MODO LOCAÇÃO, PELO PERÍO",
+  "termos": []
+ },
+ {
+  "contrato": "46137444000174-2-001721/2024",
+  "orgao": "MUNICIPIO DE AGUDOS",
+  "fornecedor": "SH3 INFORMATICA LTDA",
+  "valor": 15000.0,
+  "ini": "2024-06-27",
+  "fim": "2025-06-27",
+  "obj": "A presente licitação tem por objeto a contratação de empresa especializada para a Locação de Softwares mediante \"Cessão de direito de uso de softwares\", destina",
+  "termos": []
+ },
+ {
+  "contrato": "87564381000110-2-000116/2024",
+  "orgao": "MUNICIPIO DE IBIRUBA",
+  "fornecedor": "NTI BRASIL SOLUCOES LTDA",
+  "valor": 26840.0,
+  "ini": "2024-11-04",
+  "fim": "2025-11-03",
+  "obj": "Contratação de serviços de tecnologia da informação e comunicação de licença de Revit e AutoCAD LT, softwares desenvolvidos pela AUTODESK, para produção, edição",
+  "termos": []
+ },
+ {
+  "contrato": "00955107000193-2-000325/2024",
+  "orgao": "FUNDACAO MUNICIPAL DE SAUDE DE RIO CLARO",
+  "fornecedor": "CONAM CONSULT. ADM. MUNIC. LTDA.",
+  "valor": 4566000.0,
+  "ini": "2024-10-30",
+  "fim": "2029-10-29",
+  "obj": "DESPESAS COM LICENCA DE SOFTWARE",
+  "termos": [
+   {
+    "n": "29",
+    "tipo": "Termo de Apostilamento",
+    "prazo": false,
+    "acresc": false,
+    "reaj": true,
+    "fim": null,
+    "valor": 0.0,
+    "obj": "DESPESAS COM LICENCA DE SOFTWARE "
+   }
+  ]
+ },
+ {
+  "contrato": "03155934000190-2-000199/2024",
+  "orgao": "MUNICIPIO DE NAVIRAI",
+  "fornecedor": "GENESIS COMERCIO E TECNOLOGIA LTDA",
+  "valor": 74000.0,
+  "ini": "2024-10-21",
+  "fim": "2025-10-21",
+  "obj": "CONTRATACAO DE EMPRESA ESPECIALIZADA PARA LICENCIAMENTO E INSTALACAO DE SOFTWARE DE GESTAO CONFORME TERMO DE REFERENCIA EM ATENDIMENTO A SOLICITACAO DA GERENCIA",
+  "termos": []
+ },
+ {
+  "contrato": "50513589000108-2-000070/2024",
+  "orgao": "CAMARA MUNICIPAL DE AMERICO BRASILIENSE",
+  "fornecedor": "I T SISTEMAS ELETRONICOS E INFORMATIZADOS LTDA",
+  "valor": 58800.0,
+  "ini": "2024-10-24",
+  "fim": "2025-10-23",
+  "obj": "Contratação de serviços continuados de informática e aquisição de licença de uso por tempo determinado para sistema de automação dos trabalhos legislativos em p",
+  "termos": [
+   {
+    "n": "ADT 001/2025",
+    "tipo": "Termo Aditivo",
+    "prazo": true,
+    "acresc": false,
+    "reaj": true,
+    "fim": "2026-10-23",
+    "valor": 61839.96,
+    "obj": "Serviços continuados de informática e aquisição de licença de uso por tempo determinado para sistema de automação dos tr"
+   },
+   {
+    "n": "ADT002/2026",
+    "tipo": "Termo Aditivo",
+    "prazo": true,
+    "acresc": false,
+    "reaj": true,
+    "fim": "2027-10-23",
+    "valor": 64449.6,
+    "obj": "Serviços continuados de informática e aquisição de licença de uso por tempo determinado para sistema de automação dos tr"
+   }
+  ]
+ },
+ {
+  "contrato": "75732057000184-2-000421/2024",
+  "orgao": "MUNICIPIO DE CAMBE",
+  "fornecedor": "FOUR INFO DESENVOLVIMENTO DE SOFTWARE LTDA",
+  "valor": 9520.0,
+  "ini": "2024-10-30",
+  "fim": "2027-08-30",
+  "obj": "Contratação de pessoa jurídica especializada no fornecimento de software de simulador de benefícios previdenciários conforme regras de estabelecidas na Lei Comp",
+  "termos": []
+ },
+ {
+  "contrato": "52742236000105-2-000013/2024",
+  "orgao": "FUNDACAO EDUCACIONAL GUACUANA",
+  "fornecedor": "MDS CURSOS E CONCURSOS LTDA.",
+  "valor": 43437.5,
+  "ini": "2024-10-21",
+  "fim": "2025-09-29",
+  "obj": "REFERE-SE A AQUISIÇÃO DE PLATAFORMA DIGITAL DE ENSINO COMPLEMENTAR, E-LEARNING, PARA O CURSO DE MEDICINA DA FACULDADE MUNICIPAL PROFESSOR FRANCO MONTORO",
+  "termos": []
+ },
+ {
+  "contrato": "08144784000133-2-000040/2024",
+  "orgao": "MUNICIPIO DE NOVA CRUZ",
+  "fornecedor": "AGIR CONSULTORIA E ASSESSORIA LTDA",
+  "valor": 32000.0,
+  "ini": "2024-10-24",
+  "fim": "2025-02-24",
+  "obj": "Contratação de empresa especializada na prestação de serviços de consultoria e assessoria técnica para acompanhamento e monitoramento dos sistemas do Ministério",
+  "termos": []
+ },
+ {
+  "contrato": "15224648000119-2-000033/2024",
+  "orgao": "INSTITUTO DE PREVIDENCIA MUNICIPAL DE ITAPEVA - IPMI",
+  "fornecedor": "PAULO EDUARDO SANTOS DE MORAIS",
+  "valor": 12250.0,
+  "ini": "2024-06-18",
+  "fim": "2024-07-17",
+  "obj": "DESENVOLVIMENTO DE SOFTWARE P/ EXECUCAO E PROCESSAMENTO DA ELEICAO DOS CONSELHOS",
+  "termos": []
+ },
+ {
+  "contrato": "13249131000159-2-000004/2024",
+  "orgao": "ENTRE RIOS CAMARA DE VEREADORES GABINETE PRESIDENTE",
+  "fornecedor": "PROCONTA CONTABILIDADE",
+  "valor": 35000.0,
+  "ini": "2024-11-05",
+  "fim": "2025-01-05",
+  "obj": "Prestação de serviços na orientação dos atos de encerramento de mandato, os quais digam respeito a assuntos financeiros/orçamentários, patrimônio e servidores p",
+  "termos": []
+ },
+ {
+  "contrato": "18291385000159-2-000043/2024",
+  "orgao": "MUNICIPIO DE NOVA SERRANA",
+  "fornecedor": "3F LTDA",
+  "valor": 6394.0,
+  "ini": "2024-11-04",
+  "fim": "2025-11-04",
+  "obj": "AQUISIÇÃO DE LICENÇAA ANUAL DO SOFTWARE PRÇAFASCIO PARA ATENDIMENTO AOS DEPARTAMENTOS DE ENGENHARIA, ESPECIALMENTE A DIVISÃO DE ENGENHARIA DA SECRETARIA MUNICIP",
+  "termos": [
+   {
+    "n": "1",
+    "tipo": "Termo Aditivo",
+    "prazo": true,
+    "acresc": false,
+    "reaj": false,
+    "fim": "2026-11-04",
+    "valor": null,
+    "obj": "AQUISIÇÃO DE LICENÇAA ANUAL DO SOFTWARE PRÇAFASCIO PARA ATENDIMENTO AOS DEPARTAMENTOS DE ENGENHARIA, ESPECIALMENTE A DIV"
+   },
+   {
+    "n": "2",
+    "tipo": "Termo Aditivo",
+    "prazo": false,
+    "acresc": true,
+    "reaj": false,
+    "fim": null,
+    "valor": 6720.7,
+    "obj": "AQUISIÇÃO DE LICENÇAA ANUAL DO SOFTWARE PRÇAFASCIO PARA ATENDIMENTO AOS DEPARTAMENTOS DE ENGENHARIA, ESPECIALMENTE A DIV"
+   }
+  ]
+ },
+ {
+  "contrato": "19259951000108-2-000061/2024",
+  "orgao": "MUNICIPIO DE CAPELA NOVA",
+  "fornecedor": "R G SISTEMA E INOVACAO LTDA",
+  "valor": 17989.92,
+  "ini": "2024-01-12",
+  "fim": "2025-01-12",
+  "obj": "LOCAÇÃO DE SOFTWARE PERSONALIZÁVEL PARA GESTÃO DA INFORMAÇÃO ESCOLAR",
+  "termos": []
+ },
+ {
+  "contrato": "04873600000115-2-000006/2024",
+  "orgao": "MUNICIPIO DE AUGUSTO CORREA",
+  "fornecedor": "ERGON DESENVOLVIMENTO DE SISTEMAS DE INFORMATICA LTDA",
+  "valor": 120000.0,
+  "ini": "2024-10-31",
+  "fim": "2025-10-31",
+  "obj": "Contratação de serviços de software de sistema de Gestão Planejada e Avaliação Escolar na rede municipal de ensino, compreendendo: Implantação, Licenciamento, M",
+  "termos": []
+ },
+ {
+  "contrato": "13915632000127-2-000150/2024",
+  "orgao": "MUNICIPIO DE JUAZEIRO",
+  "fornecedor": "ANTONIO RODRIGUES DE ALMEIDA JUNIOR 01310697566",
+  "valor": 39610.0,
+  "ini": "2024-10-30",
+  "fim": "2025-10-30",
+  "obj": "CONTRATA«ÃO DE EMPRESA PARA FORNECIMENTOS LICEN«A DE SOFTWARE LEITOR, EDITOR E CONVERSOR FORMATO PDF, LICEN«A HOSPEDAGEM SITE EM NUVEM, E LICEN«A PARA SERVI«O D",
+  "termos": []
+ },
+ {
+  "contrato": "04279238000159-2-000120/2024",
+  "orgao": "MUNICIPIO DE JARU",
+  "fornecedor": "METRICA TECNOLOGIA LTDA",
+  "valor": 11010.0,
+  "ini": "2024-11-04",
+  "fim": "2027-11-04",
+  "obj": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DE SERVIÇOS CONTÍNUOS EM LOCAÇÃO DE SOFTWARE PARA MAPEAMENTO, para atender as necessidades da Secretaria Municipal De Admin",
+  "termos": []
+ },
+ {
+  "contrato": "46634200000105-2-000073/2024",
+  "orgao": "MUNICIPIO DE ITAI",
+  "fornecedor": "PLACARSOFT GESTAO DE ESPORTES",
+  "valor": 11997.6,
+  "ini": "2024-11-05",
+  "fim": "2029-11-05",
+  "obj": "EMPRESA ESPECIALIZADA EM SISTEMA DE GESTAO ESPORTIVA",
+  "termos": []
+ },
+ {
+  "contrato": "45786159000111-2-000132/2024",
+  "orgao": "MUNICIPIO DE IRACEMAPOLIS",
+  "fornecedor": "PRO-RAD CONSULTORES EM RADIOPROTEÇÃO S/S LTDA.",
+  "valor": 1656.0,
+  "ini": "2024-11-15",
+  "fim": "2025-11-15",
+  "obj": "Contratação de empresa especializada na prestação de serviço de dosimetria de radiação ionizante e concessão de direito de uso de porta dosimetros pelo período ",
+  "termos": []
+ },
+ {
+  "contrato": "41479569000169-2-000001/2023",
+  "orgao": "MUNICIPIO DE ROSARIO",
+  "fornecedor": "J3A SOLUÇÕES LTDA",
+  "valor": 24324.0,
+  "ini": "2023-01-12",
+  "fim": "2023-07-12",
+  "obj": "contratação de empresa especializada na implantação e assistência técnica remota de sistema de gestão comercial, com módulos de negociação de débito, convênio d",
+  "termos": [
+   {
+    "n": "01/2023",
+    "tipo": "Termo Aditivo",
+    "prazo": true,
+    "acresc": false,
+    "reaj": true,
+    "fim": "2023-12-12",
+    "valor": 0.0,
+    "obj": "Termo de Aditivo a alteração das CLÁUSULAS SEGUNDA E TERCEIRA do Contrato no 02/2023, por interesse recíproco DO PREÇO, "
+   }
+  ]
+ },
+ {
+  "contrato": "51351724000110-2-000009/2024",
+  "orgao": "RIOLANDIA CAMARA MUNICIPAL",
+  "fornecedor": "ASTHAR INFORMATICA LTDA",
+  "valor": 14850.0,
+  "ini": "2024-10-24",
+  "fim": "2025-10-23",
+  "obj": "Contratação pela CÂMARA MUNICIPAL de empresa para a prestação de serviços técnicos especializados para a atualização da biblioteca digital contendo o acervo da ",
+  "termos": [
+   {
+    "n": "06/2025",
+    "tipo": "Termo Aditivo",
+    "prazo": true,
+    "acresc": false,
+    "reaj": true,
+    "fim": "2026-10-23",
+    "valor": 15600.0,
+    "obj": "O presente termo aditivo tem por objeto a prorrogação do prazo de vigência do Contrato nº 05/2024, 1º Termo Aditivo, por"
+   }
+  ]
+ },
+ {
+  "contrato": "13655436000160-2-000098/2024",
+  "orgao": "MUNICIPIO DE SAO DESIDERIO",
+  "fornecedor": "GE CONSULTORIA PUBLICA LTDA",
+  "valor": 728000.0,
+  "ini": "2024-10-11",
+  "fim": "2029-10-11",
+  "obj": "Contratação de empresa especializada para a locação de software que permita a elaboração do planejamento anual de contratações do município, incluindo modelos d",
+  "termos": []
+ },
+ {
+  "contrato": "29172467000109-2-000052/2024",
+  "orgao": "MUNICIPIO DE ANGRA DOS REIS",
+  "fornecedor": "DISNIBRA COMERCIO E ASSISTENCIA TECNICA LTDA",
+  "valor": 1055988.0,
+  "ini": "2024-08-30",
+  "fim": "2025-08-29",
+  "obj": "Contratação de Empresa Especializada na Prestação de Serviço de Tecnologia Informatizada para Implantação de Controle de Registro Eletrônico de Ponto de Biometr",
+  "termos": []
+ },
+ {
+  "contrato": "44730331000152-2-000071/2024",
+  "orgao": "MUNICIPIO DE COSMOPOLIS",
+  "fornecedor": "Camptecnica Comercio de Relogios de Ponto Ltda",
+  "valor": 63800.0,
+  "ini": "2024-10-30",
+  "fim": "2025-10-29",
+  "obj": "Contratação de empresa especializada na locação de Registro de Ponto com biometria, incluindo locação de hardwares (com backup e peças) e software 100% WEB (com",
+  "termos": [
+   {
+    "n": "1762953509853-000023/2024-1",
+    "tipo": "Termo Aditivo",
+    "prazo": false,
+    "acresc": true,
+    "reaj": false,
+    "fim": null,
+    "valor": 0.0,
+    "obj": "1º TERMO ADITIAMENTO 5,17"
+   }
+  ]
+ },
+ {
+  "contrato": "03061303000102-2-000057/2024",
+  "orgao": "CENTRO UNIVERSITARIO DE ADAMANTINA - UNIFAI",
+  "fornecedor": "1DOC TECNOLOGIA S.A",
+  "valor": 21600.0,
+  "ini": "2024-10-30",
+  "fim": "2025-10-30",
+  "obj": "CONTRATAÇÃO DE LICENÇA MENSAL DE SISTEMAS INFORMATIZADOS EM FORMATO SAAS PARA GERENCIAMENTO ELETRÔNICO DE DOCUMENTOS MULTIUSO PARA O CENTRO UNIVERSITÁRIO DE ADA",
+  "termos": [
+   {
+    "n": "1",
+    "tipo": "Termo Aditivo",
+    "prazo": true,
+    "acresc": false,
+    "reaj": true,
+    "fim": "2026-10-30",
+    "valor": null,
+    "obj": "CONTRATAÇÃO DE LICENÇA MENSAL DE SISTEMAS INFORMATIZADOS EM FORMATO SAAS PARA GERENCIAMENTO ELETRÔNICO DE DOCUMENTOS MUL"
+   },
+   {
+    "n": "2",
+    "tipo": "Termo Aditivo",
+    "prazo": true,
+    "acresc": false,
+    "reaj": true,
+    "fim": "2027-10-30",
+    "valor": null,
+    "obj": "CONTRATAÇÃO DE LICENÇA MENSAL DE SISTEMAS INFORMATIZADOS EM FORMATO SAAS PARA GERENCIAMENTO ELETRÔNICO DE DOCUMENTOS MUL"
+   }
+  ]
+ },
+ {
+  "contrato": "95639472000103-2-000030/2024",
+  "orgao": "MUNICIPIO DE NOVO ITACOLOMI",
+  "fornecedor": "IDS DESENVOLVIMENTO DE SOFTWARE E ASSESSORIA LTDA",
+  "valor": 72728.0,
+  "ini": "2024-11-05",
+  "fim": "2024-11-05",
+  "obj": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE LICENÇA DE USO DE SISTEMA DE GESTÃO PÚBLICA DESTINADO À SECRETARIA MUNICIPAL DE SAÚDE DE NOVO ITACOLOMI - P",
+  "termos": []
+ },
+ {
+  "contrato": "96484134000102-2-000067/2024",
+  "orgao": "INSTITUTO DE PREVIDENCIA DO MUNICIPIO DE JACAREI",
+  "fornecedor": "GEPREV SOLUCOES INTELIGENTES LTDA",
+  "valor": 36050.0,
+  "ini": "2024-11-01",
+  "fim": "2027-10-31",
+  "obj": "Contratação de empresa especializada para Instalação, Migração, Implantação, Customização de Demandas e Melhorias, Treinamento aos Usuários, Suporte Técnico, Ma",
+  "termos": [
+   {
+    "n": "1",
+    "tipo": "Termo Aditivo",
+    "prazo": true,
+    "acresc": false,
+    "reaj": false,
+    "fim": "2026-10-31",
+    "valor": 73998.86,
+    "obj": "Contratação de empresa especializada para Instalação, Migração, Implantação, Customização de Demandas e Melhorias, Trein"
+   },
+   {
+    "n": "4",
+    "tipo": "Termo Aditivo",
+    "prazo": true,
+    "acresc": false,
+    "reaj": false,
+    "fim": "2027-10-31",
+    "valor": 113163.5,
+    "obj": "Contratação de empresa especializada para Instalação, Migração, Implantação, Customização de Demandas e Melhorias, Trein"
+   }
+  ]
+ }
+]

@@ -1,0 +1,59 @@
+version {'displayVersion': '28', 'buildVersion': '28', 'displayName': '28 (28)'} device iPhone18,3 os {'displayVersion': '27.2.1', 'os': 'IOS', 'modificationState': 'UNMODIFIED', 'type': 'IOS', 'deviceType': 'MOBILE', 'displayName': 'iOS (27.2.1)'}
+EXC NSInvalidArgumentException *** -[AVAssetWriterInput initWithMediaType:outputSettings:sourceFormatHint:] AVVideoSettings dictionary must specify a positive width
+    CoreFoundation __exceptionPreprocess None None
+    libobjc.A.dylib objc_exception_throw None None
+    AVFCore -[AVAssetWriterInput initWithMediaType:outputSettings:sourceFormatHint:] None None
+    Draw In Air MetalVideoRecorder.init(outputURL:size:) AVAssetWriterInput.h None
+    Draw In Air ViewController.startRecording() MetalVideoRecorder.swift None
+    Draw In Air ViewController.recordTapped(_:) ViewController.swift 1241
+    Draw In Air <deduplicated_symbol> None None
+    UIKitCore -[UIApplication sendAction:to:from:forEvent:] None None
+    UIKitCore -[UIControl sendAction:to:forEvent:] None None
+    UIKitCore -[UIControl _sendActionsForEvents:withEvent:] None None
+    UIKitCore -[UIButton _sendActionsForEvents:withEvent:] None None
+    UIKitCore -[UIControl touchesEnded:withEvent:] None None
+    UIKitCore -[UIGestureDelayedEventComponentDispatcher sendDelayedTouches] None None
+    UIKitCore __39-[UIGestureEnvironment nodeCoordinator]_block_invoke_2 None None
+    Gestures __swift_memcpy8_8 None None
+    Gestures __swift_memcpy8_8 None None
+    Gestures __swift_memcpy8_8 None None
+    Gestures __swift_memcpy8_8 None None
+    Gestures __swift_memcpy8_8 None None
+    CoreFoundation __CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__ None None
+    CoreFoundation __CFRunLoopDoObservers None None
+    CoreFoundation __CFRunLoopRun None None
+    CoreFoundation _CFRunLoopRunSpecificWithOptions None None
+    GraphicsServices GSEventRunModal None None
+    UIKitCore UIApplicationMain None None
+THREAD None None
+    FirebaseCrashlytics FIRCLSProcessRecordAllThreads FIRCLSProcess.c 392
+    FirebaseCrashlytics FIRCLSProcessRecordAllThreads FIRCLSProcess.c 423
+    FirebaseCrashlytics FIRCLSHandler FIRCLSHandler.m 39
+    FirebaseCrashlytics __FIRCLSExceptionRecord_block_invoke FIRCLSException.mm 241
+    libdispatch.dylib _dispatch_client_callout None None
+    libdispatch.dylib _dispatch_lane_barrier_sync_invoke_and_complete None None
+    FirebaseCrashlytics FIRCLSExceptionRecord FIRCLSException.mm 243
+    FirebaseCrashlytics FIRCLSExceptionRecordNSException FIRCLSException.mm 127
+    FirebaseCrashlytics FIRCLSTerminateHandler() FIRCLSException.mm 410
+    libc++abi.dylib std::__terminate(void (*)()) None None
+    libc++abi.dylib __cxa_get_exception_ptr None None
+    libc++abi.dylib __cxa_init_primary_exception None None
+    libobjc.A.dylib objc_exception_throw None None
+    AVFCore -[AVAssetWriterInput initWithMediaType:outputSettings:sourceFormatHint:] None None
+    Draw In Air MetalVideoRecorder.init(outputURL:size:) AVAssetWriterInput.h 4310247616
+    Draw In Air ViewController.startRecording() MetalVideoRecorder.swift 4310297376
+    Draw In Air ViewController.recordTapped(_:) ViewController.swift 1241
+    Draw In Air <deduplicated_symbol> None None
+    UIKitCore -[UIApplication sendAction:to:from:forEvent:] None None
+    UIKitCore -[UIControl sendAction:to:forEvent:] None None
+    UIKitCore -[UIControl _sendActionsForEvents:withEvent:] None None
+    UIKitCore -[UIButton _sendActionsForEvents:withEvent:] None None
+    UIKitCore -[UIControl touchesEnded:withEvent:] None None
+    UIKitCore -[UIGestureDelayedEventComponentDispatcher sendDelayedTouches] None None
+    UIKitCore __39-[UIGestureEnvironment nodeCoordinator]_block_invoke_2 None None
+    Gestures __swift_memcpy8_8 None None
+    Gestures __swift_memcpy8_8 None None
+    Gestures __swift_memcpy8_8 None None
+    Gestures __swift_memcpy8_8 None None
+    Gestures __swift_memcpy8_8 None None
+breadcrumbs [{"eventTime": "2026-12-04T12:19:04.065Z", "title": "screen_view", "params": {"firebase_screen_class": "ViewController"}}]

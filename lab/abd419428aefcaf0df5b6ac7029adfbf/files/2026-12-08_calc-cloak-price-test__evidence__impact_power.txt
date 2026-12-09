@@ -1,0 +1,26 @@
+== Cloak EUA anual 19,99→29,99: 17.5 anuais/mês no teste · proceeds 16.99→25.49 · empate se a conversão cair 33%
+   conversão −  0% → US$    +149/mês
+   conversão − 10% → US$    +104/mês
+   conversão − 15% → US$     +82/mês
+   conversão − 20% → US$     +60/mês
+   conversão − 30% → US$     +15/mês
+   conversão − 33% → US$      +0/mês
+   conversão − 40% → US$     -30/mês
+   conversão − 50% → US$     -74/mês
+   D14: ~8 anuais no teste, 3 no controle · queda detectável (80% poder, 90% conf): pré/pós 57% · com controle 78%
+   D28: ~16 anuais no teste, 7 no controle · queda detectável (80% poder, 90% conf): pré/pós 48% · com controle 70%
+   D56: ~33 anuais no teste, 14 no controle · queda detectável (80% poder, 90% conf): pré/pós 41% · com controle 62%
+   D84: ~49 anuais no teste, 21 no controle · queda detectável (80% poder, 90% conf): pré/pós 39% · com controle 59%
+== Calc+ Tier 1 anual 23,99→29,99: 7.4 anuais/mês no teste · proceeds 19.38→25.80 · empate se a conversão cair 25%
+   conversão −  0% → US$     +47/mês
+   conversão − 10% → US$     +28/mês
+   conversão − 15% → US$     +19/mês
+   conversão − 20% → US$      +9/mês
+   conversão − 30% → US$     -10/mês
+   conversão − 25% → US$      +0/mês
+   conversão − 40% → US$     -29/mês
+   conversão − 50% → US$     -48/mês
+   D14: ~3 anuais no teste, 2 no controle · queda detectável (80% poder, 90% conf): pré/pós 72% · com controle 90%
+   D28: ~7 anuais no teste, 3 no controle · queda detectável (80% poder, 90% conf): pré/pós 63% · com controle 83%
+   D56: ~14 anuais no teste, 6 no controle · queda detectável (80% poder, 90% conf): pré/pós 56% · com controle 77%
+   D84: ~21 anuais no teste, 10 no controle · queda detectável (80% poder, 90% conf): pré/pós 53% · com controle 74%

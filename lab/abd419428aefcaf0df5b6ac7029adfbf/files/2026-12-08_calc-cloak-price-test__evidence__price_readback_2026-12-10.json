@@ -1,0 +1,802 @@
+[
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "ARE",
+  "current_price": "99.99",
+  "current_preserved": true,
+  "currency": "AED",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJBUkUiLCJwIjoiMTAzMTEifQ",
+   "price": "119.99",
+   "currency": "AED"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJBUkUiLCJwIjoiMTAzMTEifQ",
+    "price": "119.99",
+    "currency": "AED"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "AUS",
+  "current_price": "39.99",
+  "current_preserved": true,
+  "currency": "AUD",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJBVVMiLCJwIjoiMTAzMjYifQ",
+   "price": "49.99",
+   "currency": "AUD"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJBVVMiLCJwIjoiMTAzMjYifQ",
+    "price": "49.99",
+    "currency": "AUD"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "AUT",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJBVVQiLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJBVVQiLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "BEL",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJCRUwiLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJCRUwiLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "CAN",
+  "current_price": "29.99",
+  "current_preserved": true,
+  "currency": "CAD",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJDQU4iLCJwIjoiMTAyNzcifQ",
+   "price": "39.99",
+   "currency": "CAD"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJDQU4iLCJwIjoiMTAyNzcifQ",
+    "price": "39.99",
+    "currency": "CAD"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "CHE",
+  "current_price": "20.0",
+  "current_preserved": true,
+  "currency": "CHF",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJDSEUiLCJwIjoiMTAxNjgifQ",
+   "price": "25.0",
+   "currency": "CHF"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJDSEUiLCJwIjoiMTAxNjgifQ",
+    "price": "25.0",
+    "currency": "CHF"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "DEU",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJERVUiLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJERVUiLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "DNK",
+  "current_price": "199.0",
+  "current_preserved": true,
+  "currency": "DKK",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJETksiLCJwIjoiMTAxNDIifQ",
+   "price": "249.0",
+   "currency": "DKK"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJETksiLCJwIjoiMTAxNDIifQ",
+    "price": "249.0",
+    "currency": "DKK"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "ESP",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJFU1AiLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJFU1AiLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "FIN",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJGSU4iLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJGSU4iLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "FRA",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJGUkEiLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJGUkEiLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "GBR",
+  "current_price": "22.99",
+  "current_preserved": true,
+  "currency": "GBP",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJHQlIiLCJwIjoiMTAyMjcifQ",
+   "price": "29.99",
+   "currency": "GBP"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJHQlIiLCJwIjoiMTAyMjcifQ",
+    "price": "29.99",
+    "currency": "GBP"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "HKG",
+  "current_price": "188.0",
+  "current_preserved": true,
+  "currency": "HKD",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJIS0ciLCJwIjoiMTAxNDkifQ",
+   "price": "228.0",
+   "currency": "HKD"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJIS0ciLCJwIjoiMTAxNDkifQ",
+    "price": "228.0",
+    "currency": "HKD"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "IRL",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJJUkwiLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJJUkwiLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "ISR",
+  "current_price": "69.9",
+  "current_preserved": true,
+  "currency": "ILS",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJJU1IiLCJwIjoiMTAyOTgifQ",
+   "price": "99.9",
+   "currency": "ILS"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJJU1IiLCJwIjoiMTAyOTgifQ",
+    "price": "99.9",
+    "currency": "ILS"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "ITA",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJJVEEiLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJJVEEiLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "JPN",
+  "current_price": "4000",
+  "current_preserved": true,
+  "currency": "JPY",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJKUE4iLCJwIjoiMTAyODYifQ",
+   "price": "5000",
+   "currency": "JPY"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJKUE4iLCJwIjoiMTAyODYifQ",
+    "price": "5000",
+    "currency": "JPY"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "KOR",
+  "current_price": "39000",
+  "current_preserved": true,
+  "currency": "KRW",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJLT1IiLCJwIjoiMTAyOTUifQ",
+   "price": "49000",
+   "currency": "KRW"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJLT1IiLCJwIjoiMTAyOTUifQ",
+    "price": "49000",
+    "currency": "KRW"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "KWT",
+  "current_price": "23.99",
+  "current_preserved": true,
+  "currency": "USD",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJLV1QiLCJwIjoiMTAyMjcifQ",
+   "price": "29.99",
+   "currency": "USD"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJLV1QiLCJwIjoiMTAyMjcifQ",
+    "price": "29.99",
+    "currency": "USD"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "LUX",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJMVVgiLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJMVVgiLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "NLD",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJOTEQiLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJOTEQiLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "NOR",
+  "current_price": "299.0",
+  "current_preserved": true,
+  "currency": "NOK",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJOT1IiLCJwIjoiMTAxODcifQ",
+   "price": "399.0",
+   "currency": "NOK"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJOT1IiLCJwIjoiMTAxODcifQ",
+    "price": "399.0",
+    "currency": "NOK"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "NZL",
+  "current_price": "39.99",
+  "current_preserved": true,
+  "currency": "NZD",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJOWkwiLCJwIjoiMTAzMjYifQ",
+   "price": "49.99",
+   "currency": "NZD"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJOWkwiLCJwIjoiMTAzMjYifQ",
+    "price": "49.99",
+    "currency": "NZD"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "OMN",
+  "current_price": "23.99",
+  "current_preserved": true,
+  "currency": "USD",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJPTU4iLCJwIjoiMTAyMjcifQ",
+   "price": "29.99",
+   "currency": "USD"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJPTU4iLCJwIjoiMTAyMjcifQ",
+    "price": "29.99",
+    "currency": "USD"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "PRT",
+  "current_price": "24.99",
+  "current_preserved": true,
+  "currency": "EUR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJQUlQiLCJwIjoiMTAyNTIifQ",
+   "price": "34.99",
+   "currency": "EUR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJQUlQiLCJwIjoiMTAyNTIifQ",
+    "price": "34.99",
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "QAT",
+  "current_price": "89.99",
+  "current_preserved": true,
+  "currency": "QAR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJRQVQiLCJwIjoiMTAyODgifQ",
+   "price": "99.99",
+   "currency": "QAR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJRQVQiLCJwIjoiMTAyODgifQ",
+    "price": "99.99",
+    "currency": "QAR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "SAU",
+  "current_price": "99.99",
+  "current_preserved": true,
+  "currency": "SAR",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJTQVUiLCJwIjoiMTAzMjIifQ",
+   "price": "129.99",
+   "currency": "SAR"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJTQVUiLCJwIjoiMTAzMjIifQ",
+    "price": "129.99",
+    "currency": "SAR"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "SGP",
+  "current_price": "34.98",
+  "current_preserved": true,
+  "currency": "SGD",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJTR1AiLCJwIjoiMTAyODcifQ",
+   "price": "39.98",
+   "currency": "SGD"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJTR1AiLCJwIjoiMTAyODcifQ",
+    "price": "39.98",
+    "currency": "SGD"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "SWE",
+  "current_price": "299.0",
+  "current_preserved": true,
+  "currency": "SEK",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJTV0UiLCJwIjoiMTAxODcifQ",
+   "price": "399.0",
+   "currency": "SEK"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJTV0UiLCJwIjoiMTAxODcifQ",
+    "price": "399.0",
+    "currency": "SEK"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "TWN",
+  "current_price": "790",
+  "current_preserved": true,
+  "currency": "TWD",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJUV04iLCJwIjoiMTAxOTAifQ",
+   "price": "990",
+   "currency": "TWD"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJUV04iLCJwIjoiMTAxOTAifQ",
+    "price": "990",
+    "currency": "TWD"
+   }
+  ]
+ },
+ {
+  "subscription": "6475559660",
+  "productId": "calcanual",
+  "period": "ONE_YEAR",
+  "territory": "USA",
+  "current_price": "23.99",
+  "current_preserved": true,
+  "currency": "USD",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJVU0EiLCJwIjoiMTAyMjcifQ",
+   "price": "29.99",
+   "currency": "USD"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjQ3NTU1OTY2MCIsInQiOiJVU0EiLCJwIjoiMTAyMjcifQ",
+    "price": "29.99",
+    "currency": "USD"
+   }
+  ]
+ },
+ {
+  "subscription": "6755983996",
+  "productId": "applock.pro.yearly",
+  "period": "ONE_YEAR",
+  "territory": "USA",
+  "current_price": "19.99",
+  "current_preserved": true,
+  "currency": "USD",
+  "scheduled": {
+   "start": "2026-12-10",
+   "preserved": false,
+   "point": "eyJzIjoiNjc1NTk4Mzk5NiIsInQiOiJVU0EiLCJwIjoiMTAyMjcifQ",
+   "price": "29.99",
+   "currency": "USD"
+  },
+  "future_scheduled": [
+   {
+    "start": "2026-12-10",
+    "preserved": false,
+    "point": "eyJzIjoiNjc1NTk4Mzk5NiIsInQiOiJVU0EiLCJwIjoiMTAyMjcifQ",
+    "price": "29.99",
+    "currency": "USD"
+   }
+  ]
+ }
+]
