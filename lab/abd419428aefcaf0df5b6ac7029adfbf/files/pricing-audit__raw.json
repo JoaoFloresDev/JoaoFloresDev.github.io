@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T02:26:07.367042+00:00",
+  "generated": "2026-12-09T11:33:59.416336+00:00",
   "territories": [
     "USA",
     "BRA",
@@ -43,19 +43,34 @@
               "customer_price": "1.99",
               "proceeds": "1.42",
               "start_date": "2026-10-05",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.28",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "1.99",
               "proceeds": "1.39",
               "start_date": "2026-10-05",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.2",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "1.99",
               "proceeds": "1.41",
               "start_date": "2026-10-05",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "3.52",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "199.0",
@@ -85,7 +100,12 @@
               "customer_price": "1.99",
               "proceeds": "1.69",
               "start_date": "2026-10-05",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "4.24",
+                "start_date": "2026-12-31"
+              }
             }
           },
           "intro_offers": []
@@ -115,19 +135,34 @@
               "customer_price": "1.99",
               "proceeds": "1.42",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.28",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "1.99",
               "proceeds": "1.39",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.2",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "1.99",
               "proceeds": "1.41",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "3.52",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "199.0",
@@ -157,7 +192,12 @@
               "customer_price": "1.99",
               "proceeds": "1.69",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "4.24",
+                "start_date": "2026-12-31"
+              }
             }
           },
           "intro_offers": []
@@ -187,19 +227,34 @@
               "customer_price": "14.99",
               "proceeds": "10.71",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.99",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "14.99",
               "proceeds": "10.51",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.52",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "12.99",
               "proceeds": "9.17",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "21.18",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "1299.0",
@@ -229,7 +284,12 @@
               "customer_price": "12.99",
               "proceeds": "11.04",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "25.49",
+                "start_date": "2026-12-31"
+              }
             }
           },
           "intro_offers": []
@@ -1688,7 +1748,12 @@
               "customer_price": "19.99",
               "proceeds": "16.99",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "25.49",
+                "start_date": "2026-12-10"
+              }
             }
           },
           "intro_offers": []
@@ -1987,7 +2052,7 @@
           "group": "Moon Phases Premium",
           "name": "Premium Monthly",
           "product_id": "com.gambitstudio.moonphases.pro.monthly",
-          "state": "READY_TO_SUBMIT",
+          "state": "WAITING_FOR_REVIEW",
           "period": "ONE_MONTH",
           "group_level": 2,
           "prices": {
@@ -2131,7 +2196,7 @@
           "group": "Moon Phases Premium",
           "name": "Premium Yearly",
           "product_id": "com.gambitstudio.moonphases.pro.yearly",
-          "state": "READY_TO_SUBMIT",
+          "state": "WAITING_FOR_REVIEW",
           "period": "ONE_YEAR",
           "group_level": 1,
           "prices": {
@@ -2232,19 +2297,34 @@
               "customer_price": "1.99",
               "proceeds": "1.42",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.28",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "1.99",
               "proceeds": "1.39",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.2",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "1.99",
               "proceeds": "1.41",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "3.52",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "199.0",
@@ -2274,7 +2354,12 @@
               "customer_price": "1.99",
               "proceeds": "1.69",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "4.24",
+                "start_date": "2026-12-31"
+              }
             }
           },
           "intro_offers": []
@@ -2304,19 +2389,34 @@
               "customer_price": "14.99",
               "proceeds": "10.71",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.99",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "14.99",
               "proceeds": "10.51",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.52",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "12.99",
               "proceeds": "9.17",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "21.18",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "1299.0",
@@ -2346,7 +2446,12 @@
               "customer_price": "12.99",
               "proceeds": "11.04",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "25.49",
+                "start_date": "2026-12-31"
+              }
             }
           },
           "intro_offers": []
@@ -2660,19 +2765,34 @@
               "customer_price": "1.99",
               "proceeds": "1.42",
               "start_date": "2025-06-18",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.28",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "1.99",
               "proceeds": "1.39",
               "start_date": "2025-06-18",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.2",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "1.99",
               "proceeds": "1.41",
               "start_date": "2025-06-18",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "3.52",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "199.0",
@@ -2702,1236 +2822,15 @@
               "customer_price": "1.99",
               "proceeds": "1.69",
               "start_date": "2025-06-18",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "4.24",
+                "start_date": "2026-12-31"
+              }
             }
           },
-          "intro_offers": [
-            {
-              "territory": "ARE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AFG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ATG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AIA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ALB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ARM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AGO",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ARG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AUT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AUS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AZE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BIH",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BRB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BEL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BFA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BGR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BHR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BEN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BMU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BRN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BOL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BRA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BHS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BTN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BWA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BLR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BLZ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CAN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "COD",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "COG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CHE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CIV",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CHL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CMR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CHN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "COL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CRI",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CPV",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CYP",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CZE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "DEU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "DNK",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "DMA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "DOM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "DZA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ECU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "EST",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "EGY",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ESP",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "FIN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "FJI",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "FSM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "FRA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GAB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GBR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GRD",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GEO",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GHA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GMB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GRC",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GTM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GNB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GUY",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "HKG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "HND",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "HRV",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "HUN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "IDN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "IRL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ISR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "IND",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "IRQ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ISL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ITA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "JAM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "JOR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "JPN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KEN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KGZ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KHM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KNA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KOR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KWT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CYM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KAZ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LAO",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LBN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LCA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LKA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LBR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LTU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LUX",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LVA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LBY",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MAR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MDA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MNE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MDG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MKD",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MLI",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MMR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MNG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MAC",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MRT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MSR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MLT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MUS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MDV",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MWI",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MEX",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MYS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MOZ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NAM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NER",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NGA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NIC",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NLD",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NOR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NPL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NRU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NZL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "OMN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PAN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PER",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PNG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PHL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PAK",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "POL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PRT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PLW",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PRY",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "QAT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ROU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SRB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "RUS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "RWA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SAU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SLB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SYC",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SWE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SGP",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SVN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SVK",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SLE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SEN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SUR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "STP",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SLV",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SWZ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TCA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TCD",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "THA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TJK",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TKM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TUN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TON",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TUR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TTO",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TWN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TZA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "UKR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "UGA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "USA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "URY",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "UZB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "VCT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "VEN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "VGB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "VNM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "VUT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "XKS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "YEM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ZAF",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ZMB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ZWE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            }
-          ]
+          "intro_offers": []
         },
         {
           "id": "6736345302",
@@ -3958,19 +2857,34 @@
               "customer_price": "14.99",
               "proceeds": "10.71",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.99",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "14.99",
               "proceeds": "10.51",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.52",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "12.99",
               "proceeds": "9.17",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "21.18",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "1299.0",
@@ -4000,1236 +2914,15 @@
               "customer_price": "12.99",
               "proceeds": "11.04",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "25.49",
+                "start_date": "2026-12-31"
+              }
             }
           },
-          "intro_offers": [
-            {
-              "territory": "ARE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AFG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ATG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AIA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ALB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ARM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AGO",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ARG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AUT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AUS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "AZE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BIH",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BRB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BEL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BFA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BGR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BHR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BEN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BMU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BRN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BOL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BRA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BHS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BTN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BWA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BLR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "BLZ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CAN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "COD",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "COG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CHE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CIV",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CHL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CMR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CHN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "COL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CRI",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CPV",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CYP",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CZE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "DEU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "DNK",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "DMA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "DOM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "DZA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ECU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "EST",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "EGY",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ESP",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "FIN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "FJI",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "FSM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "FRA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GAB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GBR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GRD",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GEO",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GHA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GMB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GRC",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GTM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GNB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "GUY",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "HKG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "HND",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "HRV",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "HUN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "IDN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "IRL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ISR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "IND",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "IRQ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ISL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ITA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "JAM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "JOR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "JPN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KEN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KGZ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KHM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KNA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KOR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KWT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "CYM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "KAZ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LAO",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LBN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LCA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LKA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LBR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LTU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LUX",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LVA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "LBY",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MAR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MDA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MNE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MDG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MKD",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MLI",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MMR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MNG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MAC",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MRT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MSR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MLT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MUS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MDV",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MWI",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MEX",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MYS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "MOZ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NAM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NER",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NGA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NIC",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NLD",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NOR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NPL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NRU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "NZL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "OMN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PAN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PER",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PNG",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PHL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PAK",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "POL",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PRT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PLW",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "PRY",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "QAT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ROU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SRB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "RUS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "RWA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SAU",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SLB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SYC",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SWE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SGP",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SVN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SVK",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SLE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SEN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SUR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "STP",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SLV",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "SWZ",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TCA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TCD",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "THA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TJK",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TKM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TUN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TON",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TUR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TTO",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TWN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "TZA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "UKR",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "UGA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "USA",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "URY",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "UZB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "VCT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "VEN",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "VGB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "VNM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "VUT",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "XKS",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "YEM",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ZAF",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ZMB",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            },
-            {
-              "territory": "ZWE",
-              "duration": "THREE_DAYS",
-              "mode": "FREE_TRIAL",
-              "periods": 1,
-              "end_date": null
-            }
-          ]
+          "intro_offers": []
         }
       ],
       "iaps": [],
@@ -5564,19 +3257,34 @@
               "customer_price": "24.99",
               "proceeds": "17.85",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.99",
+                "start_date": "2026-12-10"
+              }
             },
             "ESP": {
               "customer_price": "24.99",
               "proceeds": "17.52",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.52",
+                "start_date": "2026-12-10"
+              }
             },
             "GBR": {
               "customer_price": "22.99",
               "proceeds": "16.24",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "21.18",
+                "start_date": "2026-12-10"
+              }
             },
             "IND": {
               "customer_price": "1999.0",
@@ -5606,7 +3314,12 @@
               "customer_price": "23.99",
               "proceeds": "20.39",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "25.49",
+                "start_date": "2026-12-10"
+              }
             }
           },
           "intro_offers": []
@@ -6051,19 +3764,34 @@
               "customer_price": "1.99",
               "proceeds": "1.42",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.28",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "1.99",
               "proceeds": "1.39",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.2",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "1.99",
               "proceeds": "1.41",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "3.52",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "199.0",
@@ -6093,7 +3821,12 @@
               "customer_price": "1.99",
               "proceeds": "1.69",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "4.24",
+                "start_date": "2026-12-31"
+              }
             }
           },
           "intro_offers": []
@@ -6123,19 +3856,34 @@
               "customer_price": "14.99",
               "proceeds": "10.71",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.99",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "14.99",
               "proceeds": "10.51",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.52",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "12.99",
               "proceeds": "9.17",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "21.18",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "1299.0",
@@ -6165,7 +3913,12 @@
               "customer_price": "12.99",
               "proceeds": "11.04",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "25.49",
+                "start_date": "2026-12-31"
+              }
             }
           },
           "intro_offers": []
@@ -6415,19 +4168,34 @@
               "customer_price": "1.99",
               "proceeds": "1.42",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.28",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "1.99",
               "proceeds": "1.39",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.2",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "1.99",
               "proceeds": "1.41",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "3.52",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "199.0",
@@ -6457,7 +4225,12 @@
               "customer_price": "1.99",
               "proceeds": "1.69",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "4.24",
+                "start_date": "2026-12-31"
+              }
             }
           },
           "intro_offers": []
@@ -6487,19 +4260,34 @@
               "customer_price": "14.99",
               "proceeds": "10.71",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.99",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "14.99",
               "proceeds": "10.51",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.52",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "12.99",
               "proceeds": "9.17",
               "start_date": "2026-10-16",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "21.18",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "1299.0",
@@ -6529,6 +4317,164 @@
               "customer_price": "12.99",
               "proceeds": "11.04",
               "start_date": "2026-10-16",
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "25.49",
+                "start_date": "2026-12-31"
+              }
+            }
+          },
+          "intro_offers": []
+        }
+      ],
+      "iaps": [],
+      "errors": []
+    },
+    {
+      "app_id": "6844891590",
+      "name": "Water Eject: Wet Phone Rescue",
+      "bundle_id": "com.gambitstudio.watereject",
+      "subscriptions": [
+        {
+          "id": "6844902396",
+          "group": "Water Eject Pro",
+          "name": "Water Eject Pro Monthly",
+          "product_id": "com.gambitstudio.watereject.pro.monthly",
+          "state": "READY_TO_SUBMIT",
+          "period": "ONE_MONTH",
+          "group_level": 2,
+          "prices": {
+            "BRA": {
+              "customer_price": "14.5",
+              "proceeds": "11.89",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "19900.0",
+              "proceeds": "14214.29",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "5.99",
+              "proceeds": "4.28",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "5.99",
+              "proceeds": "4.2",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "4.99",
+              "proceeds": "3.52",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "90.0",
+              "proceeds": "64.83",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "50.0",
+              "proceeds": "36.64",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "7900.0",
+              "proceeds": "6246.51",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "299.99",
+              "proceeds": "201.87",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "4.99",
+              "proceeds": "4.24",
+              "start_date": "",
+              "preserved": false
+            }
+          },
+          "intro_offers": []
+        },
+        {
+          "id": "6844902317",
+          "group": "Water Eject Pro",
+          "name": "Water Eject Pro Yearly",
+          "product_id": "com.gambitstudio.watereject.pro.yearly",
+          "state": "READY_TO_SUBMIT",
+          "period": "ONE_YEAR",
+          "group_level": 1,
+          "prices": {
+            "BRA": {
+              "customer_price": "85.9",
+              "proceeds": "70.46",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "99900.0",
+              "proceeds": "71357.14",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "34.99",
+              "proceeds": "24.99",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "34.99",
+              "proceeds": "24.52",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "29.99",
+              "proceeds": "21.18",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "559.0",
+              "proceeds": "402.67",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "299.0",
+              "proceeds": "219.09",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "49900.0",
+              "proceeds": "39455.81",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "1999.99",
+              "proceeds": "1345.83",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "29.99",
+              "proceeds": "25.49",
+              "start_date": "",
               "preserved": false
             }
           },
@@ -6793,19 +4739,34 @@
               "customer_price": "14.99",
               "proceeds": "10.71",
               "start_date": "2026-09-29",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.99",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "14.99",
               "proceeds": "10.51",
               "start_date": "2026-09-29",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "34.99",
+                "proceeds": "24.52",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "12.99",
               "proceeds": "9.17",
               "start_date": "2026-09-29",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "21.18",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "1299.0",
@@ -6835,7 +4796,12 @@
               "customer_price": "12.99",
               "proceeds": "11.04",
               "start_date": "2026-09-29",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "29.99",
+                "proceeds": "25.49",
+                "start_date": "2026-12-31"
+              }
             }
           },
           "intro_offers": []
@@ -6937,19 +4903,34 @@
               "customer_price": "1.99",
               "proceeds": "1.42",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.28",
+                "start_date": "2026-12-31"
+              }
             },
             "ESP": {
               "customer_price": "1.99",
               "proceeds": "1.39",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "5.99",
+                "proceeds": "4.2",
+                "start_date": "2026-12-31"
+              }
             },
             "GBR": {
               "customer_price": "1.99",
               "proceeds": "1.41",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "3.52",
+                "start_date": "2026-12-31"
+              }
             },
             "IND": {
               "customer_price": "199.0",
@@ -6979,7 +4960,12 @@
               "customer_price": "1.99",
               "proceeds": "1.69",
               "start_date": "",
-              "preserved": false
+              "preserved": true,
+              "scheduled": {
+                "customer_price": "4.99",
+                "proceeds": "4.24",
+                "start_date": "2026-12-31"
+              }
             }
           },
           "intro_offers": []
