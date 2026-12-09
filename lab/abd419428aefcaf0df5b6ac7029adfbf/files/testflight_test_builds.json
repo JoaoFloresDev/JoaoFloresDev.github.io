@@ -77,6 +77,31 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "e5e72621-475a-4d26-b5ae-a5a972cc2472"
+    },
+    {
+      "registered_at": "2026-12-09T09:49:53Z",
+      "app_id": "6771595616",
+      "app": "Hair Schedule",
+      "bundle_id": "com.gambitstudio.cronogramaCapilar",
+      "build": "10",
+      "version": "1.3.0",
+      "commit": "a21397b81ef8fa15809e8565d51e00f60f150951",
+      "card": "new",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "b6a07c19-b0db-4690-a8c6-7b4193ff2039"
+    },
+    {
+      "registered_at": "2026-12-09T10:02:07Z",
+      "app_id": "6844891590",
+      "app": "Water Eject",
+      "bundle_id": "com.gambitstudio.watereject",
+      "build": "2",
+      "version": "1.0.0",
+      "commit": "4ea41fc82d0b5383bc6dcc392ea786b9cc21476d",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
