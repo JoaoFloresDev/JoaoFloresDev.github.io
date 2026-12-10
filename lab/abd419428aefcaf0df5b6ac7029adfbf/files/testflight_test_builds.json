@@ -381,6 +381,19 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "c0b939bb-0da8-4539-8e4f-e80d2afe006c"
+    },
+    {
+      "registered_at": "2026-12-10T18:29:02Z",
+      "app_id": "1517929511",
+      "app": "iPhotos",
+      "bundle_id": "joaoflores.IPhotosEditor",
+      "build": "40",
+      "version": "30",
+      "commit": "a3db061f91e07fbde9291f83e2d42e0845486444",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only",
+      "mirrors_version": "1.10.0"
     }
   ]
 }
