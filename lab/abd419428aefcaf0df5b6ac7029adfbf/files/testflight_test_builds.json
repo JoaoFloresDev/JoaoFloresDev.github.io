@@ -364,9 +364,10 @@
       "version": "7.4.0",
       "commit": "57bbd8f24b2f697a12b392bf03139f1c19f9b4b8",
       "card": "new",
-      "state": "uploading",
+      "state": "VALID",
       "channel": "testflight-internal-only",
-      "mirrors_version": "7.4.0"
+      "mirrors_version": "7.4.0",
+      "build_id": "0e0cf2cd-3a89-4bbb-b77c-8d39c450d5b4"
     }
   ]
 }
