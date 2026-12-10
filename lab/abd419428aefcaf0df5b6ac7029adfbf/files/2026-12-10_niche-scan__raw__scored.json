@@ -1,212 +1,5 @@
 [
  {
-  "id": "private_browser",
-  "name": "Private/secret browser",
-  "cat": "privacy",
-  "pop_us": 69,
-  "pop_gb": 66,
-  "pop_br": 58,
-  "terms_us": {
-   "private browser": 69
-  },
-  "terms_br": {
-   "navegador privado": 58
-  },
-  "terms_gb": {
-   "private browser": 66
-  },
-  "D": 5,
-  "W": 1.6,
-  "M": 4,
-  "B": 4,
-  "R43": 3,
-  "score": 72.0,
-  "serp_us": {
-   "stale5": 2,
-   "low5": 0,
-   "med5": 1509,
-   "strong10": 1,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Private Browser Deluxe",
-     "id": 1008508212,
-     "n": 13749,
-     "avg": 4.46,
-     "upd": "2026-11-30",
-     "rel": "2015-07-31",
-     "price": 0.0
-    },
-    {
-     "name": "Private Browser - VPN Proxy",
-     "id": 1476240227,
-     "n": 4071,
-     "avg": 4.6,
-     "upd": "2021-12-06",
-     "rel": "2019-08-21",
-     "price": 0.0
-    },
-    {
-     "name": "Private Browser,Incognito VPN",
-     "id": 6444025089,
-     "n": 1509,
-     "avg": 4.55,
-     "upd": "2026-12-08",
-     "rel": "2022-11-21",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 3,
-   "low5": 0,
-   "med5": 46,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Secreta Video Vault - Locker",
-     "id": 1435264910,
-     "n": 397,
-     "avg": 4.85,
-     "upd": "2024-02-19",
-     "rel": "2018-09-14",
-     "price": 0.0
-    },
-    {
-     "name": "Navegador Privado Deluxe",
-     "id": 1008508212,
-     "n": 271,
-     "avg": 4.54,
-     "upd": "2026-11-30",
-     "rel": "2015-07-31",
-     "price": 0.0
-    },
-    {
-     "name": "Private Browser ⊘",
-     "id": 986309073,
-     "n": 46,
-     "avg": 3.91,
-     "upd": "2019-09-03",
-     "rel": "2016-04-07",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "WKWebView non-persistent + lock + disguise; vault audience sibling"
- },
- {
-  "id": "guitar_tuner",
-  "name": "Guitar/ukulele tuner",
-  "cat": "music",
-  "pop_us": 70,
-  "pop_gb": 66,
-  "pop_br": 67,
-  "terms_us": {
-   "guitar tuner": 70,
-   "ukulele tuner": 53
-  },
-  "terms_br": {
-   "afinador": 64,
-   "afinador de violão": 67
-  },
-  "terms_gb": {
-   "guitar tuner": 66,
-   "ukulele tuner": 47
-  },
-  "D": 5,
-  "W": 1.1,
-  "M": 4,
-  "B": 4,
-  "R43": 3,
-  "score": 69.5,
-  "serp_us": {
-   "stale5": 2,
-   "low5": 0,
-   "med5": 8218,
-   "strong10": 2,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Guitar Tuner - Simply Tune",
-     "id": 1573260863,
-     "n": 109482,
-     "avg": 4.79,
-     "upd": "2026-11-22",
-     "rel": "2021-08-16",
-     "price": 0.0
-    },
-    {
-     "name": "Guitar Tuner Easy tune chords",
-     "id": 838981369,
-     "n": 45985,
-     "avg": 4.58,
-     "upd": "2026-11-17",
-     "rel": "2014-06-29",
-     "price": 0.0
-    },
-    {
-     "name": "Guitar Tuner - Chromatic",
-     "id": 423214938,
-     "n": 8218,
-     "avg": 4.62,
-     "upd": "2026-08-23",
-     "rel": "2011-05-07",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 2,
-   "low5": 0,
-   "med5": 6865,
-   "strong10": 1,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Afinador de violão iniciantes",
-     "id": 838981369,
-     "n": 28958,
-     "avg": 4.7,
-     "upd": "2026-11-17",
-     "rel": "2014-06-29",
-     "price": 0.0
-    },
-    {
-     "name": "Afinador de Violão: SimplyTune",
-     "id": 1573260863,
-     "n": 7351,
-     "avg": 4.89,
-     "upd": "2026-11-22",
-     "rel": "2021-08-16",
-     "price": 0.0
-    },
-    {
-     "name": "Afinador de Guitarra e Violão",
-     "id": 662890455,
-     "n": 6865,
-     "avg": 4.66,
-     "upd": "2024-08-15",
-     "rel": "2013-07-07",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "pitch detection (YIN); GuitarTuna giant"
- },
- {
   "id": "timestamp_camera",
   "name": "Timestamp / GPS camera",
   "cat": "camera",
@@ -225,16 +18,16 @@
    "timestamp": 47
   },
   "D": 4.5,
-  "W": 1.0,
+  "W": 1.55,
   "M": 4,
   "B": 4,
   "R43": 4,
-  "score": 68.0,
+  "score": 70.8,
   "serp_us": {
    "stale5": 0,
    "low5": 0,
-   "med5": 6830,
-   "strong10": 1,
+   "med5": 7997,
+   "strong10": 2,
    "newcomers": 0,
    "paid": 0,
    "leaders": [
@@ -248,21 +41,21 @@
      "price": 0.0
     },
     {
-     "name": "Timestamp Camera: Photo GPS",
-     "id": 6680182683,
-     "n": 7997,
-     "avg": 4.68,
-     "upd": "2026-12-09",
-     "rel": "2024-10-07",
+     "name": "Timemark: Photo Proof for Work",
+     "id": 6446071834,
+     "n": 17827,
+     "avg": 4.78,
+     "upd": "2026-12-08",
+     "rel": "2023-03-09",
      "price": 0.0
     },
     {
-     "name": "Timestamp Camera: Photo Date",
-     "id": 1115974495,
-     "n": 6830,
-     "avg": 4.73,
-     "upd": "2026-07-17",
-     "rel": "2016-05-25",
+     "name": "GPS Map Camera: Geo-Timestamp",
+     "id": 1503116917,
+     "n": 8461,
+     "avg": 4.62,
+     "upd": "2026-12-10",
+     "rel": "2020-03-30",
      "price": 0.0
     }
    ]
@@ -304,210 +97,11 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.22,
+  "neg_us_n": 100,
+  "neg_br": 0.25,
+  "neg_br_n": 120,
   "note": "AVCapture + overlay date/GPS/address/notes; pros (contractors) pay"
- },
- {
-  "id": "shift_calendar",
-  "name": "Shift work calendar",
-  "cat": "work",
-  "pop_us": null,
-  "pop_gb": 57,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {
-   "shift planner": 57
-  },
-  "D": 3,
-  "W": 2.5,
-  "M": 4,
-  "B": 4,
-  "R43": 4,
-  "score": 66.5,
-  "serp_us": {
-   "stale5": 4,
-   "low5": 1,
-   "med5": 106,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 2,
-   "leaders": [
-    {
-     "name": "Shift Calendar - Work Schedule",
-     "id": 1469965857,
-     "n": 333,
-     "avg": 4.84,
-     "upd": "2025-09-15",
-     "rel": "2019-08-27",
-     "price": 0.0
-    },
-    {
-     "name": "Shift Calendar - Schedule",
-     "id": 1338193231,
-     "n": 147,
-     "avg": 4.19,
-     "upd": "2023-12-27",
-     "rel": "2018-01-31",
-     "price": 0.0
-    },
-    {
-     "name": "Shift Calendar & Work Schedule",
-     "id": 1481011580,
-     "n": 106,
-     "avg": 4.83,
-     "upd": "2020-11-22",
-     "rel": "2019-09-26",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 3,
-   "low5": 0,
-   "med5": 4,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 2,
-   "leaders": [
-    {
-     "name": "Plantao - Tenho Plantão",
-     "id": 6472920612,
-     "n": 937,
-     "avg": 4.85,
-     "upd": "2026-11-28",
-     "rel": "2024-03-15",
-     "price": 0.0
-    },
-    {
-     "name": "Calendário Turno - Agenda",
-     "id": 1338193231,
-     "n": 97,
-     "avg": 4.49,
-     "upd": "2023-12-27",
-     "rel": "2018-01-31",
-     "price": 0.0
-    },
-    {
-     "name": "Aplicativo calendário turnos",
-     "id": 1659666585,
-     "n": 4,
-     "avg": 4,
-     "upd": "2023-03-27",
-     "rel": "2022-12-22",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "pattern-based rotation calendar + widget + alarms"
- },
- {
-  "id": "invoice",
-  "name": "Invoice / estimate maker",
-  "cat": "business",
-  "pop_us": 60,
-  "pop_gb": 59,
-  "pop_br": null,
-  "terms_us": {
-   "invoice maker": 60
-  },
-  "terms_br": {},
-  "terms_gb": {
-   "invoice maker": 59,
-   "invoice": 53
-  },
-  "D": 4,
-  "W": 0.5,
-  "M": 5,
-  "B": 4,
-  "R43": 3,
-  "score": 64.5,
-  "serp_us": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 16487,
-   "strong10": 3,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Invoice Maker - Invoice Fly",
-     "id": 1606911248,
-     "n": 113118,
-     "avg": 4.75,
-     "upd": "2026-12-10",
-     "rel": "2022-02-10",
-     "price": 0.0
-    },
-    {
-     "name": "Invoice Maker ▸ Estimate App",
-     "id": 1314873764,
-     "n": 37293,
-     "avg": 4.83,
-     "upd": "2026-12-03",
-     "rel": "2017-12-08",
-     "price": 0.0
-    },
-    {
-     "name": "Invoice Maker & Estimate App",
-     "id": 1419627421,
-     "n": 16487,
-     "avg": 4.89,
-     "upd": "2026-12-07",
-     "rel": "2018-08-12",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 779,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Invoice Fly - Estimativa Fácil",
-     "id": 1606911248,
-     "n": 3556,
-     "avg": 4.79,
-     "upd": "2026-12-10",
-     "rel": "2022-02-10",
-     "price": 0.0
-    },
-    {
-     "name": "Fatura, Contas e Recibo App",
-     "id": 1419627421,
-     "n": 1010,
-     "avg": 4.9,
-     "upd": "2026-12-07",
-     "rel": "2018-08-12",
-     "price": 0.0
-    },
-    {
-     "name": "Fatura e Recibo de Pagamento",
-     "id": 6478528236,
-     "n": 779,
-     "avg": 4.73,
-     "upd": "2026-08-31",
-     "rel": "2024-03-04",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "PDF invoices/estimates; crowded"
  },
  {
   "id": "ar_drawing",
@@ -526,16 +120,16 @@
    "ar drawing": 62
   },
   "D": 5,
-  "W": 0.5,
+  "W": 1.38,
   "M": 4,
   "B": 4,
   "R43": 2,
-  "score": 64.5,
+  "score": 68.9,
   "serp_us": {
    "stale5": 0,
    "low5": 0,
-   "med5": 9733,
-   "strong10": 2,
+   "med5": 61313,
+   "strong10": 5,
    "newcomers": 0,
    "paid": 0,
    "leaders": [
@@ -549,21 +143,21 @@
      "price": 0.0
     },
     {
-     "name": "AR Drawing How to Draw Sketch",
-     "id": 6451340162,
-     "n": 25600,
+     "name": "Artrace: AR Drawing & Sketch",
+     "id": 6475700817,
+     "n": 81004,
      "avg": 4.68,
-     "upd": "2026-11-23",
-     "rel": "2023-07-17",
+     "upd": "2026-12-10",
+     "rel": "2024-01-30",
      "price": 0.0
     },
     {
-     "name": "AR Drawing Sketch AI - ArtEasy",
-     "id": 6698868958,
-     "n": 9733,
-     "avg": 4.55,
-     "upd": "2026-12-07",
-     "rel": "2024-11-07",
+     "name": "PicTrace®: AR Drawing & Sketch",
+     "id": 6504559449,
+     "n": 61313,
+     "avg": 4.59,
+     "upd": "2026-11-30",
+     "rel": "2024-07-05",
      "price": 0.0
     }
    ]
@@ -605,116 +199,11 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.35,
+  "neg_us_n": 100,
+  "neg_br": 0.57,
+  "neg_br_n": 212,
   "note": "camera overlay with opacity/lock; 2024 clone wave"
- },
- {
-  "id": "authenticator",
-  "name": "2FA authenticator",
-  "cat": "security",
-  "pop_us": 78,
-  "pop_gb": 82,
-  "pop_br": 73,
-  "terms_us": {
-   "authenticator": 65,
-   "authenticator app": 78
-  },
-  "terms_br": {
-   "autenticador": 67,
-   "authenticator": 73
-  },
-  "terms_gb": {
-   "authenticator": 68,
-   "authenticator app": 82
-  },
-  "D": 5,
-  "W": 0.8,
-  "M": 3,
-  "B": 4,
-  "R43": 3,
-  "score": 64.0,
-  "serp_us": {
-   "stale5": 1,
-   "low5": 0,
-   "med5": 25241,
-   "strong10": 4,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Authenticator App",
-     "id": 1538761576,
-     "n": 50251,
-     "avg": 4.64,
-     "upd": "2026-12-01",
-     "rel": "2020-11-18",
-     "price": 0.0
-    },
-    {
-     "name": "Authenticator App - OneAuth",
-     "id": 1142928979,
-     "n": 34311,
-     "avg": 4.67,
-     "upd": "2026-11-20",
-     "rel": "2016-09-28",
-     "price": 0.0
-    },
-    {
-     "name": "Authenticator App ™",
-     "id": 6443508147,
-     "n": 25241,
-     "avg": 4.36,
-     "upd": "2024-05-17",
-     "rel": "2022-11-02",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 2393,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Authenticator App - OneAuth",
-     "id": 1142928979,
-     "n": 5054,
-     "avg": 4.88,
-     "upd": "2026-11-20",
-     "rel": "2016-09-28",
-     "price": 0.0
-    },
-    {
-     "name": "Authenticator App – 2FA & MFA",
-     "id": 6745221060,
-     "n": 2488,
-     "avg": 4.85,
-     "upd": "2026-11-04",
-     "rel": "2025-05-05",
-     "price": 0.0
-    },
-    {
-     "name": "Autenticador OTP Segurança App",
-     "id": 6473080405,
-     "n": 2393,
-     "avg": 4.78,
-     "upd": "2026-09-04",
-     "rel": "2023-12-26",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "TOTP + QR + iCloud Keychain sync; trust barrier, Apple Passwords has codes"
  },
  {
   "id": "ringtone_maker",
@@ -736,11 +225,11 @@
    "ringtone": 58
   },
   "D": 4.5,
-  "W": 0.6,
+  "W": 1.6,
   "M": 4,
   "B": 4,
   "R43": 2,
-  "score": 62.0,
+  "score": 67.0,
   "serp_us": {
    "stale5": 1,
    "low5": 1,
@@ -815,111 +304,319 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.47,
+  "neg_us_n": 300,
+  "neg_br": 0.54,
+  "neg_br_n": 250,
   "note": "trim audio -> .m4r + GarageBand export guide; clone-heavy category"
  },
  {
-  "id": "baby_tracker",
-  "name": "Baby feeding/sleep tracker",
-  "cat": "family",
-  "pop_us": 62,
-  "pop_gb": null,
-  "pop_br": 48,
+  "id": "private_browser",
+  "name": "Private/secret browser",
+  "cat": "privacy",
+  "pop_us": 69,
+  "pop_gb": 66,
+  "pop_br": 58,
   "terms_us": {
-   "baby tracker": 62
+   "private browser": 69
   },
   "terms_br": {
-   "baby tracker": 48
+   "navegador privado": 58
   },
-  "terms_gb": {},
-  "D": 4,
-  "W": 0.3,
-  "M": 5,
-  "B": 3,
+  "terms_gb": {
+   "private browser": 66
+  },
+  "D": 5,
+  "W": 0.6,
+  "M": 4,
+  "B": 4,
   "R43": 3,
-  "score": 60.5,
+  "score": 67.0,
   "serp_us": {
-   "stale5": 1,
+   "stale5": 2,
    "low5": 0,
-   "med5": 12958,
-   "strong10": 3,
+   "med5": 128502,
+   "strong10": 6,
    "newcomers": 0,
-   "paid": 1,
+   "paid": 0,
    "leaders": [
     {
-     "name": "Baby Tracker - Newborn Log",
-     "id": 779656557,
-     "n": 230606,
-     "avg": 4.8,
-     "upd": "2026-11-28",
-     "rel": "2014-03-12",
+     "name": "DuckDuckGo, optional Duck.ai",
+     "id": 663592361,
+     "n": 2432613,
+     "avg": 4.84,
+     "upd": "2026-12-07",
+     "rel": "2013-06-27",
      "price": 0.0
     },
     {
-     "name": "Baby Tracker & Newborn Log",
-     "id": 551448817,
-     "n": 31602,
+     "name": "Brave Browser & Search Engine",
+     "id": 1052879175,
+     "n": 688526,
      "avg": 4.78,
-     "upd": "2026-12-08",
-     "rel": "2012-12-14",
+     "upd": "2026-12-01",
+     "rel": "2016-02-19",
      "price": 0.0
     },
     {
-     "name": "Baby Tracker • My Baby",
-     "id": 1439575933,
-     "n": 12958,
-     "avg": 4.89,
-     "upd": "2026-11-29",
-     "rel": "2018-11-12",
+     "name": "Aloha Browser – Private VPN",
+     "id": 1105317682,
+     "n": 315845,
+     "avg": 4.67,
+     "upd": "2026-12-08",
+     "rel": "2016-07-10",
      "price": 0.0
     }
    ]
   },
   "serp_br": {
-   "stale5": 1,
+   "stale5": 3,
    "low5": 0,
-   "med5": 4500,
-   "strong10": 1,
+   "med5": 46,
+   "strong10": 0,
    "newcomers": 0,
-   "paid": 1,
+   "paid": 0,
    "leaders": [
     {
-     "name": "Meu Bebê゜Diário da Amamentação",
-     "id": 1439575933,
-     "n": 31372,
-     "avg": 4.93,
-     "upd": "2026-11-29",
-     "rel": "2018-11-12",
-     "price": 0.0
-    },
-    {
-     "name": "Diário de Amamentação do Bebê+",
-     "id": 985523028,
-     "n": 8645,
-     "avg": 4.83,
-     "upd": "2023-01-26",
-     "rel": "2015-05-14",
-     "price": 0.0
-    },
-    {
-     "name": "Baby Tracker - Diário do bebê",
-     "id": 779656557,
-     "n": 4500,
+     "name": "Secreta Video Vault - Locker",
+     "id": 1435264910,
+     "n": 397,
      "avg": 4.85,
-     "upd": "2026-11-28",
-     "rel": "2014-03-12",
+     "upd": "2024-02-19",
+     "rel": "2018-09-14",
+     "price": 0.0
+    },
+    {
+     "name": "Navegador Privado Deluxe",
+     "id": 1008508212,
+     "n": 271,
+     "avg": 4.54,
+     "upd": "2026-11-30",
+     "rel": "2015-07-31",
+     "price": 0.0
+    },
+    {
+     "name": "Private Browser ⊘",
+     "id": 986309073,
+     "n": 46,
+     "avg": 3.91,
+     "upd": "2019-09-03",
+     "rel": "2016-04-07",
      "price": 0.0
     }
    ]
   },
   "neg_us": null,
   "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "feeds/sleep/diapers + widgets + partner sharing (CloudKit share)"
+  "neg_br": 0.07,
+  "neg_br_n": 206,
+  "note": "WKWebView non-persistent + lock + disguise; vault audience sibling"
+ },
+ {
+  "id": "invoice",
+  "name": "Invoice / estimate maker",
+  "cat": "business",
+  "pop_us": 60,
+  "pop_gb": 59,
+  "pop_br": null,
+  "terms_us": {
+   "invoice maker": 60
+  },
+  "terms_br": {},
+  "terms_gb": {
+   "invoice maker": 59,
+   "invoice": 53
+  },
+  "D": 4,
+  "W": 0.77,
+  "M": 5,
+  "B": 4,
+  "R43": 3,
+  "score": 65.9,
+  "serp_us": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 37293,
+   "strong10": 8,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Invoice Simple: Invoice Maker",
+     "id": 694831622,
+     "n": 122864,
+     "avg": 4.87,
+     "upd": "2026-12-01",
+     "rel": "2013-09-18",
+     "price": 0.0
+    },
+    {
+     "name": "Invoice Maker - Invoice Fly",
+     "id": 1606911248,
+     "n": 113088,
+     "avg": 4.75,
+     "upd": "2026-12-10",
+     "rel": "2022-02-10",
+     "price": 0.0
+    },
+    {
+     "name": "Invoice2go: Easy Invoice Maker",
+     "id": 540236748,
+     "n": 56153,
+     "avg": 4.85,
+     "upd": "2026-11-05",
+     "rel": "2012-08-07",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 779,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Invoice Fly - Estimativa Fácil",
+     "id": 1606911248,
+     "n": 3556,
+     "avg": 4.79,
+     "upd": "2026-12-10",
+     "rel": "2022-02-10",
+     "price": 0.0
+    },
+    {
+     "name": "Fatura, Contas e Recibo App",
+     "id": 1419627421,
+     "n": 1010,
+     "avg": 4.9,
+     "upd": "2026-12-07",
+     "rel": "2018-08-12",
+     "price": 0.0
+    },
+    {
+     "name": "Fatura e Recibo de Pagamento",
+     "id": 6478528236,
+     "n": 779,
+     "avg": 4.73,
+     "upd": "2026-08-31",
+     "rel": "2024-03-04",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.11,
+  "neg_us_n": 100,
+  "neg_br": 0.12,
+  "neg_br_n": 83,
+  "note": "PDF invoices/estimates; crowded"
+ },
+ {
+  "id": "guitar_tuner",
+  "name": "Guitar/ukulele tuner",
+  "cat": "music",
+  "pop_us": 70,
+  "pop_gb": 66,
+  "pop_br": 67,
+  "terms_us": {
+   "guitar tuner": 70,
+   "ukulele tuner": 53
+  },
+  "terms_br": {
+   "afinador": 64,
+   "afinador de violão": 67
+  },
+  "terms_gb": {
+   "guitar tuner": 66,
+   "ukulele tuner": 47
+  },
+  "D": 5,
+  "W": 0.0,
+  "M": 4,
+  "B": 4,
+  "R43": 3,
+  "score": 64.0,
+  "serp_us": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 109471,
+   "strong10": 7,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Ultimate Guitar: Chords & Tabs",
+     "id": 357828853,
+     "n": 485693,
+     "avg": 4.73,
+     "upd": "2026-12-07",
+     "rel": "2010-03-16",
+     "price": 0.0
+    },
+    {
+     "name": "Fender Tune: Guitar Tuner App",
+     "id": 1107017950,
+     "n": 153081,
+     "avg": 4.79,
+     "upd": "2026-11-03",
+     "rel": "2016-08-06",
+     "price": 0.0
+    },
+    {
+     "name": "GuitarTuna: Tune & Play Guitar",
+     "id": 527588389,
+     "n": 150440,
+     "avg": 4.78,
+     "upd": "2026-11-17",
+     "rel": "2012-11-02",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 2,
+   "low5": 0,
+   "med5": 6865,
+   "strong10": 1,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Afinador de violão iniciantes",
+     "id": 838981369,
+     "n": 28958,
+     "avg": 4.7,
+     "upd": "2026-11-17",
+     "rel": "2014-06-29",
+     "price": 0.0
+    },
+    {
+     "name": "Afinador de Violão: SimplyTune",
+     "id": 1573260863,
+     "n": 7351,
+     "avg": 4.89,
+     "upd": "2026-11-22",
+     "rel": "2021-08-16",
+     "price": 0.0
+    },
+    {
+     "name": "Afinador de Guitarra e Violão",
+     "id": 662890455,
+     "n": 6865,
+     "avg": 4.66,
+     "upd": "2024-08-15",
+     "rel": "2013-07-07",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": null,
+  "neg_us_n": 0,
+  "neg_br": 0.45,
+  "neg_br_n": 250,
+  "note": "pitch detection (YIN); GuitarTuna giant"
  },
  {
   "id": "voice_changer",
@@ -936,16 +633,16 @@
    "voice changer": 59
   },
   "D": 4,
-  "W": 1.7,
+  "W": 1.72,
   "M": 3,
   "B": 4,
   "R43": 2,
-  "score": 60.5,
+  "score": 60.6,
   "serp_us": {
-   "stale5": 3,
-   "low5": 1,
-   "med5": 12857,
-   "strong10": 3,
+   "stale5": 1,
+   "low5": 2,
+   "med5": 28553,
+   "strong10": 7,
    "newcomers": 0,
    "paid": 0,
    "leaders": [
@@ -968,12 +665,12 @@
      "price": 0.0
     },
     {
-     "name": "Voice changer with effects",
-     "id": 1618192518,
-     "n": 12857,
-     "avg": 4.68,
-     "upd": "2026-11-30",
-     "rel": "2022-06-06",
+     "name": "Famous Voice Changer",
+     "id": 1459496546,
+     "n": 35167,
+     "avg": 4.16,
+     "upd": "2020-09-12",
+     "rel": "2019-05-18",
      "price": 0.0
     }
    ]
@@ -1015,111 +712,11 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.13,
+  "neg_us_n": 150,
+  "neg_br": 0.33,
+  "neg_br_n": 140,
   "note": "AVAudioEngine effects"
- },
- {
-  "id": "lottery",
-  "name": "Lottery results/number generator",
-  "cat": "finance",
-  "pop_us": 64,
-  "pop_gb": 57,
-  "pop_br": null,
-  "terms_us": {
-   "lottery": 64
-  },
-  "terms_br": {},
-  "terms_gb": {
-   "lottery": 57
-  },
-  "D": 4,
-  "W": 1.6,
-  "M": 3,
-  "B": 3,
-  "R43": 2,
-  "score": 57.0,
-  "serp_us": {
-   "stale5": 1,
-   "low5": 1,
-   "med5": 1594,
-   "strong10": 2,
-   "newcomers": 1,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Lottery Scratchers",
-     "id": 990727535,
-     "n": 18226,
-     "avg": 4.31,
-     "upd": "2026-11-24",
-     "rel": "2015-05-27",
-     "price": 0.0
-    },
-    {
-     "name": "Lottery Scanner & Checker",
-     "id": 1543567527,
-     "n": 13719,
-     "avg": 3.93,
-     "upd": "2025-05-01",
-     "rel": "2020-12-07",
-     "price": 0.0
-    },
-    {
-     "name": "Lottery Ticket Scanner: Lotty",
-     "id": 6751181500,
-     "n": 1594,
-     "avg": 4.63,
-     "upd": "2026-02-23",
-     "rel": "2025-09-22",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 2,
-   "low5": 0,
-   "med5": 4,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Mega Sena IA Palpites e Dicas",
-     "id": 6459477320,
-     "n": 26,
-     "avg": 4.58,
-     "upd": "2026-08-07",
-     "rel": "2023-09-27",
-     "price": 0.0
-    },
-    {
-     "name": "Super Raspadinhas Loteria",
-     "id": 1489972102,
-     "n": 12,
-     "avg": 4,
-     "upd": "2025-12-15",
-     "rel": "2025-12-15",
-     "price": 0.0
-    },
-    {
-     "name": "Bolas de loteria",
-     "id": 504171510,
-     "n": 4,
-     "avg": 3.75,
-     "upd": "2020-01-20",
-     "rel": "2012-02-25",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "results via public endpoints; gambling-adjacent"
  },
  {
   "id": "video_compressor",
@@ -1134,11 +731,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 2,
-  "W": 1.3,
+  "W": 2.3,
   "M": 4,
   "B": 5,
   "R43": 3,
-  "score": 55.5,
+  "score": 60.5,
   "serp_us": {
    "stale5": 1,
    "low5": 0,
@@ -1213,68 +810,70 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.45,
+  "neg_us_n": 300,
+  "neg_br": 0.14,
+  "neg_br_n": 280,
   "note": "AVAssetExportSession presets; gate on batch/size"
  },
  {
-  "id": "bubble_level",
-  "name": "Bubble level / angle finder",
-  "cat": "sensor",
-  "pop_us": 61,
-  "pop_gb": 55,
-  "pop_br": 53,
+  "id": "authenticator",
+  "name": "2FA authenticator",
+  "cat": "security",
+  "pop_us": 78,
+  "pop_gb": 82,
+  "pop_br": 73,
   "terms_us": {
-   "level tool": 61
+   "authenticator": 65,
+   "authenticator app": 78
   },
   "terms_br": {
-   "nivel": 53
+   "autenticador": 67,
+   "authenticator": 73
   },
   "terms_gb": {
-   "spirit level": 55,
-   "level tool": 53
+   "authenticator": 68,
+   "authenticator app": 82
   },
-  "D": 4,
-  "W": 0.8,
-  "M": 2,
-  "B": 5,
-  "R43": 2,
-  "score": 55.0,
+  "D": 5,
+  "W": 0.0,
+  "M": 3,
+  "B": 4,
+  "R43": 3,
+  "score": 60.0,
   "serp_us": {
-   "stale5": 1,
+   "stale5": 0,
    "low5": 0,
-   "med5": 6756,
-   "strong10": 2,
-   "newcomers": 1,
+   "med5": 1172441,
+   "strong10": 7,
+   "newcomers": 0,
    "paid": 0,
    "leaders": [
     {
-     "name": "Bubble Level for iPhone",
-     "id": 465613917,
-     "n": 111736,
-     "avg": 4.65,
-     "upd": "2026-11-17",
-     "rel": "2011-09-22",
+     "name": "Duo Mobile",
+     "id": 422663827,
+     "n": 2393744,
+     "avg": 4.87,
+     "upd": "2026-12-01",
+     "rel": "2011-03-08",
      "price": 0.0
     },
     {
-     "name": "Bubble Level Plus+",
-     "id": 618064263,
-     "n": 15445,
-     "avg": 4.55,
-     "upd": "2026-12-09",
-     "rel": "2013-03-26",
+     "name": "Google Authenticator",
+     "id": 388497605,
+     "n": 1243458,
+     "avg": 4.85,
+     "upd": "2026-12-01",
+     "rel": "2010-09-20",
      "price": 0.0
     },
     {
-     "name": "Bubble Level 2022",
-     "id": 1352996393,
-     "n": 6756,
-     "avg": 4.66,
-     "upd": "2026-10-05",
-     "rel": "2018-06-09",
+     "name": "Microsoft Authenticator",
+     "id": 983156458,
+     "n": 1172441,
+     "avg": 4.7,
+     "upd": "2026-11-11",
+     "rel": "2015-05-30",
      "price": 0.0
     }
    ]
@@ -1282,245 +881,145 @@
   "serp_br": {
    "stale5": 0,
    "low5": 0,
-   "med5": 445,
+   "med5": 2393,
    "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Authenticator App - OneAuth",
+     "id": 1142928979,
+     "n": 5054,
+     "avg": 4.88,
+     "upd": "2026-11-20",
+     "rel": "2016-09-28",
+     "price": 0.0
+    },
+    {
+     "name": "Authenticator App – 2FA & MFA",
+     "id": 6745221060,
+     "n": 2488,
+     "avg": 4.85,
+     "upd": "2026-11-04",
+     "rel": "2025-05-05",
+     "price": 0.0
+    },
+    {
+     "name": "Autenticador OTP Segurança App",
+     "id": 6473080405,
+     "n": 2393,
+     "avg": 4.78,
+     "upd": "2026-09-04",
+     "rel": "2023-12-26",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": null,
+  "neg_us_n": 0,
+  "neg_br": 0.54,
+  "neg_br_n": 52,
+  "note": "TOTP + QR + iCloud Keychain sync; trust barrier, Apple Passwords has codes"
+ },
+ {
+  "id": "baby_tracker",
+  "name": "Baby feeding/sleep tracker",
+  "cat": "family",
+  "pop_us": 62,
+  "pop_gb": null,
+  "pop_br": 48,
+  "terms_us": {
+   "baby tracker": 62
+  },
+  "terms_br": {
+   "baby tracker": 48
+  },
+  "terms_gb": {},
+  "D": 4,
+  "W": 0.18,
+  "M": 5,
+  "B": 3,
+  "R43": 3,
+  "score": 59.9,
+  "serp_us": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 230599,
+   "strong10": 8,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Pregnancy Tracker App - WTE",
+     "id": 289560144,
+     "n": 381890,
+     "avg": 4.87,
+     "upd": "2026-12-01",
+     "rel": "2019-02-01",
+     "price": 0.0
+    },
+    {
+     "name": "BabyCenter Pregnancy Tracker",
+     "id": 386022579,
+     "n": 299860,
+     "avg": 4.89,
+     "upd": "2026-12-02",
+     "rel": "2010-08-23",
+     "price": 0.0
+    },
+    {
+     "name": "Baby Tracker - Newborn Log",
+     "id": 779656557,
+     "n": 230599,
+     "avg": 4.8,
+     "upd": "2026-11-28",
+     "rel": "2014-03-12",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 4500,
+   "strong10": 1,
    "newcomers": 0,
    "paid": 1,
    "leaders": [
     {
-     "name": "Nível de Bolha (Prumo)",
-     "id": 906629042,
-     "n": 2467,
-     "avg": 4.62,
-     "upd": "2026-09-29",
-     "rel": "2014-08-14",
+     "name": "Meu Bebê゜Diário da Amamentação",
+     "id": 1439575933,
+     "n": 31372,
+     "avg": 4.93,
+     "upd": "2026-11-29",
+     "rel": "2018-11-12",
      "price": 0.0
     },
     {
-     "name": "Nível de bolha HD",
-     "id": 1352996393,
-     "n": 2313,
-     "avg": 4.75,
-     "upd": "2026-10-05",
-     "rel": "2018-06-09",
+     "name": "Diário de Amamentação do Bebê+",
+     "id": 985523028,
+     "n": 8645,
+     "avg": 4.83,
+     "upd": "2023-01-26",
+     "rel": "2015-05-14",
      "price": 0.0
     },
     {
-     "name": "Bubble Level for iPhone",
-     "id": 465613917,
-     "n": 445,
-     "avg": 4.71,
-     "upd": "2026-11-17",
-     "rel": "2011-09-22",
+     "name": "Baby Tracker - Diário do bebê",
+     "id": 779656557,
+     "n": 4500,
+     "avg": 4.85,
+     "upd": "2026-11-28",
+     "rel": "2014-03-12",
      "price": 0.0
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "Apple Measure has level"
- },
- {
-  "id": "sleep_recorder",
-  "name": "Snore / sleep-talk recorder",
-  "cat": "health_light",
-  "pop_us": null,
-  "pop_gb": 55,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {
-   "sleep recorder": 55
-  },
-  "D": 3,
-  "W": 0.5,
-  "M": 4,
-  "B": 4,
-  "R43": 3,
-  "score": 54.5,
-  "serp_us": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 609,
-   "strong10": 1,
-   "newcomers": 1,
-   "paid": 2,
-   "leaders": [
-    {
-     "name": "SnoreLab : Record Your Snoring",
-     "id": 529443604,
-     "n": 57847,
-     "avg": 4.71,
-     "upd": "2026-12-07",
-     "rel": "2012-10-26",
-     "price": 0.0
-    },
-    {
-     "name": "SnoreGym : Reduce Your Snoring",
-     "id": 1433896990,
-     "n": 3248,
-     "avg": 4.78,
-     "upd": "2026-12-08",
-     "rel": "2020-02-04",
-     "price": 0.0
-    },
-    {
-     "name": "Snore Control - Stop Snoring",
-     "id": 1110284050,
-     "n": 609,
-     "avg": 4.42,
-     "upd": "2026-11-15",
-     "rel": "2016-05-06",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 20,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 2,
-   "leaders": [
-    {
-     "name": "SnoreLab : Grave seu ronco",
-     "id": 529443604,
-     "n": 4510,
-     "avg": 4.77,
-     "upd": "2026-12-07",
-     "rel": "2012-10-26",
-     "price": 0.0
-    },
-    {
-     "name": "SnoreGym",
-     "id": 1433896990,
-     "n": 441,
-     "avg": 4.84,
-     "upd": "2026-12-08",
-     "rel": "2020-02-04",
-     "price": 0.0
-    },
-    {
-     "name": "Snore Control - Stop Snoring",
-     "id": 1110284050,
-     "n": 20,
-     "avg": 4.65,
-     "upd": "2026-11-15",
-     "rel": "2016-05-06",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "overnight audio + event detection; SnoreLab dominates"
- },
- {
-  "id": "blur_censor",
-  "name": "Blur/pixelate faces (photo+video)",
-  "cat": "photo",
-  "pop_us": 56,
-  "pop_gb": 58,
-  "pop_br": null,
-  "terms_us": {
-   "blur photo": 54,
-   "blur": 56
-  },
-  "terms_br": {},
-  "terms_gb": {
-   "blur photo": 50,
-   "blur": 58
-  },
-  "D": 3,
-  "W": 1.3,
-  "M": 3,
-  "B": 4,
-  "R43": 3,
-  "score": 54.5,
-  "serp_us": {
-   "stale5": 0,
-   "low5": 1,
-   "med5": 10643,
-   "strong10": 3,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Blur Photo Effect Background",
-     "id": 1032201599,
-     "n": 27606,
-     "avg": 4.72,
-     "upd": "2026-10-01",
-     "rel": "2015-09-03",
-     "price": 0.0
-    },
-    {
-     "name": "Blur Photo Background",
-     "id": 1106799120,
-     "n": 18738,
-     "avg": 4.25,
-     "upd": "2026-05-23",
-     "rel": "2016-04-29",
-     "price": 0.0
-    },
-    {
-     "name": "Blur Photo Editor",
-     "id": 1048928936,
-     "n": 10643,
-     "avg": 4.43,
-     "upd": "2026-11-27",
-     "rel": "2015-11-13",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 1,
-   "low5": 0,
-   "med5": 523,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Foto Blur Ocultar Rosto Corpo",
-     "id": 1032201599,
-     "n": 7993,
-     "avg": 4.77,
-     "upd": "2026-10-01",
-     "rel": "2015-09-03",
-     "price": 0.0
-    },
-    {
-     "name": "Desfocar o Fundo da Foto",
-     "id": 1048928936,
-     "n": 3704,
-     "avg": 4.72,
-     "upd": "2026-11-27",
-     "rel": "2015-11-13",
-     "price": 0.0
-    },
-    {
-     "name": "Blur Photo Editor: blur effect",
-     "id": 1571908698,
-     "n": 523,
-     "avg": 4.78,
-     "upd": "2026-07-16",
-     "rel": "2022-01-20",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "Vision face tracking in video"
+  "neg_us": 0.07,
+  "neg_us_n": 100,
+  "neg_br": 0.03,
+  "neg_br_n": 300,
+  "note": "feeds/sleep/diapers + widgets + partner sharing (CloudKit share)"
  },
  {
   "id": "obd2",
@@ -1538,11 +1037,11 @@
    "car scanner": 51
   },
   "D": 2,
-  "W": 2.5,
+  "W": 3.5,
   "M": 4,
   "B": 2,
   "R43": 4,
-  "score": 54.5,
+  "score": 59.5,
   "serp_us": {
    "stale5": 2,
    "low5": 3,
@@ -1617,10 +1116,10 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.62,
+  "neg_us_n": 242,
+  "neg_br": 0.75,
+  "neg_br_n": 24,
   "note": "ELM327 BLE protocols; hardware variance"
  },
  {
@@ -1638,11 +1137,11 @@
   },
   "terms_gb": {},
   "D": 3,
-  "W": 1.0,
+  "W": 2.0,
   "M": 4,
   "B": 3,
   "R43": 3,
-  "score": 54.0,
+  "score": 59.0,
   "serp_us": {
    "stale5": 0,
    "low5": 0,
@@ -1717,112 +1216,114 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.65,
+  "neg_us_n": 300,
+  "neg_br": 0.64,
+  "neg_br_n": 205,
   "note": "Vision person segmentation + country specs + print sheet"
  },
  {
-  "id": "qr_code",
-  "name": "QR code reader/generator",
-  "cat": "utility",
-  "pop_us": 62,
-  "pop_gb": null,
-  "pop_br": 57,
+  "id": "bubble_level",
+  "name": "Bubble level / angle finder",
+  "cat": "sensor",
+  "pop_us": 61,
+  "pop_gb": 55,
+  "pop_br": 53,
   "terms_us": {
-   "qr code reader": 62
+   "level tool": 61
   },
   "terms_br": {
-   "qr code": 57,
-   "leitor de qr code": 56
+   "nivel": 53
   },
-  "terms_gb": {},
-  "D": 4.5,
-  "W": 0.3,
+  "terms_gb": {
+   "spirit level": 55,
+   "level tool": 53
+  },
+  "D": 4,
+  "W": 1.5,
   "M": 2,
   "B": 5,
-  "R43": 1,
-  "score": 53.5,
+  "R43": 2,
+  "score": 58.5,
   "serp_us": {
-   "stale5": 1,
+   "stale5": 0,
    "low5": 0,
-   "med5": 140315,
-   "strong10": 9,
-   "newcomers": 0,
+   "med5": 15445,
+   "strong10": 3,
+   "newcomers": 1,
    "paid": 0,
    "leaders": [
     {
-     "name": "QR Code Reader: Scanner App.",
-     "id": 1200318119,
-     "n": 670322,
-     "avg": 4.71,
-     "upd": "2026-12-09",
-     "rel": "2017-02-08",
+     "name": "Bubble Level for iPhone",
+     "id": 465613917,
+     "n": 111736,
+     "avg": 4.65,
+     "upd": "2026-11-17",
+     "rel": "2011-09-22",
      "price": 0.0
     },
     {
-     "name": "QR Code Reader: Quick Scan",
-     "id": 1080558159,
-     "n": 163021,
-     "avg": 4.67,
-     "upd": "2026-10-28",
-     "rel": "2016-03-19",
+     "name": "Pocket Bubble Level XXL",
+     "id": 876323966,
+     "n": 17326,
+     "avg": 4.8,
+     "upd": "2026-05-16",
+     "rel": "2014-07-13",
      "price": 0.0
     },
     {
-     "name": "QR Code Reader/QR Scanner App",
-     "id": 903799541,
-     "n": 140315,
-     "avg": 4.74,
+     "name": "Bubble Level Plus+",
+     "id": 618064263,
+     "n": 15445,
+     "avg": 4.55,
      "upd": "2026-12-09",
-     "rel": "2014-08-05",
+     "rel": "2013-03-26",
      "price": 0.0
     }
    ]
   },
   "serp_br": {
-   "stale5": 1,
+   "stale5": 0,
    "low5": 0,
-   "med5": 9474,
-   "strong10": 2,
+   "med5": 445,
+   "strong10": 0,
    "newcomers": 0,
-   "paid": 0,
+   "paid": 1,
    "leaders": [
     {
-     "name": "QR Code ·",
-     "id": 1200318119,
-     "n": 138104,
-     "avg": 4.73,
-     "upd": "2026-12-09",
-     "rel": "2017-02-08",
+     "name": "Nível de Bolha (Prumo)",
+     "id": 906629042,
+     "n": 2467,
+     "avg": 4.62,
+     "upd": "2026-09-29",
+     "rel": "2014-08-14",
      "price": 0.0
     },
     {
-     "name": "Leitor de QR Code & Barcode",
-     "id": 1048473097,
-     "n": 55816,
-     "avg": 4.76,
-     "upd": "2023-02-13",
-     "rel": "2016-06-18",
+     "name": "Nível de bolha HD",
+     "id": 1352996393,
+     "n": 2313,
+     "avg": 4.75,
+     "upd": "2026-10-05",
+     "rel": "2018-06-09",
      "price": 0.0
     },
     {
-     "name": "Leitor QR Code - Scanner app",
-     "id": 1080558159,
-     "n": 9474,
-     "avg": 4.72,
-     "upd": "2026-10-28",
-     "rel": "2016-03-19",
+     "name": "Bubble Level for iPhone",
+     "id": 465613917,
+     "n": 445,
+     "avg": 4.71,
+     "upd": "2026-11-17",
+     "rel": "2011-09-22",
      "price": 0.0
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "saturated, scam-subscription category"
+  "neg_us": 0.83,
+  "neg_us_n": 200,
+  "neg_br": 0.61,
+  "neg_br_n": 41,
+  "note": "Apple Measure has level"
  },
  {
   "id": "dog_whistle",
@@ -1837,11 +1338,11 @@
    "dog training": 48
   },
   "D": 1.5,
-  "W": 3.4,
+  "W": 4.4,
   "M": 2,
   "B": 5,
   "R43": 2,
-  "score": 53.0,
+  "score": 58.0,
   "serp_us": {
    "stale5": 4,
    "low5": 4,
@@ -1916,11 +1417,109 @@
     }
    ]
   },
+  "neg_us": 0.67,
+  "neg_us_n": 232,
+  "neg_br": 0.73,
+  "neg_br_n": 41,
+  "note": "tone gen; prank-adjacent"
+ },
+ {
+  "id": "shift_calendar",
+  "name": "Shift work calendar",
+  "cat": "work",
+  "pop_us": null,
+  "pop_gb": 57,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {
+   "shift planner": 57
+  },
+  "D": 3,
+  "W": 0.8,
+  "M": 4,
+  "B": 4,
+  "R43": 4,
+  "score": 58.0,
+  "serp_us": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 6079,
+   "strong10": 2,
+   "newcomers": 0,
+   "paid": 1,
+   "leaders": [
+    {
+     "name": "NurseGrid Nurse Shift Calendar",
+     "id": 949731866,
+     "n": 154742,
+     "avg": 4.88,
+     "upd": "2026-11-16",
+     "rel": "2014-12-17",
+     "price": 0.0
+    },
+    {
+     "name": "Shift Day Work Calendar: Spoke",
+     "id": 1016565262,
+     "n": 14348,
+     "avg": 4.71,
+     "upd": "2026-12-09",
+     "rel": "2015-07-16",
+     "price": 0.0
+    },
+    {
+     "name": "Shift Work Calendar | Schedule",
+     "id": 381672587,
+     "n": 9678,
+     "avg": 4.73,
+     "upd": "2026-12-05",
+     "rel": "2010-07-26",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 3,
+   "low5": 0,
+   "med5": 4,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 2,
+   "leaders": [
+    {
+     "name": "Plantao - Tenho Plantão",
+     "id": 6472920612,
+     "n": 937,
+     "avg": 4.85,
+     "upd": "2026-11-28",
+     "rel": "2024-03-15",
+     "price": 0.0
+    },
+    {
+     "name": "Calendário Turno - Agenda",
+     "id": 1338193231,
+     "n": 97,
+     "avg": 4.49,
+     "upd": "2023-12-27",
+     "rel": "2018-01-31",
+     "price": 0.0
+    },
+    {
+     "name": "Aplicativo calendário turnos",
+     "id": 1659666585,
+     "n": 4,
+     "avg": 4,
+     "upd": "2023-03-27",
+     "rel": "2022-12-22",
+     "price": 0.0
+    }
+   ]
+  },
   "neg_us": null,
   "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "tone gen; prank-adjacent"
+  "neg_br": 0.14,
+  "neg_br_n": 35,
+  "note": "pattern-based rotation calendar + widget + alarms"
  },
  {
   "id": "rar_unzip",
@@ -1941,11 +1540,11 @@
    "rar": 47
   },
   "D": 3.5,
-  "W": 0.3,
+  "W": 1.3,
   "M": 3,
   "B": 4,
   "R43": 3,
-  "score": 52.5,
+  "score": 57.5,
   "serp_us": {
    "stale5": 1,
    "low5": 0,
@@ -2020,11 +1619,112 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.4,
+  "neg_us_n": 300,
+  "neg_br": 0.43,
+  "neg_br_n": 300,
   "note": "ZIPFoundation + unrar lib; Files app already opens zip"
+ },
+ {
+  "id": "qr_code",
+  "name": "QR code reader/generator",
+  "cat": "utility",
+  "pop_us": 62,
+  "pop_gb": null,
+  "pop_br": 57,
+  "terms_us": {
+   "qr code reader": 62
+  },
+  "terms_br": {
+   "qr code": 57,
+   "leitor de qr code": 56
+  },
+  "terms_gb": {},
+  "D": 4.5,
+  "W": 0.82,
+  "M": 2,
+  "B": 5,
+  "R43": 1,
+  "score": 56.1,
+  "serp_us": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 140315,
+   "strong10": 9,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "QR Code Reader: Scanner App.",
+     "id": 1200318119,
+     "n": 670322,
+     "avg": 4.71,
+     "upd": "2026-12-09",
+     "rel": "2017-02-08",
+     "price": 0.0
+    },
+    {
+     "name": "QR Code Reader: Quick Scan",
+     "id": 1080558159,
+     "n": 163021,
+     "avg": 4.67,
+     "upd": "2026-10-28",
+     "rel": "2016-03-19",
+     "price": 0.0
+    },
+    {
+     "name": "QR Code Reader/QR Scanner App",
+     "id": 903799541,
+     "n": 140315,
+     "avg": 4.74,
+     "upd": "2026-12-09",
+     "rel": "2014-08-05",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 9474,
+   "strong10": 2,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "QR Code ·",
+     "id": 1200318119,
+     "n": 138104,
+     "avg": 4.73,
+     "upd": "2026-12-09",
+     "rel": "2017-02-08",
+     "price": 0.0
+    },
+    {
+     "name": "Leitor de QR Code & Barcode",
+     "id": 1048473097,
+     "n": 55816,
+     "avg": 4.76,
+     "upd": "2023-02-13",
+     "rel": "2016-06-18",
+     "price": 0.0
+    },
+    {
+     "name": "Leitor QR Code - Scanner app",
+     "id": 1080558159,
+     "n": 9474,
+     "avg": 4.72,
+     "upd": "2026-10-28",
+     "rel": "2016-03-19",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.21,
+  "neg_us_n": 300,
+  "neg_br": 0.32,
+  "neg_br_n": 216,
+  "note": "saturated, scam-subscription category"
  },
  {
   "id": "mirror",
@@ -2039,11 +1739,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 3,
-  "W": 1.4,
+  "W": 2.2,
   "M": 2,
   "B": 5,
   "R43": 2,
-  "score": 52.0,
+  "score": 56.0,
   "serp_us": {
    "stale5": 2,
    "low5": 1,
@@ -2118,10 +1818,10 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.32,
+  "neg_us_n": 300,
+  "neg_br": 0.27,
+  "neg_br_n": 217,
   "note": "front cam; trivial"
  },
  {
@@ -2135,11 +1835,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 2.8,
+  "W": 3.75,
   "M": 4,
   "B": 4,
   "R43": 3,
-  "score": 51.0,
+  "score": 55.7,
   "serp_us": {
    "stale5": 4,
    "low5": 2,
@@ -2214,111 +1914,11 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.38,
+  "neg_us_n": 118,
+  "neg_br": 0.8,
+  "neg_br_n": 5,
   "note": "CoreBluetooth RSSI hot/cold; urgent one-shot need converts"
- },
- {
-  "id": "file_converter",
-  "name": "File/video/audio converter",
-  "cat": "files",
-  "pop_us": 59,
-  "pop_gb": 55,
-  "pop_br": null,
-  "terms_us": {
-   "mp3 converter": 59
-  },
-  "terms_br": {},
-  "terms_gb": {
-   "mp3 converter": 55
-  },
-  "D": 3,
-  "W": 0.3,
-  "M": 4,
-  "B": 3,
-  "R43": 3,
-  "score": 50.5,
-  "serp_us": {
-   "stale5": 0,
-   "low5": 1,
-   "med5": 5981,
-   "strong10": 4,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Documents - File Manager",
-     "id": 364901807,
-     "n": 640176,
-     "avg": 4.79,
-     "upd": "2026-12-05",
-     "rel": "2010-04-01",
-     "price": 0.0
-    },
-    {
-     "name": "Unzip - zip,rar,7z file opener",
-     "id": 1281374098,
-     "n": 55521,
-     "avg": 4.61,
-     "upd": "2026-11-03",
-     "rel": "2017-09-19",
-     "price": 0.0
-    },
-    {
-     "name": "Media Converter - video to mp3",
-     "id": 1294207675,
-     "n": 24675,
-     "avg": 4.67,
-     "upd": "2026-10-19",
-     "rel": "2017-10-10",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 2,
-   "low5": 0,
-   "med5": 1,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 1,
-   "leaders": [
-    {
-     "name": "File Converter",
-     "id": 486538934,
-     "n": 11,
-     "avg": 4.73,
-     "upd": "2026-08-18",
-     "rel": "2012-02-02",
-     "price": 0.0
-    },
-    {
-     "name": "Conversor, Online-Convert",
-     "id": 1271710196,
-     "n": 2,
-     "avg": 5,
-     "upd": "2026-11-30",
-     "rel": "2017-09-04",
-     "price": 0.0
-    },
-    {
-     "name": "File Converter to the Formats",
-     "id": 1449511050,
-     "n": 1,
-     "avg": 5,
-     "upd": "2026-10-18",
-     "rel": "2019-02-16",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "AVFoundation/ImageIO conversions; many formats to cover"
  },
  {
   "id": "visited_countries",
@@ -2333,11 +1933,11 @@
    "travel map": 51
   },
   "D": 2,
-  "W": 1.3,
+  "W": 2.3,
   "M": 3,
   "B": 4,
   "R43": 4,
-  "score": 50.5,
+  "score": 55.5,
   "serp_us": {
    "stale5": 1,
    "low5": 0,
@@ -2412,11 +2012,111 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.75,
+  "neg_us_n": 12,
+  "neg_br": 0.5,
+  "neg_br_n": 2,
   "note": "map fill + stats; Been dominates"
+ },
+ {
+  "id": "file_converter",
+  "name": "File/video/audio converter",
+  "cat": "files",
+  "pop_us": 59,
+  "pop_gb": 55,
+  "pop_br": null,
+  "terms_us": {
+   "mp3 converter": 59
+  },
+  "terms_br": {},
+  "terms_gb": {
+   "mp3 converter": 55
+  },
+  "D": 3,
+  "W": 1.2,
+  "M": 4,
+  "B": 3,
+  "R43": 3,
+  "score": 55.0,
+  "serp_us": {
+   "stale5": 0,
+   "low5": 1,
+   "med5": 5981,
+   "strong10": 4,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Documents - File Manager",
+     "id": 364901807,
+     "n": 640176,
+     "avg": 4.79,
+     "upd": "2026-12-05",
+     "rel": "2010-04-01",
+     "price": 0.0
+    },
+    {
+     "name": "Unzip - zip,rar,7z file opener",
+     "id": 1281374098,
+     "n": 55521,
+     "avg": 4.61,
+     "upd": "2026-11-03",
+     "rel": "2017-09-19",
+     "price": 0.0
+    },
+    {
+     "name": "Media Converter - video to mp3",
+     "id": 1294207675,
+     "n": 24675,
+     "avg": 4.67,
+     "upd": "2026-10-19",
+     "rel": "2017-10-10",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 2,
+   "low5": 0,
+   "med5": 1,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 1,
+   "leaders": [
+    {
+     "name": "File Converter",
+     "id": 486538934,
+     "n": 11,
+     "avg": 4.73,
+     "upd": "2026-08-18",
+     "rel": "2012-02-02",
+     "price": 0.0
+    },
+    {
+     "name": "Conversor, Online-Convert",
+     "id": 1271710196,
+     "n": 2,
+     "avg": 5,
+     "upd": "2026-11-30",
+     "rel": "2017-09-04",
+     "price": 0.0
+    },
+    {
+     "name": "File Converter to the Formats",
+     "id": 1449511050,
+     "n": 1,
+     "avg": 5,
+     "upd": "2026-10-18",
+     "rel": "2019-02-16",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.36,
+  "neg_us_n": 200,
+  "neg_br": 0.41,
+  "neg_br_n": 17,
+  "note": "AVFoundation/ImageIO conversions; many formats to cover"
  },
  {
   "id": "light_meter",
@@ -2433,11 +2133,11 @@
    "light meter": 49
   },
   "D": 2,
-  "W": 1.0,
+  "W": 2.0,
   "M": 3,
   "B": 5,
   "R43": 3,
-  "score": 50.0,
+  "score": 55.0,
   "serp_us": {
    "stale5": 0,
    "low5": 0,
@@ -2512,10 +2212,10 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.56,
+  "neg_us_n": 115,
+  "neg_br": 0.7,
+  "neg_br_n": 10,
   "note": "camera exposure -> lux/EV"
  },
  {
@@ -2531,11 +2231,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 3,
-  "W": 0.8,
+  "W": 1.8,
   "M": 3,
   "B": 4,
   "R43": 2,
-  "score": 50.0,
+  "score": 55.0,
   "serp_us": {
    "stale5": 1,
    "low5": 0,
@@ -2610,10 +2310,10 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.48,
+  "neg_us_n": 283,
+  "neg_br": 0.42,
+  "neg_br_n": 201,
   "note": "ImageIO gif"
  },
  {
@@ -2627,11 +2327,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 1.9,
+  "W": 2.9,
   "M": 4,
   "B": 5,
   "R43": 3,
-  "score": 49.5,
+  "score": 54.5,
   "serp_us": {
    "stale5": 2,
    "low5": 1,
@@ -2706,10 +2406,10 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.4,
+  "neg_us_n": 200,
+  "neg_br": 0.2,
+  "neg_br_n": 273,
   "note": "backup/export vcf + merge duplicates; one-time panic need (phone switch)"
  },
  {
@@ -2725,11 +2425,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 2,
-  "W": 1.9,
+  "W": 2.85,
   "M": 3,
   "B": 4,
   "R43": 2,
-  "score": 49.5,
+  "score": 54.3,
   "serp_us": {
    "stale5": 1,
    "low5": 2,
@@ -2804,11 +2504,211 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.38,
+  "neg_us_n": 300,
+  "neg_br": 0.06,
+  "neg_br_n": 16,
   "note": "magnetometer + IR flash + LAN scan; efficacy/claims risk (2.3.1)"
+ },
+ {
+  "id": "blur_censor",
+  "name": "Blur/pixelate faces (photo+video)",
+  "cat": "photo",
+  "pop_us": 56,
+  "pop_gb": 58,
+  "pop_br": null,
+  "terms_us": {
+   "blur photo": 54,
+   "blur": 56
+  },
+  "terms_br": {},
+  "terms_gb": {
+   "blur photo": 50,
+   "blur": 58
+  },
+  "D": 3,
+  "W": 1.25,
+  "M": 3,
+  "B": 4,
+  "R43": 3,
+  "score": 54.3,
+  "serp_us": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 21733,
+   "strong10": 5,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Picsart AI Photo Editor, Video",
+     "id": 587366035,
+     "n": 1197533,
+     "avg": 4.66,
+     "upd": "2026-12-09",
+     "rel": "2013-01-02",
+     "price": 0.0
+    },
+    {
+     "name": "Blur Photo",
+     "id": 768624029,
+     "n": 31552,
+     "avg": 4.41,
+     "upd": "2026-11-17",
+     "rel": "2013-12-06",
+     "price": 0.0
+    },
+    {
+     "name": "Blur Photo Effect Background",
+     "id": 1032201599,
+     "n": 27604,
+     "avg": 4.72,
+     "upd": "2026-10-01",
+     "rel": "2015-09-03",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 523,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Foto Blur Ocultar Rosto Corpo",
+     "id": 1032201599,
+     "n": 7993,
+     "avg": 4.77,
+     "upd": "2026-10-01",
+     "rel": "2015-09-03",
+     "price": 0.0
+    },
+    {
+     "name": "Desfocar o Fundo da Foto",
+     "id": 1048928936,
+     "n": 3704,
+     "avg": 4.72,
+     "upd": "2026-11-27",
+     "rel": "2015-11-13",
+     "price": 0.0
+    },
+    {
+     "name": "Blur Photo Editor: blur effect",
+     "id": 1571908698,
+     "n": 523,
+     "avg": 4.78,
+     "upd": "2026-07-16",
+     "rel": "2022-01-20",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.38,
+  "neg_us_n": 100,
+  "neg_br": 0.2,
+  "neg_br_n": 201,
+  "note": "Vision face tracking in video"
+ },
+ {
+  "id": "sleep_recorder",
+  "name": "Snore / sleep-talk recorder",
+  "cat": "health_light",
+  "pop_us": null,
+  "pop_gb": 55,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {
+   "sleep recorder": 55
+  },
+  "D": 3,
+  "W": 0.4,
+  "M": 4,
+  "B": 4,
+  "R43": 3,
+  "score": 54.0,
+  "serp_us": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 33266,
+   "strong10": 5,
+   "newcomers": 1,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "ShutEye®: Sleep Tracker, Sound",
+     "id": 1490078804,
+     "n": 350725,
+     "avg": 4.76,
+     "upd": "2026-12-05",
+     "rel": "2019-12-09",
+     "price": 0.0
+    },
+    {
+     "name": "SleepWatch - Top Sleep Tracker",
+     "id": 1138066420,
+     "n": 328418,
+     "avg": 4.65,
+     "upd": "2026-12-04",
+     "rel": "2016-08-07",
+     "price": 0.0
+    },
+    {
+     "name": "SnoreLab : Record Your Snoring",
+     "id": 529443604,
+     "n": 57847,
+     "avg": 4.71,
+     "upd": "2026-12-07",
+     "rel": "2012-10-26",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 20,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 2,
+   "leaders": [
+    {
+     "name": "SnoreLab : Grave seu ronco",
+     "id": 529443604,
+     "n": 4510,
+     "avg": 4.77,
+     "upd": "2026-12-07",
+     "rel": "2012-10-26",
+     "price": 0.0
+    },
+    {
+     "name": "SnoreGym",
+     "id": 1433896990,
+     "n": 441,
+     "avg": 4.84,
+     "upd": "2026-12-08",
+     "rel": "2020-02-04",
+     "price": 0.0
+    },
+    {
+     "name": "Snore Control - Stop Snoring",
+     "id": 1110284050,
+     "n": 20,
+     "avg": 4.65,
+     "upd": "2026-11-15",
+     "rel": "2016-05-06",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.16,
+  "neg_us_n": 100,
+  "neg_br": 0.14,
+  "neg_br_n": 103,
+  "note": "overnight audio + event detection; SnoreLab dominates"
  },
  {
   "id": "slideshow",
@@ -2823,11 +2723,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 2,
-  "W": 1.1,
+  "W": 2.1,
   "M": 4,
   "B": 3,
   "R43": 2,
-  "score": 46.5,
+  "score": 51.5,
   "serp_us": {
    "stale5": 1,
    "low5": 1,
@@ -2902,10 +2802,10 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.4,
+  "neg_us_n": 300,
+  "neg_br": 0.11,
+  "neg_br_n": 236,
   "note": "AVFoundation composition + music; clone-heavy"
  },
  {
@@ -2922,11 +2822,11 @@
    "magnifier": 52
   },
   "D": 2,
-  "W": 1.4,
+  "W": 2.4,
   "M": 2,
   "B": 5,
   "R43": 2,
-  "score": 46.0,
+  "score": 51.0,
   "serp_us": {
    "stale5": 3,
    "low5": 0,
@@ -3001,235 +2901,111 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.42,
+  "neg_us_n": 300,
+  "neg_br": 0.13,
+  "neg_br_n": 75,
   "note": "Apple Magnifier built-in"
  },
  {
-  "id": "currency",
-  "name": "Currency converter",
+  "id": "lottery",
+  "name": "Lottery results/number generator",
   "cat": "finance",
-  "pop_us": 57,
-  "pop_gb": 59,
+  "pop_us": 64,
+  "pop_gb": 57,
   "pop_br": null,
   "terms_us": {
-   "currency converter": 57
+   "lottery": 64
   },
   "terms_br": {},
   "terms_gb": {
-   "currency converter": 59
+   "lottery": 57
   },
-  "D": 3,
-  "W": 0.8,
-  "M": 2,
-  "B": 4,
-  "R43": 2,
-  "score": 46.0,
-  "serp_us": {
-   "stale5": 1,
-   "low5": 0,
-   "med5": 5236,
-   "strong10": 1,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Currency converter calculator!",
-     "id": 1457309557,
-     "n": 73824,
-     "avg": 4.74,
-     "upd": "2026-10-19",
-     "rel": "2019-08-09",
-     "price": 0.0
-    },
-    {
-     "name": "Currency Converter Calculator•",
-     "id": 6446201532,
-     "n": 8636,
-     "avg": 4.5,
-     "upd": "2026-11-13",
-     "rel": "2023-03-26",
-     "price": 0.0
-    },
-    {
-     "name": "Currency converter: Exchange",
-     "id": 1022760167,
-     "n": 5236,
-     "avg": 4.77,
-     "upd": "2026-12-03",
-     "rel": "2015-08-08",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 1,
-   "low5": 0,
-   "med5": 1307,
-   "strong10": 1,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Conversor de Moedas Câmbio",
-     "id": 1457309557,
-     "n": 12623,
-     "avg": 4.89,
-     "upd": "2026-10-19",
-     "rel": "2019-08-09",
-     "price": 0.0
-    },
-    {
-     "name": "Conversor de Moedas Plus",
-     "id": 1317641473,
-     "n": 2376,
-     "avg": 4.82,
-     "upd": "2026-12-07",
-     "rel": "2017-12-13",
-     "price": 0.0
-    },
-    {
-     "name": "Conversor de Moedas & Câmbio",
-     "id": 6446201532,
-     "n": 1307,
-     "avg": 4.65,
-     "upd": "2026-11-13",
-     "rel": "2023-03-26",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "needs rates feed"
- },
- {
-  "id": "dashcam",
-  "name": "Dashcam",
-  "cat": "car",
-  "pop_us": 51,
-  "pop_gb": 49,
-  "pop_br": null,
-  "terms_us": {
-   "dash cam": 51
-  },
-  "terms_br": {},
-  "terms_gb": {
-   "dash cam": 49
-  },
-  "D": 2,
-  "W": 0,
-  "M": 4,
+  "D": 4,
+  "W": 0.3,
+  "M": 3,
   "B": 3,
-  "R43": 4,
-  "score": 45.0,
-  "serp_us": {},
-  "serp_br": {},
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "loop recording foreground only; iOS kills camera in background"
- },
- {
-  "id": "inventory",
-  "name": "Inventory / stock control",
-  "cat": "business",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 1.6,
-  "M": 4,
-  "B": 4,
-  "R43": 3,
-  "score": 45.0,
+  "R43": 2,
+  "score": 50.5,
   "serp_us": {
-   "stale5": 1,
+   "stale5": 0,
    "low5": 1,
-   "med5": 652,
-   "strong10": 0,
+   "med5": 221182,
+   "strong10": 9,
    "newcomers": 0,
    "paid": 0,
    "leaders": [
     {
-     "name": "Inventory Merge Combat",
-     "id": 6741464317,
-     "n": 855,
-     "avg": 4.62,
-     "upd": "2025-03-21",
-     "rel": "2025-02-09",
+     "name": "Texas Lottery Official App",
+     "id": 1139208952,
+     "n": 257740,
+     "avg": 4.71,
+     "upd": "2026-09-18",
+     "rel": "2016-09-02",
      "price": 0.0
     },
     {
-     "name": "Inventory Now: Stock Tracker",
-     "id": 313140115,
-     "n": 696,
-     "avg": 4.73,
-     "upd": "2026-11-11",
-     "rel": "2009-05-02",
+     "name": "Jackpocket Lottery App",
+     "id": 663046683,
+     "n": 238621,
+     "avg": 4.75,
+     "upd": "2026-12-08",
+     "rel": "2015-08-23",
      "price": 0.0
     },
     {
-     "name": "Inventory Management - BoxKit",
-     "id": 1209159428,
-     "n": 652,
-     "avg": 4.25,
-     "upd": "2026-12-07",
-     "rel": "2017-08-09",
+     "name": "Illinois Lottery Official App",
+     "id": 649442066,
+     "n": 221182,
+     "avg": 4.78,
+     "upd": "2026-09-21",
+     "rel": "2014-01-12",
      "price": 0.0
     }
    ]
   },
   "serp_br": {
-   "stale5": 1,
+   "stale5": 2,
    "low5": 0,
-   "med5": 92,
+   "med5": 4,
    "strong10": 0,
    "newcomers": 0,
    "paid": 0,
    "leaders": [
     {
-     "name": "Controle de Inventario Scanner",
-     "id": 897331188,
-     "n": 413,
-     "avg": 4.71,
-     "upd": "2026-11-19",
-     "rel": "2014-07-25",
+     "name": "Mega Sena IA Palpites e Dicas",
+     "id": 6459477320,
+     "n": 26,
+     "avg": 4.58,
+     "upd": "2026-08-07",
+     "rel": "2023-09-27",
      "price": 0.0
     },
     {
-     "name": "Controle de estoque - Kontro",
-     "id": 6484276601,
-     "n": 231,
-     "avg": 4.86,
-     "upd": "2026-12-04",
-     "rel": "2024-04-26",
+     "name": "Super Raspadinhas Loteria",
+     "id": 1489972102,
+     "n": 12,
+     "avg": 4,
+     "upd": "2025-12-15",
+     "rel": "2025-12-15",
      "price": 0.0
     },
     {
-     "name": "Controle de Estoque Online",
-     "id": 6593660726,
-     "n": 92,
-     "avg": 4.74,
-     "upd": "2026-11-16",
-     "rel": "2024-09-30",
+     "name": "Bolas de loteria",
+     "id": 504171510,
+     "n": 4,
+     "avg": 3.75,
+     "upd": "2020-01-20",
+     "rel": "2012-02-25",
      "price": 0.0
     }
    ]
   },
   "neg_us": null,
   "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "barcode scan + stock counts"
+  "neg_br": 0.0,
+  "neg_br_n": 1,
+  "note": "results via public endpoints; gambling-adjacent"
  },
  {
   "id": "merge_video",
@@ -3242,11 +3018,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 2.2,
+  "W": 3.2,
   "M": 3,
   "B": 5,
   "R43": 2,
-  "score": 45.0,
+  "score": 50.0,
   "serp_us": {
    "stale5": 1,
    "low5": 3,
@@ -3321,10 +3097,10 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.71,
+  "neg_us_n": 126,
+  "neg_br": 0.88,
+  "neg_br_n": 8,
   "note": "AVComposition"
  },
  {
@@ -3338,11 +3114,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 1.3,
+  "W": 2.3,
   "M": 3,
   "B": 5,
   "R43": 4,
-  "score": 44.5,
+  "score": 49.5,
   "serp_us": {
    "stale5": 1,
    "low5": 0,
@@ -3417,299 +3193,111 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.67,
+  "neg_us_n": 9,
+  "neg_br": 0.0,
+  "neg_br_n": 12,
   "note": "fuel log + alcohol vs gas calc"
  },
  {
-  "id": "secret_diary",
-  "name": "Diary with lock",
-  "cat": "privacy",
-  "pop_us": null,
-  "pop_gb": null,
+  "id": "currency",
+  "name": "Currency converter",
+  "cat": "finance",
+  "pop_us": 57,
+  "pop_gb": 59,
   "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 1.6,
-  "M": 3,
-  "B": 5,
-  "R43": 3,
-  "score": 44.0,
-  "serp_us": {
-   "stale5": 2,
-   "low5": 0,
-   "med5": 19,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Diary with lock",
-     "id": 1347511716,
-     "n": 1250,
-     "avg": 4.3,
-     "upd": "2026-05-24",
-     "rel": "2018-03-09",
-     "price": 0.0
-    },
-    {
-     "name": "Diary with Lock: Diary Journal",
-     "id": 6497171567,
-     "n": 1068,
-     "avg": 4.91,
-     "upd": "2026-08-20",
-     "rel": "2024-07-02",
-     "price": 0.0
-    },
-    {
-     "name": "Diary with Lock - iDiary",
-     "id": 1625609721,
-     "n": 19,
-     "avg": 4.21,
-     "upd": "2023-11-23",
-     "rel": "2022-08-01",
-     "price": 0.0
-    }
-   ]
+  "terms_us": {
+   "currency converter": 57
   },
-  "serp_br": {
-   "stale5": 2,
-   "low5": 0,
-   "med5": 0,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Meu Diário com Senha",
-     "id": 6497171567,
-     "n": 925,
-     "avg": 4.89,
-     "upd": "2026-08-20",
-     "rel": "2024-07-02",
-     "price": 0.0
-    },
-    {
-     "name": "Diary with lock",
-     "id": 1347511716,
-     "n": 17,
-     "avg": 4.47,
-     "upd": "2026-05-24",
-     "rel": "2018-03-09",
-     "price": 0.0
-    },
-    {
-     "name": "Diary with Lock - iDiary",
-     "id": 1625609721,
-     "n": 0,
-     "avg": 0,
-     "upd": "2023-11-23",
-     "rel": "2022-08-01",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "notes + lock; Apple Notes/Journal lock exists"
- },
- {
-  "id": "pet_care",
-  "name": "Pet care log (vaccines, meds, walks)",
-  "cat": "pets",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
   "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 2.2,
-  "M": 3,
+  "terms_gb": {
+   "currency converter": 59
+  },
+  "D": 3,
+  "W": 1.48,
+  "M": 2,
   "B": 4,
-  "R43": 3,
-  "score": 44.0,
+  "R43": 2,
+  "score": 49.4,
   "serp_us": {
-   "stale5": 3,
-   "low5": 1,
-   "med5": 557,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Pet care center - Animal games",
-     "id": 1454549944,
-     "n": 5765,
-     "avg": 4.32,
-     "upd": "2021-04-21",
-     "rel": "2019-03-02",
-     "price": 0.0
-    },
-    {
-     "name": "Pet Care Tracker Log - DogCat",
-     "id": 1551003273,
-     "n": 964,
-     "avg": 4.83,
-     "upd": "2026-12-10",
-     "rel": "2021-02-26",
-     "price": 0.0
-    },
-    {
-     "name": "Pet Care Game–My Cat & Dog Sim",
-     "id": 1586766574,
-     "n": 557,
-     "avg": 4.44,
-     "upd": "2025-07-03",
-     "rel": "2022-02-11",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 3,
+   "stale5": 1,
    "low5": 0,
-   "med5": 45,
-   "strong10": 0,
+   "med5": 5236,
+   "strong10": 1,
    "newcomers": 0,
    "paid": 0,
    "leaders": [
     {
-     "name": "Centro de cuidados para Pets",
-     "id": 1454549944,
-     "n": 2280,
-     "avg": 4.47,
-     "upd": "2021-04-21",
-     "rel": "2019-03-02",
+     "name": "Currency converter calculator!",
+     "id": 1457309557,
+     "n": 73824,
+     "avg": 4.74,
+     "upd": "2026-10-19",
+     "rel": "2019-08-09",
      "price": 0.0
     },
     {
-     "name": "jogo cuidados animais-cachorro",
-     "id": 1586766574,
-     "n": 107,
-     "avg": 4.33,
-     "upd": "2025-07-03",
-     "rel": "2022-02-11",
+     "name": "Currency Converter Calculator•",
+     "id": 6446201532,
+     "n": 8636,
+     "avg": 4.5,
+     "upd": "2026-11-13",
+     "rel": "2023-03-26",
      "price": 0.0
     },
     {
-     "name": "Saúde e Vacina Pet - DogCat",
-     "id": 1551003273,
-     "n": 45,
-     "avg": 4.93,
-     "upd": "2026-12-10",
-     "rel": "2021-02-26",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "log + reminders"
- },
- {
-  "id": "hours_tracker",
-  "name": "Work hours / time clock",
-  "cat": "work",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 1.4,
-  "M": 4,
-  "B": 4,
-  "R43": 3,
-  "score": 44.0,
-  "serp_us": {
-   "stale5": 3,
-   "low5": 0,
-   "med5": 117,
-   "strong10": 2,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Hours Tracker: Time Calculator",
-     "id": 1468092377,
-     "n": 85746,
-     "avg": 4.69,
-     "upd": "2024-09-02",
-     "rel": "2019-06-20",
-     "price": 0.0
-    },
-    {
-     "name": "Hours Tracker: Time Tracking",
-     "id": 336456412,
-     "n": 56963,
+     "name": "Currency converter: Exchange",
+     "id": 1022760167,
+     "n": 5236,
      "avg": 4.77,
-     "upd": "2026-11-24",
-     "rel": "2009-11-06",
-     "price": 0.0
-    },
-    {
-     "name": "Hours tracker",
-     "id": 1632496309,
-     "n": 117,
-     "avg": 4.44,
-     "upd": "2022-09-23",
-     "rel": "2022-09-23",
+     "upd": "2026-12-03",
+     "rel": "2015-08-08",
      "price": 0.0
     }
    ]
   },
   "serp_br": {
-   "stale5": 2,
+   "stale5": 1,
    "low5": 0,
-   "med5": 3,
-   "strong10": 0,
+   "med5": 1307,
+   "strong10": 1,
    "newcomers": 0,
    "paid": 0,
    "leaders": [
     {
-     "name": "Hours Tracker: Time Calculator",
-     "id": 1468092377,
-     "n": 149,
-     "avg": 4.83,
-     "upd": "2024-09-02",
-     "rel": "2019-06-20",
+     "name": "Conversor de Moedas Câmbio",
+     "id": 1457309557,
+     "n": 12623,
+     "avg": 4.89,
+     "upd": "2026-10-19",
+     "rel": "2019-08-09",
      "price": 0.0
     },
     {
-     "name": "Hours Tracker: Time Tracking",
-     "id": 336456412,
-     "n": 79,
-     "avg": 4.86,
-     "upd": "2026-11-24",
-     "rel": "2009-11-06",
+     "name": "Conversor de Moedas Plus",
+     "id": 1317641473,
+     "n": 2376,
+     "avg": 4.82,
+     "upd": "2026-12-07",
+     "rel": "2017-12-13",
      "price": 0.0
     },
     {
-     "name": "Rastreador de horas",
-     "id": 1632496309,
-     "n": 3,
-     "avg": 4,
-     "upd": "2022-09-23",
-     "rel": "2022-09-23",
+     "name": "Conversor de Moedas & Câmbio",
+     "id": 6446201532,
+     "n": 1307,
+     "avg": 4.65,
+     "upd": "2026-11-13",
+     "rel": "2023-03-26",
      "price": 0.0
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "clock-in/out + overtime + export"
+  "neg_us": 0.27,
+  "neg_us_n": 234,
+  "neg_br": 0.1,
+  "neg_br_n": 193,
+  "note": "needs rates feed"
  },
  {
   "id": "watermark",
@@ -3722,11 +3310,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 1.6,
+  "W": 2.58,
   "M": 3,
   "B": 5,
   "R43": 3,
-  "score": 44.0,
+  "score": 48.9,
   "serp_us": {
    "stale5": 2,
    "low5": 0,
@@ -3801,11 +3389,107 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.39,
+  "neg_us_n": 200,
+  "neg_br": 0.13,
+  "neg_br_n": 130,
   "note": "overlay batch"
+ },
+ {
+  "id": "inventory",
+  "name": "Inventory / stock control",
+  "cat": "business",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 2.35,
+  "M": 4,
+  "B": 4,
+  "R43": 3,
+  "score": 48.8,
+  "serp_us": {
+   "stale5": 1,
+   "low5": 1,
+   "med5": 652,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Inventory Merge Combat",
+     "id": 6741464317,
+     "n": 855,
+     "avg": 4.62,
+     "upd": "2025-03-21",
+     "rel": "2025-02-09",
+     "price": 0.0
+    },
+    {
+     "name": "Inventory Now: Stock Tracker",
+     "id": 313140115,
+     "n": 696,
+     "avg": 4.73,
+     "upd": "2026-11-11",
+     "rel": "2009-05-02",
+     "price": 0.0
+    },
+    {
+     "name": "Inventory Management - BoxKit",
+     "id": 1209159428,
+     "n": 652,
+     "avg": 4.25,
+     "upd": "2026-12-07",
+     "rel": "2017-08-09",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 92,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Controle de Inventario Scanner",
+     "id": 897331188,
+     "n": 413,
+     "avg": 4.71,
+     "upd": "2026-11-19",
+     "rel": "2014-07-25",
+     "price": 0.0
+    },
+    {
+     "name": "Controle de estoque - Kontro",
+     "id": 6484276601,
+     "n": 231,
+     "avg": 4.86,
+     "upd": "2026-12-04",
+     "rel": "2024-04-26",
+     "price": 0.0
+    },
+    {
+     "name": "Controle de Estoque Online",
+     "id": 6593660726,
+     "n": 92,
+     "avg": 4.74,
+     "upd": "2026-11-16",
+     "rel": "2024-09-30",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.3,
+  "neg_us_n": 240,
+  "neg_br": 0.08,
+  "neg_br_n": 149,
+  "note": "barcode scan + stock counts"
  },
  {
   "id": "photo_scanner",
@@ -3818,11 +3502,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 1.6,
+  "W": 2.45,
   "M": 4,
   "B": 3,
   "R43": 4,
-  "score": 44.0,
+  "score": 48.2,
   "serp_us": {
    "stale5": 2,
    "low5": 0,
@@ -3897,203 +3581,11 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.34,
+  "neg_us_n": 202,
+  "neg_br": 0.33,
+  "neg_br_n": 9,
   "note": "multi-photo detection + crop + enhance (Vision)"
- },
- {
-  "id": "home_inventory",
-  "name": "Home inventory / moving boxes",
-  "cat": "home",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 1.6,
-  "M": 3,
-  "B": 4,
-  "R43": 4,
-  "score": 43.0,
-  "serp_us": {
-   "stale5": 2,
-   "low5": 0,
-   "med5": 5,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 1,
-   "leaders": [
-    {
-     "name": "Home Inventory: Manifest",
-     "id": 6778630823,
-     "n": 13,
-     "avg": 4.92,
-     "upd": "2026-12-05",
-     "rel": "2026-06-23",
-     "price": 0.0
-    },
-    {
-     "name": "Home Inventory Easy Entry",
-     "id": 1198874544,
-     "n": 11,
-     "avg": 2.91,
-     "upd": "2022-12-26",
-     "rel": "2017-04-19",
-     "price": 0.0
-    },
-    {
-     "name": "Home Inventory+",
-     "id": 1537446653,
-     "n": 5,
-     "avg": 3.8,
-     "upd": "2021-10-22",
-     "rel": "2020-11-01",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 3,
-   "low5": 0,
-   "med5": 0,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Home Inventory+",
-     "id": 1537446653,
-     "n": 2,
-     "avg": 5,
-     "upd": "2021-10-22",
-     "rel": "2020-11-01",
-     "price": 0.0
-    },
-    {
-     "name": "Home Inventory Easy Entry",
-     "id": 1198874544,
-     "n": 0,
-     "avg": 0,
-     "upd": "2022-12-26",
-     "rel": "2017-04-19",
-     "price": 0.0
-    },
-    {
-     "name": "Home Inventory - Keepiko",
-     "id": 6743376808,
-     "n": 0,
-     "avg": 0,
-     "upd": "2025-09-24",
-     "rel": "2025-08-31",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "items + photos + QR box labels"
- },
- {
-  "id": "video_to_mp3",
-  "name": "Video to MP3 / audio extractor",
-  "cat": "audio",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 1.3,
-  "M": 3,
-  "B": 5,
-  "R43": 3,
-  "score": 42.5,
-  "serp_us": {
-   "stale5": 1,
-   "low5": 0,
-   "med5": 11358,
-   "strong10": 3,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "MP3 Converter -Audio Extractor",
-     "id": 1305099161,
-     "n": 49057,
-     "avg": 4.73,
-     "upd": "2026-03-18",
-     "rel": "2017-12-04",
-     "price": 0.0
-    },
-    {
-     "name": "Media Converter - video to mp3",
-     "id": 1294207675,
-     "n": 24675,
-     "avg": 4.67,
-     "upd": "2026-10-19",
-     "rel": "2017-10-10",
-     "price": 0.0
-    },
-    {
-     "name": "MP3 Converter: Video to Audio",
-     "id": 1550271833,
-     "n": 11358,
-     "avg": 4.57,
-     "upd": "2026-04-22",
-     "rel": "2021-07-26",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 337,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Conversor Vídeo para MP3",
-     "id": 1115030234,
-     "n": 1470,
-     "avg": 4.74,
-     "upd": "2026-09-24",
-     "rel": "2016-06-02",
-     "price": 0.0
-    },
-    {
-     "name": "Conversor de vídeo para MP3 :)",
-     "id": 1062350328,
-     "n": 1101,
-     "avg": 4.64,
-     "upd": "2026-08-31",
-     "rel": "2015-12-20",
-     "price": 0.0
-    },
-    {
-     "name": "Video to MP3 - Video to Audio",
-     "id": 6450247964,
-     "n": 337,
-     "avg": 4.35,
-     "upd": "2026-04-08",
-     "rel": "2023-06-15",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "AVAsset audio export"
  },
  {
   "id": "screenshot_stitch",
@@ -4106,11 +3598,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 1.3,
+  "W": 2.3,
   "M": 4,
   "B": 3,
   "R43": 4,
-  "score": 42.5,
+  "score": 47.5,
   "serp_us": {
    "stale5": 1,
    "low5": 0,
@@ -4185,8 +3677,8 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
+  "neg_us": 0.67,
+  "neg_us_n": 3,
   "neg_br": null,
   "neg_br_n": 0,
   "note": "auto-align overlapping screenshots (Vision image registration)"
@@ -4202,11 +3694,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 1.3,
+  "W": 2.3,
   "M": 3,
   "B": 5,
   "R43": 3,
-  "score": 42.5,
+  "score": 47.5,
   "serp_us": {
    "stale5": 1,
    "low5": 0,
@@ -4281,107 +3773,11 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.44,
+  "neg_us_n": 240,
+  "neg_br": 0.23,
+  "neg_br_n": 22,
   "note": "ImageIO metadata strip/edit"
- },
- {
-  "id": "anti_theft",
-  "name": "Anti-theft motion alarm",
-  "cat": "security",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 1.6,
-  "M": 3,
-  "B": 5,
-  "R43": 2,
-  "score": 42.0,
-  "serp_us": {
-   "stale5": 1,
-   "low5": 1,
-   "med5": 6,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Anti Theft Alarm Motion Alert",
-     "id": 1595571851,
-     "n": 335,
-     "avg": 4.18,
-     "upd": "2026-10-12",
-     "rel": "2021-11-26",
-     "price": 0.0
-    },
-    {
-     "name": "Anti Theft Alarm:SecurityAlarm",
-     "id": 1545902469,
-     "n": 92,
-     "avg": 4.46,
-     "upd": "2026-12-09",
-     "rel": "2021-01-02",
-     "price": 0.0
-    },
-    {
-     "name": "Anti Theft Alarm -Security App",
-     "id": 6502678820,
-     "n": 6,
-     "avg": 4.67,
-     "upd": "2025-08-14",
-     "rel": "2024-05-23",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 1,
-   "low5": 0,
-   "med5": 1,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Anti Theft Alarm Motion Alert",
-     "id": 1595571851,
-     "n": 7,
-     "avg": 4.43,
-     "upd": "2026-10-12",
-     "rel": "2021-11-26",
-     "price": 0.0
-    },
-    {
-     "name": "Anti Theft-Alarme Antifurto",
-     "id": 1545902469,
-     "n": 1,
-     "avg": 1,
-     "upd": "2026-12-09",
-     "rel": "2021-01-02",
-     "price": 0.0
-    },
-    {
-     "name": "Alarme anti-roubo",
-     "id": 6502678820,
-     "n": 1,
-     "avg": 5,
-     "upd": "2025-08-14",
-     "rel": "2024-05-23",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "motion/charger-unplug alarm, foreground only"
  },
  {
   "id": "video_speed",
@@ -4394,11 +3790,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 2.2,
+  "W": 3.2,
   "M": 3,
   "B": 4,
   "R43": 2,
-  "score": 42.0,
+  "score": 47.0,
   "serp_us": {
    "stale5": 2,
    "low5": 2,
@@ -4473,16 +3869,16 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.41,
+  "neg_us_n": 300,
+  "neg_br": 0.51,
+  "neg_br_n": 244,
   "note": "AVComposition time scaling"
  },
  {
-  "id": "metal_detector",
-  "name": "Metal detector (magnetometer)",
-  "cat": "sensor",
+  "id": "secret_diary",
+  "name": "Diary with lock",
+  "cat": "privacy",
   "pop_us": null,
   "pop_gb": null,
   "pop_br": null,
@@ -4490,95 +3886,95 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 2.2,
-  "M": 2,
+  "W": 2.08,
+  "M": 3,
   "B": 5,
-  "R43": 2,
-  "score": 41.0,
+  "R43": 3,
+  "score": 46.4,
   "serp_us": {
    "stale5": 2,
-   "low5": 2,
-   "med5": 414,
-   "strong10": 1,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Metal Detector and Spy Camera",
-     "id": 409682366,
-     "n": 10717,
-     "avg": 4.21,
-     "upd": "2024-07-31",
-     "rel": "2010-12-18",
-     "price": 0.0
-    },
-    {
-     "name": "Metal Detector EMF",
-     "id": 1073102084,
-     "n": 2513,
-     "avg": 4.65,
-     "upd": "2026-09-26",
-     "rel": "2016-02-01",
-     "price": 0.0
-    },
-    {
-     "name": "Metal Detector - Stud Finder",
-     "id": 6444347206,
-     "n": 414,
-     "avg": 4.56,
-     "upd": "2026-10-12",
-     "rel": "2022-12-21",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 3,
    "low5": 0,
-   "med5": 48,
+   "med5": 19,
    "strong10": 0,
    "newcomers": 0,
    "paid": 0,
    "leaders": [
     {
-     "name": "Detector de Metal e Câmera",
-     "id": 409682366,
-     "n": 1401,
-     "avg": 4.4,
-     "upd": "2024-07-31",
-     "rel": "2010-12-18",
+     "name": "Diary with lock",
+     "id": 1347511716,
+     "n": 1250,
+     "avg": 4.3,
+     "upd": "2026-05-24",
+     "rel": "2018-03-09",
      "price": 0.0
     },
     {
-     "name": "Detector de metais inteligente",
-     "id": 1073102084,
-     "n": 160,
-     "avg": 4.44,
-     "upd": "2026-09-26",
-     "rel": "2016-02-01",
+     "name": "Diary with Lock: Diary Journal",
+     "id": 6497171567,
+     "n": 1068,
+     "avg": 4.91,
+     "upd": "2026-08-20",
+     "rel": "2024-07-02",
      "price": 0.0
     },
     {
-     "name": "Metal Detector and EMF Meter",
-     "id": 6444028144,
-     "n": 48,
-     "avg": 4.6,
-     "upd": "2022-11-09",
-     "rel": "2022-11-09",
+     "name": "Diary with Lock - iDiary",
+     "id": 1625609721,
+     "n": 19,
+     "avg": 4.21,
+     "upd": "2023-11-23",
+     "rel": "2022-08-01",
      "price": 0.0
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "magnetometer; prank-adjacent"
+  "serp_br": {
+   "stale5": 2,
+   "low5": 0,
+   "med5": 0,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Meu Diário com Senha",
+     "id": 6497171567,
+     "n": 925,
+     "avg": 4.89,
+     "upd": "2026-08-20",
+     "rel": "2024-07-02",
+     "price": 0.0
+    },
+    {
+     "name": "Diary with lock",
+     "id": 1347511716,
+     "n": 17,
+     "avg": 4.47,
+     "upd": "2026-05-24",
+     "rel": "2018-03-09",
+     "price": 0.0
+    },
+    {
+     "name": "Diary with Lock - iDiary",
+     "id": 1625609721,
+     "n": 0,
+     "avg": 0,
+     "upd": "2023-11-23",
+     "rel": "2022-08-01",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.19,
+  "neg_us_n": 189,
+  "neg_br": 0.03,
+  "neg_br_n": 73,
+  "note": "notes + lock; Apple Notes/Journal lock exists"
  },
  {
-  "id": "tone_generator",
-  "name": "Tone / frequency generator",
-  "cat": "audio",
+  "id": "home_inventory",
+  "name": "Home inventory / moving boxes",
+  "cat": "home",
   "pop_us": null,
   "pop_gb": null,
   "pop_br": null,
@@ -4586,90 +3982,186 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 2.2,
-  "M": 2,
-  "B": 5,
-  "R43": 2,
-  "score": 41.0,
+  "W": 2.23,
+  "M": 3,
+  "B": 4,
+  "R43": 4,
+  "score": 46.1,
   "serp_us": {
-   "stale5": 3,
-   "low5": 1,
-   "med5": 156,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 2,
-   "leaders": [
-    {
-     "name": "Tone Generator: Audio Sound Hz",
-     "id": 1206449238,
-     "n": 2592,
-     "avg": 4.7,
-     "upd": "2026-12-09",
-     "rel": "2017-03-02",
-     "price": 0.0
-    },
-    {
-     "name": "Tone Generator EX",
-     "id": 1462601423,
-     "n": 540,
-     "avg": 4.77,
-     "upd": "2021-02-02",
-     "rel": "2019-05-09",
-     "price": 0.0
-    },
-    {
-     "name": "Tone generator",
-     "id": 457003837,
-     "n": 156,
-     "avg": 4.01,
-     "upd": "2023-12-18",
-     "rel": "2011-08-24",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
    "stale5": 2,
    "low5": 0,
-   "med5": 6,
+   "med5": 5,
    "strong10": 0,
    "newcomers": 0,
    "paid": 1,
    "leaders": [
     {
-     "name": "Tone Generator: Audio Sound Hz",
-     "id": 1206449238,
-     "n": 128,
-     "avg": 4.9,
-     "upd": "2026-12-09",
-     "rel": "2017-03-02",
+     "name": "Home Inventory: Manifest",
+     "id": 6778630823,
+     "n": 13,
+     "avg": 4.92,
+     "upd": "2026-12-05",
+     "rel": "2026-06-23",
      "price": 0.0
     },
     {
-     "name": "Gerador de Frequências",
-     "id": 1561496708,
-     "n": 111,
-     "avg": 4.77,
-     "upd": "2026-03-11",
-     "rel": "2021-04-05",
+     "name": "Home Inventory Easy Entry",
+     "id": 1198874544,
+     "n": 11,
+     "avg": 2.91,
+     "upd": "2022-12-26",
+     "rel": "2017-04-19",
      "price": 0.0
     },
     {
-     "name": "Tone Generator Professional",
-     "id": 1428334527,
-     "n": 6,
-     "avg": 5,
-     "upd": "2025-10-16",
-     "rel": "2018-08-19",
+     "name": "Home Inventory+",
+     "id": 1537446653,
+     "n": 5,
+     "avg": 3.8,
+     "upd": "2021-10-22",
+     "rel": "2020-11-01",
      "price": 0.0
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
+  "serp_br": {
+   "stale5": 3,
+   "low5": 0,
+   "med5": 0,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Home Inventory+",
+     "id": 1537446653,
+     "n": 2,
+     "avg": 5,
+     "upd": "2021-10-22",
+     "rel": "2020-11-01",
+     "price": 0.0
+    },
+    {
+     "name": "Home Inventory Easy Entry",
+     "id": 1198874544,
+     "n": 0,
+     "avg": 0,
+     "upd": "2022-12-26",
+     "rel": "2017-04-19",
+     "price": 0.0
+    },
+    {
+     "name": "Home Inventory - Keepiko",
+     "id": 6743376808,
+     "n": 0,
+     "avg": 0,
+     "upd": "2025-09-24",
+     "rel": "2025-08-31",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.25,
+  "neg_us_n": 16,
   "neg_br": null,
   "neg_br_n": 0,
-  "note": "trivial"
+  "note": "items + photos + QR box labels"
+ },
+ {
+  "id": "hours_tracker",
+  "name": "Work hours / time clock",
+  "cat": "work",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 1.77,
+  "M": 4,
+  "B": 4,
+  "R43": 3,
+  "score": 45.9,
+  "serp_us": {
+   "stale5": 3,
+   "low5": 0,
+   "med5": 117,
+   "strong10": 2,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Hours Tracker: Time Calculator",
+     "id": 1468092377,
+     "n": 85746,
+     "avg": 4.69,
+     "upd": "2024-09-02",
+     "rel": "2019-06-20",
+     "price": 0.0
+    },
+    {
+     "name": "Hours Tracker: Time Tracking",
+     "id": 336456412,
+     "n": 56963,
+     "avg": 4.77,
+     "upd": "2026-11-24",
+     "rel": "2009-11-06",
+     "price": 0.0
+    },
+    {
+     "name": "Hours tracker",
+     "id": 1632496309,
+     "n": 117,
+     "avg": 4.44,
+     "upd": "2022-09-23",
+     "rel": "2022-09-23",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 2,
+   "low5": 0,
+   "med5": 3,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Hours Tracker: Time Calculator",
+     "id": 1468092377,
+     "n": 149,
+     "avg": 4.83,
+     "upd": "2024-09-02",
+     "rel": "2019-06-20",
+     "price": 0.0
+    },
+    {
+     "name": "Hours Tracker: Time Tracking",
+     "id": 336456412,
+     "n": 79,
+     "avg": 4.86,
+     "upd": "2026-11-24",
+     "rel": "2009-11-06",
+     "price": 0.0
+    },
+    {
+     "name": "Rastreador de horas",
+     "id": 1632496309,
+     "n": 3,
+     "avg": 4,
+     "upd": "2022-09-23",
+     "rel": "2022-09-23",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.15,
+  "neg_us_n": 202,
+  "neg_br": 0.06,
+  "neg_br_n": 16,
+  "note": "clock-in/out + overtime + export"
  },
  {
   "id": "image_resizer",
@@ -4682,11 +4174,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 0.9,
+  "W": 1.9,
   "M": 3,
   "B": 5,
   "R43": 3,
-  "score": 40.5,
+  "score": 45.5,
   "serp_us": {
    "stale5": 3,
    "low5": 0,
@@ -4761,11 +4253,135 @@
     }
    ]
   },
+  "neg_us": 0.42,
+  "neg_us_n": 300,
+  "neg_br": 0.2,
+  "neg_br_n": 5,
+  "note": "ImageIO; low price tolerance"
+ },
+ {
+  "id": "pet_care",
+  "name": "Pet care log (vaccines, meds, walks)",
+  "cat": "pets",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 2.47,
+  "M": 3,
+  "B": 4,
+  "R43": 3,
+  "score": 45.4,
+  "serp_us": {
+   "stale5": 3,
+   "low5": 1,
+   "med5": 557,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Pet care center - Animal games",
+     "id": 1454549944,
+     "n": 5765,
+     "avg": 4.32,
+     "upd": "2021-04-21",
+     "rel": "2019-03-02",
+     "price": 0.0
+    },
+    {
+     "name": "Pet Care Tracker Log - DogCat",
+     "id": 1551003273,
+     "n": 964,
+     "avg": 4.83,
+     "upd": "2026-12-10",
+     "rel": "2021-02-26",
+     "price": 0.0
+    },
+    {
+     "name": "Pet Care Game–My Cat & Dog Sim",
+     "id": 1586766574,
+     "n": 557,
+     "avg": 4.44,
+     "upd": "2025-07-03",
+     "rel": "2022-02-11",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 3,
+   "low5": 0,
+   "med5": 45,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Centro de cuidados para Pets",
+     "id": 1454549944,
+     "n": 2280,
+     "avg": 4.47,
+     "upd": "2021-04-21",
+     "rel": "2019-03-02",
+     "price": 0.0
+    },
+    {
+     "name": "jogo cuidados animais-cachorro",
+     "id": 1586766574,
+     "n": 107,
+     "avg": 4.33,
+     "upd": "2025-07-03",
+     "rel": "2022-02-11",
+     "price": 0.0
+    },
+    {
+     "name": "Saúde e Vacina Pet - DogCat",
+     "id": 1551003273,
+     "n": 45,
+     "avg": 4.93,
+     "upd": "2026-12-10",
+     "rel": "2021-02-26",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.11,
+  "neg_us_n": 128,
+  "neg_br": 0.33,
+  "neg_br_n": 6,
+  "note": "log + reminders"
+ },
+ {
+  "id": "dashcam",
+  "name": "Dashcam",
+  "cat": "car",
+  "pop_us": 51,
+  "pop_gb": 49,
+  "pop_br": null,
+  "terms_us": {
+   "dash cam": 51
+  },
+  "terms_br": {},
+  "terms_gb": {
+   "dash cam": 49
+  },
+  "D": 2,
+  "W": 0,
+  "M": 4,
+  "B": 3,
+  "R43": 4,
+  "score": 45.0,
+  "serp_us": {},
+  "serp_br": {},
   "neg_us": null,
   "neg_us_n": 0,
   "neg_br": null,
   "neg_br_n": 0,
-  "note": "ImageIO; low price tolerance"
+  "note": "loop recording foreground only; iOS kills camera in background"
  },
  {
   "id": "altimeter",
@@ -4780,11 +4396,11 @@
   },
   "terms_gb": {},
   "D": 0.5,
-  "W": 1.6,
+  "W": 2.6,
   "M": 2,
   "B": 5,
   "R43": 3,
-  "score": 40.0,
+  "score": 45.0,
   "serp_us": {
    "stale5": 2,
    "low5": 0,
@@ -4859,16 +4475,16 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.4,
+  "neg_us_n": 242,
+  "neg_br": 0.2,
+  "neg_br_n": 15,
   "note": "CMAltimeter + GPS"
  },
  {
-  "id": "car_maintenance",
-  "name": "Car maintenance log",
-  "cat": "car",
+  "id": "tone_generator",
+  "name": "Tone / frequency generator",
+  "cat": "audio",
   "pop_us": null,
   "pop_gb": null,
   "pop_br": null,
@@ -4876,140 +4492,44 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 1.0,
-  "M": 3,
-  "B": 4,
-  "R43": 4,
-  "score": 40.0,
-  "serp_us": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 45,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Car Maintenance Reminders",
-     "id": 1617869280,
-     "n": 185,
-     "avg": 4.49,
-     "upd": "2026-01-15",
-     "rel": "2022-04-08",
-     "price": 0.0
-    },
-    {
-     "name": "Car Maintenance: ServiceLog",
-     "id": 1628067059,
-     "n": 54,
-     "avg": 4.43,
-     "upd": "2026-11-17",
-     "rel": "2022-06-14",
-     "price": 0.0
-    },
-    {
-     "name": "Car Maintenance & Repair Cost",
-     "id": 1490611112,
-     "n": 45,
-     "avg": 4.51,
-     "upd": "2026-12-08",
-     "rel": "2019-12-07",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 0,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Gastos do Carro e Combustível",
-     "id": 6468971061,
-     "n": 3,
-     "avg": 5,
-     "upd": "2026-12-02",
-     "rel": "2024-01-31",
-     "price": 0.0
-    },
-    {
-     "name": "Car Maintenance Reminders",
-     "id": 1617869280,
-     "n": 2,
-     "avg": 5,
-     "upd": "2026-01-15",
-     "rel": "2022-04-08",
-     "price": 0.0
-    },
-    {
-     "name": "Car Maintenance: ServiceLog",
-     "id": 1628067059,
-     "n": 0,
-     "avg": 0,
-     "upd": "2026-11-17",
-     "rel": "2022-06-14",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "log + reminders"
- },
- {
-  "id": "packing_list",
-  "name": "Packing list",
-  "cat": "travel",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 1.6,
+  "W": 2.95,
   "M": 2,
   "B": 5,
-  "R43": 3,
-  "score": 40.0,
+  "R43": 2,
+  "score": 44.8,
   "serp_us": {
-   "stale5": 2,
-   "low5": 0,
-   "med5": 79,
+   "stale5": 3,
+   "low5": 1,
+   "med5": 156,
    "strong10": 0,
    "newcomers": 0,
-   "paid": 0,
+   "paid": 2,
    "leaders": [
     {
-     "name": "Packing List Checklist",
-     "id": 1235121075,
-     "n": 6424,
-     "avg": 4.73,
-     "upd": "2026-11-03",
-     "rel": "2017-07-11",
+     "name": "Tone Generator: Audio Sound Hz",
+     "id": 1206449238,
+     "n": 2592,
+     "avg": 4.7,
+     "upd": "2026-12-09",
+     "rel": "2017-03-02",
      "price": 0.0
     },
     {
-     "name": "Packing List – Pack, Repeat",
-     "id": 6473901846,
-     "n": 91,
-     "avg": 4.65,
-     "upd": "2026-11-16",
-     "rel": "2023-12-15",
+     "name": "Tone Generator EX",
+     "id": 1462601423,
+     "n": 540,
+     "avg": 4.77,
+     "upd": "2021-02-02",
+     "rel": "2019-05-09",
      "price": 0.0
     },
     {
-     "name": "Packing List - Travel Planner",
-     "id": 1450969243,
-     "n": 79,
-     "avg": 4.33,
-     "upd": "2025-04-20",
-     "rel": "2019-02-03",
+     "name": "Tone generator",
+     "id": 457003837,
+     "n": 156,
+     "avg": 4.01,
+     "upd": "2023-12-18",
+     "rel": "2011-08-24",
      "price": 0.0
     }
    ]
@@ -5017,45 +4537,237 @@
   "serp_br": {
    "stale5": 2,
    "low5": 0,
-   "med5": 3,
+   "med5": 6,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 1,
+   "leaders": [
+    {
+     "name": "Tone Generator: Audio Sound Hz",
+     "id": 1206449238,
+     "n": 128,
+     "avg": 4.9,
+     "upd": "2026-12-09",
+     "rel": "2017-03-02",
+     "price": 0.0
+    },
+    {
+     "name": "Gerador de Frequências",
+     "id": 1561496708,
+     "n": 111,
+     "avg": 4.77,
+     "upd": "2026-03-11",
+     "rel": "2021-04-05",
+     "price": 0.0
+    },
+    {
+     "name": "Tone Generator Professional",
+     "id": 1428334527,
+     "n": 6,
+     "avg": 5,
+     "upd": "2025-10-16",
+     "rel": "2018-08-19",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.3,
+  "neg_us_n": 230,
+  "neg_br": 0.09,
+  "neg_br_n": 11,
+  "note": "trivial"
+ },
+ {
+  "id": "video_to_mp3",
+  "name": "Video to MP3 / audio extractor",
+  "cat": "audio",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 1.73,
+  "M": 3,
+  "B": 5,
+  "R43": 3,
+  "score": 44.6,
+  "serp_us": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 11358,
+   "strong10": 3,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "MP3 Converter -Audio Extractor",
+     "id": 1305099161,
+     "n": 49057,
+     "avg": 4.73,
+     "upd": "2026-03-18",
+     "rel": "2017-12-04",
+     "price": 0.0
+    },
+    {
+     "name": "Media Converter - video to mp3",
+     "id": 1294207675,
+     "n": 24675,
+     "avg": 4.67,
+     "upd": "2026-10-19",
+     "rel": "2017-10-10",
+     "price": 0.0
+    },
+    {
+     "name": "MP3 Converter: Video to Audio",
+     "id": 1550271833,
+     "n": 11358,
+     "avg": 4.57,
+     "upd": "2026-04-22",
+     "rel": "2021-07-26",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 337,
    "strong10": 0,
    "newcomers": 0,
    "paid": 0,
    "leaders": [
     {
-     "name": "Lista de Viagem e Bagagem",
-     "id": 1235121075,
-     "n": 415,
-     "avg": 4.82,
-     "upd": "2026-11-03",
-     "rel": "2017-07-11",
+     "name": "Conversor Vídeo para MP3",
+     "id": 1115030234,
+     "n": 1470,
+     "avg": 4.74,
+     "upd": "2026-09-24",
+     "rel": "2016-06-02",
      "price": 0.0
     },
     {
-     "name": "Lista de bagagem: Pack, Repeat",
-     "id": 6473901846,
-     "n": 5,
-     "avg": 5,
-     "upd": "2026-11-16",
-     "rel": "2023-12-15",
+     "name": "Conversor de vídeo para MP3 :)",
+     "id": 1062350328,
+     "n": 1101,
+     "avg": 4.64,
+     "upd": "2026-08-31",
+     "rel": "2015-12-20",
      "price": 0.0
     },
     {
-     "name": "Packing List - Planificador",
-     "id": 1450969243,
-     "n": 3,
-     "avg": 5,
-     "upd": "2025-04-20",
-     "rel": "2019-02-03",
+     "name": "Video to MP3 - Video to Audio",
+     "id": 6450247964,
+     "n": 337,
+     "avg": 4.35,
+     "upd": "2026-04-08",
+     "rel": "2023-06-15",
      "price": 0.0
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "checklists"
+  "neg_us": 0.17,
+  "neg_us_n": 200,
+  "neg_br": 0.41,
+  "neg_br_n": 66,
+  "note": "AVAsset audio export"
+ },
+ {
+  "id": "metal_detector",
+  "name": "Metal detector (magnetometer)",
+  "cat": "sensor",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 2.92,
+  "M": 2,
+  "B": 5,
+  "R43": 2,
+  "score": 44.6,
+  "serp_us": {
+   "stale5": 2,
+   "low5": 2,
+   "med5": 414,
+   "strong10": 1,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Metal Detector and Spy Camera",
+     "id": 409682366,
+     "n": 10717,
+     "avg": 4.21,
+     "upd": "2024-07-31",
+     "rel": "2010-12-18",
+     "price": 0.0
+    },
+    {
+     "name": "Metal Detector EMF",
+     "id": 1073102084,
+     "n": 2513,
+     "avg": 4.65,
+     "upd": "2026-09-26",
+     "rel": "2016-02-01",
+     "price": 0.0
+    },
+    {
+     "name": "Metal Detector - Stud Finder",
+     "id": 6444347206,
+     "n": 414,
+     "avg": 4.56,
+     "upd": "2026-10-12",
+     "rel": "2022-12-21",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 3,
+   "low5": 0,
+   "med5": 48,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Detector de Metal e Câmera",
+     "id": 409682366,
+     "n": 1401,
+     "avg": 4.4,
+     "upd": "2024-07-31",
+     "rel": "2010-12-18",
+     "price": 0.0
+    },
+    {
+     "name": "Detector de metais inteligente",
+     "id": 1073102084,
+     "n": 160,
+     "avg": 4.44,
+     "upd": "2026-09-26",
+     "rel": "2016-02-01",
+     "price": 0.0
+    },
+    {
+     "name": "Metal Detector and EMF Meter",
+     "id": 6444028144,
+     "n": 48,
+     "avg": 4.6,
+     "upd": "2022-11-09",
+     "rel": "2022-11-09",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.29,
+  "neg_us_n": 211,
+  "neg_br": 0.34,
+  "neg_br_n": 76,
+  "note": "magnetometer; prank-adjacent"
  },
  {
   "id": "charging_anim",
@@ -5068,11 +4780,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 2.2,
+  "W": 3.1,
   "M": 3,
   "B": 4,
   "R43": 1,
-  "score": 40.0,
+  "score": 44.5,
   "serp_us": {
    "stale5": 4,
    "low5": 0,
@@ -5147,10 +4859,10 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.36,
+  "neg_us_n": 246,
+  "neg_br": 0.8,
+  "neg_br_n": 5,
   "note": "Shortcuts automation; theme-clone category"
  },
  {
@@ -5164,11 +4876,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 1.9,
+  "W": 2.9,
   "M": 3,
   "B": 3,
   "R43": 3,
-  "score": 39.5,
+  "score": 44.5,
   "serp_us": {
    "stale5": 1,
    "low5": 2,
@@ -5243,10 +4955,10 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.67,
+  "neg_us_n": 93,
+  "neg_br": 0.67,
+  "neg_br_n": 3,
   "note": "printer SDKs per brand"
  },
  {
@@ -5260,11 +4972,11 @@
   "terms_br": {},
   "terms_gb": {},
   "D": 0.5,
-  "W": 2.2,
+  "W": 3.2,
   "M": 3,
   "B": 3,
   "R43": 2,
-  "score": 39.0,
+  "score": 44.0,
   "serp_us": {
    "stale5": 3,
    "low5": 1,
@@ -5339,11 +5051,395 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
+  "neg_us": 0.74,
+  "neg_us_n": 90,
+  "neg_br": 0.47,
+  "neg_br_n": 15,
+  "note": "iOS limits LAN scan/wifi info"
+ },
+ {
+  "id": "car_maintenance",
+  "name": "Car maintenance log",
+  "cat": "car",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 1.75,
+  "M": 3,
+  "B": 4,
+  "R43": 4,
+  "score": 43.8,
+  "serp_us": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 45,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Car Maintenance Reminders",
+     "id": 1617869280,
+     "n": 185,
+     "avg": 4.49,
+     "upd": "2026-01-15",
+     "rel": "2022-04-08",
+     "price": 0.0
+    },
+    {
+     "name": "Car Maintenance: ServiceLog",
+     "id": 1628067059,
+     "n": 54,
+     "avg": 4.43,
+     "upd": "2026-11-17",
+     "rel": "2022-06-14",
+     "price": 0.0
+    },
+    {
+     "name": "Car Maintenance & Repair Cost",
+     "id": 1490611112,
+     "n": 45,
+     "avg": 4.51,
+     "upd": "2026-12-08",
+     "rel": "2019-12-07",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 0,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Gastos do Carro e Combustível",
+     "id": 6468971061,
+     "n": 3,
+     "avg": 5,
+     "upd": "2026-12-02",
+     "rel": "2024-01-31",
+     "price": 0.0
+    },
+    {
+     "name": "Car Maintenance Reminders",
+     "id": 1617869280,
+     "n": 2,
+     "avg": 5,
+     "upd": "2026-01-15",
+     "rel": "2022-04-08",
+     "price": 0.0
+    },
+    {
+     "name": "Car Maintenance: ServiceLog",
+     "id": 1628067059,
+     "n": 0,
+     "avg": 0,
+     "upd": "2026-11-17",
+     "rel": "2022-06-14",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.3,
+  "neg_us_n": 40,
+  "neg_br": 0.0,
+  "neg_br_n": 3,
+  "note": "log + reminders"
+ },
+ {
+  "id": "anti_theft",
+  "name": "Anti-theft motion alarm",
+  "cat": "security",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 1.93,
+  "M": 3,
+  "B": 5,
+  "R43": 2,
+  "score": 43.6,
+  "serp_us": {
+   "stale5": 1,
+   "low5": 1,
+   "med5": 6,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Anti Theft Alarm Motion Alert",
+     "id": 1595571851,
+     "n": 335,
+     "avg": 4.18,
+     "upd": "2026-10-12",
+     "rel": "2021-11-26",
+     "price": 0.0
+    },
+    {
+     "name": "Anti Theft Alarm:SecurityAlarm",
+     "id": 1545902469,
+     "n": 92,
+     "avg": 4.46,
+     "upd": "2026-12-09",
+     "rel": "2021-01-02",
+     "price": 0.0
+    },
+    {
+     "name": "Anti Theft Alarm -Security App",
+     "id": 6502678820,
+     "n": 6,
+     "avg": 4.67,
+     "upd": "2025-08-14",
+     "rel": "2024-05-23",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 1,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Anti Theft Alarm Motion Alert",
+     "id": 1595571851,
+     "n": 7,
+     "avg": 4.43,
+     "upd": "2026-10-12",
+     "rel": "2021-11-26",
+     "price": 0.0
+    },
+    {
+     "name": "Anti Theft-Alarme Antifurto",
+     "id": 1545902469,
+     "n": 1,
+     "avg": 1,
+     "upd": "2026-12-09",
+     "rel": "2021-01-02",
+     "price": 0.0
+    },
+    {
+     "name": "Alarme anti-roubo",
+     "id": 6502678820,
+     "n": 1,
+     "avg": 5,
+     "upd": "2025-08-14",
+     "rel": "2024-05-23",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.13,
+  "neg_us_n": 15,
+  "neg_br": 1.0,
+  "neg_br_n": 1,
+  "note": "motion/charger-unplug alarm, foreground only"
+ },
+ {
+  "id": "packing_list",
+  "name": "Packing list",
+  "cat": "travel",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 2.1,
+  "M": 2,
+  "B": 5,
+  "R43": 3,
+  "score": 42.5,
+  "serp_us": {
+   "stale5": 2,
+   "low5": 0,
+   "med5": 79,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Packing List Checklist",
+     "id": 1235121075,
+     "n": 6424,
+     "avg": 4.73,
+     "upd": "2026-11-03",
+     "rel": "2017-07-11",
+     "price": 0.0
+    },
+    {
+     "name": "Packing List – Pack, Repeat",
+     "id": 6473901846,
+     "n": 91,
+     "avg": 4.65,
+     "upd": "2026-11-16",
+     "rel": "2023-12-15",
+     "price": 0.0
+    },
+    {
+     "name": "Packing List - Travel Planner",
+     "id": 1450969243,
+     "n": 79,
+     "avg": 4.33,
+     "upd": "2025-04-20",
+     "rel": "2019-02-03",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 2,
+   "low5": 0,
+   "med5": 3,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Lista de Viagem e Bagagem",
+     "id": 1235121075,
+     "n": 415,
+     "avg": 4.82,
+     "upd": "2026-11-03",
+     "rel": "2017-07-11",
+     "price": 0.0
+    },
+    {
+     "name": "Lista de bagagem: Pack, Repeat",
+     "id": 6473901846,
+     "n": 5,
+     "avg": 5,
+     "upd": "2026-11-16",
+     "rel": "2023-12-15",
+     "price": 0.0
+    },
+    {
+     "name": "Packing List - Planificador",
+     "id": 1450969243,
+     "n": 3,
+     "avg": 5,
+     "upd": "2025-04-20",
+     "rel": "2019-02-03",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.2,
+  "neg_us_n": 115,
+  "neg_br": 0.12,
+  "neg_br_n": 16,
+  "note": "checklists"
+ },
+ {
+  "id": "tracker_detector",
+  "name": "AirTag/tracker detector",
+  "cat": "privacy",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 2.3,
+  "M": 2,
+  "B": 4,
+  "R43": 3,
+  "score": 40.5,
+  "serp_us": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 22,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 1,
+   "leaders": [
+    {
+     "name": "Tracker Detector °",
+     "id": 6759175906,
+     "n": 81,
+     "avg": 4.67,
+     "upd": "2026-11-16",
+     "rel": "2026-02-21",
+     "price": 0.0
+    },
+    {
+     "name": "Tracker Detector: TraceIt",
+     "id": 6741376197,
+     "n": 45,
+     "avg": 4.09,
+     "upd": "2026-11-29",
+     "rel": "2025-02-03",
+     "price": 0.0
+    },
+    {
+     "name": "Tracker Detector - Viaye",
+     "id": 6758096870,
+     "n": 22,
+     "avg": 4.77,
+     "upd": "2026-08-03",
+     "rel": "2026-01-29",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 0,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 1,
+   "leaders": [
+    {
+     "name": "Detector de Rastreadores °",
+     "id": 6759175906,
+     "n": 21,
+     "avg": 5,
+     "upd": "2026-11-16",
+     "rel": "2026-02-21",
+     "price": 0.0
+    },
+    {
+     "name": "Encontrar Dispositivo: TraceIt",
+     "id": 6741376197,
+     "n": 0,
+     "avg": 0,
+     "upd": "2026-11-29",
+     "rel": "2025-02-03",
+     "price": 0.0
+    },
+    {
+     "name": "Tracker Detector - Viaye",
+     "id": 6758096870,
+     "n": 0,
+     "avg": 0,
+     "upd": "2026-08-03",
+     "rel": "2026-01-29",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.5,
+  "neg_us_n": 4,
   "neg_br": null,
   "neg_br_n": 0,
-  "note": "iOS limits LAN scan/wifi info"
+  "note": "BLE scan for Tile/SmartTag; iOS already warns AirTags"
  },
  {
   "id": "tasbih",
@@ -5358,11 +5454,11 @@
   },
   "terms_gb": {},
   "D": 0.5,
-  "W": 1.0,
+  "W": 1.55,
   "M": 2,
   "B": 5,
   "R43": 3,
-  "score": 37.0,
+  "score": 39.8,
   "serp_us": {
    "stale5": 0,
    "low5": 0,
@@ -5437,11 +5533,299 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.22,
+  "neg_us_n": 246,
+  "neg_br": 0.41,
+  "neg_br_n": 27,
   "note": "counter; niche market"
+ },
+ {
+  "id": "loan_calc",
+  "name": "Loan / interest calculator",
+  "cat": "finance",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 1.5,
+  "M": 2,
+  "B": 5,
+  "R43": 3,
+  "score": 39.5,
+  "serp_us": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 8231,
+   "strong10": 2,
+   "newcomers": 0,
+   "paid": 1,
+   "leaders": [
+    {
+     "name": "Loan Calculator‰",
+     "id": 558688927,
+     "n": 105612,
+     "avg": 4.89,
+     "upd": "2026-11-30",
+     "rel": "2012-09-12",
+     "price": 0.0
+    },
+    {
+     "name": "Loan Calculator: Mortgage, Car",
+     "id": 1059124601,
+     "n": 22642,
+     "avg": 4.63,
+     "upd": "2026-11-15",
+     "rel": "2015-11-25",
+     "price": 0.0
+    },
+    {
+     "name": "Loan Calculator - Loan2Me",
+     "id": 1442980816,
+     "n": 8231,
+     "avg": 4.83,
+     "upd": "2026-12-09",
+     "rel": "2018-11-21",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 30,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Simulador de Empréstimo: Loan",
+     "id": 1531071094,
+     "n": 405,
+     "avg": 4.47,
+     "upd": "2026-11-19",
+     "rel": "2020-09-09",
+     "price": 0.0
+    },
+    {
+     "name": "Calculadora de Empréstimo 2.0",
+     "id": 1671103378,
+     "n": 34,
+     "avg": 4.82,
+     "upd": "2024-02-15",
+     "rel": "2023-02-15",
+     "price": 0.0
+    },
+    {
+     "name": "Calculadora de empréstimo :",
+     "id": 1104763160,
+     "n": 30,
+     "avg": 3.9,
+     "upd": "2026-09-14",
+     "rel": "2016-04-25",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.43,
+  "neg_us_n": 291,
+  "neg_br": 0.57,
+  "neg_br_n": 7,
+  "note": "calculators; low paid intent"
+ },
+ {
+  "id": "tally_counter",
+  "name": "Tally / click counter",
+  "cat": "utility",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 1.65,
+  "M": 2,
+  "B": 5,
+  "R43": 2,
+  "score": 38.2,
+  "serp_us": {
+   "stale5": 1,
+   "low5": 0,
+   "med5": 500,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 2,
+   "leaders": [
+    {
+     "name": "Tally Counters",
+     "id": 635621421,
+     "n": 2885,
+     "avg": 4.8,
+     "upd": "2026-05-24",
+     "rel": "2013-04-22",
+     "price": 1.99
+    },
+    {
+     "name": "Tally Counter: Clicker App",
+     "id": 1470846305,
+     "n": 568,
+     "avg": 4.43,
+     "upd": "2026-12-02",
+     "rel": "2019-07-15",
+     "price": 0.0
+    },
+    {
+     "name": "Tally Counter",
+     "id": 288732372,
+     "n": 500,
+     "avg": 4.37,
+     "upd": "2019-02-12",
+     "rel": "2019-02-12",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 1,
+   "low5": 1,
+   "med5": 21,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 1,
+   "leaders": [
+    {
+     "name": "Contador - Tally Counter",
+     "id": 1470846305,
+     "n": 793,
+     "avg": 4.69,
+     "upd": "2026-12-02",
+     "rel": "2019-07-15",
+     "price": 0.0
+    },
+    {
+     "name": "Contador de Dias",
+     "id": 1438689295,
+     "n": 103,
+     "avg": 2.24,
+     "upd": "2019-07-22",
+     "rel": "2018-10-16",
+     "price": 0.0
+    },
+    {
+     "name": "Tally Counter & Habit Tracker",
+     "id": 1034223758,
+     "n": 21,
+     "avg": 4.76,
+     "upd": "2026-12-08",
+     "rel": "2015-09-04",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.14,
+  "neg_us_n": 221,
+  "neg_br": 0.65,
+  "neg_br_n": 78,
+  "note": "trivial"
+ },
+ {
+  "id": "night_clock",
+  "name": "Night/desk clock (StandBy)",
+  "cat": "utility",
+  "pop_us": null,
+  "pop_gb": null,
+  "pop_br": null,
+  "terms_us": {},
+  "terms_br": {},
+  "terms_gb": {},
+  "D": 0.5,
+  "W": 1.5,
+  "M": 2,
+  "B": 5,
+  "R43": 2,
+  "score": 37.5,
+  "serp_us": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 394,
+   "strong10": 1,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Digital Clock - Bedside Alarm",
+     "id": 1287009111,
+     "n": 69375,
+     "avg": 4.6,
+     "upd": "2026-10-22",
+     "rel": "2017-09-25",
+     "price": 0.0
+    },
+    {
+     "name": "Digital Clock - Bedside Widget",
+     "id": 1505334122,
+     "n": 1338,
+     "avg": 4.38,
+     "upd": "2026-10-20",
+     "rel": "2020-04-06",
+     "price": 0.0
+    },
+    {
+     "name": "Digital Clock: Night Stand-by",
+     "id": 1635836532,
+     "n": 394,
+     "avg": 4.56,
+     "upd": "2026-06-09",
+     "rel": "2022-08-01",
+     "price": 0.0
+    }
+   ]
+  },
+  "serp_br": {
+   "stale5": 0,
+   "low5": 0,
+   "med5": 9,
+   "strong10": 0,
+   "newcomers": 0,
+   "paid": 0,
+   "leaders": [
+    {
+     "name": "Relógio digital - LED alarme",
+     "id": 1287009111,
+     "n": 4825,
+     "avg": 4.7,
+     "upd": "2026-10-22",
+     "rel": "2017-09-25",
+     "price": 0.0
+    },
+    {
+     "name": "Digital Clock",
+     "id": 1505334122,
+     "n": 38,
+     "avg": 4.5,
+     "upd": "2026-10-20",
+     "rel": "2020-04-06",
+     "price": 0.0
+    },
+    {
+     "name": "Relógio Digital: LED alarme",
+     "id": 1535205851,
+     "n": 9,
+     "avg": 5,
+     "upd": "2026-07-05",
+     "rel": "2021-01-03",
+     "price": 0.0
+    }
+   ]
+  },
+  "neg_us": 0.43,
+  "neg_us_n": 136,
+  "neg_br": 0.25,
+  "neg_br_n": 64,
+  "note": "StandBy built-in"
  },
  {
   "id": "loyalty_cards",
@@ -5533,107 +5917,11 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.0,
+  "neg_us_n": 1,
+  "neg_br": 0.13,
+  "neg_br_n": 15,
   "note": "barcode wallet; users expect free"
- },
- {
-  "id": "tally_counter",
-  "name": "Tally / click counter",
-  "cat": "utility",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 1.3,
-  "M": 2,
-  "B": 5,
-  "R43": 2,
-  "score": 36.5,
-  "serp_us": {
-   "stale5": 1,
-   "low5": 0,
-   "med5": 500,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 2,
-   "leaders": [
-    {
-     "name": "Tally Counters",
-     "id": 635621421,
-     "n": 2885,
-     "avg": 4.8,
-     "upd": "2026-05-24",
-     "rel": "2013-04-22",
-     "price": 1.99
-    },
-    {
-     "name": "Tally Counter: Clicker App",
-     "id": 1470846305,
-     "n": 568,
-     "avg": 4.43,
-     "upd": "2026-12-02",
-     "rel": "2019-07-15",
-     "price": 0.0
-    },
-    {
-     "name": "Tally Counter",
-     "id": 288732372,
-     "n": 500,
-     "avg": 4.37,
-     "upd": "2019-02-12",
-     "rel": "2019-02-12",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 1,
-   "low5": 1,
-   "med5": 21,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 1,
-   "leaders": [
-    {
-     "name": "Contador - Tally Counter",
-     "id": 1470846305,
-     "n": 793,
-     "avg": 4.69,
-     "upd": "2026-12-02",
-     "rel": "2019-07-15",
-     "price": 0.0
-    },
-    {
-     "name": "Contador de Dias",
-     "id": 1438689295,
-     "n": 103,
-     "avg": 2.24,
-     "upd": "2019-07-22",
-     "rel": "2018-10-16",
-     "price": 0.0
-    },
-    {
-     "name": "Tally Counter & Habit Tracker",
-     "id": 1034223758,
-     "n": 21,
-     "avg": 4.76,
-     "upd": "2026-12-08",
-     "rel": "2015-09-04",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "trivial"
  },
  {
   "id": "hide_contacts",
@@ -5660,102 +5948,6 @@
   "note": "private address book behind lock"
  },
  {
-  "id": "tracker_detector",
-  "name": "AirTag/tracker detector",
-  "cat": "privacy",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 1.3,
-  "M": 2,
-  "B": 4,
-  "R43": 3,
-  "score": 35.5,
-  "serp_us": {
-   "stale5": 1,
-   "low5": 0,
-   "med5": 22,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 1,
-   "leaders": [
-    {
-     "name": "Tracker Detector °",
-     "id": 6759175906,
-     "n": 81,
-     "avg": 4.67,
-     "upd": "2026-11-16",
-     "rel": "2026-02-21",
-     "price": 0.0
-    },
-    {
-     "name": "Tracker Detector: TraceIt",
-     "id": 6741376197,
-     "n": 45,
-     "avg": 4.09,
-     "upd": "2026-11-29",
-     "rel": "2025-02-03",
-     "price": 0.0
-    },
-    {
-     "name": "Tracker Detector - Viaye",
-     "id": 6758096870,
-     "n": 22,
-     "avg": 4.77,
-     "upd": "2026-08-03",
-     "rel": "2026-01-29",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 1,
-   "low5": 0,
-   "med5": 0,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 1,
-   "leaders": [
-    {
-     "name": "Detector de Rastreadores °",
-     "id": 6759175906,
-     "n": 21,
-     "avg": 5,
-     "upd": "2026-11-16",
-     "rel": "2026-02-21",
-     "price": 0.0
-    },
-    {
-     "name": "Encontrar Dispositivo: TraceIt",
-     "id": 6741376197,
-     "n": 0,
-     "avg": 0,
-     "upd": "2026-11-29",
-     "rel": "2025-02-03",
-     "price": 0.0
-    },
-    {
-     "name": "Tracker Detector - Viaye",
-     "id": 6758096870,
-     "n": 0,
-     "avg": 0,
-     "upd": "2026-08-03",
-     "rel": "2026-01-29",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "BLE scan for Tile/SmartTag; iOS already warns AirTags"
- },
- {
   "id": "secret_recorder",
   "name": "Secret/black-screen video recorder",
   "cat": "privacy",
@@ -5778,102 +5970,6 @@
   "neg_br": null,
   "neg_br_n": 0,
   "note": "black-screen recording in foreground; surveillance review risk"
- },
- {
-  "id": "loan_calc",
-  "name": "Loan / interest calculator",
-  "cat": "finance",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 0.5,
-  "M": 2,
-  "B": 5,
-  "R43": 3,
-  "score": 34.5,
-  "serp_us": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 8231,
-   "strong10": 2,
-   "newcomers": 0,
-   "paid": 1,
-   "leaders": [
-    {
-     "name": "Loan Calculator‰",
-     "id": 558688927,
-     "n": 105612,
-     "avg": 4.89,
-     "upd": "2026-11-30",
-     "rel": "2012-09-12",
-     "price": 0.0
-    },
-    {
-     "name": "Loan Calculator: Mortgage, Car",
-     "id": 1059124601,
-     "n": 22642,
-     "avg": 4.63,
-     "upd": "2026-11-15",
-     "rel": "2015-11-25",
-     "price": 0.0
-    },
-    {
-     "name": "Loan Calculator - Loan2Me",
-     "id": 1442980816,
-     "n": 8231,
-     "avg": 4.83,
-     "upd": "2026-12-09",
-     "rel": "2018-11-21",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 1,
-   "low5": 0,
-   "med5": 30,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Simulador de Empréstimo: Loan",
-     "id": 1531071094,
-     "n": 405,
-     "avg": 4.47,
-     "upd": "2026-11-19",
-     "rel": "2020-09-09",
-     "price": 0.0
-    },
-    {
-     "name": "Calculadora de Empréstimo 2.0",
-     "id": 1671103378,
-     "n": 34,
-     "avg": 4.82,
-     "upd": "2024-02-15",
-     "rel": "2023-02-15",
-     "price": 0.0
-    },
-    {
-     "name": "Calculadora de empréstimo :",
-     "id": 1104763160,
-     "n": 30,
-     "avg": 3.9,
-     "upd": "2026-09-14",
-     "rel": "2016-04-25",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "calculators; low paid intent"
  },
  {
   "id": "split_bill",
@@ -5965,106 +6061,10 @@
     }
    ]
   },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
+  "neg_us": 0.0,
+  "neg_us_n": 1,
+  "neg_br": 1.0,
+  "neg_br_n": 1,
   "note": "group sharing needs sync"
- },
- {
-  "id": "night_clock",
-  "name": "Night/desk clock (StandBy)",
-  "cat": "utility",
-  "pop_us": null,
-  "pop_gb": null,
-  "pop_br": null,
-  "terms_us": {},
-  "terms_br": {},
-  "terms_gb": {},
-  "D": 0.5,
-  "W": 0.5,
-  "M": 2,
-  "B": 5,
-  "R43": 2,
-  "score": 32.5,
-  "serp_us": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 394,
-   "strong10": 1,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Digital Clock - Bedside Alarm",
-     "id": 1287009111,
-     "n": 69375,
-     "avg": 4.6,
-     "upd": "2026-10-22",
-     "rel": "2017-09-25",
-     "price": 0.0
-    },
-    {
-     "name": "Digital Clock - Bedside Widget",
-     "id": 1505334122,
-     "n": 1338,
-     "avg": 4.38,
-     "upd": "2026-10-20",
-     "rel": "2020-04-06",
-     "price": 0.0
-    },
-    {
-     "name": "Digital Clock: Night Stand-by",
-     "id": 1635836532,
-     "n": 394,
-     "avg": 4.56,
-     "upd": "2026-06-09",
-     "rel": "2022-08-01",
-     "price": 0.0
-    }
-   ]
-  },
-  "serp_br": {
-   "stale5": 0,
-   "low5": 0,
-   "med5": 9,
-   "strong10": 0,
-   "newcomers": 0,
-   "paid": 0,
-   "leaders": [
-    {
-     "name": "Relógio digital - LED alarme",
-     "id": 1287009111,
-     "n": 4825,
-     "avg": 4.7,
-     "upd": "2026-10-22",
-     "rel": "2017-09-25",
-     "price": 0.0
-    },
-    {
-     "name": "Digital Clock",
-     "id": 1505334122,
-     "n": 38,
-     "avg": 4.5,
-     "upd": "2026-10-20",
-     "rel": "2020-04-06",
-     "price": 0.0
-    },
-    {
-     "name": "Relógio Digital: LED alarme",
-     "id": 1535205851,
-     "n": 9,
-     "avg": 5,
-     "upd": "2026-07-05",
-     "rel": "2021-01-03",
-     "price": 0.0
-    }
-   ]
-  },
-  "neg_us": null,
-  "neg_us_n": 0,
-  "neg_br": null,
-  "neg_br_n": 0,
-  "note": "StandBy built-in"
  }
 ]

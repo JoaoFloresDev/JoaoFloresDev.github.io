@@ -1,0 +1,272 @@
+{
+  "country": "MX",
+  "granularity": "monthly",
+  "app_id_scope": "6844891590",
+  "keywords": [
+    {
+      "keyword": "foto carnet",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "foto para pasaporte",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "tonos de llamada",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "tonos para iphone",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "nivel de burbuja",
+      "insights": {
+        "state": "ok",
+        "period": "2026-11",
+        "genre": "BUSINESS",
+        "other_genres": [],
+        "pop_1to100": 55,
+        "pop_in_genre": 67,
+        "rank_in_genre": 96,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            55
+          ],
+          [
+            "2026-09",
+            54
+          ],
+          [
+            "2026-10",
+            54
+          ],
+          [
+            "2026-11",
+            55
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "nivel",
+      "insights": {
+        "state": "ok",
+        "period": "2026-11",
+        "genre": "BUSINESS",
+        "other_genres": [],
+        "pop_1to100": 51,
+        "pop_in_genre": 62,
+        "rank_in_genre": 151,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            51
+          ],
+          [
+            "2026-09",
+            50
+          ],
+          [
+            "2026-10",
+            50
+          ],
+          [
+            "2026-11",
+            51
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "camara con fecha",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "comprimir video",
+      "insights": {
+        "state": "ok",
+        "period": "2026-11",
+        "genre": "PHOTO_VIDEO",
+        "other_genres": [],
+        "pop_1to100": 44,
+        "pop_in_genre": 50,
+        "rank_in_genre": 426,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-09",
+            44
+          ],
+          [
+            "2026-10",
+            45
+          ],
+          [
+            "2026-11",
+            44
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "detector de camaras ocultas",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "dibujo ar",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "calcar dibujo",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "foto infantil",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "descomprimir",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    }
+  ],
+  "sources": {
+    "insights": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query",
+      "status": 200,
+      "time_range": {
+        "start": "2026-08-01",
+        "end": "2026-11-30",
+        "granularity": "MONTHLY"
+      },
+      "latest_period": "2026-11"
+    },
+    "suggest": {
+      "ok": false,
+      "endpoint": "POST https://api.ads.apple.com/v1/suggestions/keywords/query",
+      "status": 400,
+      "body": "{\"result\":null,\"pagination\":null,\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"INVALID_INPUT adamId App not found or access denied for adamId: 6844891590\",\"details\":[{\"code\":\"INVALID_VALUE_FIELD\",\"message\":\"App not found or access denied for adamId: 6844891590\",\"info\":{\"field\":\"adamId\"}}]}}",
+      "request": {
+        "filters": [
+          {
+            "field": "promotedObjectId",
+            "operator": "EQUALS",
+            "value": [
+              "6844891590"
+            ]
+          },
+          {
+            "field": "promotedObjectType",
+            "operator": "EQUALS",
+            "value": [
+              "APPSTORE_APP"
+            ]
+          },
+          {
+            "field": "terms",
+            "operator": "IN",
+            "value": [
+              "foto carnet",
+              "foto para pasaporte",
+              "tonos de llamada",
+              "tonos para iphone",
+              "nivel de burbuja",
+              "nivel",
+              "camara con fecha",
+              "comprimir video",
+              "detector de camaras ocultas",
+              "dibujo ar",
+              "calcar dibujo",
+              "foto infantil",
+              "descomprimir"
+            ]
+          },
+          {
+            "field": "countriesOrRegions",
+            "operator": "IN",
+            "value": [
+              "MX"
+            ]
+          }
+        ],
+        "pagination": {
+          "offset": 0,
+          "pageSize": 1000
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "country": "DE",
+  "granularity": "monthly",
+  "app_id_scope": "6844891590",
+  "keywords": [
+    {
+      "keyword": "passfoto",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "bewerbungsfoto",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "klingelton",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "klingeltöne",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "wasserwaage",
+      "insights": {
+        "state": "ok",
+        "period": "2026-11",
+        "genre": "BUSINESS",
+        "other_genres": [],
+        "pop_1to100": 62,
+        "pop_in_genre": 75,
+        "rank_in_genre": 59,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-08",
+            63
+          ],
+          [
+            "2026-09",
+            62
+          ],
+          [
+            "2026-10",
+            62
+          ],
+          [
+            "2026-11",
+            62
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "zeitstempel kamera",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "video komprimieren",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "versteckte kamera finden",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "belichtungsmesser",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "ar zeichnen",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "passbild",
+      "insights": {
+        "state": "ok",
+        "period": "2026-11",
+        "genre": "PHOTO_VIDEO",
+        "other_genres": [],
+        "pop_1to100": 47,
+        "pop_in_genre": 56,
+        "rank_in_genre": 361,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            50
+          ],
+          [
+            "2026-09",
+            50
+          ],
+          [
+            "2026-10",
+            49
+          ],
+          [
+            "2026-11",
+            47
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "rar",
+      "insights": {
+        "state": "ok",
+        "period": "2026-11",
+        "genre": "BUSINESS",
+        "other_genres": [],
+        "pop_1to100": 49,
+        "pop_in_genre": 59,
+        "rank_in_genre": 282,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            50
+          ],
+          [
+            "2026-09",
+            50
+          ],
+          [
+            "2026-10",
+            49
+          ],
+          [
+            "2026-11",
+            49
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    },
+    {
+      "keyword": "entpacken",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "nao_verificado"
+      }
+    }
+  ],
+  "sources": {
+    "insights": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query",
+      "status": 200,
+      "time_range": {
+        "start": "2026-08-01",
+        "end": "2026-11-30",
+        "granularity": "MONTHLY"
+      },
+      "latest_period": "2026-11"
+    },
+    "suggest": {
+      "ok": false,
+      "endpoint": "POST https://api.ads.apple.com/v1/suggestions/keywords/query",
+      "status": 400,
+      "body": "{\"result\":null,\"pagination\":null,\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"INVALID_INPUT adamId App not found or access denied for adamId: 6844891590\",\"details\":[{\"code\":\"INVALID_VALUE_FIELD\",\"message\":\"App not found or access denied for adamId: 6844891590\",\"info\":{\"field\":\"adamId\"}}]}}",
+      "request": {
+        "filters": [
+          {
+            "field": "promotedObjectId",
+            "operator": "EQUALS",
+            "value": [
+              "6844891590"
+            ]
+          },
+          {
+            "field": "promotedObjectType",
+            "operator": "EQUALS",
+            "value": [
+              "APPSTORE_APP"
+            ]
+          },
+          {
+            "field": "terms",
+            "operator": "IN",
+            "value": [
+              "passfoto",
+              "bewerbungsfoto",
+              "klingelton",
+              "klingeltöne",
+              "wasserwaage",
+              "zeitstempel kamera",
+              "video komprimieren",
+              "versteckte kamera finden",
+              "belichtungsmesser",
+              "ar zeichnen",
+              "passbild",
+              "rar",
+              "entpacken"
+            ]
+          },
+          {
+            "field": "countriesOrRegions",
+            "operator": "IN",
+            "value": [
+              "DE"
+            ]
+          }
+        ],
+        "pagination": {
+          "offset": 0,
+          "pageSize": 1000
+        }
+      }
+    }
+  }
+}
