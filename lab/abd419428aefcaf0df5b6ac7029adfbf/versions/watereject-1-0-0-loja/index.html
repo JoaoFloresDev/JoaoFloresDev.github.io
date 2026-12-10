@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="pt-BR"><head><link rel=manifest href="../../manifest.webmanifest"><link rel=apple-touch-icon href="../../apple-touch-icon.png"><link rel=icon type="image/svg+xml" href="../../favicon.svg"><link rel=icon type="image/png" sizes="32x32" href="../../favicon-32.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Lab"><meta name="application-name" content="GambitStudio Lab"><meta name="theme-color" content="#eef1f7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#07090d" media="(prefers-color-scheme: dark)"><meta charset="utf-8"><meta name="page-stamp" content="2026-12-09T23:11:38-03:00"><script>(function(){try{var cur=document.querySelector('meta[name=page-stamp]').content;if(location.protocol==='file:')return;var base=location.href.split('#')[0].replace(/[?&]v=\d+/,''),sep=base.indexOf('?')<0?'?':'&';fetch(base+sep+'v='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/name="page-stamp" content="([^"]*)"/);if(m&&m[1]&&m[1]!==cur){location.replace(base+sep+'v='+Date.now()+location.hash)}}).catch(function(){})}catch(e){}})();</script><meta name="viewport" content="width=device-width,initial-scale=1"><title>Water Eject 1.0.0 — prints e texto da loja (11 idiomas)</title><style>:root{--bg:#f6f4fa;--card:#fff;--ink:#1f1a2c;--muted:#6c6485;--line:#e4def0;--accent:#e2591f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14111c;--card:#1f1a2c;--ink:#f5f0ff;--muted:#b5acc6;--line:#2a2440;--accent:#ff8a50}}
+:root[data-theme="dark"]{--bg:#14111c;--card:#1f1a2c;--ink:#f5f0ff;--muted:#b5acc6;--line:#2a2440;--accent:#ff8a50}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:24px;margin:0 0 4px} .sub{color:var(--muted);margin:0 0 24px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 20px}
+section.winner{background:#fff4d6;border:2px solid #e0b43a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) section.winner{background:#2e2610;border-color:#b8902a}}
+:root[data-theme="dark"] section.winner{background:#2e2610;border-color:#b8902a}
+h2{font-size:17px;margin:0 0 4px} h2 b{color:var(--accent)} p{margin:0 0 12px;color:var(--muted)}
+.row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.row img{width:100%;height:auto;border-radius:14px;display:block;border:1px solid var(--line)}
+.fig{margin:0;position:relative} .cpid{position:absolute;left:6px;bottom:6px;font:600 12px/1 -apple-system,system-ui,sans-serif;
+  padding:6px 9px;min-height:28px;border-radius:999px;border:0;background:rgba(0,0,0,.62);color:#fff;cursor:copy}
+.cpid:active{opacity:.6}
+@media (max-width:700px){.row{grid-template-columns:repeat(5,42vw);overflow-x:auto;padding-bottom:6px}}
+.readings td,.readings th{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}
+ul,ol{margin:8px 0 0 18px;padding:0;color:var(--muted)} li{margin:2px 0}
+.decide{border-color:var(--accent)}
+h2.cp{cursor:copy;-webkit-user-select:none;user-select:none} h2.cp:active{opacity:.6}
+p.vsub{margin:2px 0 12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+p.vsub.open{display:block}
+details.more{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 16px;margin:0 0 20px}
+details.more>summary{cursor:pointer;padding:14px 0;font-weight:600;min-height:20px}
+details.more section{border:0;padding:0 0 12px;margin:0;background:none}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);
+  background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+.intro{margin:0 0 20px 18px;color:var(--muted)}
+section.arm{border-left:6px solid var(--accent);padding:18px 16px}
+section.arm h2{font-size:20px;margin:0 0 10px;overflow-wrap:anywhere}
+ul.facts{list-style:none;margin:0 0 16px;padding:0;color:var(--ink)} ul.facts li{margin:6px 0;overflow-wrap:anywhere}
+ul.facts b{color:var(--muted);font-weight:600}
+.sw{display:inline-block;width:18px;height:18px;border-radius:5px;border:1px solid var(--line);vertical-align:-4px;margin:0 4px 0 2px}
+.pick{border:2px dashed var(--line);border-radius:14px;padding:14px;background:var(--bg)}
+.pick h3{font-size:15px;margin:0 0 12px;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media (min-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card img{width:100%;height:auto;display:block}
+.cap{display:flex;gap:12px;align-items:flex-start;padding:12px}
+.code{flex:0 0 auto;min-width:56px;min-height:44px;border:0;border-radius:12px;background:var(--accent);color:#fff;
+  font:800 20px/44px -apple-system,system-ui,sans-serif;text-align:center;cursor:copy;padding:0 10px}
+.cap ul{list-style:none;margin:0;padding:0;color:var(--ink)} .cap li{margin:2px 0;overflow-wrap:anywhere}
+.cap li.m{color:var(--muted)}
+section.codearm{padding:14px 16px} section.codearm h2{font-size:17px;margin:0;overflow-wrap:anywhere}
+section.decide.top ol{font-size:17px;color:var(--ink)}</style></head><body><a href="../../index.html" style="position:sticky;top:0;z-index:99;display:inline-block;margin:10px 0 0 12px;padding:6px 14px;border-radius:999px;background:#111;color:#fff;font:600 14px -apple-system,system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.25)">← LAB</a><style>
+.lsd{position:relative;flex:none;z-index:120;font:600 13px/1.3 -apple-system,system-ui,sans-serif}
+.lsd-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:0 6px;
+  border:0;background:none;color:inherit;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.lsd-dot{display:inline-block;flex:0 0 12px;width:12px;height:12px;border-radius:50%;background:#94a3b8}
+.lsd-num{font-variant-numeric:tabular-nums;min-width:8px}
+.lsd[data-s=wait] .lsd-num{display:none}
+.lsd[data-s=work] .lsd-btn .lsd-dot,.lsd-it.live .lsd-dot{background:#2563eb;animation:lsdpulse 1.6s infinite}
+.lsd[data-s=work] .lsd-num{color:#3b82f6}
+.lsd[data-s=stale] .lsd-btn .lsd-dot,.lsd-it.stale .lsd-dot{background:#facc15;animation:none}
+.lsd[data-s=stale] .lsd-num{color:#ca8a04}
+@keyframes lsdpulse{0%{box-shadow:0 0 0 0 rgba(37,99,235,.65)}70%{box-shadow:0 0 0 8px rgba(37,99,235,0)}100%{box-shadow:0 0 0 0 rgba(37,99,235,0)}}
+.lsd-pop{position:absolute;right:0;top:calc(100% + 6px);width:min(380px,calc(100vw - 32px));padding:14px;border-radius:16px;
+  border:1px solid #cbd5e1;background:#fff;color:#0e1015;box-shadow:0 10px 30px rgba(0,0,0,.18);font-weight:400;font-size:14px;
+  max-height:calc(100vh - 90px);overflow-y:auto;overscroll-behavior:contain}
+.lsd-pop[hidden]{display:none}
+.lsd-h{font-weight:700;font-size:15px;margin:0 0 10px}
+.lsd-list{display:flex;flex-direction:column;gap:6px}
+.lsd-it{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:12px;background:#f8fafc;border:1px solid #e2e8f0;
+  color:inherit!important;text-decoration:none!important;min-height:44px}
+a.lsd-it:hover{border-color:#60a5fa}
+.lsd-it .lsd-dot{margin-top:4px;flex-basis:10px;width:10px;height:10px}
+.lsd-it.live{background:#eff6ff;border-color:#bfdbfe}.lsd-it.stale{background:#fefce8;border-color:#fde047}
+.lsd-b{display:flex;flex-direction:column;gap:2px;min-width:0}
+.lsd-b b{font-weight:600;overflow-wrap:anywhere}.lsd-n{color:#475569;overflow-wrap:anywhere}
+.lsd-w{font-size:12.5px;color:#64748b}.lsd-it.stale .lsd-w{color:#a16207;font-weight:600}
+.lsd-empty{color:#475569}
+.lsd-ft{margin-top:10px;padding-top:8px;border-top:1px solid #e2e8f0;font-size:12px;color:#64748b}
+.lsd-turns{margin-top:10px;font-size:13px;color:#334155}.lsd-turns[hidden]{display:none}
+@media(prefers-color-scheme:dark){
+  .lsd-dot{background:#64748b}
+  .lsd-pop{background:#1a1e25;color:#f2f4f8;border-color:#39404d}
+  .lsd-it{background:#222833;border-color:#39404d}.lsd-it.live{background:#172554;border-color:#1e40af}
+  .lsd-it.stale{background:#3a3108;border-color:#a16207}
+  .lsd-n{color:#cbd5e1}.lsd-w,.lsd-ft,.lsd-empty{color:#aab3c2}.lsd-turns{color:#cbd5e1}.lsd-it.stale .lsd-w{color:#fde047}.lsd-ft{border-color:#39404d}
+}
+header.top .lsd{margin-left:auto}.lsd-when{font-size:12px;font-weight:600;color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums;margin-right:6px}header.top .stamp+.lsd{margin-left:0}
+.lsd-float{position:fixed;top:4px;right:8px}
+@media(max-width:620px){
+  header.top a.brand{order:0}header.top .lsd{order:1;margin-left:2px}header.top .navs{order:2}
+  .lsd-pop{position:fixed;left:16px;right:auto;width:calc(100vw - 32px);top:calc(env(safe-area-inset-top,0px) + 58px)}
+}
+</style><div class="lsd lsd-float" data-s="work" data-stamp="2026-12-09T23:23"><button type=button class=lsd-btn aria-expanded=false aria-label="Claude trabalhando em 4"><span class=lsd-dot></span><span class=lsd-num>4</span></button><div class=lsd-pop hidden><div class=lsd-h></div><div class=lsd-list></div><div class=lsd-turns hidden></div><div class=lsd-ft></div></div><a class=lsd-home href="../../index.html" hidden></a><script type="application/json" class=lsd-data>{"entries": [{"src": "validation", "label": "Water Eject · Water Eject 1.0.0 — prints e texto da loja (11 idiomas)", "note": "publicando a página de validação · previsão 5 min", "at": "2026-12-09T23:11:25-03:00", "eta": null, "maxage": null, "href": "/versions/watereject-1-0-0-loja/"}, {"src": "flow", "label": "agente-ac2885 · gambit-lab", "note": "Resume Voice Scroll after reboot at step C", "at": "2026-12-10T01:10:28+00:00", "eta": 90, "maxage": 120, "href": "/fluxos"}, {"src": "flow", "label": "agente-a7db14 · gambit-lab", "note": "Resume Water Eject store page after reboot", "at": "2026-12-10T01:10:29+00:00", "eta": 90, "maxage": 120, "href": "/fluxos"}, {"src": "flow", "label": "Hitmonlee (release-runner) · gambit-lab", "note": "Release Voice Scroll 1.0.1", "at": "2026-12-10T02:05:43+00:00", "eta": 60, "maxage": 120, "href": "/fluxos#f-release"}], "updated": "2026-12-10T02:24:05+00:00"}</script></div><script>(function(){if(window.labLive)return;var RU="https://firestore.googleapis.com/v1/projects/gambitstudio-lab/databases/(default)/documents/agora/_rev",LU="https://firestore.googleapis.com/v1/projects/gambitstudio-lab/databases/(default)/documents/agora/_live";var subs=[],live=null,rev=null,seen='',okAt=0,failAt=0,timer=0,busy=false,fast=false;function per(){return fast||document.getElementById('ag-open')?3000:10000}function emit(ch){for(var i=0;i<subs.length;i++){try{subs[i](live,{okAt:okAt,failAt:failAt,rev:rev,changed:ch})}catch(e){}}}function sched(ms){clearTimeout(timer);timer=setTimeout(pull,ms==null?per():ms)}function get(u){return fetch(u+'?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(j){var s=((j.fields||{}).json||{}).stringValue||'';return s?JSON.parse(s):null})}function pull(){if(busy)return;if(document.hidden){sched();return}busy=true;var ch=false;get(RU).then(function(r){rev=r||{};okAt=Date.now();if(r&&r.live&&r.live!==seen){return get(LU).then(function(l){if(l){live=l;seen=r.live;ch=true}})}}).catch(function(){failAt=Date.now()}).then(function(){busy=false;emit(ch);sched()})}function base(){var a=document.querySelector('.lsd-home');return((a&&a.getAttribute('href'))||'index.html').replace(/index\.html$/,'')}function route(h){if(!h)return null;if(/^https?:/.test(h))return h;var lh=location.hostname;if(lh==='localhost'||lh==='127.0.0.1')return h;var p=h.split('#'),path=p[0],fr=p[1]?'#'+p[1]:'',m,b=base();if(path==='/'||path==='')return b+'index.html'+fr;if((m=path.match(/^\/versions\/([^\/?#]+)/)))return b+'versions/'+m[1]+'/index.html'+fr;if((m=path.match(/^\/item\?i=(\d+)/)))return b+'item-'+m[1]+'.html';if(/^\/[a-z0-9_-]+$/.test(path))return b+path.slice(1)+'.html'+fr;return null}window.labLive={on:function(f){subs.push(f);if(okAt||failAt){try{f(live,{okAt:okAt,failAt:failAt,rev:rev,changed:true})}catch(e){}}},pull:function(){sched(0)},fast:function(v){fast=!!v;sched(0)},get:function(){return live},rev:function(){return rev},route:route,meta:function(){return{okAt:okAt,failAt:failAt}}};var q=window.labLiveQ||[];window.labLiveQ={push:function(f){window.labLive.on(f)}};for(var i=0;i<q.length;i++)window.labLive.on(q[i]);document.addEventListener('visibilitychange',function(){if(!document.hidden)sched(0)});addEventListener('pageshow',function(){sched(0)});sched(0)})();</script><script>(function(){function lsdStatus(i,now){var t=Date.parse(i.at);if(!t)return'live';var age=(now-t)/60000;if(i.maxage&&age>i.maxage)return'gone';var lim=i.eta?i.eta+15:45;return age>lim?'stale':'live'};var R=document.querySelector('.lsd'),PS=R&&R.dataset.stamp,want=false,lastScroll=0,LK='lsd-restore';function lsdBase(){var a=R&&R.querySelector('.lsd-home');return((a&&a.getAttribute('href'))||'index.html').replace(/index\.html$/,'')}function isLocal(){var h=location.hostname;return h==='localhost'||h==='127.0.0.1'||location.protocol==='file:'}addEventListener('scroll',function(){lastScroll=Date.now()},{passive:true});function busy(){var ae=document.activeElement,sel=window.getSelection?String(getSelection()):'';return document.hidden||!!document.querySelector('.lsd-pop:not([hidden])')||(ae&&/^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName))||sel.length>0||Date.now()-lastScroll<8000}function reloadNow(){if(!want||busy())return;try{sessionStorage.setItem(LK,JSON.stringify({p:location.pathname,y:scrollY,o:[].map.call(document.querySelectorAll('details'),function(d){return d.open?1:0})}))}catch(e){}location.reload()}function check(){if(isLocal()||!PS||document.hidden)return;fetch(lsdBase()+'stamp.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.stamp&&j.stamp>PS){want=true;reloadNow()}}).catch(function(){})}try{var sv=JSON.parse(sessionStorage.getItem(LK)||'null');sessionStorage.removeItem(LK);if(sv&&sv.p===location.pathname){var ds=document.querySelectorAll('details');(sv.o||[]).forEach(function(v,i){if(ds[i])ds[i].open=!!v});scrollTo(0,sv.y||0)}}catch(e){}setInterval(check,60000);setInterval(reloadNow,4000);document.addEventListener('visibilitychange',function(){if(!document.hidden)check()});var live=null,liveAt=0,okAt=0,revAt=0;function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}function hm(t){var d=new Date(t);return('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}function route(r,h){if(!h)return null;return window.labLive?window.labLive.route(h):null}function paint(r){var now=Date.now(),d=live;if(!d){try{d=JSON.parse(r.querySelector('.lsd-data').textContent)}catch(e){d={entries:[]}}}var rows=[],nl=0,ns=0;(d.entries||[]).forEach(function(e){var s=lsdStatus({at:e.at,eta:e.eta||0,maxage:e.maxage||0},now);if(s==='gone')return;if(s==='live')nl++;else ns++;var t=Date.parse(e.at),w='';if(s==='stale')w=t?'parado? sem notícia desde '+hm(t):'parado?';else if(t)w='desde '+hm(t)+(e.eta?' · até ~'+hm(t+e.eta*60000):'');var href=route(r,e.href),tag=href?'a':'div';rows.push({s:s,h:'<'+tag+' class="lsd-it '+s+'"'+(href?' hr'+'ef="'+esc(href)+'"':'')+'><span class=lsd-dot></span><span class=lsd-b><b>'+esc(e.label)+'</b>'+(e.note?'<span class=lsd-n>'+esc(e.note)+'</span>':'')+'<span class=lsd-w>'+esc(w)+'</span></span></'+tag+'>'})});rows.sort(function(a,b){return a.s===b.s?0:a.s==='live'?-1:1});var st=nl?'work':ns?'stale':'wait',n=nl?nl:ns?ns:'';r.dataset.s=st;r.querySelector('.lsd-num').textContent=n;var lab=st==='work'?'Claude trabalhando em '+n:st==='stale'?n+' sem notícia':'Nada em andamento';r.querySelector('.lsd-btn').setAttribute('aria-label',lab);r.querySelector('.lsd-h').textContent=st==='work'?'Trabalhando agora · '+nl:st==='stale'?'Parado? · '+ns:'Nada em andamento agora';r.querySelector('.lsd-list').innerHTML=rows.length?rows.map(function(x){return x.h}).join(''):'<div class=lsd-empty>Nenhuma tarefa aberta pelo Claude.</div>';var tu=d.turns||{},parts=[];if(tu.joao)parts.push('esperando você '+tu.joao);if(tu.apple)parts.push('com a Apple '+tu.apple);if(tu.running)parts.push('rodando '+tu.running);var tl=r.querySelector('.lsd-turns');if(tl){tl.textContent=parts.join(' · ');tl.hidden=!parts.length}var ft=r.querySelector('.lsd-ft');if(okAt){var a=Math.round((now-okAt)/1000);ft.textContent='ao vivo · lido há '+(a<5?'instantes':a+' s')+(revAt?' · Mac '+hm(revAt):'')}else{var sp=Date.parse(r.dataset.stamp);ft.textContent='sem conexão ao vivo · dados do site'+(sp?' de '+hm(sp):'')}}function all(){document.querySelectorAll('.lsd').forEach(paint)}function sub(L,m){if(L&&L.status){live=L.status;liveAt=Date.parse(L.updated||'')||0}okAt=m&&m.okAt||0;revAt=m&&m.rev&&Date.parse(m.rev.updated||'')||0;all()}(window.labLiveQ=window.labLiveQ||[]).push(sub);all();setInterval(all,5000);document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.lsd-btn');document.querySelectorAll('.lsd').forEach(function(r){var p=r.querySelector('.lsd-pop'),btn=r.querySelector('.lsd-btn');if(b&&r.contains(b)){var open=p.hidden;p.hidden=!open;btn.setAttribute('aria-expanded',open);if(open){paint(r);if(window.labLive)window.labLive.pull()}}else if(!r.contains(e.target)){p.hidden=true;btn.setAttribute('aria-expanded','false')}})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.lsd-pop').forEach(function(p){p.hidden=true})});})();</script><main><div class=lvb data-slug="watereject-1-0-0-loja" hidden></div><style>.lvb{margin:0 0 14px;padding:10px 14px;border-radius:12px;font:600 14px/1.4 -apple-system,system-ui,sans-serif;overflow-wrap:anywhere}.lvb[hidden]{display:none}.lvb.claude{background:#eff6ff;border:1px solid #93c5fd;color:#1e3a8a}.lvb.apple,.lvb.running,.lvb.ended{background:#f1f5f9;border:1px solid #cbd5e1;color:#334155}@media(prefers-color-scheme:dark){.lvb.claude{background:#172554;border-color:#1e40af;color:#dbeafe}.lvb.apple,.lvb.running,.lvb.ended{background:#1f2937;border-color:#374151;color:#e5e7eb}}</style><script>(window.labLiveQ=window.labLiveQ||[]).push(function(L){if(!L||!L.validation)return;var S="watereject-1-0-0-loja",el=document.querySelector('.lvb');if(!el)return;var r=null;L.validation.forEach(function(x){if(x.slug===S)r=x});if(!r){el.hidden=true;return}var v=r.view||{},t=r.turn,m='';if(t==='claude')m='Claude refazendo esta página'+(v.sub?' — '+v.sub:'')+' · a versão nova substitui esta';else if(t==='apple'||t==='running'||t==='ended')m=(v.label||'')+(v.sub?' · '+v.sub:'');el.className='lvb '+t;el.textContent=m;el.hidden=!m})</script><h1>Water Eject 1.0.0 — prints e texto da loja (11 idiomas)</h1>
+<section><h2 class="cp" data-copy="pt-BR — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">pt-BR — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+Som abafado depois que o celular molhou? O Water Eject toca um tom grave com vibração que ajuda a expulsar a água do alto-falante e mostra o antes e depois.
+
+Em vez de pedir que você confie num som, o Water Eject mede o alto-falante pelo microfone antes e depois de cada ciclo de 30 segundos. Assim você vê o quanto o som está perto do melhor nível já medido neste iPhone.
+
+LIMPAR O ALTO-FALANTE
+- Modo Água: tom grave de 165 Hz com pulso e vibração, em ciclos de 30 segundos
+- Medição de antes e depois em todo ciclo
+- Modo De cima, para o alto-falante de cima, o que você usa nas ligações
+- Modo Poeira: varre do grave ao agudo para ajudar a soltar poeira e fiapos (Pro)
+- Modo Fone: toca o tom no fone de ouvido conectado (Pro)
+- Acompanhe o ciclo na Tela Bloqueada e na Dynamic Island com a Atividade ao Vivo
+
+CAIU NA ÁGUA? PASSO A PASSO
+- 7 passos: tire o cabo, bata o celular de leve na palma da mão com o conector para baixo, deixe num lugar seco e arejado, e nada de arroz, calor ou cotonete
+- Contagem de 30 minutos &quot;Não carregue ainda&quot;, com uma notificação quando der para tentar carregar
+
+TESTAR O SOM E O MICROFONE
+- Medir alto-falante: o nível do som em 3 segundos, comparado ao melhor deste iPhone
+- Testar o som: uma melodia curta para ouvir se ainda está abafado
+- Testar o microfone: grave 3 segundos e ouça de volta
+- Medidor de decibéis com pico (Pro)
+- Gerador de tom de 20 Hz a 20 kHz (Pro)
+
+COM A SIRI, SEM TOCAR NA TELA
+Um comando de voz abre o app direto no ciclo de limpeza.
+
+WATER EJECT PRO
+Uma limpeza completa por dia é grátis, com a medição de antes e depois, os modos Água e De cima, o guia &quot;Caiu na água?&quot; e os testes de som e microfone. O Water Eject Pro é uma assinatura com renovação automática, mensal ou anual, que libera:
+- Limpezas ilimitadas: repita o ciclo quantas vezes precisar
+- Histórico de todas as limpezas e medições
+- Modos Poeira e Fone
+- Medidor de decibéis e gerador de tom
+
+O pagamento é cobrado na sua Conta Apple quando você confirma a compra. A assinatura renova automaticamente, a menos que seja cancelada pelo menos 24 horas antes do fim do período atual. Gerencie ou cancele quando quiser nos ajustes da sua Conta Apple.
+
+Sem conta e sem cadastro. Funciona em iPhone com iOS 17 ou posterior.
+
+Termos de Uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Política de Privacidade: https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s0-1.jpg?v=b8f9190e" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · pt-BR · 1" onclick="cpT(this)" title="copiar o ID desta imagem">pt-BR · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s0-2.jpg?v=4b6414d7" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · pt-BR · 2" onclick="cpT(this)" title="copiar o ID desta imagem">pt-BR · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s0-3.jpg?v=77bfbda7" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · pt-BR · 3" onclick="cpT(this)" title="copiar o ID desta imagem">pt-BR · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s0-4.jpg?v=44450243" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · pt-BR · 4" onclick="cpT(this)" title="copiar o ID desta imagem">pt-BR · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s0-5.jpg?v=0e4380e2" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · pt-BR · 5" onclick="cpT(this)" title="copiar o ID desta imagem">pt-BR · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="en-US — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">en-US — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+Muffled sound after your phone got wet? Water Eject plays a low tone with vibration that helps push water out of the speaker, then shows you the before and after.
+
+Instead of asking you to trust a sound, Water Eject measures the speaker with the microphone before and after every 30-second cycle, so you can see how close the sound is to the best level measured on this iPhone.
+
+CLEAN THE SPEAKER
+- Water mode: a low 165 Hz tone with a pulse and vibration, in 30-second cycles
+- A before and after measurement in every cycle
+- Top mode for the earpiece, the speaker you use on calls
+- Dust mode sweeps from low to high frequencies to help loosen dust and lint (Pro)
+- Headphones mode plays the tone through your connected headphones (Pro)
+- Follow the cycle on the Lock Screen and in the Dynamic Island with a Live Activity
+
+GOT WET? STEP BY STEP
+- 7 steps: unplug the cable, tap the phone gently against your hand with the connector facing down, leave it somewhere dry with airflow, and skip the rice, the heat and the cotton swab
+- A 30-minute &quot;don&#x27;t charge yet&quot; countdown, with a notification when it&#x27;s time to try charging
+
+CHECK THE SOUND AND THE MIC
+- Measure speaker: the sound level in 3 seconds, compared with the best on this iPhone
+- Test the sound: a short melody to hear if it&#x27;s still muffled
+- Test the microphone: record 3 seconds and hear it back
+- Decibel meter with peak level (Pro)
+- Tone generator from 20 Hz to 20 kHz (Pro)
+
+HANDS-FREE WITH SIRI
+Say &quot;Eject water with Water Eject&quot; and the app opens straight into a cleaning cycle.
+
+WATER EJECT PRO
+One full cleaning a day is free, with the before and after measurement, the Water and Top modes, the &quot;Got wet?&quot; guide and the sound and mic tests. Water Eject Pro is an auto-renewing subscription, billed monthly or yearly, that adds:
+- Unlimited cleanings: repeat the cycle as many times as you need
+- History of every cleaning and measurement
+- Dust and Headphones modes
+- Decibel meter and tone generator
+
+Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically unless you cancel it at least 24 hours before the end of the current period. You can manage or cancel it anytime in your Apple Account settings.
+
+No account or sign-up needed. Works on iPhone with iOS 17 or later.
+
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s1-1.jpg?v=26d00b3f" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · en-US · 1" onclick="cpT(this)" title="copiar o ID desta imagem">en-US · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s1-2.jpg?v=bb2f7cf6" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · en-US · 2" onclick="cpT(this)" title="copiar o ID desta imagem">en-US · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s1-3.jpg?v=683428fa" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · en-US · 3" onclick="cpT(this)" title="copiar o ID desta imagem">en-US · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s1-4.jpg?v=166a4c15" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · en-US · 4" onclick="cpT(this)" title="copiar o ID desta imagem">en-US · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s1-5.jpg?v=6849a369" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · en-US · 5" onclick="cpT(this)" title="copiar o ID desta imagem">en-US · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="en-GB — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">en-GB — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+Speaker sounding muffled after your phone got wet? Water Eject plays a low tone with vibration that helps push the water out, then shows the before and after.
+
+Rather than asking you to trust a sound, Water Eject measures the speaker with the microphone before and after each 30-second cycle, so you can see how close it is to the best level recorded on this iPhone.
+
+CLEAN THE SPEAKER
+- Water mode: a low 165 Hz tone with a pulse and vibration, in 30-second cycles
+- A before and after reading in every cycle
+- Top mode for the earpiece, the speaker you hold to your ear on calls
+- Dust mode sweeps from low to high frequencies to help loosen dust and fluff (Pro)
+- Headphones mode plays the tone through your connected headphones (Pro)
+- A Live Activity keeps the cycle on the Lock Screen and in the Dynamic Island
+
+GOT WET? STEP BY STEP
+- 7 steps: unplug the cable, tap the phone gently against your hand with the connector facing down, leave it somewhere dry with some airflow, and skip the rice, the heat and the cotton bud
+- A 30-minute &quot;don&#x27;t charge yet&quot; countdown, with a notification when it&#x27;s time to try charging
+
+CHECK THE SOUND AND THE MIC
+- Measure speaker: the sound level over 3 seconds, against the best on this iPhone
+- Test the sound: a short tune to hear whether it&#x27;s still muffled
+- Test the microphone: record 3 seconds and play it back
+- Decibel meter with peak level (Pro)
+- Tone generator from 20 Hz to 20 kHz (Pro)
+
+HANDS-FREE WITH SIRI
+Say &quot;Eject water with Water Eject&quot; and the app opens straight into a cleaning cycle.
+
+WATER EJECT PRO
+One full clean a day is free, including the before and after reading, the Water and Top modes, the &quot;Got wet?&quot; guide and the sound and mic tests. Water Eject Pro is an auto-renewing subscription, billed monthly or yearly, that adds:
+- Unlimited cleans: repeat the cycle as often as you need
+- History of every clean and reading
+- Dust and Headphones modes
+- Decibel meter and tone generator
+
+Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically unless you cancel at least 24 hours before the end of the current period. You can manage or cancel it at any time in your Apple Account settings.
+
+No account or sign-up needed. Works on iPhone with iOS 17 or later.
+
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s2-1.jpg?v=26d00b3f" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · en-GB · 1" onclick="cpT(this)" title="copiar o ID desta imagem">en-GB · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s2-2.jpg?v=bb2f7cf6" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · en-GB · 2" onclick="cpT(this)" title="copiar o ID desta imagem">en-GB · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s2-3.jpg?v=683428fa" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · en-GB · 3" onclick="cpT(this)" title="copiar o ID desta imagem">en-GB · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s2-4.jpg?v=166a4c15" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · en-GB · 4" onclick="cpT(this)" title="copiar o ID desta imagem">en-GB · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s2-5.jpg?v=6849a369" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · en-GB · 5" onclick="cpT(this)" title="copiar o ID desta imagem">en-GB · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="es-ES — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">es-ES — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+¿Se te ha mojado el móvil y el altavoz suena apagado? Water Eject emite un tono grave con vibración que ayuda a expulsar el agua y te enseña el antes y el después.
+
+En vez de pedirte que te fíes de un sonido, Water Eject mide el altavoz con el micrófono antes y después de cada ciclo de 30 segundos, para que veas lo cerca que está el sonido del mejor nivel medido en este iPhone.
+
+LIMPIA EL ALTAVOZ
+- Modo Agua: tono grave de 165 Hz con pulso y vibración, en ciclos de 30 segundos
+- Medición del antes y el después en cada ciclo
+- Modo Superior para el auricular, el altavoz que usas en las llamadas
+- Modo Polvo: barre de las frecuencias graves a las agudas para ayudar a soltar polvo y pelusa (Pro)
+- Modo Auriculares: reproduce el tono en tus auriculares conectados (Pro)
+- Sigue el ciclo en la pantalla de bloqueo y en la Dynamic Island con una Actividad en directo
+
+¿SE MOJÓ? PASO A PASO
+- 7 pasos: desconecta el cable, da unos golpecitos suaves al móvil contra la mano con el conector hacia abajo, déjalo en un sitio seco y ventilado, y nada de arroz, calor ni bastoncillos
+- Cuenta atrás de 30 minutos &quot;No lo cargues todavía&quot;, con una notificación cuando ya puedas probar a cargarlo
+
+PRUEBA EL SONIDO Y EL MICRÓFONO
+- Medir altavoz: el nivel de sonido en 3 segundos, comparado con el mejor de este iPhone
+- Probar el sonido: una melodía corta para oír si aún suena apagado
+- Probar el micrófono: graba 3 segundos y escúchalos
+- Medidor de decibelios con el pico (Pro)
+- Generador de tono de 20 Hz a 20 kHz (Pro)
+
+MANOS LIBRES CON SIRI
+Un comando de voz abre la app directamente en el ciclo de limpieza.
+
+WATER EJECT PRO
+Una limpieza completa al día es gratis, con la medición del antes y el después, los modos Agua y Superior, la guía &quot;¿Se mojó?&quot; y las pruebas de sonido y micrófono. Water Eject Pro es una suscripción de renovación automática, mensual o anual, que añade:
+- Limpiezas ilimitadas: repite el ciclo tantas veces como necesites
+- Historial de todas las limpiezas y mediciones
+- Modos Polvo y Auriculares
+- Medidor de decibelios y generador de tono
+
+El pago se carga en tu cuenta de Apple al confirmar la compra. La suscripción se renueva automáticamente salvo que la canceles al menos 24 horas antes del final del periodo actual. Puedes gestionarla o cancelarla cuando quieras en los ajustes de tu cuenta de Apple.
+
+No hace falta cuenta ni registro. Funciona en iPhone con iOS 17 o posterior.
+
+Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Política de privacidad: https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s3-1.jpg?v=fb990998" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · es-ES · 1" onclick="cpT(this)" title="copiar o ID desta imagem">es-ES · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s3-2.jpg?v=86a61f60" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · es-ES · 2" onclick="cpT(this)" title="copiar o ID desta imagem">es-ES · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s3-3.jpg?v=e85a7448" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · es-ES · 3" onclick="cpT(this)" title="copiar o ID desta imagem">es-ES · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s3-4.jpg?v=484cb036" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · es-ES · 4" onclick="cpT(this)" title="copiar o ID desta imagem">es-ES · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s3-5.jpg?v=606bbb6c" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · es-ES · 5" onclick="cpT(this)" title="copiar o ID desta imagem">es-ES · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="es-MX — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">es-MX — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+¿Se mojó tu celular y el sonido sale apagado? Water Eject reproduce un tono grave con vibración que ayuda a sacar el agua de la bocina y te muestra el antes y el después.
+
+En lugar de pedirte que confíes en un sonido, Water Eject mide la bocina con el micrófono antes y después de cada ciclo de 30 segundos, para que veas qué tan cerca está el sonido del mejor nivel medido en este iPhone.
+
+LIMPIA LA BOCINA
+- Modo Agua: tono grave de 165 Hz con pulso y vibración, en ciclos de 30 segundos
+- Medición del antes y el después en cada ciclo
+- Modo Superior para el auricular, la bocina que usas en las llamadas
+- Modo Polvo: recorre de las frecuencias graves a las agudas para ayudar a soltar polvo y pelusa (Pro)
+- Modo Auriculares: reproduce el tono en tus audífonos conectados (Pro)
+- Sigue el ciclo en la pantalla bloqueada y en la Dynamic Island con una Actividad en vivo
+
+¿SE MOJÓ? PASO A PASO
+- 7 pasos: desconecta el cable, golpea suavemente el teléfono contra tu mano con el conector hacia abajo, déjalo en un lugar seco y ventilado, y nada de arroz, calor ni hisopos
+- Cuenta regresiva de 30 minutos &quot;No lo cargues todavía&quot;, con una notificación cuando ya puedas intentar cargarlo
+
+PRUEBA EL SONIDO Y EL MICRÓFONO
+- Medir altavoz: el nivel de sonido de la bocina en 3 segundos, comparado con el mejor de este iPhone
+- Probar el sonido: una melodía corta para oír si todavía suena apagado
+- Probar el micrófono: graba 3 segundos y escúchalos
+- Medidor de decibelios con nivel máximo (Pro)
+- Generador de tono de 20 Hz a 20 kHz (Pro)
+
+CON SIRI, SIN TOCAR LA PANTALLA
+Un comando de voz abre la app directo en el ciclo de limpieza.
+
+WATER EJECT PRO
+Una limpieza completa al día es gratis, con la medición del antes y el después, los modos Agua y Superior, la guía &quot;¿Se mojó?&quot; y las pruebas de sonido y micrófono. Water Eject Pro es una suscripción de renovación automática, mensual o anual, que agrega:
+- Limpiezas ilimitadas: repite el ciclo las veces que necesites
+- Historial de todas las limpiezas y mediciones
+- Modos Polvo y Auriculares
+- Medidor de decibelios y generador de tono
+
+El pago se carga a tu cuenta de Apple al confirmar la compra. La suscripción se renueva automáticamente, a menos que la canceles al menos 24 horas antes de que termine el periodo actual. Puedes administrarla o cancelarla cuando quieras en la configuración de tu cuenta de Apple.
+
+No necesitas cuenta ni registro. Funciona en iPhone con iOS 17 o posterior.
+
+Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Política de privacidad: https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s4-1.jpg?v=b910f882" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · es-MX · 1" onclick="cpT(this)" title="copiar o ID desta imagem">es-MX · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s4-2.jpg?v=dc86d1b3" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · es-MX · 2" onclick="cpT(this)" title="copiar o ID desta imagem">es-MX · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s4-3.jpg?v=d397f1b3" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · es-MX · 3" onclick="cpT(this)" title="copiar o ID desta imagem">es-MX · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s4-4.jpg?v=cd377bbb" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · es-MX · 4" onclick="cpT(this)" title="copiar o ID desta imagem">es-MX · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s4-5.jpg?v=5eba7642" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · es-MX · 5" onclick="cpT(this)" title="copiar o ID desta imagem">es-MX · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="fr-FR — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">fr-FR — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+Son étouffé depuis que le téléphone a pris l&#x27;eau ? Water Eject émet un son grave avec vibration qui aide à expulser l&#x27;eau du haut-parleur, puis affiche l&#x27;avant/après.
+
+Au lieu de vous demander de croire un simple son, Water Eject mesure le haut-parleur avec le micro avant et après chaque cycle de 30 secondes : vous voyez à quel point le son se rapproche du meilleur niveau mesuré sur cet iPhone.
+
+NETTOYER LE HAUT-PARLEUR
+- Mode Eau : son grave de 165 Hz avec pulsation et vibration, par cycles de 30 secondes
+- Mesure avant/après à chaque cycle
+- Mode Haut pour l&#x27;écouteur interne, le haut-parleur que vous utilisez en appel
+- Mode Poussière : balaie des fréquences graves aux aiguës pour aider à déloger poussière et peluches (Pro)
+- Mode Écouteurs : joue le son dans vos écouteurs connectés (Pro)
+- Suivez le cycle sur l&#x27;écran verrouillé et dans la Dynamic Island grâce à une Activité en direct
+
+MOUILLÉ ? ÉTAPE PAR ÉTAPE
+- 7 étapes : débranchez le câble, tapotez doucement le téléphone contre votre main, connecteur vers le bas, laissez-le dans un endroit sec et aéré, et oubliez le riz, la chaleur et le coton-tige
+- Un compte à rebours de 30 minutes « Ne le chargez pas encore », avec une notification quand vous pouvez essayer de le charger
+
+TESTER LE SON ET LE MICRO
+- Mesurer le haut-parleur : le niveau sonore en 3 secondes, comparé au meilleur de cet iPhone
+- Tester le son : une courte mélodie pour entendre s&#x27;il est encore étouffé
+- Tester le micro : enregistrez 3 secondes et réécoutez
+- Sonomètre avec niveau de crête (Pro)
+- Générateur de son de 20 Hz à 20 kHz (Pro)
+
+MAINS LIBRES AVEC SIRI
+Une commande vocale ouvre l&#x27;app directement sur un cycle de nettoyage.
+
+WATER EJECT PRO
+Un nettoyage complet par jour est gratuit, avec la mesure avant/après, les modes Eau et Haut, le guide « Mouillé ? » et les tests du son et du micro. Water Eject Pro est un abonnement à renouvellement automatique, mensuel ou annuel, qui ajoute :
+- Nettoyages illimités : relancez le cycle autant de fois que nécessaire
+- Historique de tous les nettoyages et mesures
+- Modes Poussière et Écouteurs
+- Sonomètre et générateur de son
+
+Le paiement est débité de votre compte Apple à la confirmation de l&#x27;achat. L&#x27;abonnement se renouvelle automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours. Vous pouvez le gérer ou le résilier à tout moment dans les réglages de votre compte Apple.
+
+Aucun compte ni inscription. Fonctionne sur iPhone avec iOS 17 ou version ultérieure.
+
+Conditions d&#x27;utilisation (CLUF) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Politique de confidentialité : https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s5-1.jpg?v=69d88449" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · fr-FR · 1" onclick="cpT(this)" title="copiar o ID desta imagem">fr-FR · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s5-2.jpg?v=616964e3" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · fr-FR · 2" onclick="cpT(this)" title="copiar o ID desta imagem">fr-FR · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s5-3.jpg?v=8cbe4b43" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · fr-FR · 3" onclick="cpT(this)" title="copiar o ID desta imagem">fr-FR · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s5-4.jpg?v=c85249ac" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · fr-FR · 4" onclick="cpT(this)" title="copiar o ID desta imagem">fr-FR · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s5-5.jpg?v=e19aa706" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · fr-FR · 5" onclick="cpT(this)" title="copiar o ID desta imagem">fr-FR · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="de-DE — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">de-DE — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+Klingt der Lautsprecher dumpf, seit das Handy nass wurde? Water Eject spielt einen tiefen Ton mit Vibration, der Wasser hinausdrücken hilft, und zeigt Vorher und Nachher.
+
+Statt dich einfach einem Ton vertrauen zu lassen, misst Water Eject den Lautsprecher vor und nach jedem 30-Sekunden-Zyklus mit dem Mikrofon. So siehst du, wie nah der Klang am besten Wert liegt, der auf diesem iPhone gemessen wurde.
+
+LAUTSPRECHER REINIGEN
+- Modus Wasser: tiefer 165-Hz-Ton mit Puls und Vibration, in Zyklen von 30 Sekunden
+- Vorher-Nachher-Messung in jedem Zyklus
+- Modus Oben für die Hörmuschel, den Lautsprecher, den du beim Telefonieren nutzt
+- Modus Staub: geht von tiefen zu hohen Frequenzen und hilft, Staub und Fusseln zu lösen (Pro)
+- Modus Kopfhörer: spielt den Ton über deine verbundenen Kopfhörer ab (Pro)
+- Verfolge den Zyklus per Live-Aktivität auf dem Sperrbildschirm und in der Dynamic Island
+
+NASS GEWORDEN? SCHRITT FÜR SCHRITT
+- 7 Schritte: Kabel abziehen, das Handy mit dem Anschluss nach unten leicht gegen die Hand klopfen, an einem trockenen, luftigen Ort liegen lassen und auf Reis, Hitze und Wattestäbchen verzichten
+- Ein 30-Minuten-Countdown &quot;Noch nicht laden&quot;, mit einer Mitteilung, sobald du das Laden versuchen kannst
+
+KLANG UND MIKROFON PRÜFEN
+- Lautsprecher messen: der Pegel in 3 Sekunden, verglichen mit dem besten Wert dieses iPhones
+- Klang testen: eine kurze Melodie, um zu hören, ob es noch dumpf klingt
+- Mikrofon testen: 3 Sekunden aufnehmen und anhören
+- Dezibelmesser mit Spitzenwert (Pro)
+- Tongenerator von 20 Hz bis 20 kHz (Pro)
+
+FREIHÄNDIG MIT SIRI
+Ein Sprachbefehl öffnet die App direkt im Reinigungszyklus.
+
+WATER EJECT PRO
+Eine vollständige Reinigung pro Tag ist kostenlos, inklusive Vorher-Nachher-Messung, den Modi Wasser und Oben, der Anleitung &quot;Nass geworden?&quot; sowie Klang- und Mikrofontest. Water Eject Pro ist ein automatisch verlängertes Abo, monatlich oder jährlich abgerechnet, und bietet:
+- Unbegrenzte Reinigungen: wiederhole den Zyklus so oft du willst
+- Verlauf aller Reinigungen und Messungen
+- Modi Staub und Kopfhörer
+- Dezibelmesser und Tongenerator
+
+Die Zahlung wird bei Bestätigung des Kaufs über deinen Apple Account abgerechnet. Das Abo verlängert sich automatisch, sofern es nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt wird. Du kannst es jederzeit in den Einstellungen deines Apple Accounts verwalten oder kündigen.
+
+Kein Konto und keine Registrierung nötig. Läuft auf dem iPhone mit iOS 17 oder neuer.
+
+Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Datenschutzerklärung: https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s6-1.jpg?v=f3dde2de" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · de-DE · 1" onclick="cpT(this)" title="copiar o ID desta imagem">de-DE · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s6-2.jpg?v=c9aba07a" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · de-DE · 2" onclick="cpT(this)" title="copiar o ID desta imagem">de-DE · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s6-3.jpg?v=74d06931" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · de-DE · 3" onclick="cpT(this)" title="copiar o ID desta imagem">de-DE · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s6-4.jpg?v=4cb02b73" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · de-DE · 4" onclick="cpT(this)" title="copiar o ID desta imagem">de-DE · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s6-5.jpg?v=28ea32fc" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · de-DE · 5" onclick="cpT(this)" title="copiar o ID desta imagem">de-DE · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="it — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">it — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+Audio ovattato dopo che il telefono si è bagnato? Water Eject riproduce un tono basso con vibrazione che aiuta a espellere l&#x27;acqua e ti mostra il prima e il dopo.
+
+Invece di chiederti di fidarti di un suono, Water Eject misura l&#x27;altoparlante con il microfono prima e dopo ogni ciclo di 30 secondi, così vedi quanto il suono è vicino al miglior livello misurato su questo iPhone.
+
+PULIRE L&#x27;ALTOPARLANTE
+- Modalità Acqua: tono basso a 165 Hz con impulsi e vibrazione, in cicli da 30 secondi
+- Misura del prima e del dopo in ogni ciclo
+- Modalità Superiore per la capsula auricolare, l&#x27;altoparlante che usi durante le chiamate
+- Modalità Polvere: passa dalle frequenze basse a quelle alte per aiutare a smuovere polvere e pelucchi (Pro)
+- Modalità Cuffie: riproduce il tono nelle cuffie collegate (Pro)
+- Segui il ciclo sulla schermata di blocco e nella Dynamic Island con un&#x27;Attività Live
+
+SI È BAGNATO? PASSO DOPO PASSO
+- 7 passaggi: scollega il cavo, picchietta delicatamente il telefono sul palmo con il connettore rivolto verso il basso, lascialo in un luogo asciutto e ventilato, e niente riso, calore o cotton fioc
+- Un conto alla rovescia di 30 minuti &quot;Non caricarlo ancora&quot;, con una notifica quando puoi provare a caricarlo
+
+PROVA IL SUONO E IL MICROFONO
+- Misura altoparlante: il livello sonoro in 3 secondi, confrontato con il migliore di questo iPhone
+- Prova il suono: una breve melodia per sentire se è ancora ovattato
+- Prova il microfono: registra 3 secondi e riascoltali
+- Fonometro con livello di picco (Pro)
+- Generatore di toni da 20 Hz a 20 kHz (Pro)
+
+A MANI LIBERE CON SIRI
+Un comando vocale apre l&#x27;app direttamente sul ciclo di pulizia.
+
+WATER EJECT PRO
+Una pulizia completa al giorno è gratuita, con la misura del prima e del dopo, le modalità Acqua e Superiore, la guida &quot;Si è bagnato?&quot; e le prove di suono e microfono. Water Eject Pro è un abbonamento con rinnovo automatico, mensile o annuale, che aggiunge:
+- Pulizie illimitate: ripeti il ciclo tutte le volte che serve
+- Cronologia di tutte le pulizie e misure
+- Modalità Polvere e Cuffie
+- Fonometro e generatore di toni
+
+Il pagamento viene addebitato sul tuo Account Apple alla conferma dell&#x27;acquisto. L&#x27;abbonamento si rinnova automaticamente se non viene disdetto almeno 24 ore prima della fine del periodo in corso. Puoi gestirlo o disdirlo in qualsiasi momento nelle impostazioni del tuo Account Apple.
+
+Nessun account né registrazione. Funziona su iPhone con iOS 17 o versioni successive.
+
+Termini d&#x27;uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Informativa sulla privacy: https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s7-1.jpg?v=b90e8474" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · it · 1" onclick="cpT(this)" title="copiar o ID desta imagem">it · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s7-2.jpg?v=b4e53c80" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · it · 2" onclick="cpT(this)" title="copiar o ID desta imagem">it · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s7-3.jpg?v=8a9dba8c" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · it · 3" onclick="cpT(this)" title="copiar o ID desta imagem">it · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s7-4.jpg?v=e6a933eb" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · it · 4" onclick="cpT(this)" title="copiar o ID desta imagem">it · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s7-5.jpg?v=aab08f7d" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · it · 5" onclick="cpT(this)" title="copiar o ID desta imagem">it · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="ja — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">ja — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+水に濡れてから音がこもる？Water Eject は振動つきの低音でスピーカーの水を押し出すのを助け、清掃前と後の音を比べて見せます。
+
+音を流して終わりにはしません。30秒サイクルの前と後にマイクでスピーカーを測定し、このiPhoneで測った最高の音にどこまで近づいたかがわかります。
+
+スピーカーの水抜き
+・水モード：165Hzの低音をパルスと振動つきで、30秒サイクルで再生
+・毎回のサイクルで前と後を測定
+・上部モード：通話で使う受話口のスピーカー用
+・ほこりモード：低音から高音までスイープして、ほこりや糸くずを浮かせるのを助けます（Pro）
+・ヘッドホンモード：接続中のヘッドホンでトーンを再生（Pro）
+・ライブアクティビティで、ロック画面とDynamic Islandからサイクルを確認
+
+濡れたら？ステップごとに
+・7つのステップ：ケーブルを抜く、コネクタを下にして手のひらに軽く当てる、風通しのよい乾いた場所に置く、お米・熱・綿棒は使わない
+・「まだ充電しない」30分カウントダウン。充電を試せるタイミングで通知します
+
+音とマイクのチェック
+・スピーカー測定：3秒間の音量を、このiPhoneのベストと比較
+・サウンドテスト：短いメロディで、音がまだこもっているか確認
+・マイクテスト：3秒録音して再生
+・デシベルメーター、ピーク表示つき（Pro）
+・トーンジェネレーター 20Hz〜20kHz（Pro）
+
+Siriでハンズフリー
+音声コマンドひとつで、清掃サイクルの画面がすぐに開きます。
+
+WATER EJECT PRO
+1日1回のフルクリーニングは無料。前後の測定、水モードと上部モード、「濡れたら？」ガイド、音とマイクのテストも使えます。Water Eject Pro は月額または年額の自動更新サブスクリプションで、次の機能が加わります：
+・クリーニング無制限：必要なだけサイクルを繰り返せます
+・すべてのクリーニングと測定の履歴
+・ほこりモードとヘッドホンモード
+・デシベルメーターとトーンジェネレーター
+
+お支払いは購入確定時にApple Accountに請求されます。サブスクリプションは、現在の期間が終了する24時間前までに解約しない限り自動的に更新されます。Apple Accountの設定から、いつでも管理・解約できます。
+
+アカウント登録は不要です。iOS 17以降のiPhoneに対応。
+
+利用規約（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+プライバシーポリシー：https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s8-1.jpg?v=2fb52599" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · ja · 1" onclick="cpT(this)" title="copiar o ID desta imagem">ja · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s8-2.jpg?v=3c33c115" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · ja · 2" onclick="cpT(this)" title="copiar o ID desta imagem">ja · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s8-3.jpg?v=8d2605a2" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · ja · 3" onclick="cpT(this)" title="copiar o ID desta imagem">ja · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s8-4.jpg?v=a15de27f" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · ja · 4" onclick="cpT(this)" title="copiar o ID desta imagem">ja · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s8-5.jpg?v=0b0d7d75" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · ja · 5" onclick="cpT(this)" title="copiar o ID desta imagem">ja · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="ko — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">ko — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+물에 젖은 뒤 소리가 먹먹한가요? Water Eject는 진동과 함께 낮은 톤을 재생해 스피커 속 물을 밀어내도록 돕고, 청소 전후 소리를 비교해 보여줍니다.
+
+소리만 틀고 끝내지 않습니다. 30초 사이클마다 앞뒤로 마이크가 스피커를 측정해, 이 iPhone에서 측정한 최고 소리에 얼마나 가까워졌는지 보여줍니다.
+
+스피커 물빼기
+• 물 모드: 165Hz 저음을 펄스와 진동으로, 30초 사이클로 재생
+• 매 사이클마다 청소 전후 측정
+• 상단 모드: 통화할 때 쓰는 수화부 스피커용
+• 먼지 모드: 저음에서 고음까지 훑으며 먼지와 보풀이 떨어지도록 도와요 (Pro)
+• 헤드폰 모드: 연결된 헤드폰으로 톤 재생 (Pro)
+• 실시간 현황으로 잠금 화면과 Dynamic Island에서 사이클 확인
+
+젖었다면? 단계별 안내
+• 7단계: 케이블 분리, 커넥터를 아래로 향하게 하고 손바닥에 가볍게 톡톡, 통풍이 잘 되는 건조한 곳에 두기, 쌀·열·면봉은 쓰지 않기
+• &#x27;아직 충전하지 마세요&#x27; 30분 카운트다운, 충전해 봐도 될 때 알림
+
+소리와 마이크 점검
+• 스피커 측정: 3초간 소리 크기를 이 iPhone의 최고치와 비교
+• 소리 테스트: 짧은 멜로디로 아직 먹먹한지 확인
+• 마이크 테스트: 3초 녹음 후 다시 듣기
+• 데시벨 측정기, 최고치 표시 (Pro)
+• 톤 생성기 20Hz~20kHz (Pro)
+
+Siri로 손 안 대고
+음성 명령 한 번이면 바로 청소 사이클 화면이 열립니다.
+
+WATER EJECT PRO
+하루 1회 전체 청소는 무료이며, 청소 전후 측정, 물 모드와 상단 모드, &#x27;젖었다면?&#x27; 안내, 소리·마이크 테스트를 쓸 수 있습니다. Water Eject Pro는 월간 또는 연간으로 결제되는 자동 갱신 구독으로, 다음이 추가됩니다:
+• 무제한 청소: 필요한 만큼 사이클 반복
+• 모든 청소와 측정 기록
+• 먼지 모드와 헤드폰 모드
+• 데시벨 측정기와 톤 생성기
+
+결제는 구매 확인 시 Apple 계정으로 청구됩니다. 구독은 현재 기간이 끝나기 최소 24시간 전에 해지하지 않으면 자동으로 갱신됩니다. Apple 계정 설정에서 언제든지 관리하거나 해지할 수 있습니다.
+
+계정이나 가입이 필요 없습니다. iOS 17 이상의 iPhone에서 작동합니다.
+
+이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+개인정보 처리방침: https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s9-1.jpg?v=d5170bb9" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · ko · 1" onclick="cpT(this)" title="copiar o ID desta imagem">ko · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s9-2.jpg?v=4af7a6d9" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · ko · 2" onclick="cpT(this)" title="copiar o ID desta imagem">ko · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s9-3.jpg?v=6311cba4" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · ko · 3" onclick="cpT(this)" title="copiar o ID desta imagem">ko · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s9-4.jpg?v=44f47d95" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · ko · 4" onclick="cpT(this)" title="copiar o ID desta imagem">ko · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s9-5.jpg?v=6d44e438" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · ko · 5" onclick="cpT(this)" title="copiar o ID desta imagem">ko · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="zh-Hans — 5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja" onclick="cpT(this)" title="toque pra copiar">zh-Hans — <b>5 prints 6,9&quot; (6,5&quot; e 5,5&quot; iguais, na apresentação) + texto da loja</b></h2><p class="vsub" onclick="this.classList.toggle('open')">Descrição:
+手机进水后声音发闷？Water Eject 播放带振动的低频音，帮助把扬声器里的水推出来，并对比显示清理前后的声音。
+
+不只是放一段声音让你自己判断：每个 30 秒周期的前后，Water Eject 都会用麦克风测量扬声器，让你看到声音离这台 iPhone 测到的最佳水平还有多远。
+
+扬声器排水
+• 排水模式：165 Hz 低频音，带脉冲和振动，30 秒一个周期
+• 每个周期都测量清理前后
+• 顶部模式：用于听筒，也就是打电话时用的扬声器
+• 清灰模式：从低频扫到高频，帮助松动灰尘和绒毛（Pro）
+• 耳机模式：通过已连接的耳机播放提示音（Pro）
+• 通过实时活动，在锁定屏幕和灵动岛上查看周期进度
+
+进水了？一步一步来
+• 7 个步骤：拔掉数据线、让接口朝下在手心轻拍、放在干燥通风处，不要用大米、热源或棉签
+• &quot;先别充电&quot; 30 分钟倒计时，到了可以尝试充电的时候发通知告诉你
+
+检查声音和麦克风
+• 测量扬声器：3 秒内的音量，与这台 iPhone 的最佳值对比
+• 声音测试：播放一段短旋律，听听是否还发闷
+• 麦克风测试：录 3 秒再回放
+• 分贝仪，显示峰值（Pro）
+• 音调发生器，20 Hz 至 20 kHz（Pro）
+
+用 Siri 免动手
+一句语音指令，直接打开清理周期。
+
+WATER EJECT PRO
+每天可免费完成一次完整清理，包括前后测量、排水和顶部模式、&quot;进水了？&quot;指南，以及声音和麦克风测试。Water Eject Pro 是按月或按年计费的自动续期订阅，额外提供：
+• 无限次清理：需要几次就重复几次
+• 所有清理和测量的历史记录
+• 清灰模式和耳机模式
+• 分贝仪和音调发生器
+
+确认购买后，将从你的 Apple 账户扣款。除非在当前周期结束前至少 24 小时取消，否则订阅会自动续期。你可以随时在 Apple 账户设置中管理或取消订阅。
+
+无需注册账户。支持 iOS 17 或更高版本的 iPhone。
+
+使用条款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+隐私政策：https://drive.google.com/file/d/147xkp4cekrxhrBYZnzV-J4PzCSqkix7t/view?usp=sharing</p><div class="row"><figure class="fig"><img loading="lazy" src="img/s10-1.jpg?v=3bde37eb" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · zh-Hans · 1" onclick="cpT(this)" title="copiar o ID desta imagem">zh-Hans · 1</button></figure><figure class="fig"><img loading="lazy" src="img/s10-2.jpg?v=491f0cb2" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · zh-Hans · 2" onclick="cpT(this)" title="copiar o ID desta imagem">zh-Hans · 2</button></figure><figure class="fig"><img loading="lazy" src="img/s10-3.jpg?v=43b3a9a8" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · zh-Hans · 3" onclick="cpT(this)" title="copiar o ID desta imagem">zh-Hans · 3</button></figure><figure class="fig"><img loading="lazy" src="img/s10-4.jpg?v=2e61e0fd" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · zh-Hans · 4" onclick="cpT(this)" title="copiar o ID desta imagem">zh-Hans · 4</button></figure><figure class="fig"><img loading="lazy" src="img/s10-5.jpg?v=1f486e50" alt=""><button class="cpid" data-copy="watereject-1-0-0-loja · zh-Hans · 5" onclick="cpT(this)" title="copiar o ID desta imagem">zh-Hans · 5</button></figure></div></section>
+<section><h2 class="cp" data-copy="App — campos da versão (iguais em todo idioma)" onclick="cpT(this)" title="toque pra copiar">App — <b>campos da versão (iguais em todo idioma)</b></h2><p class="vsub" onclick="this.classList.toggle('open')"></p><div class="row"></div></section>
+<details class="more"><summary>Detalhes</summary><section><p>Primeira versão, ainda não enviada. Prints e texto já estão na versão 1.0.0 da ASC (não é público até o envio). Aprovou → eu envio pra revisão. Quer mudar algo → diga no chat.</p></section><section class="decide"><h2>O que <b>decidir</b></h2><ol><li>Aprovar prints + texto dos 11 idiomas (libera o envio pra revisão)</li><li>Categoria principal: Música (como 4 dos 5 líderes) ou Utilitários?</li></ol></section><section><h2>pt-BR — notas</h2><ul><li>Nome: Water Eject: Celular Molhado (28/30)</li><li>Subtítulo: Tirar água do alto-falante (26/30)</li><li>Keywords (97/100): limpador,expulsar,iphone,removedor,ejetor,limpar,auto,som,teste,gerador,frequência,expelir,poeira</li><li>Texto promocional: O celular molhou? Rode um ciclo de 30 segundos, compare o som antes e depois e siga o guia de 30 minutos antes de colocar para carregar.</li><li>Print 2 junta &#x27;Antes: medido&#x27; e &#x27;Som depois da limpeza&#x27; num cartão só (no app aparecem em sequência); sem número nem %.</li></ul></section><section><h2>en-US — notas</h2><ul><li>Nome: Water Eject: Wet Phone Rescue (29/30)</li><li>Subtítulo: Clean Speaker · Before &amp; After (30/30)</li><li>Keywords (99/100): cleaner,fix,test,vibrate,out,dryer,dust,remover,dry,get,damage,muffled,sound,mic,earpiece,headphone</li><li>Texto promocional: Phone got wet? Run a 30-second cycle, compare the sound before and after, then follow the 30-minute guide before you plug it in to charge.</li></ul></section><section><h2>en-GB — notas</h2><ul><li>Nome: Water Eject: Wet Phone Rescue (29/30)</li><li>Subtítulo: Speaker Cleaner &amp; Dust Remover (30/30)</li><li>Keywords (99/100): clean,liquid,fix,out,iphone,now,frequency,generator,tone,my,get,remove,speakers,earbuds,mobile,wave</li><li>Texto promocional: Phone been in the water? Run a 30-second clean, compare the sound before and after, then follow the 30-minute guide before you charge it.</li></ul></section><section><h2>es-ES — notas</h2><ul><li>Nome: Water Eject: Móvil Mojado (25/30)</li><li>Subtítulo: Quitar agua y limpiar altavoz (29/30)</li><li>Keywords (97/100): sacar,iphone,bocinas,expulsar,bocina,vibración,limpiador,altavoces,sonido,polvo,secar,auriculares</li><li>Texto promocional: ¿Se te ha mojado el móvil? Haz un ciclo de 30 segundos, compara el sonido antes y después y sigue la guía de 30 minutos antes de cargarlo.</li></ul></section><section><h2>es-MX — notas</h2><ul><li>Nome: Water Eject: Celular Mojado (27/30)</li><li>Subtítulo: Sacar agua de las bocinas (25/30)</li><li>Keywords (97/100): expulsar,limpiar,bocina,iphone,teléfono,quitar,sonido,altavoz,destapar,saca,limpiador,secar,polvo</li><li>Texto promocional: ¿Se mojó tu celular? Haz un ciclo de 30 segundos, compara el sonido antes y después y sigue la guía de 30 minutos antes de cargarlo.</li></ul></section><section><h2>fr-FR — notas</h2><ul><li>Nome: Water Eject: Téléphone Mouillé (30/30)</li><li>Subtítulo: Nettoyage haut-parleur et test (30/30)</li><li>Keywords (100/100): eau,enlever,éjecter,nettoyer,nettoyeur,enceinte,son,micro,poussière,écouteurs,sécher,vibration,audio</li><li>Texto promocional: Votre téléphone a pris l&#x27;eau ? Lancez un cycle de 30 secondes, comparez le son avant/après et suivez le guide de 30 minutes avant de le charger.</li></ul></section><section><h2>de-DE — notas</h2><ul><li>Nome: Wasser entfernen: Nasses Handy (30/30)</li><li>Subtítulo: Water Eject mit Vorher-Nachher (30/30)</li><li>Keywords (96/100): lautsprecher,reinigung,aus,reinigen,tongenerator,test,staub,reiniger,kopfhörer,trocknen,mikrofon</li><li>Texto promocional: Handy nass geworden? Starte einen 30-Sekunden-Zyklus, vergleiche den Klang vorher und nachher und folge der 30-Minuten-Anleitung, bevor du es lädst.</li></ul></section><section><h2>it — notas</h2><ul><li>Nome: Water Eject: Telefono Bagnato (29/30)</li><li>Subtítulo: Espelli acqua, misura il suono (30/30)</li><li>Keywords (98/100): altoparlante,togli,speaker,cleaner,pulire,pulitore,togliere,espellere,polvere,auricolari,asciugare</li><li>Texto promocional: Telefono bagnato? Avvia un ciclo di 30 secondi, confronta il suono prima e dopo e segui la guida di 30 minuti prima di metterlo in carica.</li></ul></section><section><h2>ja — notas</h2><ul><li>Nome: 水抜き - Water Eject 水没レスキュー (25/30)</li><li>Subtítulo: スピーカークリーナー｜清掃前後の音を比較 (20/30)</li><li>Keywords (95/100): 掃除,音割れ,音質改善,水を出す,ほこり,イヤホン,iphone,スマホ,テスト,マイク,乾燥,周波数,音量,濡れた,こもる,排出,音波,振動,充電,水滴,復活,乾かす,トーン,発生器,除去</li><li>Texto promocional: 水没したら、まず30秒のサイクル。清掃前後の音を比べて確認し、充電前の30分ガイドに沿って進めましょう。</li></ul></section><section><h2>ko — notas</h2><ul><li>Nome: Water Eject: 스피커 물빼기·침수폰 응급처치 (29/30)</li><li>Subtítulo: 청소 전후 소리를 한눈에 비교 (16/30)</li><li>Keywords (99/100): 아이폰,클리너,물기제거,물제거,먼지,이어폰,진동,건조,테스트,마이크,주파수,발생기,음질,습기,침수,빼는,휴대폰,먹먹한,측정,충전,음파,tone,generator,frequency</li><li>Texto promocional: 폰이 물에 젖었다면 30초 사이클부터. 청소 전후 소리를 비교하고, 충전 전 30분 안내를 따라 하세요.</li></ul></section><section><h2>zh-Hans — notas</h2><ul><li>Nome: Water Eject: 手机进水急救·扬声器排水 (25/30)</li><li>Subtítulo: 喇叭清灰除水，清理前后声音对比 (15/30)</li><li>Keywords (96/100): 清理,声波,听筒,耳机,除尘,灰尘,振动,震动,测试,麦克风,话筒,频率,发生器,音质,干燥,修复,清洁,去水,驱水,除湿,水滴,音量,杂音,声音闷,排水器,吹水,水汽,湿气,恢复音质,声音小</li><li>Texto promocional: 手机进水了？先跑一个 30 秒周期，对比清理前后的声音，再按 30 分钟指南等待后充电。</li></ul></section><section><h2>App — notas</h2><ul><li>Categoria: Música (principal) · Utilitários (secundária) — 4 dos 5 líderes estão em Música</li><li>Classificação: 4+ (tudo Não/Nenhum: sem conteúdo de usuário, sem navegador, sem anúncio, sem aposta)</li><li>Copyright: 2026 Joao Victor Flores da Costa LTDA</li><li>Suporte: https://gambitstudiotech.com/ · Privacidade: link do Drive padrão</li><li>Notas pro revisor: como testar (onboarding → paywall fechável → anel Limpar), permissões, grátis × Pro</li><li>Tirado do texto: &#x27;baseado no Suporte da Apple&#x27;, &#x27;o áudio não sai do seu iPhone&#x27; e &#x27;antes e depois em números&#x27; (o app não mostra mais %)</li></ul></section><section><h2>Status</h2><ul><li>2026-12-09 prints: 11 idiomas × 6,9/6,5/5,5 = 165 PNG na versão 1.0.0, conferidos por checksum</li><li>2026-12-09 texto: 11 idiomas na ASC, lido de volta campo a campo (0 diferença) · classificação 4+</li><li>GPT: 1 geração, US$ 0,40-0,55 · gate próprio: passa (juiz novo)</li><li>Apresentação com seletor de idioma e tamanho: versions/watereject-1-0-0-loja-prints/</li></ul></section></details></main><div id="toast"></div><script>function cpT(el){var t=el.dataset.copy||el.textContent.trim();var done=function(){var x=document.getElementById('toast');x.textContent='copiado: '+t;x.classList.add('on');setTimeout(function(){x.classList.remove('on')},1400)};if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){})}else{var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');done()}}</script></body></html>
