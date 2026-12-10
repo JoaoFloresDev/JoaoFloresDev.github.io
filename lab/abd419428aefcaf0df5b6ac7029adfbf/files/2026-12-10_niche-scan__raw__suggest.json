@@ -1,0 +1,5004 @@
+{
+ "contacts_backup|en": {
+  "ok": true,
+  "seeds": {
+   "contacts backup": 9,
+   "backup contacts": 5,
+   "merge contacts": null,
+   "duplicate contacts": null,
+   "contacts cleaner": null
+  },
+  "top": [
+   [
+    48,
+    "contacts"
+   ],
+   [
+    38,
+    "google contacts"
+   ],
+   [
+    32,
+    "telephone"
+   ],
+   [
+    26,
+    "contact"
+   ],
+   [
+    21,
+    "phone call"
+   ],
+   [
+    20,
+    "iphone settings"
+   ],
+   [
+    19,
+    "address book"
+   ],
+   [
+    17,
+    "contact google"
+   ],
+   [
+    15,
+    "mcbackup"
+   ],
+   [
+    14,
+    "settings app for my phone"
+   ],
+   [
+    13,
+    "call app"
+   ],
+   [
+    13,
+    "recover contacts"
+   ]
+  ]
+ },
+ "contacts_backup|pt": {
+  "ok": true,
+  "seeds": {
+   "backup contatos": 5,
+   "contatos duplicados": null,
+   "backup de contatos": null,
+   "contatos": null
+  },
+  "top": [
+   [
+    5,
+    "backup contatos"
+   ]
+  ]
+ },
+ "ringtone_maker|en": {
+  "ok": true,
+  "seeds": {
+   "ringtone maker": 62,
+   "ringtones": 8,
+   "ringtone": 8,
+   "make ringtone": null,
+   "ringtones for iphone": null
+  },
+  "top": [
+   [
+    62,
+    "ringtone maker"
+   ],
+   [
+    58,
+    "garage band"
+   ],
+   [
+    47,
+    "벨소리 메이커"
+   ],
+   [
+    38,
+    "garageband"
+   ],
+   [
+    37,
+    "着メロ 作成"
+   ],
+   [
+    34,
+    "garage ringtones"
+   ],
+   [
+    32,
+    "着信音メーカー 無料"
+   ],
+   [
+    31,
+    "righton maker"
+   ],
+   [
+    31,
+    "nota ringtones"
+   ],
+   [
+    29,
+    "klingeltöne für iphone gratis"
+   ],
+   [
+    27,
+    "cliptone"
+   ],
+   [
+    27,
+    "tik ringtones"
+   ]
+  ]
+ },
+ "ringtone_maker|pt": {
+  "ok": true,
+  "seeds": {
+   "toques para celular": 5,
+   "toque de celular": null,
+   "criar toque": null,
+   "ringtone": null,
+   "toques": null
+  },
+  "top": [
+   [
+    5,
+    "toques para celular"
+   ]
+  ]
+ },
+ "rar_unzip|en": {
+  "ok": true,
+  "seeds": {
+   "unzip": 51,
+   "rar": 5,
+   "zip": 39,
+   "zip file": 9,
+   "rar extractor": 41,
+   "file extractor": 5,
+   "7z": 9
+  },
+  "top": [
+   [
+    51,
+    "unzip"
+   ],
+   [
+    45,
+    "7zip"
+   ],
+   [
+    41,
+    "rar extractor"
+   ],
+   [
+    39,
+    "zip"
+   ],
+   [
+    37,
+    "zip file opener"
+   ],
+   [
+    37,
+    "zip pay"
+   ],
+   [
+    37,
+    "zip datei öffnen"
+   ],
+   [
+    34,
+    "oboe"
+   ],
+   [
+    30,
+    "gilmours"
+   ],
+   [
+    26,
+    "descomprimir rar y zip"
+   ],
+   [
+    25,
+    "rar zip file extractor"
+   ],
+   [
+    24,
+    "반디집"
+   ]
+  ]
+ },
+ "rar_unzip|pt": {
+  "ok": true,
+  "seeds": {
+   "descompactar": 5,
+   "extrair arquivos": null,
+   "rar": null,
+   "zip": null,
+   "descompactar rar": null
+  },
+  "top": [
+   [
+    5,
+    "descompactar"
+   ]
+  ]
+ },
+ "file_converter|en": {
+  "ok": true,
+  "seeds": {
+   "file converter": 5,
+   "video converter": 18,
+   "heic to jpg": null,
+   "audio converter": null,
+   "mp3 converter": null,
+   "image converter": null
+  },
+  "top": [
+   [
+    51,
+    "documents"
+   ],
+   [
+    36,
+    "opera gx"
+   ],
+   [
+    30,
+    "at transport"
+   ],
+   [
+    28,
+    "media converter"
+   ],
+   [
+    27,
+    "documents by readdle"
+   ],
+   [
+    26,
+    "pdf editor"
+   ],
+   [
+    23,
+    "modifica pdf"
+   ],
+   [
+    23,
+    "jpg converter"
+   ],
+   [
+    21,
+    "pdf24"
+   ],
+   [
+    20,
+    "at mobile"
+   ],
+   [
+    20,
+    "document file manager"
+   ],
+   [
+    19,
+    "at hop card"
+   ]
+  ]
+ },
+ "file_converter|pt": {
+  "ok": true,
+  "seeds": {
+   "conversor de arquivos": 5,
+   "conversor de video": null,
+   "conversor mp3": null,
+   "conversor de imagem": null,
+   "heic para jpg": null
+  },
+  "top": [
+   [
+    5,
+    "conversor de arquivos"
+   ]
+  ]
+ },
+ "video_compressor|en": {
+  "ok": true,
+  "seeds": {
+   "compress video": 7,
+   "video compressor": 18,
+   "reduce video size": null,
+   "video size": null,
+   "compress": null
+  },
+  "top": [
+   [
+    32,
+    "compresser vidéo"
+   ],
+   [
+    19,
+    "compress videos resize video"
+   ],
+   [
+    18,
+    "video compressor"
+   ],
+   [
+    11,
+    "video compress"
+   ],
+   [
+    10,
+    "compresseur video"
+   ],
+   [
+    9,
+    "compression video"
+   ],
+   [
+    8,
+    "compress videos"
+   ],
+   [
+    7,
+    "compress video"
+   ],
+   [
+    6,
+    "compresser video"
+   ],
+   [
+    5,
+    "compresser vidéo gratuit"
+   ]
+  ]
+ },
+ "video_compressor|pt": {
+  "ok": true,
+  "seeds": {
+   "comprimir video": 30,
+   "compressor de video": null,
+   "reduzir tamanho de video": null,
+   "diminuir tamanho video": null
+  },
+  "top": [
+   [
+    30,
+    "comprimir video"
+   ],
+   [
+    25,
+    "compresor de vídeos"
+   ],
+   [
+    24,
+    "compress videos resize video"
+   ],
+   [
+    20,
+    "video compressor"
+   ],
+   [
+    12,
+    "compress videos"
+   ],
+   [
+    12,
+    "handbrake"
+   ],
+   [
+    11,
+    "panda video compressor"
+   ],
+   [
+    10,
+    "video compress"
+   ],
+   [
+    8,
+    "compresor de videos"
+   ],
+   [
+    6,
+    "comprimir video gratis"
+   ],
+   [
+    5,
+    "comprimir videos"
+   ],
+   [
+    5,
+    "panda compresor"
+   ]
+  ]
+ },
+ "image_resizer|en": {
+  "ok": true,
+  "seeds": {
+   "resize image": 7,
+   "photo resizer": 6,
+   "image resizer": 9,
+   "image size": 6,
+   "compress photo": null,
+   "resize photo": 5
+  },
+  "top": [
+   [
+    49,
+    "my lotto nz"
+   ],
+   [
+    48,
+    "qantas airways"
+   ],
+   [
+    44,
+    "nz lotto app"
+   ],
+   [
+    31,
+    "dimensione"
+   ],
+   [
+    29,
+    "instasize"
+   ],
+   [
+    28,
+    "1234 player game"
+   ],
+   [
+    25,
+    "fat secret"
+   ],
+   [
+    21,
+    "mapstr"
+   ],
+   [
+    20,
+    "lose it calorie counter"
+   ],
+   [
+    17,
+    "size lmage"
+   ],
+   [
+    17,
+    "photo resize"
+   ],
+   [
+    15,
+    "depuff ai"
+   ]
+  ]
+ },
+ "image_resizer|pt": {
+  "ok": true,
+  "seeds": {
+   "redimensionar foto": 5,
+   "tamanho da foto": null,
+   "comprimir foto": null,
+   "diminuir tamanho foto": null
+  },
+  "top": [
+   [
+    5,
+    "redimensionar foto"
+   ]
+  ]
+ },
+ "video_to_mp3|en": {
+  "ok": true,
+  "seeds": {
+   "video to mp3": 9,
+   "extract audio": null,
+   "audio extractor": 6,
+   "mp3": 23,
+   "video to audio": 7
+  },
+  "top": [
+   [
+    58,
+    "garage band"
+   ],
+   [
+    42,
+    "mp3 converter"
+   ],
+   [
+    32,
+    "garageband"
+   ],
+   [
+    25,
+    "video to mp3 converter app"
+   ],
+   [
+    24,
+    "city fitness"
+   ],
+   [
+    23,
+    "convertidor de video a mp3"
+   ],
+   [
+    23,
+    "mp3"
+   ],
+   [
+    22,
+    "convertitore video in mp3"
+   ],
+   [
+    21,
+    "premier league"
+   ],
+   [
+    20,
+    "spirit level"
+   ],
+   [
+    19,
+    "media converter"
+   ],
+   [
+    19,
+    "speedhive"
+   ]
+  ]
+ },
+ "video_to_mp3|pt": {
+  "ok": true,
+  "seeds": {
+   "video para mp3": 5,
+   "extrair audio": null,
+   "converter video em audio": null,
+   "video em mp3": null
+  },
+  "top": [
+   [
+    5,
+    "video para mp3"
+   ]
+  ]
+ },
+ "screenshot_stitch|en": {
+  "ok": true,
+  "seeds": {
+   "stitch screenshots": 5,
+   "long screenshot": null,
+   "screenshot stitching": null,
+   "picsew": null,
+   "scrolling screenshot": null
+  },
+  "top": [
+   [
+    5,
+    "stitch screenshots"
+   ]
+  ]
+ },
+ "screenshot_stitch|pt": {
+  "ok": true,
+  "seeds": {
+   "print longo": 5,
+   "juntar prints": null,
+   "captura de tela longa": null,
+   "print de tela inteira": null
+  },
+  "top": [
+   [
+    5,
+    "print longo"
+   ]
+  ]
+ },
+ "timestamp_camera|en": {
+  "ok": true,
+  "seeds": {
+   "timestamp camera": 52,
+   "date stamp camera": null,
+   "gps camera": 6,
+   "gps map camera": 37,
+   "photo date stamp": null,
+   "timestamp": 9
+  },
+  "top": [
+   [
+    58,
+    "kakeibo"
+   ],
+   [
+    52,
+    "timestamp camera"
+   ],
+   [
+    37,
+    "time stamp camera free"
+   ],
+   [
+    37,
+    "gps map camera"
+   ],
+   [
+    36,
+    "kakeibo gestion de budget"
+   ],
+   [
+    36,
+    "express vpn"
+   ],
+   [
+    33,
+    "localdevvpn"
+   ],
+   [
+    29,
+    "libon appels et transferts"
+   ],
+   [
+    28,
+    "타임스탬프카메라"
+   ],
+   [
+    27,
+    "ayudas03"
+   ],
+   [
+    26,
+    "been"
+   ],
+   [
+    23,
+    "タイムスタンプカメラ 無料"
+   ]
+  ]
+ },
+ "timestamp_camera|pt": {
+  "ok": true,
+  "seeds": {
+   "camera com data": 5,
+   "data na foto": null,
+   "camera gps": null,
+   "foto com localização": null,
+   "camera com data e hora": null
+  },
+  "top": [
+   [
+    5,
+    "camera com data"
+   ]
+  ]
+ },
+ "dashcam|en": {
+  "ok": true,
+  "seeds": {
+   "dash cam": 5,
+   "dashcam": 6,
+   "car camera": null,
+   "driving recorder": null,
+   "dash camera": 14
+  },
+  "top": [
+   [
+    48,
+    "dazz cam"
+   ],
+   [
+    37,
+    "kamera"
+   ],
+   [
+    36,
+    "viidure"
+   ],
+   [
+    32,
+    "digi cam"
+   ],
+   [
+    32,
+    "viidure dashcam"
+   ],
+   [
+    24,
+    "vintage camera"
+   ],
+   [
+    20,
+    "vidure"
+   ],
+   [
+    14,
+    "dash camera"
+   ],
+   [
+    13,
+    "даз кам"
+   ],
+   [
+    12,
+    "vhs camera"
+   ],
+   [
+    11,
+    "rarevision vhs"
+   ],
+   [
+    11,
+    "vidure dashcam"
+   ]
+  ]
+ },
+ "dashcam|pt": {
+  "ok": true,
+  "seeds": {
+   "camera veicular": 5,
+   "dashcam": null,
+   "camera para carro": null,
+   "dash cam": null
+  },
+  "top": [
+   [
+    5,
+    "camera veicular"
+   ]
+  ]
+ },
+ "bt_finder|en": {
+  "ok": true,
+  "seeds": {
+   "find my headphones": 5,
+   "bluetooth finder": null,
+   "find my earbuds": 5,
+   "bluetooth scanner": null,
+   "find my airpods": 26,
+   "bluetooth": null,
+   "find my device": null
+  },
+  "top": [
+   [
+    26,
+    "find my airpods"
+   ],
+   [
+    19,
+    "find airpod"
+   ],
+   [
+    15,
+    "find my airtag"
+   ],
+   [
+    12,
+    "earbud finder"
+   ],
+   [
+    9,
+    "headphone finder"
+   ],
+   [
+    9,
+    "device tracker"
+   ],
+   [
+    7,
+    "apple tag tracker"
+   ],
+   [
+    5,
+    "airpod finder free"
+   ],
+   [
+    5,
+    "find headphones"
+   ],
+   [
+    5,
+    "find bluetooth device tracker"
+   ],
+   [
+    5,
+    "airtag tracker"
+   ],
+   [
+    5,
+    "find my headphones"
+   ]
+  ]
+ },
+ "bt_finder|pt": {
+  "ok": true,
+  "seeds": {
+   "encontrar fone": 5,
+   "achar fone bluetooth": null,
+   "localizar fone": null,
+   "bluetooth": null,
+   "encontrar fone de ouvido": null
+  },
+  "top": [
+   [
+    5,
+    "encontrar fone"
+   ]
+  ]
+ },
+ "hidden_cam_detector|en": {
+  "ok": true,
+  "seeds": {
+   "hidden camera detector": 8,
+   "camera detector": 7,
+   "spy camera detector": null,
+   "hidden camera finder": 9,
+   "hidden camera": 6
+  },
+  "top": [
+   [
+    54,
+    "bunnings nz"
+   ],
+   [
+    54,
+    "proton vpn"
+   ],
+   [
+    49,
+    "qoqa"
+   ],
+   [
+    44,
+    "fing"
+   ],
+   [
+    44,
+    "mobiliar"
+   ],
+   [
+    37,
+    "ikea"
+   ],
+   [
+    34,
+    "hidden camera detector free"
+   ],
+   [
+    32,
+    "fing escaner de red"
+   ],
+   [
+    29,
+    "spia"
+   ],
+   [
+    29,
+    "spy camera scanner"
+   ],
+   [
+    27,
+    "spy"
+   ],
+   [
+    23,
+    "ikea new zealand"
+   ]
+  ]
+ },
+ "hidden_cam_detector|pt": {
+  "ok": true,
+  "seeds": {
+   "detector de camera escondida": 5,
+   "detector de camera": null,
+   "camera escondida": null,
+   "detector de camera espia": null
+  },
+  "top": [
+   [
+    5,
+    "detector de camera escondida"
+   ]
+  ]
+ },
+ "tracker_detector|en": {
+  "ok": true,
+  "seeds": {
+   "airtag detector": 7,
+   "tracker detector": null,
+   "airtag finder": null,
+   "gps tracker detector": null,
+   "airtag scanner": null
+  },
+  "top": [
+   [
+    30,
+    "find my iphone"
+   ],
+   [
+    23,
+    "find my airpods"
+   ],
+   [
+    22,
+    "find my device"
+   ],
+   [
+    18,
+    "air tag detector"
+   ],
+   [
+    11,
+    "tracker detect free"
+   ],
+   [
+    10,
+    "airtag detector free"
+   ],
+   [
+    10,
+    "loshall tag"
+   ],
+   [
+    9,
+    "find my airtag"
+   ],
+   [
+    8,
+    "apple airtag"
+   ],
+   [
+    8,
+    "tracking device detector free"
+   ],
+   [
+    7,
+    "detect tracking device"
+   ],
+   [
+    7,
+    "airtag detector"
+   ]
+  ]
+ },
+ "tracker_detector|pt": {
+  "ok": true,
+  "seeds": {
+   "detector de rastreador": 5,
+   "rastreador": null,
+   "detector de airtag": null
+  },
+  "top": [
+   [
+    5,
+    "detector de rastreador"
+   ]
+  ]
+ },
+ "secret_recorder|en": {
+  "ok": true,
+  "seeds": {
+   "secret video recorder": 5,
+   "background video recorder": 7,
+   "hidden video recorder": null,
+   "secret camera": 5,
+   "spy camera": 17,
+   "video recorder": null
+  },
+  "top": [
+   [
+    20,
+    "privacy screen"
+   ],
+   [
+    20,
+    "discreet"
+   ],
+   [
+    17,
+    "spy camera"
+   ],
+   [
+    11,
+    "secret camera recorder"
+   ],
+   [
+    7,
+    "background video recorder"
+   ],
+   [
+    7,
+    "secret recorder"
+   ],
+   [
+    7,
+    "ip cam"
+   ],
+   [
+    6,
+    "discreet camera"
+   ],
+   [
+    5,
+    "black screen camera"
+   ],
+   [
+    5,
+    "wi fi camera"
+   ],
+   [
+    5,
+    "secret voice recorder"
+   ],
+   [
+    5,
+    "spy cam"
+   ]
+  ]
+ },
+ "secret_recorder|pt": {
+  "ok": true,
+  "seeds": {
+   "gravador de video secreto": 5,
+   "gravar video com tela apagada": null,
+   "camera espia": null,
+   "camera secreta": null,
+   "gravador de video": null
+  },
+  "top": [
+   [
+    5,
+    "gravador de video secreto"
+   ]
+  ]
+ },
+ "private_browser|en": {
+  "ok": true,
+  "seeds": {
+   "private browser": 62,
+   "secret browser": 7,
+   "hidden browser": 5,
+   "incognito browser": 7,
+   "private browsing": 21
+  },
+  "top": [
+   [
+    62,
+    "private browser"
+   ],
+   [
+    57,
+    "brave browser"
+   ],
+   [
+    52,
+    "puffin"
+   ],
+   [
+    49,
+    "browser"
+   ],
+   [
+    41,
+    "알로하 브라우저"
+   ],
+   [
+    40,
+    "navigateur privé"
+   ],
+   [
+    39,
+    "aloha"
+   ],
+   [
+    38,
+    "navegador privado"
+   ],
+   [
+    29,
+    "mozilla firefox"
+   ],
+   [
+    29,
+    "buscador privado"
+   ],
+   [
+    28,
+    "browser segreto"
+   ],
+   [
+    26,
+    "incognito private browser"
+   ]
+  ]
+ },
+ "private_browser|pt": {
+  "ok": true,
+  "seeds": {
+   "navegador privado": 45,
+   "navegador anonimo": null,
+   "navegador secreto": null,
+   "navegador": null
+  },
+  "top": [
+   [
+    45,
+    "navegador privado"
+   ],
+   [
+    30,
+    "incognito"
+   ],
+   [
+    29,
+    "brave browser"
+   ],
+   [
+    29,
+    "buscador privado"
+   ],
+   [
+    28,
+    "private web browser"
+   ],
+   [
+    26,
+    "samsung browser"
+   ],
+   [
+    23,
+    "private browser"
+   ],
+   [
+    19,
+    "chromium"
+   ],
+   [
+    19,
+    "navegadores"
+   ],
+   [
+    17,
+    "navigateur"
+   ],
+   [
+    14,
+    "web browser"
+   ],
+   [
+    13,
+    "web browser secure"
+   ]
+  ]
+ },
+ "secret_diary|en": {
+  "ok": true,
+  "seeds": {
+   "diary with lock": 5,
+   "secret diary": null,
+   "private diary": null,
+   "diary": null,
+   "locked notes": null,
+   "notes with password": null
+  },
+  "top": [
+   [
+    5,
+    "diary with lock"
+   ]
+  ]
+ },
+ "secret_diary|pt": {
+  "ok": true,
+  "seeds": {
+   "diario com senha": 5,
+   "diario secreto": null,
+   "diario": null,
+   "notas com senha": null,
+   "diário": null
+  },
+  "top": [
+   [
+    5,
+    "diario com senha"
+   ]
+  ]
+ },
+ "hide_contacts|en": {
+  "ok": true,
+  "seeds": {
+   "hide contacts": 5,
+   "private contacts": null,
+   "secret contacts": null,
+   "hidden contacts": null
+  },
+  "top": [
+   [
+    5,
+    "hide contacts"
+   ]
+  ]
+ },
+ "hide_contacts|pt": {
+  "ok": true,
+  "seeds": {
+   "esconder contatos": 5,
+   "contatos ocultos": null,
+   "contato secreto": null
+  },
+  "top": [
+   [
+    5,
+    "esconder contatos"
+   ]
+  ]
+ },
+ "authenticator|en": {
+  "ok": true,
+  "seeds": {
+   "authenticator": 74,
+   "authenticator app": 74,
+   "2fa": 44,
+   "two factor authentication": 46,
+   "otp": null
+  },
+  "top": [
+   [
+    74,
+    "authenticator app"
+   ],
+   [
+    74,
+    "authenticator"
+   ],
+   [
+    55,
+    "microsoft authenticator app"
+   ],
+   [
+    53,
+    "microsoft authenticator"
+   ],
+   [
+    52,
+    "autenticador microsoft"
+   ],
+   [
+    52,
+    "autentificador"
+   ],
+   [
+    51,
+    "autenticatore microsoft"
+   ],
+   [
+    50,
+    "autenticador"
+   ],
+   [
+    47,
+    "オーセンティケーター"
+   ],
+   [
+    46,
+    "multi factor authentication"
+   ],
+   [
+    46,
+    "two factor authentication"
+   ],
+   [
+    44,
+    "autenticador de microsoft"
+   ]
+  ]
+ },
+ "authenticator|pt": {
+  "ok": true,
+  "seeds": {
+   "autenticador": 50,
+   "autenticação de dois fatores": null,
+   "authenticator": 64
+  },
+  "top": [
+   [
+    64,
+    "authenticator"
+   ],
+   [
+    52,
+    "autenticador microsoft"
+   ],
+   [
+    50,
+    "autenticador"
+   ],
+   [
+    48,
+    "autenticador de google"
+   ],
+   [
+    34,
+    "authenticator app"
+   ],
+   [
+    34,
+    "auntenticador microsoft"
+   ],
+   [
+    28,
+    "authentificator"
+   ],
+   [
+    23,
+    "microsoft authenticator gratuit"
+   ],
+   [
+    18,
+    "autenticador kostenlos"
+   ],
+   [
+    18,
+    "autentificador"
+   ],
+   [
+    17,
+    "autentificateur"
+   ],
+   [
+    15,
+    "authentifikator"
+   ]
+  ]
+ },
+ "anti_theft|en": {
+  "ok": true,
+  "seeds": {
+   "anti theft alarm": 5,
+   "dont touch my phone": null,
+   "anti theft": null,
+   "phone alarm": null,
+   "motion alarm": null
+  },
+  "top": [
+   [
+    5,
+    "anti theft alarm"
+   ]
+  ]
+ },
+ "anti_theft|pt": {
+  "ok": true,
+  "seeds": {
+   "alarme anti furto": 5,
+   "não toque no meu celular": null,
+   "alarme celular": null,
+   "alarme anti roubo": null
+  },
+  "top": [
+   [
+    5,
+    "alarme anti furto"
+   ]
+  ]
+ },
+ "metal_detector|en": {
+  "ok": true,
+  "seeds": {
+   "metal detector": 9,
+   "gold detector": 5,
+   "magnetometer": null,
+   "emf detector": null,
+   "emf meter": null
+  },
+  "top": [
+   [
+    39,
+    "ikea home smart"
+   ],
+   [
+    38,
+    "sunbet"
+   ],
+   [
+    35,
+    "philips air"
+   ],
+   [
+    34,
+    "screwdom"
+   ],
+   [
+    32,
+    "proctorexam"
+   ],
+   [
+    32,
+    "acreimóvil"
+   ],
+   [
+    30,
+    "detecteur de metaux"
+   ],
+   [
+    27,
+    "feenko"
+   ],
+   [
+    24,
+    "fenko"
+   ],
+   [
+    22,
+    "mi clave acr"
+   ],
+   [
+    21,
+    "dribl soccer"
+   ],
+   [
+    21,
+    "flowkey"
+   ]
+  ]
+ },
+ "metal_detector|pt": {
+  "ok": true,
+  "seeds": {
+   "detector de metais": 5,
+   "detector de metal": null,
+   "detector de ouro": null
+  },
+  "top": [
+   [
+    5,
+    "detector de metais"
+   ]
+  ]
+ },
+ "bubble_level|en": {
+  "ok": true,
+  "seeds": {
+   "level": 46,
+   "bubble level": 7,
+   "spirit level": 42,
+   "level tool": 40,
+   "angle finder": 5,
+   "protractor": null
+  },
+  "top": [
+   [
+    50,
+    "wasserwaage"
+   ],
+   [
+    46,
+    "level"
+   ],
+   [
+    46,
+    "livella a bolla"
+   ],
+   [
+    42,
+    "level app free"
+   ],
+   [
+    42,
+    "nivel de burbuja"
+   ],
+   [
+    42,
+    "spirit level"
+   ],
+   [
+    40,
+    "level tool"
+   ],
+   [
+    35,
+    "livella a bolla gratis"
+   ],
+   [
+    33,
+    "livella"
+   ],
+   [
+    33,
+    "spirit level free"
+   ],
+   [
+    30,
+    "measure"
+   ],
+   [
+    30,
+    "niveau à bulle gratuit"
+   ]
+  ]
+ },
+ "bubble_level|pt": {
+  "ok": true,
+  "seeds": {
+   "nivel": 37,
+   "nivel bolha": null,
+   "nivelador": 9,
+   "transferidor": null,
+   "nível": null
+  },
+  "top": [
+   [
+    42,
+    "nivel de burbuja"
+   ],
+   [
+    37,
+    "wasserwaage"
+   ],
+   [
+    37,
+    "nivel"
+   ],
+   [
+    29,
+    "level app"
+   ],
+   [
+    27,
+    "free level tool app"
+   ],
+   [
+    25,
+    "medidor"
+   ],
+   [
+    25,
+    "wasserwaage gratis"
+   ],
+   [
+    22,
+    "nivelador de burbuja"
+   ],
+   [
+    21,
+    "free level"
+   ],
+   [
+    15,
+    "niveau à bulle gratuit"
+   ],
+   [
+    15,
+    "inclinometro"
+   ],
+   [
+    14,
+    "phone level free"
+   ]
+  ]
+ },
+ "light_meter|en": {
+  "ok": true,
+  "seeds": {
+   "light meter": 8,
+   "lux meter": 7,
+   "lux": 17,
+   "exposure meter": null
+  },
+  "top": [
+   [
+    35,
+    "照度計"
+   ],
+   [
+    32,
+    "twint valiant"
+   ],
+   [
+    29,
+    "two raw sisters"
+   ],
+   [
+    25,
+    "luxometro"
+   ],
+   [
+    22,
+    "light meter photography"
+   ],
+   [
+    22,
+    "clear wave"
+   ],
+   [
+    21,
+    "valiant twint app"
+   ],
+   [
+    20,
+    "love8"
+   ],
+   [
+    19,
+    "ルクスメーター 照度計無料"
+   ],
+   [
+    18,
+    "lumen"
+   ],
+   [
+    17,
+    "lux"
+   ],
+   [
+    17,
+    "light meter free"
+   ]
+  ]
+ },
+ "light_meter|pt": {
+  "ok": true,
+  "seeds": {
+   "luximetro": 5,
+   "medidor de luz": null,
+   "fotometro": null
+  },
+  "top": [
+   [
+    5,
+    "luximetro"
+   ]
+  ]
+ },
+ "altimeter|en": {
+  "ok": true,
+  "seeds": {
+   "altimeter": 9,
+   "elevation": 5,
+   "altitude": 7,
+   "barometer": 31
+  },
+  "top": [
+   [
+    42,
+    "starlink"
+   ],
+   [
+    37,
+    "printicular"
+   ],
+   [
+    37,
+    "würfel"
+   ],
+   [
+    37,
+    "gymcatch"
+   ],
+   [
+    35,
+    "battle net"
+   ],
+   [
+    34,
+    "huckleberry"
+   ],
+   [
+    31,
+    "barometer"
+   ],
+   [
+    30,
+    "warehouse stationery"
+   ],
+   [
+    26,
+    "viidure"
+   ],
+   [
+    26,
+    "höhenmesser kostenlos"
+   ],
+   [
+    19,
+    "falstaff"
+   ],
+   [
+    17,
+    "altitude meter"
+   ]
+  ]
+ },
+ "altimeter|pt": {
+  "ok": true,
+  "seeds": {
+   "altimetro": 23,
+   "altitude": null,
+   "barometro": 5
+  },
+  "top": [
+   [
+    49,
+    "tricount"
+   ],
+   [
+    34,
+    "nethome plus"
+   ],
+   [
+    33,
+    "raiffeisen mobile scan"
+   ],
+   [
+    32,
+    "termius"
+   ],
+   [
+    31,
+    "fast budget"
+   ],
+   [
+    30,
+    "jooble"
+   ],
+   [
+    27,
+    "tivify tv gratis"
+   ],
+   [
+    23,
+    "altimetro"
+   ],
+   [
+    20,
+    "net home plus"
+   ],
+   [
+    19,
+    "ish shell"
+   ],
+   [
+    19,
+    "ish"
+   ],
+   [
+    17,
+    "conecta 7"
+   ]
+  ]
+ },
+ "magnifier|en": {
+  "ok": true,
+  "seeds": {
+   "magnifying glass": 9,
+   "magnifier": 37,
+   "magnifier with light": 9,
+   "reading glasses": null
+  },
+  "top": [
+   [
+    49,
+    "magnifying glass app free"
+   ],
+   [
+    44,
+    "magnifying glass free"
+   ],
+   [
+    41,
+    "magnifier free app"
+   ],
+   [
+    37,
+    "magnifier"
+   ],
+   [
+    33,
+    "loupe gratuit"
+   ],
+   [
+    33,
+    "lupe gratis"
+   ],
+   [
+    32,
+    "axs tickets"
+   ],
+   [
+    27,
+    "axess skiwallet"
+   ],
+   [
+    25,
+    "free magnifier"
+   ],
+   [
+    24,
+    "lupe"
+   ],
+   [
+    20,
+    "projeto grau 2"
+   ],
+   [
+    19,
+    "smartvu wi fi"
+   ]
+  ]
+ },
+ "magnifier|pt": {
+  "ok": true,
+  "seeds": {
+   "lupa": 9,
+   "lupa com luz": null,
+   "lupa para ler": null
+  },
+  "top": [
+   [
+    49,
+    "plenergy"
+   ],
+   [
+    40,
+    "lupe iphone kostenlos"
+   ],
+   [
+    40,
+    "lente d'ingrandimento gratis"
+   ],
+   [
+    37,
+    "lupe"
+   ],
+   [
+    36,
+    "noelli calendario de adviento"
+   ],
+   [
+    35,
+    "lupa gratis"
+   ],
+   [
+    33,
+    "noelli"
+   ],
+   [
+    33,
+    "loupe gratuit"
+   ],
+   [
+    33,
+    "lupe gratis"
+   ],
+   [
+    31,
+    "iriun webcam"
+   ],
+   [
+    28,
+    "colonist"
+   ],
+   [
+    28,
+    "lente di ingrandimento"
+   ]
+  ]
+ },
+ "mirror|en": {
+  "ok": true,
+  "seeds": {
+   "mirror": 9,
+   "mirror app": 46,
+   "makeup mirror": null,
+   "mirror with light": null
+  },
+  "top": [
+   [
+    47,
+    "grosave"
+   ],
+   [
+    46,
+    "mirror app"
+   ],
+   [
+    41,
+    "grocer"
+   ],
+   [
+    41,
+    "grocer nz"
+   ],
+   [
+    39,
+    "volkswagen"
+   ],
+   [
+    37,
+    "miroir gratuit"
+   ],
+   [
+    37,
+    "vw connect"
+   ],
+   [
+    36,
+    "좌우반전 카메라"
+   ],
+   [
+    33,
+    "좌우반전 거울"
+   ],
+   [
+    33,
+    "vw"
+   ],
+   [
+    30,
+    "specchio gratis"
+   ],
+   [
+    28,
+    "espejo gratis"
+   ]
+  ]
+ },
+ "mirror|pt": {
+  "ok": true,
+  "seeds": {
+   "espelho": 5,
+   "espelho com luz": null,
+   "espelho de maquiagem": null
+  },
+  "top": [
+   [
+    5,
+    "espelho"
+   ]
+  ]
+ },
+ "tally_counter|en": {
+  "ok": true,
+  "seeds": {
+   "tally counter": 7,
+   "counter": 41,
+   "click counter": 9,
+   "people counter": null,
+   "clicker": null
+  },
+  "top": [
+   [
+    45,
+    "comparis immobilien"
+   ],
+   [
+    44,
+    "contador sushi"
+   ],
+   [
+    41,
+    "counter"
+   ],
+   [
+    39,
+    "contador"
+   ],
+   [
+    29,
+    "contatore"
+   ],
+   [
+    29,
+    "tally"
+   ],
+   [
+    27,
+    "food pilot"
+   ],
+   [
+    24,
+    "droppah"
+   ],
+   [
+    24,
+    "clicker counter"
+   ],
+   [
+    21,
+    "auth0 guardian"
+   ],
+   [
+    20,
+    "stick cricket"
+   ],
+   [
+    20,
+    "counter app free"
+   ]
+  ]
+ },
+ "tally_counter|pt": {
+  "ok": true,
+  "seeds": {
+   "contador": 39,
+   "contador de cliques": null,
+   "contador de pessoas": null
+  },
+  "top": [
+   [
+    44,
+    "contador sushi"
+   ],
+   [
+    39,
+    "contador"
+   ],
+   [
+    27,
+    "counter"
+   ],
+   [
+    17,
+    "tally"
+   ],
+   [
+    13,
+    "count"
+   ],
+   [
+    11,
+    "conteo"
+   ],
+   [
+    8,
+    "contador de clicks"
+   ],
+   [
+    5,
+    "contador de personas"
+   ],
+   [
+    5,
+    "click counter"
+   ],
+   [
+    5,
+    "medidor de contracciones"
+   ],
+   [
+    5,
+    "tally counter"
+   ],
+   [
+    5,
+    "contar contracciones"
+   ]
+  ]
+ },
+ "tasbih|en": {
+  "ok": true,
+  "seeds": {
+   "tasbih": 6,
+   "digital tasbih": null,
+   "dhikr": null,
+   "tasbeeh": null,
+   "tasbih counter": 7
+  },
+  "top": [
+   [
+    54,
+    "fing"
+   ],
+   [
+    35,
+    "iberia airline"
+   ],
+   [
+    34,
+    "b hyve"
+   ],
+   [
+    34,
+    "iberia"
+   ],
+   [
+    28,
+    "tasbeeh counter"
+   ],
+   [
+    26,
+    "melisegno"
+   ],
+   [
+    26,
+    "one nz"
+   ],
+   [
+    21,
+    "neovac myenergy"
+   ],
+   [
+    21,
+    "team reach"
+   ],
+   [
+    19,
+    "zenless zone zero"
+   ],
+   [
+    17,
+    "clicker counter"
+   ],
+   [
+    16,
+    "counter app"
+   ]
+  ]
+ },
+ "tasbih|pt": {
+  "ok": true,
+  "seeds": {
+   "terço": 5,
+   "terço digital": null,
+   "rosario": null
+  },
+  "top": [
+   [
+    5,
+    "terço"
+   ]
+  ]
+ },
+ "dog_whistle|en": {
+  "ok": true,
+  "seeds": {
+   "dog whistle": 41,
+   "dog clicker": 6,
+   "clicker training": null,
+   "dog training": null,
+   "whistle": null
+  },
+  "top": [
+   [
+    50,
+    "geeni"
+   ],
+   [
+    43,
+    "rova radio"
+   ],
+   [
+    41,
+    "dog whistle"
+   ],
+   [
+    30,
+    "rashays"
+   ],
+   [
+    27,
+    "rova nz"
+   ],
+   [
+    25,
+    "dog whistle high frequency"
+   ],
+   [
+    24,
+    "yami canada"
+   ],
+   [
+    23,
+    "nz blood"
+   ],
+   [
+    23,
+    "protopie"
+   ],
+   [
+    22,
+    "nz blood service donor app"
+   ],
+   [
+    21,
+    "ecompliance safety app"
+   ],
+   [
+    20,
+    "otter ai"
+   ]
+  ]
+ },
+ "dog_whistle|pt": {
+  "ok": true,
+  "seeds": {
+   "apito para cachorro": 5,
+   "apito de cachorro": null,
+   "clicker": null,
+   "adestramento": null
+  },
+  "top": [
+   [
+    5,
+    "apito para cachorro"
+   ]
+  ]
+ },
+ "pet_care|en": {
+  "ok": true,
+  "seeds": {
+   "pet care": 5,
+   "dog tracker": null,
+   "pet health": null,
+   "dog walk": null,
+   "pet reminder": null,
+   "puppy": null
+  },
+  "top": [
+   [
+    5,
+    "pet care"
+   ]
+  ]
+ },
+ "pet_care|pt": {
+  "ok": true,
+  "seeds": {
+   "vacina cachorro": 5,
+   "cuidados pet": null,
+   "agenda pet": null,
+   "pet": null,
+   "cachorro": null
+  },
+  "top": [
+   [
+    5,
+    "vacina cachorro"
+   ]
+  ]
+ },
+ "baby_tracker|en": {
+  "ok": true,
+  "seeds": {
+   "baby tracker": 52,
+   "breastfeeding": null,
+   "baby feeding tracker": 6,
+   "newborn tracker": 8,
+   "baby sleep": null
+  },
+  "top": [
+   [
+    52,
+    "baby tracker"
+   ],
+   [
+    43,
+    "baby entwicklung арр"
+   ],
+   [
+    36,
+    "bebe"
+   ],
+   [
+    35,
+    "napper horario de sueño bebés"
+   ],
+   [
+    34,
+    "pregnancy"
+   ],
+   [
+    34,
+    "huckleberry"
+   ],
+   [
+    33,
+    "napper"
+   ],
+   [
+    30,
+    "grossesse"
+   ],
+   [
+    30,
+    "baby feeding sleep diaper tracker"
+   ],
+   [
+    30,
+    "schwangerschaft"
+   ],
+   [
+    29,
+    "bebé sigue su crecimiento"
+   ],
+   [
+    27,
+    "mon bébé"
+   ]
+  ]
+ },
+ "baby_tracker|pt": {
+  "ok": true,
+  "seeds": {
+   "amamentação": 5,
+   "rotina do bebe": null,
+   "mamada": null,
+   "bebe": null,
+   "sono do bebe": null
+  },
+  "top": [
+   [
+    5,
+    "amamentação"
+   ]
+  ]
+ },
+ "shift_calendar|en": {
+  "ok": true,
+  "seeds": {
+   "shift calendar": 36,
+   "shift work": null,
+   "shift planner": 43,
+   "work schedule": 5,
+   "rota": null,
+   "shift schedule": null
+  },
+  "top": [
+   [
+    44,
+    "snapper card"
+   ],
+   [
+    43,
+    "shift planner"
+   ],
+   [
+    36,
+    "shift calendar"
+   ],
+   [
+    36,
+    "metlink wellington"
+   ],
+   [
+    34,
+    "snapper"
+   ],
+   [
+    34,
+    "shift work calendar"
+   ],
+   [
+    32,
+    "metlink"
+   ],
+   [
+    30,
+    "turnos de trabajo"
+   ],
+   [
+    29,
+    "cuadrante turnos"
+   ],
+   [
+    26,
+    "shift worker"
+   ],
+   [
+    20,
+    "firefighter shift calendar"
+   ],
+   [
+    19,
+    "snapper nz"
+   ]
+  ]
+ },
+ "shift_calendar|pt": {
+  "ok": true,
+  "seeds": {
+   "escala de trabalho": 5,
+   "escala 12x36": null,
+   "plantão": null,
+   "calendario de plantão": null,
+   "escala": null
+  },
+  "top": [
+   [
+    5,
+    "escala de trabalho"
+   ]
+  ]
+ },
+ "hours_tracker|en": {
+  "ok": true,
+  "seeds": {
+   "hours tracker": 7,
+   "time clock": null,
+   "work hours": 6,
+   "timesheet": 5,
+   "time tracker": 14,
+   "overtime": null
+  },
+  "top": [
+   [
+    40,
+    "ps remote play"
+   ],
+   [
+    38,
+    "surfshark"
+   ],
+   [
+    33,
+    "wild rift"
+   ],
+   [
+    32,
+    "bambu handy"
+   ],
+   [
+    32,
+    "remote play"
+   ],
+   [
+    30,
+    "jibble"
+   ],
+   [
+    29,
+    "ubigi travel esim data plan"
+   ],
+   [
+    27,
+    "clockify"
+   ],
+   [
+    26,
+    "redfc"
+   ],
+   [
+    22,
+    "woodsense"
+   ],
+   [
+    21,
+    "kalam"
+   ],
+   [
+    20,
+    "pointage heure travail"
+   ]
+  ]
+ },
+ "hours_tracker|pt": {
+  "ok": true,
+  "seeds": {
+   "banco de horas": 5,
+   "ponto eletronico": null,
+   "horas trabalhadas": null,
+   "controle de ponto": null,
+   "hora extra": null
+  },
+  "top": [
+   [
+    5,
+    "banco de horas"
+   ]
+  ]
+ },
+ "invoice|en": {
+  "ok": true,
+  "seeds": {
+   "invoice maker": 9,
+   "invoice": 9,
+   "estimate maker": null,
+   "receipt maker": 6,
+   "invoice app": 27
+  },
+  "top": [
+   [
+    40,
+    "milkrun"
+   ],
+   [
+    37,
+    "invoice generator"
+   ],
+   [
+    37,
+    "free invoice maker"
+   ],
+   [
+    35,
+    "free invoice app"
+   ],
+   [
+    34,
+    "invoice simple app"
+   ],
+   [
+    34,
+    "facture gratuit"
+   ],
+   [
+    30,
+    "new zealand traveller declaration"
+   ],
+   [
+    29,
+    "meet up local"
+   ],
+   [
+    29,
+    "social media post"
+   ],
+   [
+    28,
+    "rechnung schreiben kostenlos"
+   ],
+   [
+    28,
+    "meet match"
+   ],
+   [
+    28,
+    "the invoice maker free"
+   ]
+  ]
+ },
+ "invoice|pt": {
+  "ok": true,
+  "seeds": {
+   "orçamento": 5,
+   "fazer orçamento": null,
+   "recibo": null,
+   "nota de serviço": null,
+   "gerador de recibo": null
+  },
+  "top": [
+   [
+    5,
+    "orçamento"
+   ]
+  ]
+ },
+ "inventory|en": {
+  "ok": true,
+  "seeds": {
+   "inventory": 33,
+   "inventory management": 24,
+   "stock": null,
+   "inventory app": 14,
+   "barcode scanner": null
+  },
+  "top": [
+   [
+    50,
+    "darts"
+   ],
+   [
+    33,
+    "inventory"
+   ],
+   [
+    31,
+    "st john first responder"
+   ],
+   [
+    30,
+    "polar flow"
+   ],
+   [
+    24,
+    "inventory management"
+   ],
+   [
+    22,
+    "crunchtime inventory"
+   ],
+   [
+    21,
+    "zenput"
+   ],
+   [
+    19,
+    "first table new zealand"
+   ],
+   [
+    18,
+    "instapaper"
+   ],
+   [
+    16,
+    "okok international app for weight control"
+   ],
+   [
+    15,
+    "sortly"
+   ],
+   [
+    14,
+    "inventory app"
+   ]
+  ]
+ },
+ "inventory|pt": {
+  "ok": true,
+  "seeds": {
+   "controle de estoque": 5,
+   "estoque": null,
+   "leitor de codigo de barras": null
+  },
+  "top": [
+   [
+    5,
+    "controle de estoque"
+   ]
+  ]
+ },
+ "loyalty_cards|en": {
+  "ok": true,
+  "seeds": {
+   "loyalty cards": 15,
+   "card wallet": null,
+   "stocard": 17,
+   "rewards cards": null,
+   "membership cards": null
+  },
+  "top": [
+   [
+    59,
+    "club card"
+   ],
+   [
+    55,
+    "morrisons more card"
+   ],
+   [
+    54,
+    "waterstones"
+   ],
+   [
+    46,
+    "aldi club card"
+   ],
+   [
+    41,
+    "clubcard"
+   ],
+   [
+    37,
+    "greggs rewards"
+   ],
+   [
+    37,
+    "zip pay"
+   ],
+   [
+    34,
+    "apple wallet"
+   ],
+   [
+    31,
+    "supercards"
+   ],
+   [
+    30,
+    "gilmours"
+   ],
+   [
+    22,
+    "klarna shop now pay later"
+   ],
+   [
+    19,
+    "asda clubcard"
+   ]
+  ]
+ },
+ "loyalty_cards|pt": {
+  "ok": true,
+  "seeds": {
+   "cartões fidelidade": 5,
+   "carteira de cartões": null,
+   "cartão fidelidade": null
+  },
+  "top": [
+   [
+    5,
+    "cartões fidelidade"
+   ]
+  ]
+ },
+ "car_maintenance|en": {
+  "ok": true,
+  "seeds": {
+   "car maintenance": 5,
+   "oil change": null,
+   "car service": null,
+   "vehicle maintenance": null,
+   "car log": null
+  },
+  "top": [
+   [
+    5,
+    "car maintenance"
+   ]
+  ]
+ },
+ "car_maintenance|pt": {
+  "ok": true,
+  "seeds": {
+   "manutenção carro": 5,
+   "troca de oleo": null,
+   "manutenção veicular": null,
+   "revisão carro": null
+  },
+  "top": [
+   [
+    5,
+    "manutenção carro"
+   ]
+  ]
+ },
+ "fuel_log|en": {
+  "ok": true,
+  "seeds": {
+   "gas mileage": 5,
+   "fuel log": null,
+   "fuel tracker": null,
+   "mpg": null,
+   "fuel economy": null,
+   "gas tracker": null
+  },
+  "top": [
+   [
+    5,
+    "gas mileage"
+   ]
+  ]
+ },
+ "fuel_log|pt": {
+  "ok": true,
+  "seeds": {
+   "consumo combustivel": 5,
+   "alcool ou gasolina": null,
+   "combustivel": null,
+   "calculadora combustivel": null,
+   "etanol ou gasolina": null
+  },
+  "top": [
+   [
+    5,
+    "consumo combustivel"
+   ]
+  ]
+ },
+ "visited_countries|en": {
+  "ok": true,
+  "seeds": {
+   "countries visited": 31,
+   "travel map": 5,
+   "travel tracker": null,
+   "been": 38,
+   "visited": 5
+  },
+  "top": [
+   [
+    38,
+    "been"
+   ],
+   [
+    31,
+    "countries visited"
+   ],
+   [
+    31,
+    "been map"
+   ],
+   [
+    23,
+    "been travel map"
+   ],
+   [
+    17,
+    "hearing remote"
+   ],
+   [
+    13,
+    "been track visited countries"
+   ],
+   [
+    12,
+    "golf pad"
+   ],
+   [
+    12,
+    "petrol"
+   ],
+   [
+    10,
+    "world map visited countries"
+   ],
+   [
+    8,
+    "travel app tracker"
+   ],
+   [
+    8,
+    "bp app"
+   ],
+   [
+    7,
+    "country tracker"
+   ]
+  ]
+ },
+ "visited_countries|pt": {
+  "ok": true,
+  "seeds": {
+   "paises visitados": 23,
+   "mapa de viagens": null,
+   "viagens": null
+  },
+  "top": [
+   [
+    47,
+    "been"
+   ],
+   [
+    24,
+    "my travel map"
+   ],
+   [
+    23,
+    "paises visitados"
+   ],
+   [
+    21,
+    "been travel map"
+   ],
+   [
+    18,
+    "travel map"
+   ],
+   [
+    17,
+    "visited"
+   ],
+   [
+    7,
+    "mapa viajes países visitados"
+   ],
+   [
+    6,
+    "country tracker"
+   ],
+   [
+    6,
+    "mapa paises visitados"
+   ],
+   [
+    5,
+    "mapa de viajes"
+   ]
+  ]
+ },
+ "packing_list|en": {
+  "ok": true,
+  "seeds": {
+   "packing list": 5,
+   "packing": 8,
+   "travel checklist": null,
+   "packing app": null
+  },
+  "top": [
+   [
+    30,
+    "courtyard io"
+   ],
+   [
+    27,
+    "checklist"
+   ],
+   [
+    25,
+    "hbhr"
+   ],
+   [
+    24,
+    "triumph"
+   ],
+   [
+    22,
+    "packing list checklist"
+   ],
+   [
+    21,
+    "to do list widget"
+   ],
+   [
+    18,
+    "triumph rips"
+   ],
+   [
+    17,
+    "trutrak pro"
+   ],
+   [
+    16,
+    "protool"
+   ],
+   [
+    16,
+    "pack"
+   ],
+   [
+    12,
+    "healthboxhr"
+   ],
+   [
+    11,
+    "packpoint travel packing list"
+   ]
+  ]
+ },
+ "packing_list|pt": {
+  "ok": true,
+  "seeds": {
+   "lista de viagem": 5,
+   "mala": null,
+   "checklist viagem": null,
+   "lista de mala": null
+  },
+  "top": [
+   [
+    5,
+    "lista de viagem"
+   ]
+  ]
+ },
+ "split_bill|en": {
+  "ok": true,
+  "seeds": {
+   "split bill": 28,
+   "split expenses": null,
+   "splitwise": 54,
+   "tricount": 36,
+   "group expenses": null
+  },
+  "top": [
+   [
+    54,
+    "splitwise"
+   ],
+   [
+    40,
+    "carnival cruise australia"
+   ],
+   [
+    36,
+    "tricount"
+   ],
+   [
+    35,
+    "dazz"
+   ],
+   [
+    28,
+    "split bill"
+   ],
+   [
+    21,
+    "splid"
+   ],
+   [
+    20,
+    "bill split"
+   ],
+   [
+    18,
+    "bill splitter"
+   ],
+   [
+    15,
+    "kitty split"
+   ],
+   [
+    14,
+    "receipt splitter"
+   ],
+   [
+    14,
+    "split check"
+   ],
+   [
+    13,
+    "settle up"
+   ]
+  ]
+ },
+ "split_bill|pt": {
+  "ok": true,
+  "seeds": {
+   "dividir conta": 5,
+   "dividir despesas": null,
+   "racha conta": null,
+   "dividir gastos": null
+  },
+  "top": [
+   [
+    5,
+    "dividir conta"
+   ]
+  ]
+ },
+ "currency|en": {
+  "ok": true,
+  "seeds": {
+   "currency converter": 6,
+   "currency": 40,
+   "exchange rate": 8,
+   "money converter": 9
+  },
+  "top": [
+   [
+    44,
+    "환율계산기"
+   ],
+   [
+    43,
+    "währungsrechner kostenlos"
+   ],
+   [
+    40,
+    "currency"
+   ],
+   [
+    38,
+    "convertitore valuta"
+   ],
+   [
+    36,
+    "환율"
+   ],
+   [
+    35,
+    "währungsrechner"
+   ],
+   [
+    34,
+    "converter"
+   ],
+   [
+    31,
+    "currency converter free app"
+   ],
+   [
+    31,
+    "cambio valuta"
+   ],
+   [
+    28,
+    "exchange rate currency"
+   ],
+   [
+    28,
+    "exchange rate app"
+   ],
+   [
+    25,
+    "xe currency"
+   ]
+  ]
+ },
+ "currency|pt": {
+  "ok": true,
+  "seeds": {
+   "conversor de moedas": 5,
+   "cotação dolar": null,
+   "dolar": null,
+   "conversor de moeda": null
+  },
+  "top": [
+   [
+    5,
+    "conversor de moedas"
+   ]
+  ]
+ },
+ "home_inventory|en": {
+  "ok": true,
+  "seeds": {
+   "home inventory": 5,
+   "moving boxes": null,
+   "moving": null,
+   "storage boxes": null,
+   "box labels": null
+  },
+  "top": [
+   [
+    5,
+    "home inventory"
+   ]
+  ]
+ },
+ "home_inventory|pt": {
+  "ok": true,
+  "seeds": {
+   "mudança": 5,
+   "organizar mudança": null,
+   "caixas mudança": null
+  },
+  "top": [
+   [
+    5,
+    "mudança"
+   ]
+  ]
+ },
+ "sleep_recorder|en": {
+  "ok": true,
+  "seeds": {
+   "snore": 29,
+   "snoring": 5,
+   "sleep talk recorder": null,
+   "sleep recorder": 9,
+   "snore recorder": 5
+  },
+  "top": [
+   [
+    40,
+    "snore lab"
+   ],
+   [
+    31,
+    "schlaf aufnahme"
+   ],
+   [
+    30,
+    "snore recorder app"
+   ],
+   [
+    30,
+    "schnarch app kostenlos"
+   ],
+   [
+    29,
+    "snore"
+   ],
+   [
+    26,
+    "sleep tracker"
+   ],
+   [
+    25,
+    "snorelab"
+   ],
+   [
+    23,
+    "sleep"
+   ],
+   [
+    23,
+    "gri"
+   ],
+   [
+    23,
+    "grondr"
+   ],
+   [
+    22,
+    "sleep cycle"
+   ],
+   [
+    22,
+    "free sleep tracker app"
+   ]
+  ]
+ },
+ "sleep_recorder|pt": {
+  "ok": true,
+  "seeds": {
+   "ronco": 5,
+   "gravador de ronco": null,
+   "gravador de sono": null,
+   "falar dormindo": null
+  },
+  "top": [
+   [
+    5,
+    "ronco"
+   ]
+  ]
+ },
+ "voice_changer|en": {
+  "ok": true,
+  "seeds": {
+   "voice changer": 53,
+   "voice effects": 19,
+   "voice changer app": 6
+  },
+  "top": [
+   [
+    53,
+    "voice changer"
+   ],
+   [
+    37,
+    "stimmenverzerrer"
+   ],
+   [
+    34,
+    "cambiador de voz"
+   ],
+   [
+    31,
+    "ボイチェン"
+   ],
+   [
+    29,
+    "목소리 변조"
+   ],
+   [
+    28,
+    "modifica voce"
+   ],
+   [
+    28,
+    "voicemod"
+   ],
+   [
+    26,
+    "modificateur de voix gratuit"
+   ],
+   [
+    25,
+    "cambia voce"
+   ],
+   [
+    24,
+    "cambiador de voz con efectos"
+   ],
+   [
+    24,
+    "lebara schweiz"
+   ],
+   [
+    23,
+    "modulador de voz"
+   ]
+  ]
+ },
+ "voice_changer|pt": {
+  "ok": true,
+  "seeds": {
+   "mudar voz": 5,
+   "modificador de voz": null,
+   "trocar voz": null,
+   "mudador de voz": null
+  },
+  "top": [
+   [
+    5,
+    "mudar voz"
+   ]
+  ]
+ },
+ "slideshow|en": {
+  "ok": true,
+  "seeds": {
+   "slideshow maker": 42,
+   "video from photos": null,
+   "photo video maker": null,
+   "slideshow": 38,
+   "video maker with music": 5
+  },
+  "top": [
+   [
+    43,
+    "slides"
+   ],
+   [
+    42,
+    "slideshow maker"
+   ],
+   [
+    40,
+    "video editor"
+   ],
+   [
+    39,
+    "sbb mobile"
+   ],
+   [
+    38,
+    "slideshow"
+   ],
+   [
+    32,
+    "diaporama"
+   ],
+   [
+    30,
+    "sbb"
+   ],
+   [
+    29,
+    "einladungen"
+   ],
+   [
+    28,
+    "photo slideshow video maker"
+   ],
+   [
+    27,
+    "einladungen erstellen kostenlos"
+   ],
+   [
+    26,
+    "video edit"
+   ],
+   [
+    26,
+    "slideshow maker with music"
+   ]
+  ]
+ },
+ "slideshow|pt": {
+  "ok": true,
+  "seeds": {
+   "video com fotos": 5,
+   "fazer video com fotos": null,
+   "slideshow": null,
+   "video com fotos e musica": null
+  },
+  "top": [
+   [
+    5,
+    "video com fotos"
+   ]
+  ]
+ },
+ "gif_maker|en": {
+  "ok": true,
+  "seeds": {
+   "gif maker": 5,
+   "live photo to video": null,
+   "gif": 5,
+   "video to gif": 5,
+   "live photo": null
+  },
+  "top": [
+   [
+    48,
+    "sticker"
+   ],
+   [
+    46,
+    "giphy"
+   ],
+   [
+    40,
+    "sticker maker"
+   ],
+   [
+    36,
+    "12306"
+   ],
+   [
+    34,
+    "creador de stickers"
+   ],
+   [
+    29,
+    "sticker ly"
+   ],
+   [
+    28,
+    "sticker whatsapp"
+   ],
+   [
+    28,
+    "tasty travels"
+   ],
+   [
+    26,
+    "giffy"
+   ],
+   [
+    25,
+    "giphy free"
+   ],
+   [
+    24,
+    "gifs for whatsapp"
+   ],
+   [
+    20,
+    "gify"
+   ]
+  ]
+ },
+ "gif_maker|pt": {
+  "ok": true,
+  "seeds": {
+   "criar gif": 5,
+   "gif": null,
+   "live photo para video": null,
+   "fazer gif": null
+  },
+  "top": [
+   [
+    5,
+    "criar gif"
+   ]
+  ]
+ },
+ "watermark|en": {
+  "ok": true,
+  "seeds": {
+   "watermark": 8,
+   "add watermark": 5,
+   "logo on photo": null,
+   "watermark maker": 25
+  },
+  "top": [
+   [
+    32,
+    "experian candidate rtw"
+   ],
+   [
+    31,
+    "lensa"
+   ],
+   [
+    25,
+    "watermark maker"
+   ],
+   [
+    23,
+    "marca de agua"
+   ],
+   [
+    22,
+    "vision board"
+   ],
+   [
+    19,
+    "marca de agua en fotos"
+   ],
+   [
+    17,
+    "watermark student"
+   ],
+   [
+    17,
+    "iqair"
+   ],
+   [
+    17,
+    "free poster maker"
+   ],
+   [
+    14,
+    "paola pilates"
+   ],
+   [
+    13,
+    "westpac"
+   ],
+   [
+    12,
+    "thumbnail maker"
+   ]
+  ]
+ },
+ "watermark|pt": {
+  "ok": true,
+  "seeds": {
+   "marca d'agua": 5,
+   "marca dagua": null,
+   "colocar marca d agua": null,
+   "marca d água": null
+  },
+  "top": [
+   [
+    5,
+    "marca d'agua"
+   ]
+  ]
+ },
+ "blur_censor|en": {
+  "ok": true,
+  "seeds": {
+   "blur photo": 7,
+   "blur": 38,
+   "pixelate": null,
+   "censor": null,
+   "blur face": 5,
+   "blur video": null
+  },
+  "top": [
+   [
+    50,
+    "blur app"
+   ],
+   [
+    49,
+    "mosiac"
+   ],
+   [
+    44,
+    "mosaik"
+   ],
+   [
+    39,
+    "floutage"
+   ],
+   [
+    38,
+    "blur"
+   ],
+   [
+    37,
+    "sfocatura foto"
+   ],
+   [
+    36,
+    "flou photo mosaïque effect"
+   ],
+   [
+    33,
+    "mosaic"
+   ],
+   [
+    32,
+    "flouter photo"
+   ],
+   [
+    32,
+    "peachy"
+   ],
+   [
+    30,
+    "blur background"
+   ],
+   [
+    27,
+    "flouter"
+   ]
+  ]
+ },
+ "blur_censor|pt": {
+  "ok": true,
+  "seeds": {
+   "desfocar foto": 5,
+   "desfocar": null,
+   "borrar foto": null,
+   "desfocar video": null,
+   "desfocar rosto": null
+  },
+  "top": [
+   [
+    5,
+    "desfocar foto"
+   ]
+  ]
+ },
+ "exif_metadata|en": {
+  "ok": true,
+  "seeds": {
+   "exif": 9,
+   "photo metadata": null,
+   "metadata remover": 6,
+   "exif viewer": 6,
+   "metadata": 5
+  },
+  "top": [
+   [
+    49,
+    "my lotto nz"
+   ],
+   [
+    44,
+    "nz lotto app"
+   ],
+   [
+    34,
+    "xiaomi home"
+   ],
+   [
+    33,
+    "liit"
+   ],
+   [
+    30,
+    "at transport"
+   ],
+   [
+    30,
+    "米家"
+   ],
+   [
+    29,
+    "2degrees data clock"
+   ],
+   [
+    28,
+    "xiaomi"
+   ],
+   [
+    25,
+    "voice memo"
+   ],
+   [
+    25,
+    "hilton honors"
+   ],
+   [
+    24,
+    "lift"
+   ],
+   [
+    21,
+    "peper financiera"
+   ]
+  ]
+ },
+ "exif_metadata|pt": {
+  "ok": true,
+  "seeds": {
+   "metadados foto": 5,
+   "exif": null,
+   "metadados": null
+  },
+  "top": [
+   [
+    5,
+    "metadados foto"
+   ]
+  ]
+ },
+ "video_speed|en": {
+  "ok": true,
+  "seeds": {
+   "reverse video": 9,
+   "slow motion": null,
+   "video speed": null,
+   "fast motion": null,
+   "slow motion video": null
+  },
+  "top": [
+   [
+    56,
+    "reverse audio"
+   ],
+   [
+    40,
+    "reverse"
+   ],
+   [
+    36,
+    "reverse play"
+   ],
+   [
+    32,
+    "reverse audio game"
+   ],
+   [
+    28,
+    "backwards voice recorder"
+   ],
+   [
+    27,
+    "voice reverse"
+   ],
+   [
+    27,
+    "剪映"
+   ],
+   [
+    26,
+    "audio reverser"
+   ],
+   [
+    26,
+    "honkai star rail"
+   ],
+   [
+    24,
+    "say it backwards"
+   ],
+   [
+    19,
+    "ae"
+   ],
+   [
+    19,
+    "word reverse"
+   ]
+  ]
+ },
+ "video_speed|pt": {
+  "ok": true,
+  "seeds": {
+   "video ao contrario": 5,
+   "camera lenta": null,
+   "acelerar video": null,
+   "video em camera lenta": null
+  },
+  "top": [
+   [
+    5,
+    "video ao contrario"
+   ]
+  ]
+ },
+ "merge_video|en": {
+  "ok": true,
+  "seeds": {
+   "merge videos": 5,
+   "video merger": null,
+   "combine videos": null,
+   "video joiner": null
+  },
+  "top": [
+   [
+    5,
+    "merge videos"
+   ]
+  ]
+ },
+ "merge_video|pt": {
+  "ok": true,
+  "seeds": {
+   "juntar videos": 14,
+   "unir videos": 5,
+   "juntar video": null
+  },
+  "top": [
+   [
+    20,
+    "insot"
+   ],
+   [
+    20,
+    "ishot"
+   ],
+   [
+    14,
+    "editar video"
+   ],
+   [
+    14,
+    "juntar videos"
+   ],
+   [
+    12,
+    "juntar videos gratis"
+   ],
+   [
+    12,
+    "app para editar videos"
+   ],
+   [
+    9,
+    "app para videos"
+   ],
+   [
+    9,
+    "app para hacer videos con fotos y musica gratis"
+   ],
+   [
+    8,
+    "unir videos gratis"
+   ],
+   [
+    6,
+    "edita videos"
+   ],
+   [
+    5,
+    "app para juntar videos"
+   ],
+   [
+    5,
+    "editor de video gratis"
+   ]
+  ]
+ },
+ "passport_photo|en": {
+  "ok": true,
+  "seeds": {
+   "passport photo": 9,
+   "id photo": 6,
+   "passport photo maker": 5,
+   "visa photo": 5
+  },
+  "top": [
+   [
+    42,
+    "cewe"
+   ],
+   [
+    41,
+    "cewe fotobuch"
+   ],
+   [
+    41,
+    "ifolor fotobuch fotos mehr"
+   ],
+   [
+    40,
+    "passfoto app"
+   ],
+   [
+    39,
+    "여권사진어플"
+   ],
+   [
+    38,
+    "passport photo app"
+   ],
+   [
+    36,
+    "smartphoto"
+   ],
+   [
+    34,
+    "passbild app kostenlos"
+   ],
+   [
+    30,
+    "fototessera gratis"
+   ],
+   [
+    29,
+    "fototessera"
+   ],
+   [
+    28,
+    "passport photo uk free"
+   ],
+   [
+    26,
+    "fabli"
+   ]
+  ]
+ },
+ "passport_photo|pt": {
+  "ok": true,
+  "seeds": {
+   "foto 3x4": 5,
+   "foto para documento": null,
+   "foto passaporte": null,
+   "3x4": null
+  },
+  "top": [
+   [
+    5,
+    "foto 3x4"
+   ]
+  ]
+ },
+ "qr_code|en": {
+  "ok": true,
+  "seeds": {
+   "qr code": 53,
+   "qr code reader": 9,
+   "qr scanner": 39,
+   "qr code generator": null,
+   "barcode": 21
+  },
+  "top": [
+   [
+    53,
+    "qr code"
+   ],
+   [
+    51,
+    "qr code scanner gratis"
+   ],
+   [
+    43,
+    "scanner app free"
+   ],
+   [
+    42,
+    "cam scanner"
+   ],
+   [
+    41,
+    "lettore qr code gratis"
+   ],
+   [
+    40,
+    "qr"
+   ],
+   [
+    39,
+    "qr scanner for iphone free"
+   ],
+   [
+    39,
+    "qr scanner"
+   ],
+   [
+    39,
+    "qr code scanner free"
+   ],
+   [
+    38,
+    "qr code reader free"
+   ],
+   [
+    37,
+    "free qr code reader for iphone"
+   ],
+   [
+    35,
+    "qr scanner gratis"
+   ]
+  ]
+ },
+ "qr_code|pt": {
+  "ok": true,
+  "seeds": {
+   "qr code": 53,
+   "leitor qr code": null,
+   "gerador de qr code": null,
+   "leitor de qr code": null
+  },
+  "top": [
+   [
+    53,
+    "qr code"
+   ],
+   [
+    51,
+    "qr code scanner gratis"
+   ],
+   [
+    43,
+    "scanner app free"
+   ],
+   [
+    42,
+    "cam scanner"
+   ],
+   [
+    41,
+    "lettore qr code gratis"
+   ],
+   [
+    40,
+    "qr"
+   ],
+   [
+    39,
+    "qr scanner for iphone free"
+   ],
+   [
+    39,
+    "qr scanner"
+   ],
+   [
+    39,
+    "qr code scanner free"
+   ],
+   [
+    38,
+    "qr code reader free"
+   ],
+   [
+    37,
+    "free qr code reader for iphone"
+   ],
+   [
+    35,
+    "qr scanner gratis"
+   ]
+  ]
+ },
+ "charging_anim|en": {
+  "ok": true,
+  "seeds": {
+   "charging animation": 7,
+   "charging": 24,
+   "charging play": 7,
+   "battery animation": null
+  },
+  "top": [
+   [
+    49,
+    "qr scanner"
+   ],
+   [
+    39,
+    "emoji battery widget"
+   ],
+   [
+    30,
+    "battery widget"
+   ],
+   [
+    29,
+    "emoji battery"
+   ],
+   [
+    28,
+    "charge hub"
+   ],
+   [
+    26,
+    "charge point canada"
+   ],
+   [
+    25,
+    "dyson fan remote"
+   ],
+   [
+    25,
+    "n2f"
+   ],
+   [
+    24,
+    "batteria iphone"
+   ],
+   [
+    24,
+    "emoji battery icon customize"
+   ],
+   [
+    24,
+    "charging"
+   ],
+   [
+    23,
+    "nettv"
+   ]
+  ]
+ },
+ "charging_anim|pt": {
+  "ok": true,
+  "seeds": {
+   "animação de carregamento": 5,
+   "carregamento": null,
+   "animação bateria": null
+  },
+  "top": [
+   [
+    5,
+    "animação de carregamento"
+   ]
+  ]
+ },
+ "night_clock|en": {
+  "ok": true,
+  "seeds": {
+   "night clock": 8,
+   "bedside clock": 6,
+   "desk clock": null,
+   "clock": null,
+   "standby": null,
+   "digital clock": 17
+  },
+  "top": [
+   [
+    21,
+    "horloge gratuit"
+   ],
+   [
+    17,
+    "digital clock"
+   ],
+   [
+    11,
+    "digital clock with seconds"
+   ],
+   [
+    11,
+    "analogue clock"
+   ],
+   [
+    11,
+    "clocks free"
+   ],
+   [
+    8,
+    "free clock"
+   ],
+   [
+    8,
+    "big timer"
+   ],
+   [
+    8,
+    "night clock"
+   ],
+   [
+    6,
+    "clock app"
+   ],
+   [
+    6,
+    "clock phone"
+   ],
+   [
+    6,
+    "bedside clock"
+   ],
+   [
+    5,
+    "heure"
+   ]
+  ]
+ },
+ "night_clock|pt": {
+  "ok": true,
+  "seeds": {
+   "relogio": 23,
+   "relogio de mesa": null,
+   "relogio digital": null,
+   "relógio": null
+  },
+  "top": [
+   [
+    44,
+    "uhr"
+   ],
+   [
+    38,
+    "uhr wecker"
+   ],
+   [
+    37,
+    "clock"
+   ],
+   [
+    36,
+    "horloge"
+   ],
+   [
+    30,
+    "wecker gratis"
+   ],
+   [
+    29,
+    "clock app"
+   ],
+   [
+    23,
+    "relogio"
+   ],
+   [
+    22,
+    "orologio"
+   ],
+   [
+    20,
+    "iphone clock"
+   ],
+   [
+    18,
+    "apple iphone clock"
+   ],
+   [
+    17,
+    "alarmas gratis"
+   ],
+   [
+    14,
+    "clock by apple"
+   ]
+  ]
+ },
+ "guitar_tuner|en": {
+  "ok": true,
+  "seeds": {
+   "guitar tuner": 62,
+   "tuner": 34,
+   "ukulele tuner": null,
+   "chromatic tuner": null,
+   "bass tuner": null
+  },
+  "top": [
+   [
+    62,
+    "guitar tuner"
+   ],
+   [
+    53,
+    "ギターチューナー"
+   ],
+   [
+    48,
+    "gitarre stimmen"
+   ],
+   [
+    47,
+    "afinador de guitarra"
+   ],
+   [
+    46,
+    "guitar tuna"
+   ],
+   [
+    45,
+    "afinador"
+   ],
+   [
+    40,
+    "ギター チューニング"
+   ],
+   [
+    38,
+    "accordeur guitare gratuit"
+   ],
+   [
+    37,
+    "afinar guitarra"
+   ],
+   [
+    35,
+    "기타 튜너"
+   ],
+   [
+    34,
+    "ちゅー なー ギター"
+   ],
+   [
+    34,
+    "tuner"
+   ]
+  ]
+ },
+ "guitar_tuner|pt": {
+  "ok": true,
+  "seeds": {
+   "afinador": 45,
+   "afinador de violão": null,
+   "afinador violao": null,
+   "afinador de guitarra": 47,
+   "afinador cavaquinho": null
+  },
+  "top": [
+   [
+    47,
+    "afinador de guitarra"
+   ],
+   [
+    45,
+    "afinador"
+   ],
+   [
+    44,
+    "gr"
+   ],
+   [
+    37,
+    "guitar tuner"
+   ],
+   [
+    31,
+    "wayz"
+   ],
+   [
+    31,
+    "stimmgerät"
+   ],
+   [
+    31,
+    "nzta waka kotahi"
+   ],
+   [
+    30,
+    "soundcorset"
+   ],
+   [
+    29,
+    "2degrees data clock"
+   ],
+   [
+    28,
+    "tuner"
+   ],
+   [
+    26,
+    "tuner app"
+   ],
+   [
+    25,
+    "afinador de guitarra gratis"
+   ]
+  ]
+ },
+ "loan_calc|en": {
+  "ok": true,
+  "seeds": {
+   "loan calculator": 8,
+   "mortgage calculator": 6,
+   "compound interest": null,
+   "interest calculator": 5
+  },
+  "top": [
+   [
+    30,
+    "koru kids"
+   ],
+   [
+    23,
+    "loan calculator free"
+   ],
+   [
+    19,
+    "auto loan calculator"
+   ],
+   [
+    17,
+    "blazepod"
+   ],
+   [
+    17,
+    "payment calculator"
+   ],
+   [
+    14,
+    "loan calc"
+   ],
+   [
+    11,
+    "loan2me"
+   ],
+   [
+    10,
+    "ridmik"
+   ],
+   [
+    10,
+    "emi calculator"
+   ],
+   [
+    10,
+    "flexiroam"
+   ],
+   [
+    9,
+    "vivamax"
+   ],
+   [
+    8,
+    "loan calculator"
+   ]
+  ]
+ },
+ "loan_calc|pt": {
+  "ok": true,
+  "seeds": {
+   "calculadora de juros": 5,
+   "simulador de financiamento": null,
+   "juros compostos": null,
+   "calculadora financeira": null
+  },
+  "top": [
+   [
+    5,
+    "calculadora de juros"
+   ]
+  ]
+ },
+ "label_maker|en": {
+  "ok": true,
+  "seeds": {
+   "label maker": 7,
+   "label printer": 6,
+   "price tag": null,
+   "labels": 22
+  },
+  "top": [
+   [
+    47,
+    "print master"
+   ],
+   [
+    36,
+    "avery labels"
+   ],
+   [
+    36,
+    "phomemo"
+   ],
+   [
+    31,
+    "phomemo mini printer"
+   ],
+   [
+    29,
+    "avery"
+   ],
+   [
+    28,
+    "labelife"
+   ],
+   [
+    28,
+    "aiyin"
+   ],
+   [
+    23,
+    "marklife"
+   ],
+   [
+    22,
+    "labels"
+   ],
+   [
+    20,
+    "avery templates"
+   ],
+   [
+    15,
+    "avery labels design printer"
+   ],
+   [
+    14,
+    "phenomeno"
+   ]
+  ]
+ },
+ "label_maker|pt": {
+  "ok": true,
+  "seeds": {
+   "etiqueta": 5,
+   "fazer etiqueta": null,
+   "etiquetas": null,
+   "etiqueta de preço": null
+  },
+  "top": [
+   [
+    5,
+    "etiqueta"
+   ]
+  ]
+ },
+ "wifi_tools|en": {
+  "ok": true,
+  "seeds": {
+   "wifi analyzer": 50,
+   "who is on my wifi": null,
+   "network scanner": null,
+   "wifi password": null,
+   "wifi": 7
+  },
+  "top": [
+   [
+    54,
+    "fing"
+   ],
+   [
+    50,
+    "wifi analyzer"
+   ],
+   [
+    48,
+    "skinny"
+   ],
+   [
+    32,
+    "fing escaner de red"
+   ],
+   [
+    31,
+    "wifiman"
+   ],
+   [
+    30,
+    "lush nz"
+   ],
+   [
+    27,
+    "wifi signal strength meter"
+   ],
+   [
+    24,
+    "poop map"
+   ],
+   [
+    24,
+    "netspot wi fi analyzer"
+   ],
+   [
+    23,
+    "wlan analyzer"
+   ],
+   [
+    23,
+    "animal jam"
+   ],
+   [
+    20,
+    "wifi analyzer free"
+   ]
+  ]
+ },
+ "wifi_tools|pt": {
+  "ok": true,
+  "seeds": {
+   "senha wifi": 5,
+   "wifi": null,
+   "analisador wifi": null,
+   "senha do wifi": null
+  },
+  "top": [
+   [
+    5,
+    "senha wifi"
+   ]
+  ]
+ },
+ "obd2|en": {
+  "ok": true,
+  "seeds": {
+   "obd2": 8,
+   "obd": 24,
+   "car scanner": 5,
+   "check engine": null,
+   "obd2 scanner": 6
+  },
+  "top": [
+   [
+    32,
+    "obd 2"
+   ],
+   [
+    28,
+    "인포카"
+   ],
+   [
+    27,
+    "phomemo"
+   ],
+   [
+    27,
+    "carly"
+   ],
+   [
+    24,
+    "pretub"
+   ],
+   [
+    24,
+    "obd"
+   ],
+   [
+    22,
+    "obd connecteur"
+   ],
+   [
+    20,
+    "obd2 car scanner"
+   ],
+   [
+    19,
+    "car scanner pro"
+   ],
+   [
+    17,
+    "torque"
+   ],
+   [
+    17,
+    "elm 327 car scanner"
+   ],
+   [
+    17,
+    "elm 327 mini"
+   ]
+  ]
+ },
+ "obd2|pt": {
+  "ok": true,
+  "seeds": {
+   "obd2": 8,
+   "scanner automotivo": null,
+   "obd": 24
+  },
+  "top": [
+   [
+    32,
+    "obd 2"
+   ],
+   [
+    28,
+    "인포카"
+   ],
+   [
+    27,
+    "phomemo"
+   ],
+   [
+    27,
+    "carly"
+   ],
+   [
+    24,
+    "pretub"
+   ],
+   [
+    24,
+    "obd"
+   ],
+   [
+    22,
+    "obd connecteur"
+   ],
+   [
+    20,
+    "obd2 car scanner"
+   ],
+   [
+    19,
+    "car scanner pro"
+   ],
+   [
+    17,
+    "torque"
+   ],
+   [
+    17,
+    "elm 327 car scanner"
+   ],
+   [
+    17,
+    "elm 327 mini"
+   ]
+  ]
+ },
+ "photo_scanner|en": {
+  "ok": true,
+  "seeds": {
+   "photo scanner": 6,
+   "photoscan": 8,
+   "scan old photos": null,
+   "photo scan": 6,
+   "scan photos": 9
+  },
+  "top": [
+   [
+    42,
+    "cam scanner"
+   ],
+   [
+    35,
+    "photomyne free"
+   ],
+   [
+    34,
+    "photomyne"
+   ],
+   [
+    33,
+    "scanner"
+   ],
+   [
+    32,
+    "photo scanner scan pictures"
+   ],
+   [
+    31,
+    "escanear fotos"
+   ],
+   [
+    29,
+    "fotoscanner"
+   ],
+   [
+    25,
+    "foto scanner"
+   ],
+   [
+    25,
+    "photo scanner app free"
+   ],
+   [
+    21,
+    "photoscan by google photos"
+   ],
+   [
+    20,
+    "adobe scan free"
+   ],
+   [
+    19,
+    "photo scan free"
+   ]
+  ]
+ },
+ "photo_scanner|pt": {
+  "ok": true,
+  "seeds": {
+   "escanear fotos": 32,
+   "digitalizar fotos": null,
+   "escanear fotos antigas": null,
+   "scanner de fotos": null
+  },
+  "top": [
+   [
+    34,
+    "escanear"
+   ],
+   [
+    32,
+    "escanear fotos"
+   ],
+   [
+    20,
+    "escanear pdf"
+   ],
+   [
+    14,
+    "escanear documentos gratis"
+   ],
+   [
+    13,
+    "scanner pdf"
+   ],
+   [
+    12,
+    "photo scan"
+   ],
+   [
+    12,
+    "escanear fotos gratis"
+   ],
+   [
+    11,
+    "escaner fotos"
+   ],
+   [
+    11,
+    "scanear"
+   ],
+   [
+    9,
+    "escaner gratis"
+   ],
+   [
+    8,
+    "foto scan"
+   ],
+   [
+    6,
+    "scanner fotos"
+   ]
+  ]
+ },
+ "ar_drawing|en": {
+  "ok": true,
+  "seeds": {
+   "ar drawing": 56,
+   "trace drawing": 41,
+   "drawing tracer": 5,
+   "sketch": null,
+   "trace": 8,
+   "tracing": null
+  },
+  "top": [
+   [
+    56,
+    "ar drawing"
+   ],
+   [
+    44,
+    "drawing"
+   ],
+   [
+    42,
+    "그림 따라그리기"
+   ],
+   [
+    41,
+    "zeichnen"
+   ],
+   [
+    41,
+    "trace drawing"
+   ],
+   [
+    35,
+    "ar"
+   ],
+   [
+    35,
+    "dibujar con camara"
+   ],
+   [
+    33,
+    "ar drawing gratuit"
+   ],
+   [
+    31,
+    "dibujo ar"
+   ],
+   [
+    29,
+    "drawing projector"
+   ],
+   [
+    29,
+    "drawing projector ar drawing"
+   ],
+   [
+    28,
+    "dibujos para calcar gratis"
+   ]
+  ]
+ },
+ "ar_drawing|pt": {
+  "ok": true,
+  "seeds": {
+   "desenho ar": 5,
+   "decalque": null,
+   "desenhar": null,
+   "desenho": null
+  },
+  "top": [
+   [
+    5,
+    "desenho ar"
+   ]
+  ]
+ },
+ "tone_generator|en": {
+  "ok": true,
+  "seeds": {
+   "tone generator": 8,
+   "frequency generator": 6,
+   "hz": 9,
+   "frequency": 7
+  },
+  "top": [
+   [
+    60,
+    "grindr llc"
+   ],
+   [
+    45,
+    "scruff"
+   ],
+   [
+    44,
+    "mosaik"
+   ],
+   [
+    44,
+    "gr"
+   ],
+   [
+    37,
+    "경기똑d"
+   ],
+   [
+    36,
+    "gay"
+   ],
+   [
+    29,
+    "frequenz generator"
+   ],
+   [
+    26,
+    "armour sandbox"
+   ],
+   [
+    26,
+    "apple books"
+   ],
+   [
+    26,
+    "sumo"
+   ],
+   [
+    26,
+    "manage my health"
+   ],
+   [
+    24,
+    "var player"
+   ]
+  ]
+ },
+ "tone_generator|pt": {
+  "ok": true,
+  "seeds": {
+   "gerador de frequencia": 5,
+   "frequencia": null,
+   "gerador de som": null
+  },
+  "top": [
+   [
+    5,
+    "gerador de frequencia"
+   ]
+  ]
+ },
+ "lottery|en": {
+  "ok": true,
+  "seeds": {
+   "lottery": 8,
+   "powerball": 47,
+   "lottery results": null,
+   "lottery numbers": null
+  },
+  "top": [
+   [
+    63,
+    "lotto nz"
+   ],
+   [
+    63,
+    "betcha"
+   ],
+   [
+    61,
+    "tab nz"
+   ],
+   [
+    55,
+    "lottery ticket scanner"
+   ],
+   [
+    53,
+    "powerball lottery"
+   ],
+   [
+    52,
+    "lottery app"
+   ],
+   [
+    49,
+    "my lotto nz"
+   ],
+   [
+    49,
+    "the national lottery app uk"
+   ],
+   [
+    49,
+    "bet365"
+   ],
+   [
+    47,
+    "powerball"
+   ],
+   [
+    45,
+    "lotto"
+   ],
+   [
+    44,
+    "nz lotto app"
+   ]
+  ]
+ },
+ "lottery|pt": {
+  "ok": true,
+  "seeds": {
+   "mega sena": 5,
+   "loteria": null,
+   "resultado loteria": null,
+   "loterias caixa": null,
+   "lotofacil": null
+  },
+  "top": [
+   [
+    5,
+    "mega sena"
+   ]
+  ]
+ }
+}

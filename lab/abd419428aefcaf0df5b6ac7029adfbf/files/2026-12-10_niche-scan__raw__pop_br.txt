@@ -1,0 +1,572 @@
+
+Popularidade de busca (Apple Ads Platform API) - storefront BR
+insights: POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query -> HTTP 200 | janela 2026-08-01..2026-11-30 (MONTHLY) | ultimo periodo publicado: 2026-11
+suggest:  POST https://api.ads.apple.com/v1/suggestions/keywords/query -> HTTP 200 | escopo adamId 6842637665 | 1 sugestoes
+
+keyword                      pop 1-100 no genero rank gen  1-5 genero           periodo    suggest 0-100
+--------------------------------------------------------------------------------------------------------
+backup contatos                                      abaixo do corte                                         5
+contatos duplicados                                  abaixo do corte                                      fora
+backup de contatos                                   abaixo do corte                                      fora
+contatos                            57        73       84    3 BUSINESS         2026-11             fora
+contacts backup                                      abaixo do corte                                      fora
+backup contacts                                      abaixo do corte                                      fora
+merge contacts                                       abaixo do corte                                      fora
+duplicate contacts                                   abaixo do corte                                      fora
+contacts cleaner                                     abaixo do corte                                      fora
+toques para celular                                  abaixo do corte                                      fora
+toque de celular                                     abaixo do corte                                      fora
+criar toque                                          abaixo do corte                                      fora
+ringtone                                             abaixo do corte                                      fora
+toques                                               abaixo do corte                                      fora
+ringtone maker                      51        65      219    3 BUSINESS         2026-11             fora
+ringtones                                            abaixo do corte                                      fora
+make ringtone                                        abaixo do corte                                      fora
+ringtones for iphone                                 abaixo do corte                                      fora
+descompactar                                         abaixo do corte                                      fora
+extrair arquivos                                     abaixo do corte                                      fora
+rar                                 55        70      114    3 BUSINESS         2026-11             fora
+zip                                 57        72       97    3 BUSINESS         2026-11             fora
+descompactar rar                                     abaixo do corte                                      fora
+unzip                                                abaixo do corte                                      fora
+zip file                                             abaixo do corte                                      fora
+rar extractor                                        abaixo do corte                                      fora
+file extractor                                       abaixo do corte                                      fora
+7z                                                   abaixo do corte                                      fora
+conversor de arquivos                                abaixo do corte                                      fora
+conversor de video                                   abaixo do corte                                      fora
+conversor mp3                                        abaixo do corte                                      fora
+conversor de imagem                                  abaixo do corte                                      fora
+heic para jpg                                        abaixo do corte                                      fora
+file converter                                       abaixo do corte                                      fora
+video converter                                      abaixo do corte                                      fora
+heic to jpg                                          abaixo do corte                                      fora
+audio converter                                      abaixo do corte                                      fora
+mp3 converter                                        abaixo do corte                                      fora
+image converter                                      abaixo do corte                                      fora
+comprimir video                                      abaixo do corte                                      fora
+compressor de video                                  abaixo do corte                                      fora
+reduzir tamanho de video                             abaixo do corte                                      fora
+diminuir tamanho video                               abaixo do corte                                      fora
+compress video                                       abaixo do corte                                      fora
+video compressor                                     abaixo do corte                                      fora
+reduce video size                                    abaixo do corte                                      fora
+video size                                           abaixo do corte                                      fora
+compress                                             abaixo do corte                                      fora
+redimensionar foto                                   abaixo do corte                                      fora
+tamanho da foto                                      abaixo do corte                                      fora
+comprimir foto                                       abaixo do corte                                      fora
+diminuir tamanho foto                                abaixo do corte                                      fora
+resize image                                         abaixo do corte                                      fora
+photo resizer                                        abaixo do corte                                      fora
+image resizer                                        abaixo do corte                                      fora
+image size                                           abaixo do corte                                      fora
+compress photo                                       abaixo do corte                                      fora
+resize photo                                         abaixo do corte                                      fora
+video para mp3                                       abaixo do corte                                      fora
+extrair audio                                        abaixo do corte                                      fora
+converter video em audio                             abaixo do corte                                      fora
+video em mp3                                         abaixo do corte                                      fora
+video to mp3                                         abaixo do corte                                      fora
+extract audio                                        abaixo do corte                                      fora
+audio extractor                                      abaixo do corte                                      fora
+mp3                                 55        58      303    3 ENTERTAINMENT    2026-11             fora
+video to audio                                       abaixo do corte                                      fora
+print longo                                          abaixo do corte                                      fora
+juntar prints                                        abaixo do corte                                      fora
+captura de tela longa                                abaixo do corte                                      fora
+print de tela inteira                                abaixo do corte                                      fora
+stitch screenshots                                   abaixo do corte                                      fora
+long screenshot                                      abaixo do corte                                      fora
+screenshot stitching                                 abaixo do corte                                      fora
+picsew                                               abaixo do corte                                      fora
+scrolling screenshot                                 abaixo do corte                                      fora
+camera com data                                      abaixo do corte                                      fora
+data na foto                                         abaixo do corte                                      fora
+camera gps                                           abaixo do corte                                      fora
+foto com localização                                 abaixo do corte                                      fora
+camera com data e hora                               abaixo do corte                                      fora
+timestamp camera                    48        53      389    3 PHOTO_VIDEO      2026-11             fora
+date stamp camera                                    abaixo do corte                                      fora
+gps camera                                           abaixo do corte                                      fora
+gps map camera                                       abaixo do corte                                      fora
+photo date stamp                                     abaixo do corte                                      fora
+timestamp                           65        72       44    4 PHOTO_VIDEO      2026-11             fora
+camera veicular                                      abaixo do corte                                      fora
+dashcam                                              abaixo do corte                                      fora
+camera para carro                                    abaixo do corte                                      fora
+dash cam                                             abaixo do corte                                      fora
+car camera                                           abaixo do corte                                      fora
+driving recorder                                     abaixo do corte                                      fora
+dash camera                                          abaixo do corte                                      fora
+encontrar fone                                       abaixo do corte                                      fora
+achar fone bluetooth                                 abaixo do corte                                      fora
+localizar fone                                       abaixo do corte                                      fora
+bluetooth                                            abaixo do corte                                      fora
+encontrar fone de ouvido                             abaixo do corte                                      fora
+find my headphones                                   abaixo do corte                                      fora
+bluetooth finder                                     abaixo do corte                                      fora
+find my earbuds                                      abaixo do corte                                      fora
+bluetooth scanner                                    abaixo do corte                                      fora
+find my airpods                                      abaixo do corte                                      fora
+find my device                                       abaixo do corte                                      fora
+detector de camera escondid                          abaixo do corte                                      fora
+detector de camera                                   abaixo do corte                                      fora
+camera escondida                                     abaixo do corte                                      fora
+detector de camera espia                             abaixo do corte                                      fora
+hidden camera detector                               abaixo do corte                                      fora
+camera detector                                      abaixo do corte                                      fora
+spy camera detector                                  abaixo do corte                                      fora
+hidden camera finder                                 abaixo do corte                                      fora
+hidden camera                                        abaixo do corte                                      fora
+detector de rastreador                               abaixo do corte                                      fora
+rastreador                                           abaixo do corte                                      fora
+detector de airtag                                   abaixo do corte                                      fora
+airtag detector                                      abaixo do corte                                      fora
+tracker detector                                     abaixo do corte                                      fora
+airtag finder                                        abaixo do corte                                      fora
+gps tracker detector                                 abaixo do corte                                      fora
+airtag scanner                                       abaixo do corte                                      fora
+gravador de video secreto                            abaixo do corte                                      fora
+gravar video com tela apaga                          abaixo do corte                                      fora
+camera espia                                         abaixo do corte                                      fora
+camera secreta                                       abaixo do corte                                      fora
+gravador de video                                    abaixo do corte                                      fora
+secret video recorder                                abaixo do corte                                      fora
+background video recorder                            abaixo do corte                                      fora
+hidden video recorder                                abaixo do corte                                      fora
+secret camera                                        abaixo do corte                                      fora
+spy camera                                           abaixo do corte                                      fora
+video recorder                                       abaixo do corte                                      fora
+navegador privado                   58        64      311    3 PRODUCTIVITY_UTILITIES 2026-11             fora
+navegador anonimo                                    abaixo do corte                                      fora
+navegador secreto                                    abaixo do corte                                      fora
+navegador                           69        76       67    4 PRODUCTIVITY_UTILITIES 2026-11             fora
+private browser                                      abaixo do corte                                      fora
+secret browser                                       abaixo do corte                                      fora
+hidden browser                                       abaixo do corte                                      fora
+incognito browser                                    abaixo do corte                                      fora
+private browsing                                     abaixo do corte                                      fora
+diario com senha                                     abaixo do corte                                      fora
+diario secreto                                       abaixo do corte                                      fora
+diario                              59        65      287    3 PRODUCTIVITY_UTILITIES 2026-11             fora
+notas com senha                                      abaixo do corte                                      fora
+diário                                               abaixo do corte                                      fora
+diary with lock                                      abaixo do corte                                      fora
+secret diary                                         abaixo do corte                                      fora
+private diary                                        abaixo do corte                                      fora
+diary                                                abaixo do corte                                      fora
+locked notes                                         abaixo do corte                                      fora
+notes with password                                  abaixo do corte                                      fora
+esconder contatos                                    abaixo do corte                                      fora
+contatos ocultos                                     abaixo do corte                                      fora
+contato secreto                                      abaixo do corte                                      fora
+hide contacts                                        abaixo do corte                                      fora
+private contacts                                     abaixo do corte                                      fora
+secret contacts                                      abaixo do corte                                      fora
+hidden contacts                                      abaixo do corte                                      fora
+autenticador                        67        74       85    4 PRODUCTIVITY_UTILITIES 2026-11             fora
+autenticação de dois fatore                          abaixo do corte                                      fora
+authenticator                       73        93        7    4 BUSINESS         2026-11             fora
+authenticator app                                    abaixo do corte                                      fora
+2fa                                                  abaixo do corte                                      fora
+two factor authentication                            abaixo do corte                                      fora
+otp                                                  abaixo do corte                                      fora
+alarme anti furto                                    abaixo do corte                                      fora
+não toque no meu celular                             abaixo do corte                                      fora
+alarme celular                                       abaixo do corte                                      fora
+alarme anti roubo                                    abaixo do corte                                      fora
+anti theft alarm                                     abaixo do corte                                      fora
+dont touch my phone                                  abaixo do corte                                      fora
+anti theft                                           abaixo do corte                                      fora
+phone alarm                                          abaixo do corte                                      fora
+motion alarm                                         abaixo do corte                                      fora
+detector de metais                                   abaixo do corte                                      fora
+detector de metal                                    abaixo do corte                                      fora
+detector de ouro                                     abaixo do corte                                      fora
+metal detector                                       abaixo do corte                                      fora
+gold detector                                        abaixo do corte                                      fora
+magnetometer                                         abaixo do corte                                      fora
+emf detector                                         abaixo do corte                                      fora
+emf meter                                            abaixo do corte                                      fora
+nivel                               53        66      180    3 BUSINESS         2026-11             fora
+nivel bolha                                          abaixo do corte                                      fora
+nivelador                                            abaixo do corte                                      fora
+transferidor                                         abaixo do corte                                      fora
+nível                                                abaixo do corte                                      fora
+level                                                abaixo do corte                                      fora
+bubble level                                         abaixo do corte                                      fora
+spirit level                                         abaixo do corte                                      fora
+level tool                                           abaixo do corte                                      fora
+angle finder                                         abaixo do corte                                      fora
+protractor                                           abaixo do corte                                      fora
+luximetro                                            abaixo do corte                                      fora
+medidor de luz                                       abaixo do corte                                      fora
+fotometro                                            abaixo do corte                                      fora
+light meter                                          abaixo do corte                                      fora
+lux meter                                            abaixo do corte                                      fora
+lux                                                  abaixo do corte                                      fora
+exposure meter                                       abaixo do corte                                      fora
+altimetro                                            abaixo do corte                                      fora
+altitude                                             abaixo do corte                                      fora
+barometro                           40        52      395    2 NEW_PUBLICATION  2026-11             fora
+altimeter                                            abaixo do corte                                      fora
+elevation                                            abaixo do corte                                      fora
+barometer                                            abaixo do corte                                      fora
+lupa                                53        57      108    3 FOOD_DRINK       2026-11             fora
+lupa com luz                                         abaixo do corte                                      fora
+lupa para ler                                        abaixo do corte                                      fora
+magnifying glass                                     abaixo do corte                                      fora
+magnifier                                            abaixo do corte                                      fora
+magnifier with light                                 abaixo do corte                                      fora
+reading glasses                                      abaixo do corte                                      fora
+espelho                                              abaixo do corte                                      fora
+espelho com luz                                      abaixo do corte                                      fora
+espelho de maquiagem                                 abaixo do corte                                      fora
+mirror                                               abaixo do corte                                      fora
+mirror app                                           abaixo do corte                                      fora
+makeup mirror                                        abaixo do corte                                      fora
+mirror with light                                    abaixo do corte                                      fora
+contador                                             abaixo do corte                                      fora
+contador de cliques                                  abaixo do corte                                      fora
+contador de pessoas                                  abaixo do corte                                      fora
+tally counter                                        abaixo do corte                                      fora
+counter                                              abaixo do corte                                      fora
+click counter                                        abaixo do corte                                      fora
+people counter                                       abaixo do corte                                      fora
+clicker                                              abaixo do corte                                      fora
+terço                               45        51      279    3 LIFESTYLE        2026-11             fora
+terço digital                                        abaixo do corte                                      fora
+rosario                                              abaixo do corte                                      fora
+tasbih                                               abaixo do corte                                      fora
+digital tasbih                                       abaixo do corte                                      fora
+dhikr                                                abaixo do corte                                      fora
+tasbeeh                                              abaixo do corte                                      fora
+tasbih counter                                       abaixo do corte                                      fora
+apito para cachorro                                  abaixo do corte                                      fora
+apito de cachorro                                    abaixo do corte                                      fora
+adestramento                                         abaixo do corte                                      fora
+dog whistle                                          abaixo do corte                                      fora
+dog clicker                                          abaixo do corte                                      fora
+clicker training                                     abaixo do corte                                      fora
+dog training                                         abaixo do corte                                      fora
+whistle                                              abaixo do corte                                      fora
+vacina cachorro                                      abaixo do corte                                      fora
+cuidados pet                                         abaixo do corte                                      fora
+agenda pet                                           abaixo do corte                                      fora
+pet                                 50        55      389    3 SHOPPING         2026-11             fora
+cachorro                                             abaixo do corte                                      fora
+pet care                                             abaixo do corte                                      fora
+dog tracker                                          abaixo do corte                                      fora
+pet health                                           abaixo do corte                                      fora
+dog walk                                             abaixo do corte                                      fora
+pet reminder                                         abaixo do corte                                      fora
+puppy                                                abaixo do corte                                      fora
+amamentação                                          abaixo do corte                                      fora
+rotina do bebe                                       abaixo do corte                                      fora
+mamada                                               abaixo do corte                                      fora
+bebe                                54        68      180    3 HEALTH_FITNESS   2026-11             fora
+sono do bebe                                         abaixo do corte                                      fora
+baby tracker                        48        62      425    3 HEALTH_FITNESS   2026-10             fora
+breastfeeding                                        abaixo do corte                                      fora
+baby feeding tracker                                 abaixo do corte                                      fora
+newborn tracker                                      abaixo do corte                                      fora
+baby sleep                                           abaixo do corte                                      fora
+escala de trabalho                                   abaixo do corte                                      fora
+escala 12x36                                         abaixo do corte                                      fora
+plantão                                              abaixo do corte                                      fora
+calendario de plantão                                abaixo do corte                                      fora
+escala                                               abaixo do corte                                      fora
+shift calendar                                       abaixo do corte                                      fora
+shift work                                           abaixo do corte                                      fora
+shift planner                                        abaixo do corte                                      fora
+work schedule                                        abaixo do corte                                      fora
+rota                                55        70      111    3 BUSINESS         2026-11             fora
+shift schedule                                       abaixo do corte                                      fora
+banco de horas                                       abaixo do corte                                      fora
+ponto eletronico                                     abaixo do corte                                      fora
+horas trabalhadas                                    abaixo do corte                                      fora
+controle de ponto                                    abaixo do corte                                      fora
+hora extra                                           abaixo do corte                                      fora
+hours tracker                                        abaixo do corte                                      fora
+time clock                                           abaixo do corte                                      fora
+work hours                                           abaixo do corte                                      fora
+timesheet                                            abaixo do corte                                      fora
+time tracker                                         abaixo do corte                                      fora
+overtime                                             abaixo do corte                                      fora
+orçamento                                            abaixo do corte                                      fora
+fazer orçamento                                      abaixo do corte                                      fora
+recibo                                               abaixo do corte                                      fora
+nota de serviço                                      abaixo do corte                                      fora
+gerador de recibo                                    abaixo do corte                                      fora
+invoice maker                                        abaixo do corte                                      fora
+invoice                                              abaixo do corte                                      fora
+estimate maker                                       abaixo do corte                                      fora
+receipt maker                                        abaixo do corte                                      fora
+invoice app                                          abaixo do corte                                      fora
+controle de estoque                                  abaixo do corte                                      fora
+estoque                                              abaixo do corte                                      fora
+leitor de codigo de barras                           abaixo do corte                                      fora
+inventory                                            abaixo do corte                                      fora
+inventory management                                 abaixo do corte                                      fora
+stock                                                abaixo do corte                                      fora
+inventory app                                        abaixo do corte                                      fora
+barcode scanner                                      abaixo do corte                                      fora
+cartões fidelidade                                   abaixo do corte                                      fora
+carteira de cartões                                  abaixo do corte                                      fora
+cartão fidelidade                                    abaixo do corte                                      fora
+loyalty cards                                        abaixo do corte                                      fora
+card wallet                                          abaixo do corte                                      fora
+stocard                                              abaixo do corte                                      fora
+rewards cards                                        abaixo do corte                                      fora
+membership cards                                     abaixo do corte                                      fora
+manutenção carro                                     abaixo do corte                                      fora
+troca de oleo                                        abaixo do corte                                      fora
+manutenção veicular                                  abaixo do corte                                      fora
+revisão carro                                        abaixo do corte                                      fora
+car maintenance                                      abaixo do corte                                      fora
+oil change                                           abaixo do corte                                      fora
+car service                                          abaixo do corte                                      fora
+vehicle maintenance                                  abaixo do corte                                      fora
+car log                                              abaixo do corte                                      fora
+consumo combustivel                                  abaixo do corte                                      fora
+alcool ou gasolina                                   abaixo do corte                                      fora
+combustivel                                          abaixo do corte                                      fora
+calculadora combustivel                              abaixo do corte                                      fora
+etanol ou gasolina                                   abaixo do corte                                      fora
+gas mileage                                          abaixo do corte                                      fora
+fuel log                                             abaixo do corte                                      fora
+fuel tracker                                         abaixo do corte                                      fora
+mpg                                                  abaixo do corte                                      fora
+fuel economy                                         abaixo do corte                                      fora
+gas tracker                                          abaixo do corte                                      fora
+paises visitados                                     abaixo do corte                                      fora
+mapa de viagens                                      abaixo do corte                                      fora
+viagens                             49        54      255    3 TRAVEL           2026-11             fora
+countries visited                                    abaixo do corte                                      fora
+travel map                                           abaixo do corte                                      fora
+travel tracker                                       abaixo do corte                                      fora
+been                                45        49      389    3 TRAVEL           2026-11             fora
+visited                                              abaixo do corte                                      fora
+lista de viagem                                      abaixo do corte                                      fora
+mala                                                 abaixo do corte                                      fora
+checklist viagem                                     abaixo do corte                                      fora
+lista de mala                                        abaixo do corte                                      fora
+packing list                                         abaixo do corte                                      fora
+packing                                              abaixo do corte                                      fora
+travel checklist                                     abaixo do corte                                      fora
+packing app                                          abaixo do corte                                      fora
+dividir conta                                        abaixo do corte                                      fora
+dividir despesas                                     abaixo do corte                                      fora
+racha conta                                          abaixo do corte                                      fora
+dividir gastos                                       abaixo do corte                                      fora
+split bill                                           abaixo do corte                                      fora
+split expenses                                       abaixo do corte                                      fora
+splitwise                           61        67      157    4 FINANCE          2026-11             fora
+tricount                                             abaixo do corte                                      fora
+group expenses                                       abaixo do corte                                      fora
+conversor de moedas                                  abaixo do corte                                      fora
+cotação dolar                                        abaixo do corte                                      fora
+dolar                                                abaixo do corte                                      fora
+conversor de moeda                                   abaixo do corte                                      fora
+currency converter                                   abaixo do corte                                      fora
+currency                                             abaixo do corte                                      fora
+exchange rate                                        abaixo do corte                                      fora
+money converter                                      abaixo do corte                                      fora
+mudança                                              abaixo do corte                                      fora
+organizar mudança                                    abaixo do corte                                      fora
+caixas mudança                                       abaixo do corte                                      fora
+home inventory                                       abaixo do corte                                      fora
+moving boxes                                         abaixo do corte                                      fora
+moving                                               abaixo do corte                                      fora
+storage boxes                                        abaixo do corte                                      fora
+box labels                                           abaixo do corte                                      fora
+ronco                                                abaixo do corte                                      fora
+gravador de ronco                                    abaixo do corte                                      fora
+gravador de sono                                     abaixo do corte                                      fora
+falar dormindo                                       abaixo do corte                                      fora
+snore                                                abaixo do corte                                      fora
+snoring                                              abaixo do corte                                      fora
+sleep talk recorder                                  abaixo do corte                                      fora
+sleep recorder                                       abaixo do corte                                      fora
+snore recorder                                       abaixo do corte                                      fora
+mudar voz                                            abaixo do corte                                      fora
+modificador de voz                                   abaixo do corte                                      fora
+trocar voz                                           abaixo do corte                                      fora
+mudador de voz                                       abaixo do corte                                      fora
+voice changer                                        abaixo do corte                                      fora
+voice effects                                        abaixo do corte                                      fora
+voice changer app                                    abaixo do corte                                      fora
+video com fotos                                      abaixo do corte                                      fora
+fazer video com fotos                                abaixo do corte                                      fora
+slideshow                                            abaixo do corte                                      fora
+video com fotos e musica                             abaixo do corte                                      fora
+slideshow maker                                      abaixo do corte                                      fora
+video from photos                                    abaixo do corte                                      fora
+photo video maker                                    abaixo do corte                                      fora
+video maker with music                               abaixo do corte                                      fora
+criar gif                                            abaixo do corte                                      fora
+gif                                                  abaixo do corte                                      fora
+live photo para video                                abaixo do corte                                      fora
+fazer gif                                            abaixo do corte                                      fora
+gif maker                                            abaixo do corte                                      fora
+live photo to video                                  abaixo do corte                                      fora
+video to gif                                         abaixo do corte                                      fora
+live photo                          49        55      330    3 PHOTO_VIDEO      2026-11             fora
+marca d'agua                                         abaixo do corte                                      fora
+marca dagua                                          abaixo do corte                                      fora
+colocar marca d agua                                 abaixo do corte                                      fora
+marca d água                                         abaixo do corte                                      fora
+watermark                                            abaixo do corte                                      fora
+add watermark                                        abaixo do corte                                      fora
+logo on photo                                        abaixo do corte                                      fora
+watermark maker                                      abaixo do corte                                      fora
+desfocar foto                                        abaixo do corte                                      fora
+desfocar                                             abaixo do corte                                      fora
+borrar foto                                          abaixo do corte                                      fora
+desfocar video                                       abaixo do corte                                      fora
+desfocar rosto                                       abaixo do corte                                      fora
+blur photo                                           abaixo do corte                                      fora
+blur                                                 abaixo do corte                                      fora
+pixelate                                             abaixo do corte                                      fora
+censor                                               abaixo do corte                                      fora
+blur face                                            abaixo do corte                                      fora
+blur video                                           abaixo do corte                                      fora
+metadados foto                                       abaixo do corte                                      fora
+exif                                                 abaixo do corte                                      fora
+metadados                                            abaixo do corte                                      fora
+photo metadata                                       abaixo do corte                                      fora
+metadata remover                                     abaixo do corte                                      fora
+exif viewer                                          abaixo do corte                                      fora
+metadata                                             abaixo do corte                                      fora
+video ao contrario                                   abaixo do corte                                      fora
+camera lenta                                         abaixo do corte                                      fora
+acelerar video                                       abaixo do corte                                      fora
+video em camera lenta                                abaixo do corte                                      fora
+reverse video                                        abaixo do corte                                      fora
+slow motion                                          abaixo do corte                                      fora
+video speed                                          abaixo do corte                                      fora
+fast motion                                          abaixo do corte                                      fora
+slow motion video                                    abaixo do corte                                      fora
+juntar videos                                        abaixo do corte                                      fora
+unir videos                                          abaixo do corte                                      fora
+juntar video                                         abaixo do corte                                      fora
+merge videos                                         abaixo do corte                                      fora
+video merger                                         abaixo do corte                                      fora
+combine videos                                       abaixo do corte                                      fora
+video joiner                                         abaixo do corte                                      fora
+foto 3x4                            51        57      248    3 PHOTO_VIDEO      2026-11             fora
+foto para documento                                  abaixo do corte                                      fora
+foto passaporte                                      abaixo do corte                                      fora
+3x4                                                  abaixo do corte                                      fora
+passport photo                                       abaixo do corte                                      fora
+id photo                                             abaixo do corte                                      fora
+passport photo maker                                 abaixo do corte                                      fora
+visa photo                                           abaixo do corte                                      fora
+qr code                             57        63      371    3 PRODUCTIVITY_UTILITIES 2026-11             fora
+leitor qr code                                       abaixo do corte                                      fora
+gerador de qr code                                   abaixo do corte                                      fora
+leitor de qr code                   56        62      455    3 PRODUCTIVITY_UTILITIES 2026-08             fora
+qr code reader                                       abaixo do corte                                      fora
+qr scanner                                           abaixo do corte                                      fora
+qr code generator                                    abaixo do corte                                      fora
+barcode                                              abaixo do corte                                      fora
+animação de carregamento                             abaixo do corte                                      fora
+carregamento                                         abaixo do corte                                      fora
+animação bateria                                     abaixo do corte                                      fora
+charging animation                                   abaixo do corte                                      fora
+charging                                             abaixo do corte                                      fora
+charging play                                        abaixo do corte                                      fora
+battery animation                                    abaixo do corte                                      fora
+relogio                             73        81       37    4 PRODUCTIVITY_UTILITIES 2026-11             fora
+relogio de mesa                                      abaixo do corte                                      fora
+relogio digital                                      abaixo do corte                                      fora
+relógio                             61        67      211    4 PRODUCTIVITY_UTILITIES 2026-11             fora
+night clock                                          abaixo do corte                                      fora
+bedside clock                                        abaixo do corte                                      fora
+desk clock                                           abaixo do corte                                      fora
+clock                               56        62      438    3 PRODUCTIVITY_UTILITIES 2026-11             fora
+standby                                              abaixo do corte                                      fora
+digital clock                                        abaixo do corte                                      fora
+afinador                            64        83       13    4 EDUCATION        2026-11             fora
+afinador de violão                  67        86        6    4 EDUCATION        2026-11             fora
+afinador violao                                      abaixo do corte                                      fora
+afinador de guitarra                                 abaixo do corte                                      fora
+afinador cavaquinho                                  abaixo do corte                                      fora
+guitar tuner                                         abaixo do corte                                      fora
+tuner                               45        58      375    3 EDUCATION        2026-11             fora
+ukulele tuner                                        abaixo do corte                                      fora
+chromatic tuner                                      abaixo do corte                                      fora
+bass tuner                                           abaixo do corte                                      fora
+calculadora de juros                                 abaixo do corte                                      fora
+simulador de financiamento                           abaixo do corte                                      fora
+juros compostos                                      abaixo do corte                                      fora
+calculadora financeira                               abaixo do corte                                      fora
+loan calculator                                      abaixo do corte                                      fora
+mortgage calculator                                  abaixo do corte                                      fora
+compound interest                                    abaixo do corte                                      fora
+interest calculator                                  abaixo do corte                                      fora
+etiqueta                                             abaixo do corte                                      fora
+fazer etiqueta                                       abaixo do corte                                      fora
+etiquetas                                            abaixo do corte                                      fora
+etiqueta de preço                                    abaixo do corte                                      fora
+label maker                                          abaixo do corte                                      fora
+label printer                                        abaixo do corte                                      fora
+price tag                                            abaixo do corte                                      fora
+labels                                               abaixo do corte                                      fora
+senha wifi                                           abaixo do corte                                      fora
+wifi                                                 abaixo do corte                                      fora
+analisador wifi                                      abaixo do corte                                      fora
+senha do wifi                                        abaixo do corte                                      fora
+wifi analyzer                                        abaixo do corte                                      fora
+who is on my wifi                                    abaixo do corte                                      fora
+network scanner                                      abaixo do corte                                      fora
+wifi password                                        abaixo do corte                                      fora
+obd2                                50        55      367    3 SHOPPING         2026-11             fora
+scanner automotivo                                   abaixo do corte                                      fora
+obd                                                  abaixo do corte                                      fora
+car scanner                         54        59      225    3 SHOPPING         2026-11             fora
+check engine                                         abaixo do corte                                      fora
+obd2 scanner                                         abaixo do corte                                      fora
+escanear fotos                                       abaixo do corte                                      fora
+digitalizar fotos                                    abaixo do corte                                      fora
+escanear fotos antigas                               abaixo do corte                                      fora
+scanner de fotos                                     abaixo do corte                                      fora
+photo scanner                                        abaixo do corte                                      fora
+photoscan                                            abaixo do corte                                      fora
+scan old photos                                      abaixo do corte                                      fora
+photo scan                                           abaixo do corte                                      fora
+scan photos                                          abaixo do corte                                      fora
+desenho ar                                           abaixo do corte                                      fora
+decalque                                             abaixo do corte                                      fora
+desenhar                            56        59      257    3 ENTERTAINMENT    2026-11             fora
+desenho                             61        64      148    4 ENTERTAINMENT    2026-11             fora
+ar drawing                          55        58      301    3 ENTERTAINMENT    2026-11             fora
+trace drawing                                        abaixo do corte                                      fora
+drawing tracer                                       abaixo do corte                                      fora
+sketch                                               abaixo do corte                                      fora
+trace                                                abaixo do corte                                      fora
+tracing                                              abaixo do corte                                      fora
+gerador de frequencia                                abaixo do corte                                      fora
+frequencia                                           abaixo do corte                                      fora
+gerador de som                                       abaixo do corte                                      fora
+tone generator                                       abaixo do corte                                      fora
+frequency generator                                  abaixo do corte                                      fora
+hz                                                   abaixo do corte                                      fora
+frequency                                            abaixo do corte                                      fora
+mega sena                                            abaixo do corte                                      fora
+loteria                             53        59      413    3 FINANCE          2026-11             fora
+resultado loteria                                    abaixo do corte                                      fora
+loterias caixa                      73        80       33    4 FINANCE          2026-11             fora
+lotofacil                           53        58      381    3 FINANCE          2026-09             fora
+lottery                                              abaixo do corte                                      fora
+powerball                                            abaixo do corte                                      fora
+lottery results                                      abaixo do corte                                      fora
+lottery numbers                                      abaixo do corte                                      fora
+
+Legenda: 'pop 1-100' = searchPopularity1to100 oficial (todos os generos do pais). 'abaixo do corte' = a Apple so
+publica termo com >=500 buscas e >=10 impressoes no periodo (top 500 por pais x genero): e volume NAO medido, nao zero.
+'suggest' = popularidade relativa das sugestoes (escala propria, NAO e por pais: o mesmo valor sai em qualquer storefront; serve pra descobrir variacao, nao como volume).
+
+Sugestoes relacionadas (suggest 0-100):
+    5  backup contatos
