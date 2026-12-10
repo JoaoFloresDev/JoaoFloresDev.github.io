@@ -418,6 +418,30 @@
       "card": "new",
       "state": "uploading",
       "channel": "testflight-internal-only"
+    },
+    {
+      "registered_at": "2026-12-10T19:15:44Z",
+      "app_id": "6758740138",
+      "app": "Sunrise",
+      "bundle_id": "com.gambitstudio.soninho",
+      "build": "19",
+      "version": "1.5.1",
+      "commit": "813689419fe978bec58381412508ffed83ceb453",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
+    },
+    {
+      "registered_at": "2026-12-10T19:20:11Z",
+      "app_id": "6842637665",
+      "app": "VoiceTeleprompter-onb",
+      "bundle_id": "com.gambitstudio.voiceteleprompter",
+      "build": "5",
+      "version": "1.0.1",
+      "commit": "2acfc3fc628d2bbc70d7441940a1af680ac470ba",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
