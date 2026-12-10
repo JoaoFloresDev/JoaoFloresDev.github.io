@@ -368,6 +368,18 @@
       "channel": "testflight-internal-only",
       "mirrors_version": "7.4.0",
       "build_id": "0e0cf2cd-3a89-4bbb-b77c-8d39c450d5b4"
+    },
+    {
+      "registered_at": "2026-12-10T18:23:41Z",
+      "app_id": "6758740138",
+      "app": "Sunrise",
+      "bundle_id": "com.gambitstudio.soninho",
+      "build": "18",
+      "version": "1.5.1",
+      "commit": "c235c2719172d0b9eb02d432251745bca5f6ad56",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
