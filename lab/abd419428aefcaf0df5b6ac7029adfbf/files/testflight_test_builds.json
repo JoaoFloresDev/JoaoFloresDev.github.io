@@ -412,7 +412,7 @@
     {
       "registered_at": "2026-12-10T19:12:28Z",
       "app_id": "6771595616",
-      "app": "ios-native",
+      "app": "Hair",
       "bundle_id": "com.gambitstudio.cronogramaCapilar",
       "build": "14",
       "version": "1.3.1",
@@ -438,7 +438,7 @@
     {
       "registered_at": "2026-12-10T19:20:11Z",
       "app_id": "6842637665",
-      "app": "VoiceTeleprompter-onb",
+      "app": "Voice Scroll",
       "bundle_id": "com.gambitstudio.voiceteleprompter",
       "build": "5",
       "version": "1.0.1",
