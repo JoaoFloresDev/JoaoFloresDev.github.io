@@ -312,6 +312,33 @@
       "channel": "testflight-internal-only",
       "build_id": "2e2ee5f4-c092-4f87-9db5-e5243be108e0",
       "mirrors_version": "1.1"
+    },
+    {
+      "registered_at": "2026-12-10T02:52:07Z",
+      "app_id": "6842637665",
+      "app": "Voice Scroll",
+      "bundle_id": "com.gambitstudio.voiceteleprompter",
+      "build": "4",
+      "version": "1.0.1",
+      "commit": "6a2c13a",
+      "card": "new",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "mirrors_version": "1.0.1",
+      "build_id": "ca5b6837-8244-461a-b615-73b5eb304b83"
+    },
+    {
+      "registered_at": "2026-12-10T03:01:44Z",
+      "app_id": "6771595616",
+      "app": "Hair Schedule",
+      "bundle_id": "com.gambitstudio.cronogramaCapilar",
+      "build": "13",
+      "version": "1.3.0",
+      "commit": "ec876b9a36b0b60c3c03d9a1a939a2829649644f",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only",
+      "mirrors_version": "1.3.0"
     }
   ]
 }
