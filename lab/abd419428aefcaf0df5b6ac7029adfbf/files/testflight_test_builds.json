@@ -474,6 +474,18 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "5e8a01b7-be45-4979-b5c6-c525b0858186"
+    },
+    {
+      "registered_at": "2026-12-10T21:09:01Z",
+      "app_id": "6842637665",
+      "app": "Voice Scroll",
+      "bundle_id": "com.gambitstudio.voiceteleprompter",
+      "build": "6",
+      "version": "1.0.1",
+      "commit": "10ed2e91e68d7d08cec20c995e0f25d2ce8e6697",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
