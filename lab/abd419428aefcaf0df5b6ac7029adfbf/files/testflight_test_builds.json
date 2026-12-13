@@ -500,6 +500,19 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "e7216a45-e20a-4baf-8fa4-09f1cf81fe2b"
+    },
+    {
+      "registered_at": "2026-12-13T15:48:12Z",
+      "app_id": "6842637665",
+      "app": "Voice Scroll",
+      "bundle_id": "com.gambitstudio.voiceteleprompter",
+      "build": "7",
+      "version": "1.0.2",
+      "commit": "dc6e950d894c9dd27cfbdf4fa650d2cd824e95d6",
+      "card": "new",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "4ec28980-7f32-4409-a888-bf1d3cc416e0"
     }
   ]
 }
