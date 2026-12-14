@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T11:33:59.416336+00:00",
+  "generated": "2026-12-14T13:54:11.877952+00:00",
   "territories": [
     "USA",
     "BRA",
@@ -1745,15 +1745,10 @@
               "preserved": false
             },
             "USA": {
-              "customer_price": "19.99",
-              "proceeds": "16.99",
-              "start_date": "",
-              "preserved": true,
-              "scheduled": {
-                "customer_price": "29.99",
-                "proceeds": "25.49",
-                "start_date": "2026-12-10"
-              }
+              "customer_price": "29.99",
+              "proceeds": "25.49",
+              "start_date": "2026-12-10",
+              "preserved": false
             }
           },
           "intro_offers": []
@@ -3254,37 +3249,22 @@
               "preserved": false
             },
             "DEU": {
-              "customer_price": "24.99",
-              "proceeds": "17.85",
-              "start_date": "2026-10-16",
-              "preserved": true,
-              "scheduled": {
-                "customer_price": "34.99",
-                "proceeds": "24.99",
-                "start_date": "2026-12-10"
-              }
+              "customer_price": "34.99",
+              "proceeds": "24.99",
+              "start_date": "2026-12-10",
+              "preserved": false
             },
             "ESP": {
-              "customer_price": "24.99",
-              "proceeds": "17.52",
-              "start_date": "2026-10-16",
-              "preserved": true,
-              "scheduled": {
-                "customer_price": "34.99",
-                "proceeds": "24.52",
-                "start_date": "2026-12-10"
-              }
+              "customer_price": "34.99",
+              "proceeds": "24.52",
+              "start_date": "2026-12-10",
+              "preserved": false
             },
             "GBR": {
-              "customer_price": "22.99",
-              "proceeds": "16.24",
-              "start_date": "2026-10-16",
-              "preserved": true,
-              "scheduled": {
-                "customer_price": "29.99",
-                "proceeds": "21.18",
-                "start_date": "2026-12-10"
-              }
+              "customer_price": "29.99",
+              "proceeds": "21.18",
+              "start_date": "2026-12-10",
+              "preserved": false
             },
             "IND": {
               "customer_price": "1999.0",
@@ -3311,15 +3291,10 @@
               "preserved": false
             },
             "USA": {
-              "customer_price": "23.99",
-              "proceeds": "20.39",
-              "start_date": "2026-10-16",
-              "preserved": true,
-              "scheduled": {
-                "customer_price": "29.99",
-                "proceeds": "25.49",
-                "start_date": "2026-12-10"
-              }
+              "customer_price": "29.99",
+              "proceeds": "25.49",
+              "start_date": "2026-12-10",
+              "preserved": false
             }
           },
           "intro_offers": []
@@ -4341,7 +4316,7 @@
           "group": "Water Eject Pro",
           "name": "Water Eject Pro Monthly",
           "product_id": "com.gambitstudio.watereject.pro.monthly",
-          "state": "READY_TO_SUBMIT",
+          "state": "APPROVED",
           "period": "ONE_MONTH",
           "group_level": 2,
           "prices": {
@@ -4413,7 +4388,7 @@
           "group": "Water Eject Pro",
           "name": "Water Eject Pro Yearly",
           "product_id": "com.gambitstudio.watereject.pro.yearly",
-          "state": "READY_TO_SUBMIT",
+          "state": "APPROVED",
           "period": "ONE_YEAR",
           "group_level": 1,
           "prices": {
@@ -4494,7 +4469,7 @@
           "group": "WTMP Premium",
           "name": "WTMP Premium Monthly",
           "product_id": "com.gambitstudio.wtmp.pro.monthly",
-          "state": "MISSING_METADATA",
+          "state": "APPROVED",
           "period": "ONE_MONTH",
           "group_level": 2,
           "prices": {
@@ -4638,7 +4613,7 @@
           "group": "WTMP Premium",
           "name": "WTMP Premium Yearly",
           "product_id": "com.gambitstudio.wtmp.pro.yearly",
-          "state": "READY_TO_SUBMIT",
+          "state": "APPROVED",
           "period": "ONE_YEAR",
           "group_level": 1,
           "prices": {
