@@ -617,6 +617,18 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "b14adbbf-273c-47a8-94f9-0e74af4d8280"
+    },
+    {
+      "registered_at": "2026-12-15T09:08:56Z",
+      "app_id": "1486427751",
+      "app": "Truco",
+      "bundle_id": "joaoFlores.TrucoContador",
+      "build": "57",
+      "version": "54",
+      "commit": "75a83164ad0bc3eba94d1b5123bead3814c6ad4c",
+      "card": "491",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
