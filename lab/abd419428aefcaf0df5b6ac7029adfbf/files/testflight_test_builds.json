@@ -627,8 +627,9 @@
       "version": "54",
       "commit": "75a83164ad0bc3eba94d1b5123bead3814c6ad4c",
       "card": "491",
-      "state": "uploading",
-      "channel": "testflight-internal-only"
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "da97607d-b9bc-4e2d-8c79-02deba0aa96c"
     }
   ]
 }
