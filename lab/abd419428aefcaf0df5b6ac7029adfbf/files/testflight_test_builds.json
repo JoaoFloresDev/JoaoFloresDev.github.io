@@ -578,6 +578,18 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "364d1b02-80b9-4d4d-9ef3-495ec6fe2fe1"
+    },
+    {
+      "registered_at": "2026-12-15T07:40:10Z",
+      "app_id": "6761505951",
+      "app": "Bible Pills",
+      "bundle_id": "com.gambitstudio.biblePills",
+      "build": "8",
+      "version": "1.2.2",
+      "commit": "57e40dfb5b80693bcd8b8ff1cc3ab1565823ca41",
+      "card": "489",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
