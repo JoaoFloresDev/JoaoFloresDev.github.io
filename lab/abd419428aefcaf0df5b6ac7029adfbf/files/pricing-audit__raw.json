@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T22:30:02.243147+00:00",
+  "generated": "2026-12-15T11:24:43.631470+00:00",
   "territories": [
     "USA",
     "BRA",
@@ -2047,7 +2047,7 @@
           "group": "Moon Phases Premium",
           "name": "Premium Monthly",
           "product_id": "com.gambitstudio.moonphases.pro.monthly",
-          "state": "WAITING_FOR_REVIEW",
+          "state": "APPROVED",
           "period": "ONE_MONTH",
           "group_level": 2,
           "prices": {
@@ -2191,7 +2191,7 @@
           "group": "Moon Phases Premium",
           "name": "Premium Yearly",
           "product_id": "com.gambitstudio.moonphases.pro.yearly",
-          "state": "WAITING_FOR_REVIEW",
+          "state": "APPROVED",
           "period": "ONE_YEAR",
           "group_level": 1,
           "prices": {
