@@ -539,6 +539,18 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "93031813-c2d0-44a4-8096-d205ca1fd666"
+    },
+    {
+      "registered_at": "2026-12-15T06:19:00Z",
+      "app_id": "1502280869",
+      "app": "Neon",
+      "bundle_id": "joaoFlores.AR-Draw",
+      "build": "33",
+      "version": "30",
+      "commit": "c50e69c6e644e43a4e6eaa8edb57109847cc9bbb",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
