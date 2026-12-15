@@ -536,8 +536,9 @@
       "version": "1.5.1",
       "commit": "db0cabceaf868efbf0223d5ee23b6363967d1408",
       "card": "new",
-      "state": "uploading",
-      "channel": "testflight-internal-only"
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "93031813-c2d0-44a4-8096-d205ca1fd666"
     }
   ]
 }
