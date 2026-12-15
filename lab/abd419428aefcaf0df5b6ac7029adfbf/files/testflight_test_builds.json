@@ -591,6 +591,18 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "7a23c566-0299-4634-97a0-aa0ed0592577"
+    },
+    {
+      "registered_at": "2026-12-15T08:13:50Z",
+      "app_id": "1491372792",
+      "app": "Sueca",
+      "bundle_id": "joaoFlores.Sueca",
+      "build": "46",
+      "version": "42.0.0",
+      "commit": "ed6fee59ac6fdcb540d0eac9c7851ab7db343901",
+      "card": "490",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
