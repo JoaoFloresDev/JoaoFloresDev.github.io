@@ -513,6 +513,31 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "4ec28980-7f32-4409-a888-bf1d3cc416e0"
+    },
+    {
+      "registered_at": "2026-12-15T04:29:40Z",
+      "app_id": "6771595616",
+      "app": "Hair",
+      "bundle_id": "com.gambitstudio.cronogramaCapilar",
+      "build": "15",
+      "version": "1.3.1",
+      "commit": "757a41a4ff5adf69f77eddcfdb15913dee0bb0f7",
+      "card": "new",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "edf64a75-c3b1-4d6b-a64e-188b5386bfd9"
+    },
+    {
+      "registered_at": "2026-12-15T05:40:18Z",
+      "app_id": "6758740138",
+      "app": "Sunrise",
+      "bundle_id": "com.gambitstudio.soninho",
+      "build": "20",
+      "version": "1.5.1",
+      "commit": "db0cabceaf868efbf0223d5ee23b6363967d1408",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
