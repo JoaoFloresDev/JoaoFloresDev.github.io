@@ -666,8 +666,9 @@
       "version": "1.2.2",
       "commit": "f2437dc204dd7aca09c1fb812d5641448b544227",
       "card": "489",
-      "state": "uploading",
-      "channel": "testflight-internal-only"
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "052385fe-7ddf-4d64-b9b6-fb99b2021005"
     },
     {
       "registered_at": "2026-12-15T18:52:30Z",
