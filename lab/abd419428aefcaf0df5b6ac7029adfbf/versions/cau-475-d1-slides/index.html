@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="lab-standalone" content="1">
+<title>Monitor do Exercício Profissional · slides</title>
+<style>
+/* Single palette for every slide (Apple light) */
+:root{--bg:#F5F5F7;--card:#FFFFFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3;--acc2:rgba(0,113,227,.08);--sh:0 2px 10px rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.04)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#E8E8ED;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+.slide{position:absolute;inset:0;background:var(--bg);display:none;padding:84px 120px 0;overflow:hidden}
+.slide.on{display:block}
+.kicker{font-size:22px;font-weight:600;letter-spacing:.02em;color:var(--mut);margin:0 0 10px;display:flex;gap:14px;align-items:center}
+.kicker .w{font-weight:600;color:var(--acc);background:var(--acc2);border-radius:999px;padding:4px 14px;font-size:19px}
+.kicker .pg{margin-left:auto;font-size:19px;color:var(--mut);font-variant-numeric:tabular-nums}
+h2{font-size:60px;line-height:1.06;margin:0 0 14px;letter-spacing:-.025em;font-weight:700}
+.lead{font-size:28px;line-height:1.4;color:var(--mut);margin:0 0 40px;max-width:1500px}
+.lead b{color:var(--ink);font-weight:600}
+.card{background:var(--card);border-radius:22px;box-shadow:var(--sh);border:1px solid var(--line)}
+.foot{position:absolute;left:120px;right:120px;bottom:30px;font-size:16px;color:var(--mut);display:flex;justify-content:space-between;gap:20px}
+.foot .src{max-width:1500px;line-height:1.4}
+.acc{color:var(--acc)}
+/* title + closing */
+.s-title{flex-direction:column;justify-content:center;padding-top:0}
+.slide.s-title.on{display:flex}
+.logo{width:96px;height:96px;border-radius:24px;background:var(--acc);display:grid;place-items:center;margin-bottom:44px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.logo i{width:44px;height:44px;border-radius:50%;border:8px solid #fff;display:block}
+.s-title h1{font-size:144px;line-height:1;margin:0 0 30px;letter-spacing:-.04em;font-weight:700}
+.s-title .sub{font-size:40px;line-height:1.32;color:var(--mut);max-width:1320px;margin:0}
+.s-title .by{position:absolute;left:120px;bottom:84px;font-size:26px;color:var(--mut)}
+.s-title .by b{color:var(--ink);font-weight:600}
+.url{display:inline-flex;align-items:center;gap:14px;margin-top:46px;font-size:30px;font-weight:600;color:var(--acc);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:16px 30px;box-shadow:var(--sh);align-self:flex-start}
+/* today strip */
+.today{display:flex;gap:0;align-items:stretch;margin-bottom:34px}
+.today .lab{flex:none;width:200px;font-size:24px;font-weight:700;color:var(--mut);padding:26px 0 0 30px}
+.today ol{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:0;padding:26px 30px 26px 0;list-style:none;flex:1;counter-reset:t}
+.today li{font-size:25px;line-height:1.38;color:var(--ink);padding-left:46px;position:relative}
+.today li:before{counter-increment:t;content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:#F0F0F2;color:var(--mut);font-size:18px;font-weight:700;display:grid;place-items:center}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;position:relative}
+.node{padding:28px 24px 26px;min-height:300px;position:relative}
+.node .n{width:46px;height:46px;border-radius:14px;background:var(--acc2);color:var(--acc);font-weight:700;font-size:22px;display:grid;place-items:center;margin-bottom:20px}
+.node h3{font-size:27px;line-height:1.18;margin:0 0 12px;letter-spacing:-.01em}
+.node p{font-size:21px;line-height:1.4;color:var(--mut);margin:0}
+.node:not(:last-child):after{content:"";position:absolute;right:-17px;top:48px;width:12px;height:12px;border-top:3px solid #C7C7CC;border-right:3px solid #C7C7CC;transform:rotate(45deg);z-index:2}
+.loop{margin-top:22px;margin-left:calc((100% - 5*22px)/6*3 + 3*22px);height:54px;border:3px solid #C7C7CC;border-top:none;border-radius:0 0 22px 22px;position:relative}
+.loop span{position:absolute;left:50%;top:22px;transform:translateX(-50%);background:var(--bg);padding:0 16px;font-size:20px;color:var(--mut);white-space:nowrap}
+/* screenshots */
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.shot{margin:0}
+.shot .frame{border-radius:20px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.06),0 18px 44px rgba(0,0,0,.08);border:1px solid var(--line);background:#fff;height:520px}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+.shot figcaption{display:flex;gap:18px;align-items:flex-start;margin-top:26px}
+.shot figcaption .n{flex:none;width:46px;height:46px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;font-size:22px;display:grid;place-items:center}
+.shot figcaption b{display:block;font-size:30px;letter-spacing:-.01em;margin-bottom:6px}
+.shot figcaption span{font-size:23px;line-height:1.38;color:var(--mut)}
+/* development */
+.dev{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:start}
+.list{padding:34px 40px}
+.list h3,.side h3{font-size:22px;font-weight:700;color:var(--mut);margin:0 0 18px;letter-spacing:.02em}
+.list ul{list-style:none;margin:0;padding:0}
+.list li{display:flex;gap:16px;font-size:24px;line-height:1.34;padding:10px 0;border-top:1px solid var(--line)}
+.list li:first-of-type{border-top:none;padding-top:0}
+.list li i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--acc);margin-top:4px;position:relative}
+.list li i:after{content:"";position:absolute;left:8px;top:5px;width:7px;height:12px;border-right:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(45deg)}
+.list li.next i{background:#fff;border:3px solid var(--acc)}
+.list li.next i:after{display:none}
+.list li span{color:var(--mut)}
+.side{display:flex;flex-direction:column;gap:22px}
+.side .card{padding:22px 26px}
+.side .shotmini{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.side .shotmini img{display:block;width:100%}
+.side .shotmini.crop{height:250px}
+.side .shotmini.crop img{height:100%;object-fit:cover;object-position:top center}
+.side .links{font-size:24px;line-height:1.6}
+.side .links b{color:var(--acc);font-weight:600}
+/* business model */
+.biz{display:grid;grid-template-columns:1fr 90px 1fr;align-items:stretch}
+.biz .card{padding:40px 44px}
+.biz .arrow{display:grid;place-items:center}
+.biz .arrow i{width:30px;height:30px;border-top:4px solid #C7C7CC;border-right:4px solid #C7C7CC;transform:rotate(45deg)}
+.biz .tag{font-size:21px;font-weight:700;color:var(--acc);margin-bottom:12px;letter-spacing:.01em}
+.biz h3{font-size:44px;margin:0 0 6px;letter-spacing:-.02em}
+.biz .when{font-size:24px;color:var(--mut);margin:0 0 26px}
+.biz ul{margin:0;padding:0;list-style:none}
+.biz li{font-size:25px;line-height:1.4;padding:11px 0 11px 30px;border-top:1px solid var(--line);position:relative}
+.biz li:before{content:"";position:absolute;left:4px;top:24px;width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.strip{margin-top:30px;padding:24px 34px;font-size:24px;line-height:1.4;color:var(--mut)}
+.strip b{color:var(--ink);font-weight:600}
+/* requirements table */
+table.req{width:100%;border-collapse:collapse;font-size:21px}
+.req th{font-size:18px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);text-align:left;font-weight:600;padding:18px 28px 12px}
+.req td{padding:11px 28px;border-top:1px solid var(--line);vertical-align:top;line-height:1.35}
+.req td:first-child{font-weight:600;width:330px}
+.req td:last-child,.req th:last-child{text-align:right;white-space:nowrap;width:250px;font-variant-numeric:tabular-nums}
+.req td span{color:var(--mut)}
+.req tr.tot td{font-weight:700;font-size:24px;border-top:2px solid rgba(0,0,0,.14)}
+.req tr.tot td:nth-child(2){font-weight:400;font-size:18px}
+.req td sup{color:var(--acc);font-weight:700;font-size:14px}
+.below{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;margin-top:20px}
+.below .card{padding:18px 28px;font-size:19px;line-height:1.42;color:var(--mut)}
+.below b{color:var(--ink);font-weight:600}
+.below .big{font-size:30px;color:var(--ink);font-weight:700;letter-spacing:-.01em;display:block;margin-bottom:2px}
+.models{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
+.models div{background:#F5F5F7;border-radius:14px;padding:8px 14px;font-size:16px;line-height:1.3}
+.models div b{display:block;font-size:22px;color:var(--ink)}
+/* investment */
+.inv{display:grid;grid-template-columns:1.32fr 1fr;gap:34px;align-items:start}
+.lines{padding:10px 34px}
+.line{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--line)}
+.line:first-child{border-top:none}
+.line .v{font-size:36px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.line .v small{display:block;font-size:18px;color:var(--mut);font-weight:500;letter-spacing:0;margin-top:2px}
+.line h4{font-size:25px;margin:0 0 4px;letter-spacing:-.01em}
+.line p{font-size:20px;line-height:1.38;color:var(--mut);margin:0}
+.line.total{border-top:2px solid rgba(0,0,0,.14)}
+.line.total .v{color:var(--acc)}
+.avail{padding:26px 30px}
+.avail h3{font-size:20px;font-weight:700;color:var(--mut);margin:0 0 14px;letter-spacing:.02em}
+.bar{position:relative;height:16px;border-radius:999px;background:#E8E8ED;margin:44px 0 14px}
+.bar .use{position:absolute;left:48%;right:0;top:0;bottom:0;background:var(--acc);border-radius:999px}
+.bar .tick{position:absolute;top:-38px;font-size:17px;color:var(--mut);transform:translateX(-50%);white-space:nowrap}
+.bar .tick b{color:var(--ink)}
+.bar .tick.l{transform:none;left:0}.bar .tick.r{transform:none;right:0}
+.legend{display:flex;gap:22px;font-size:17px;color:var(--mut);margin-bottom:16px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--acc);margin-right:8px;vertical-align:-1px}
+.legend i.g{background:#C7C7CC}
+.avail ul{margin:0;padding:0;list-style:none}
+.avail li{font-size:19px;line-height:1.4;padding:8px 0;border-top:1px solid var(--line);color:var(--mut)}
+.avail li b{color:var(--ink);font-weight:600}
+.pay{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.pay div{background:#F5F5F7;border-radius:14px;padding:12px 14px;font-size:16px;color:var(--mut);line-height:1.3}
+.pay b{display:block;font-size:22px;color:var(--ink)}
+/* economy */
+.eco{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.eco .card{padding:40px 44px}
+.eco .tag{font-size:21px;font-weight:700;color:var(--acc);margin-bottom:16px}
+.eco .num{font-size:84px;font-weight:700;letter-spacing:-.035em;line-height:1;margin-bottom:8px}
+.eco .num small{font-size:34px;color:var(--mut);font-weight:600;letter-spacing:-.01em}
+.eco .cap{font-size:25px;color:var(--mut);margin:0 0 26px;line-height:1.35}
+.calc{list-style:none;margin:0;padding:0}
+.calc li{display:flex;justify-content:space-between;gap:20px;font-size:22px;line-height:1.35;padding:11px 0;border-top:1px solid var(--line)}
+.calc li span{color:var(--mut)}
+.calc li b{white-space:nowrap;font-variant-numeric:tabular-nums}
+/* who */
+.person{padding:48px 52px;max-width:1240px}
+.person h3{font-size:46px;margin:0 0 8px;letter-spacing:-.02em}
+.person .role{font-size:28px;color:var(--mut);margin:0 0 34px}
+.chips{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:36px}
+.chip{font-size:26px;font-weight:600;padding:12px 24px;border-radius:14px;background:#F5F5F7;color:var(--ink)}
+.person ul{margin:0;padding:0 0 0 30px;font-size:29px;line-height:1.65}
+.nav{position:fixed;right:18px;bottom:14px;font:13px -apple-system,sans-serif;color:#86868B;opacity:0;transition:opacity .3s}
+body:hover .nav{opacity:.8}
+
+/* AI slide */
+.ai{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.ai .card{padding:26px 24px 24px;display:flex;flex-direction:column}
+.ai .n{width:46px;height:46px;border-radius:14px;background:var(--acc);color:#fff;font-weight:700;font-size:22px;display:grid;place-items:center;margin-bottom:18px}
+.ai h3{font-size:28px;line-height:1.18;margin:0 0 12px;letter-spacing:-.01em}
+.ai p{font-size:22px;line-height:1.4;color:var(--mut);margin:0 0 16px;flex:1}
+.ai .ev{font-size:17px;color:var(--ink);font-weight:600;margin-bottom:12px}
+.ai .crit{font-size:16px;font-weight:600;color:var(--acc);background:var(--acc2);border-radius:999px;padding:6px 12px;align-self:flex-start}
+.aistrip{margin-top:26px;padding:22px 30px;font-size:21px;line-height:1.45;color:var(--mut);display:grid;grid-template-columns:auto 1fr;gap:10px 28px}
+.aistrip b{color:var(--ink);font-weight:600}
+
+/* D1 additions */
+.s-title h1.long{font-size:112px;line-height:1.02;max-width:1600px}
+.src-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}
+.src-row .lab{font-size:20px;font-weight:700;color:var(--mut);margin-right:8px}
+.src-row span.c{font-size:20px;font-weight:600;padding:8px 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+/* AI vs script */
+.ai3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ai3 .card{padding:30px 30px 28px;display:flex;flex-direction:column}
+.ai3 .n{width:46px;height:46px;border-radius:14px;background:var(--acc);color:#fff;font-weight:700;font-size:22px;display:grid;place-items:center;margin-bottom:18px}
+.ai3 h3{font-size:30px;line-height:1.18;margin:0 0 12px;letter-spacing:-.01em}
+.ai3 p{font-size:23px;line-height:1.4;color:var(--mut);margin:0 0 16px;flex:1}
+.ai3 .crit{font-size:16px;font-weight:600;color:var(--acc);background:var(--acc2);border-radius:999px;padding:6px 12px;align-self:flex-start}
+.scr{margin-top:26px;padding:26px 30px}
+.scr h3{font-size:22px;font-weight:700;color:var(--mut);margin:0 0 16px;letter-spacing:.02em}
+.scr .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.scr .grid div{background:#F5F5F7;border-radius:14px;padding:14px 18px;font-size:21px;line-height:1.35}
+.scr .grid div b{display:block;font-size:22px;margin-bottom:2px}
+.scr .grid div span{color:var(--mut)}
+/* queue + ficha */
+.qf{display:grid;grid-template-columns:1fr 1.15fr;gap:34px;align-items:start}
+.queue{padding:24px 26px}
+.queue h3,.ficha h3{font-size:20px;font-weight:700;color:var(--mut);margin:0 0 14px;letter-spacing:.02em}
+.qrow{display:grid;grid-template-columns:92px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line);align-items:start}
+.qrow:first-of-type{border-top:none;padding-top:4px}
+.pri{font-size:16px;font-weight:700;border-radius:999px;padding:5px 0;text-align:center}
+.pri.a{background:var(--acc);color:#fff}
+.pri.m{background:var(--acc2);color:var(--acc)}
+.pri.b{background:#F0F0F2;color:var(--mut)}
+.qrow b{display:block;font-size:22px;line-height:1.3}
+.qrow span{display:block;font-size:18px;color:var(--mut);line-height:1.4;margin-top:2px}
+.qrow span.rid,.rid{display:inline-block;margin-top:8px;font-size:15px;font-weight:600;color:var(--acc);background:var(--acc2);border-radius:8px;padding:2px 8px;margin:6px 6px 0 0}
+.ficha{padding:24px 30px}
+.ficha .st{display:inline-block;font-size:17px;font-weight:600;color:var(--acc);background:var(--acc2);border-radius:999px;padding:5px 14px;margin-bottom:10px}
+.ficha .fh{font-size:28px;font-weight:700;letter-spacing:-.01em;margin:0 0 8px}
+.fld{display:grid;grid-template-columns:210px 1fr;gap:18px;padding:12px 0;border-top:1px solid var(--line);font-size:20px;line-height:1.38}
+.fld .k{font-weight:700;color:var(--ink)}
+.fld .v{color:var(--mut)}
+.fld .v b{color:var(--ink);font-weight:600}
+.mono{font-family:"SF Mono",Menlo,monospace;font-size:17px}
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.rules .card{padding:22px 22px 18px}
+.rules h3{font-size:25px;margin:0 0 6px;letter-spacing:-.01em}
+.rules .law{font-size:16px;line-height:1.38;color:var(--acc);font-weight:600;margin:0 0 12px;min-height:66px}
+.rules ul{list-style:none;margin:0;padding:0}
+.rules li{display:grid;grid-template-columns:62px 1fr 46px;gap:8px;font-size:17px;line-height:1.3;padding:8px 0;border-top:1px solid var(--line);align-items:start}
+.rules li .id{font-weight:700;color:var(--mut);font-size:15px;padding-top:1px}
+.rules li .w{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.rules li.cau .id:after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;border:2px solid var(--acc);margin-left:5px;vertical-align:1px}
+.rstrip{margin-top:20px;padding:18px 28px;font-size:21px;line-height:1.45;color:var(--mut);display:flex;gap:34px;align-items:center}
+.rstrip b{color:var(--ink);font-weight:600}
+.rstrip .leg{flex:none;font-size:18px}
+.rstrip .leg i{display:inline-block;width:10px;height:10px;border-radius:50%;border:2px solid var(--acc);margin-right:8px;vertical-align:0}
+/* lista + painel */
+.lp{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.lp .card{padding:32px 36px}
+.lp .tag{font-size:21px;font-weight:700;color:var(--acc);margin-bottom:10px}
+.lp h3{font-size:38px;margin:0 0 18px;letter-spacing:-.02em}
+.paste{background:#F5F5F7;border-radius:14px;padding:16px 20px;font-size:19px;line-height:1.6;color:var(--mut);margin-bottom:18px}
+.paste .mono{color:var(--ink)}
+.lp ul{margin:0;padding:0;list-style:none}
+.lp li{font-size:22px;line-height:1.4;padding:10px 0 10px 28px;border-top:1px solid var(--line);position:relative}
+.lp li:before{content:"";position:absolute;left:4px;top:22px;width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.bars{margin:4px 0 16px}
+.bars .r{display:grid;grid-template-columns:200px 1fr 40px;gap:14px;align-items:center;font-size:19px;padding:5px 0}
+.bars .r span{color:var(--mut)}
+.bars .r i{display:block;height:14px;border-radius:999px;background:var(--acc)}
+.bars .r b{text-align:right;font-variant-numeric:tabular-nums}
+.bars .r i.g{background:#C7C7CC}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.mini div{background:#F5F5F7;border-radius:14px;padding:10px 14px;font-size:16px;color:var(--mut);line-height:1.3}
+.mini b{display:block;font-size:26px;color:var(--ink)}
+/* stat side card */
+.stat{padding:26px 30px}
+.stat .big{font-size:76px;font-weight:700;letter-spacing:-.035em;line-height:1}
+.stat .big small{font-size:28px;color:var(--mut);font-weight:600;letter-spacing:-.01em}
+.stat p{font-size:21px;color:var(--mut);margin:10px 0 16px;line-height:1.4}
+/* economy 3 cols */
+.eco3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.eco3 .card{padding:36px 36px}
+.eco3 .tag{font-size:21px;font-weight:700;color:var(--acc);margin-bottom:14px}
+.eco3 .num{font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1.05;margin-bottom:14px}
+.eco3 .cap{font-size:23px;color:var(--mut);margin:0 0 22px;line-height:1.4}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- 1 · Title -->
+<section class="slide s-title" data-n="1">
+  <div class="logo"><i></i></div>
+  <h1 class="long">Monitor do Exercício Profissional em Ambientes Digitais</h1>
+  <p class="sub">Todo dia o sistema procura na internet quem oferece serviço de Arquitetura e Urbanismo em São Paulo, guarda a evidência, confere nas bases e entrega ao fiscal uma fila de indícios a verificar.</p>
+  <div class="url">gambitstudiotech.com/fiscalizacao-documentos/monitor</div>
+  <div class="by"><b>Gambit Studio</b> · São Paulo/SP · CAU/SP · InovaCAU/SP · Desafio 1</div>
+</section>
+
+<!-- 2 · Como funciona -->
+<section class="slide" data-n="2">
+  <p class="kicker">Critério 1 · Potencial de resolver o desafio <span class="w">peso 4</span><span class="pg">1/5</span></p>
+  <h2>Como funciona</h2>
+  <p class="lead">Uma vez ao dia, da coleta até a fila do fiscal. <b>A IA só entra no passo 3.</b></p>
+  <div class="card today"><div class="lab">Hoje</div><ol><li>A fiscalização depende da denúncia chegar</li><li>Busca à mão, perfil por perfil</li><li>Print e link anotados em planilha</li></ol></div>
+  <div class="flow">
+    <div class="card node"><div class="n">1</div><h3>Coleta</h3><p>Termos do ofício: "projeto arquitetônico", "planta para prefeitura", "regularização de imóvel"</p></div>
+    <div class="card node"><div class="n">2</div><h3>Filtro</h3><p>Script: só oferta de serviço, só o que ainda não foi visto</p></div>
+    <div class="card node"><div class="n">3</div><h3>IA lê o trecho</h3><p>Só o que sobrou: é oferta de arquitetura? Qual serviço? Qual trecho?</p></div>
+    <div class="card node"><div class="n">4</div><h3>Bases</h3><p>Script: busca pública do CAU, CNPJ na Receita, domínio no Registro.br</p></div>
+    <div class="card node"><div class="n">5</div><h3>Prioridade</h3><p>21 regras com base legal e pesos definidos pelo CAU/SP</p></div>
+    <div class="card node"><div class="n">6</div><h3>Fila do fiscal</h3><p>Indício a verificar, com evidência, consulta e próximo passo</p></div>
+  </div>
+  <div class="src-row"><span class="lab">Fontes públicas</span><span class="c">Buscadores</span><span class="c">Sites</span><span class="c">Classificados e marketplaces de serviços</span><span class="c">Perfis e páginas públicas</span><span class="c">Biblioteca de Anúncios da Meta</span></div>
+</section>
+
+<!-- 3 · IA -->
+<section class="slide" data-n="3">
+  <p class="kicker">Critério 1 · Potencial de resolver o desafio <span class="w">peso 4</span><span class="pg">2/5</span></p>
+  <h2>Onde a IA trabalha</h2>
+  <p class="lead">A IA, o <b>Claude Haiku 5.5</b>, só classifica o trecho ou a imagem que passou pelo filtro. Regra, consulta e conta ficam com script: exato, auditável e sem custo por item.</p>
+  <div class="ai3">
+    <div class="card"><div class="n">1</div><h3>É oferta de serviço de arquitetura?</h3><p>Separa quem oferece serviço de quem só fala do assunto: notícia, imobiliária, curso, decoração.</p><span class="crit">IA · classificação</span></div>
+    <div class="card"><div class="n">2</div><h3>Qual serviço</h3><p>Projeto, regularização, aprovação na prefeitura, planta pronta, reforma com projeto, interiores.</p><span class="crit">IA · classificação</span></div>
+    <div class="card"><div class="n">3</div><h3>Qual trecho</h3><p>Devolve o trecho exato do anúncio que sustenta a resposta, pra conferir em um clique.</p><span class="crit">IA · citação</span></div>
+  </div>
+  <div class="card scr"><h3>SCRIPT, SEM IA</h3><div class="grid">
+    <div><b>Filtro por palavra</b><span>termos do ofício, oferta de serviço, já visto</span></div>
+    <div><b>Busca pública do CAU</b><span>nome, número de registro, empresa</span></div>
+    <div><b>CNPJ e domínio</b><span>Receita (razão social, CNAE) e Registro.br</span></div>
+    <div><b>21 regras</b><span>cada uma com a base legal</span></div>
+    <div><b>Nota de prioridade</b><span>soma dos pesos do CAU/SP</span></div>
+    <div><b>Evidência</b><span>captura, data e hash SHA-256</span></div>
+  </div></div>
+</section>
+
+<!-- 4 · Fila e ficha -->
+<section class="slide" data-n="4">
+  <p class="kicker">Critério 1 · Potencial de resolver o desafio <span class="w">peso 4</span><span class="pg">3/5</span></p>
+  <h2>A fila e a ficha</h2>
+  <p class="lead">A fila sai ordenada pela nota. Cada indício abre uma ficha com tudo que o fiscal precisa pra verificar.</p>
+  <div class="qf">
+    <div class="card queue"><h3>FILA · POR PRIORIDADE</h3>
+      <div class="qrow"><span class="pri a">alta</span><div><b>Empresa com "arquitetura" no nome oferece regularização</b><span>Biblioteca de Anúncios da Meta · várias versões do anúncio</span><span class="rid">D1-01</span><span class="rid">D1-07</span><span class="rid">D1-09</span><span class="rid">D1-14</span></div></div>
+      <div class="qrow"><span class="pri m">média</span><div><b>Construtora oferece projeto junto com a obra</b><span>Marketplace de serviços · Capital</span><span class="rid">D1-09</span><span class="rid">D1-10</span><span class="rid">D1-14</span><span class="rid">D1-15</span></div></div>
+      <div class="qrow"><span class="pri m">média</span><div><b>Perfil se diz formado em arquitetura e não mostra o registro</b><span>Marketplace de serviços · ABC</span><span class="rid">D1-06</span><span class="rid">D1-09</span><span class="rid">D1-14</span><span class="rid">D1-15</span></div></div>
+      <div class="qrow"><span class="pri b">baixa</span><div><b>Designer de interiores oferece projeto executivo</b><span>Marketplace de serviços · Interior</span><span class="rid">D1-12</span><span class="rid">D1-14</span><span class="rid">D1-15</span></div></div>
+    </div>
+    <div class="card ficha"><span class="st">Indício a verificar pela fiscalização</span><div class="fh">Ficha do indício</div>
+      <div class="fld"><div class="k">Evidência</div><div class="v">Captura do anúncio com a <b>data da coleta</b> e a impressão digital do arquivo <span class="mono">sha256:7ddd99c8…3e08</span>. Se o post sair do ar, a prova fica.</div></div>
+      <div class="fld"><div class="k">Regras</div><div class="v"><b>D1-01</b> título sem pessoa identificável · <b>D1-07</b> "arquitetura" no nome sem registro de PJ · <b>D1-09</b> serviço sem profissional responsável · <b>D1-14</b> alcance alto</div></div>
+      <div class="fld"><div class="k">Consulta às bases</div><div class="v">Busca pública do CAU pelo nome: <b>nenhum registro confere</b>. Cada consulta guarda o link e a hora.</div></div>
+      <div class="fld"><div class="k">Possível responsável</div><div class="v">Nome exibido no anúncio · <b>fonte:</b> Biblioteca de Anúncios da Meta. Sem afirmar identidade.</div></div>
+      <div class="fld"><div class="k">Próximo passo</div><div class="v">Obter o CNPJ (D1-08) e consultar a base de PJ do CAU/SP antes de notificar.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Regras -->
+<section class="slide" data-n="5">
+  <p class="kicker">Critério 1 · Potencial de resolver o desafio <span class="w">peso 4</span><span class="pg">4/5</span></p>
+  <h2>Regras e critérios</h2>
+  <p class="lead">21 regras, cada uma ligada à norma. O peso entra na nota de prioridade.</p>
+  <div class="rules">
+    <div class="card"><h3>Título e registro</h3><p class="law">Lei 12.378/2010 arts. 5º, 7º e 14 · Res. CAU/BR 198/2020 art. 39 · Res. CAU/BR 52/2013 e 286</p><ul>
+      <li><span class="id">D1-01</span><span>Título de arquiteto sem pessoa identificável</span><span class="w">+25</span></li>
+      <li><span class="id">D1-02</span><span>Pessoa nomeada como arquiteto sem registro na busca pública</span><span class="w">+20</span></li>
+      <li><span class="id">D1-03</span><span>Registro do CAU não ativo</span><span class="w">+20</span></li>
+      <li><span class="id">D1-04</span><span>Número CAU citado não existe</span><span class="w">+25</span></li>
+      <li><span class="id">D1-05</span><span>Número CAU de outra pessoa</span><span class="w">+25</span></li>
+      <li><span class="id">D1-06</span><span>Alega registro sem mostrar o número</span><span class="w">+10</span></li>
+    </ul></div>
+    <div class="card"><h3>Empresa e CNPJ</h3><p class="law">Lei 12.378/2010 arts. 10 e 11 · Res. CAU/BR 28/2012 · Res. CAU/BR 198/2020 art. 39</p><ul>
+      <li><span class="id">D1-07</span><span>Empresa com "arquitetura" no nome sem registro de PJ</span><span class="w">+20</span></li>
+      <li><span class="id">D1-08</span><span>CNPJ com atividade de arquitetura sem registro no CAU</span><span class="w">+20</span></li>
+      <li><span class="id">D1-13</span><span>Site .br cujo titular PJ não tem registro</span><span class="w">+15</span></li>
+      <li class="cau"><span class="id">D1-18</span><span>Empresa registrada sem responsável técnico ativo</span><span class="w">+20</span></li>
+      <li class="cau"><span class="id">D1-21</span><span>Empresa por nome fantasia</span><span class="w">+10</span></li>
+    </ul></div>
+    <div class="card"><h3>Responsabilidade técnica e RRT</h3><p class="law">Lei 12.378/2010 arts. 7º, 45 e 50 · Res. CAU/BR 21/2012 e 91/2014 · Lei 13.369/2016</p><ul>
+      <li><span class="id">D1-09</span><span>Serviço de arquitetura sem profissional responsável</span><span class="w">+30</span></li>
+      <li><span class="id">D1-10</span><span>Construtora vende projeto junto com a obra sem responsável</span><span class="w">+10</span></li>
+      <li><span class="id">D1-11</span><span>Projeto ou planta pronta à venda sem autoria</span><span class="w">+15</span></li>
+      <li><span class="id">D1-12</span><span>Designer de interiores oferece serviço fora do seu campo</span><span class="w">+15</span></li>
+      <li class="cau"><span class="id">D1-19</span><span>Profissional ativo sem RRT da obra anunciada</span><span class="w">+15</span></li>
+    </ul></div>
+    <div class="card"><h3>Alcance e praça</h3><p class="law">Lei 12.378/2010 arts. 3º e 34 · Res. CAU/BR 51/2013 · Res. CAU/BR 198/2020 arts. 28 e 29</p><ul>
+      <li><span class="id">D1-14</span><span>Alcance alto: anúncio pago, muitos seguidores</span><span class="w">+10</span></li>
+      <li><span class="id">D1-15</span><span>Atua no estado de São Paulo</span><span class="w">+5</span></li>
+      <li class="cau"><span class="id">D1-20</span><span>Reincidência</span><span class="w">+15</span></li>
+      <li><span class="id">D1-16</span><span>Profissional nomeado com registro ativo</span><span class="w">−20</span></li>
+      <li><span class="id">D1-17</span><span>Escopo fora da fiscalização do CAU</span><span class="w">−30</span></li>
+    </ul></div>
+  </div>
+  <div class="card rstrip"><span><b>Pesos editáveis pelo CAU/SP</b> na tela Critérios e pesos: a nota e a ordem da fila mudam na hora. Nota ≥ 70 alta, 45 a 69 média, abaixo de 45 baixa.</span><span class="leg"><i></i>usa as bases do CAU/SP</span></div>
+</section>
+
+<!-- 6 · Lista e painel -->
+<section class="slide" data-n="6">
+  <p class="kicker">Critério 1 · Potencial de resolver o desafio <span class="w">peso 4</span><span class="pg">5/5</span></p>
+  <h2>Analisar lista e painel</h2>
+  <p class="lead">Além da coleta diária, o fiscal traz a própria lista. E vê o conjunto num painel.</p>
+  <div class="lp">
+    <div class="card"><div class="tag">Reativo</div><h3>Analisar lista</h3>
+      <div class="paste"><span class="mono">@perfil.exemplo</span><br><span class="mono">https://site-exemplo.com.br</span><br>ou a planilha CSV de denúncias recebidas</div>
+      <ul><li>Cada linha passa pela mesma esteira da coleta</li><li>Mesmas regras, mesmos pesos, mesma ficha</li><li>Resultado exportado em CSV</li></ul>
+    </div>
+    <div class="card"><div class="tag">Visão de conjunto</div><h3>Painel</h3>
+      <div class="mini"><div><b>14</b>alta</div><div><b>15</b>média</div><div><b>3</b>baixa</div></div>
+      <div class="bars">
+        <div class="r"><span>Capital</span><i style="width:90%"></i><b>9</b></div>
+        <div class="r"><span>Interior</span><i style="width:50%"></i><b>5</b></div>
+        <div class="r"><span>Grande SP</span><i style="width:40%"></i><b>4</b></div>
+        <div class="r"><span>ABC</span><i style="width:30%"></i><b>3</b></div>
+        <div class="r"><span>SP, sem cidade</span><i style="width:10%"></i><b>1</b></div>
+        <div class="r"><span>Sem praça no anúncio</span><i class="g" style="width:100%"></i><b>10</b></div>
+      </div>
+      <ul><li>Filtros por prioridade, regra, fonte e cidade</li><li>Exportar em PDF e CSV, com o histórico de cada indício</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · Grau de desenvolvimento -->
+<section class="slide" data-n="7">
+  <p class="kicker">Critério 2 · Grau de desenvolvimento da solução <span class="w">peso 2</span></p>
+  <h2>O que já funciona e o que entra na PoC</h2>
+  <div class="dev">
+    <div class="card list"><h3>FUNCIONA HOJE</h3><ul>
+      <li><i></i><div>Coleta diária com os termos do ofício <span>· filtro por script</span></div></li>
+      <li><i></i><div>Leitura do trecho filtrado <span>· IA, Claude Haiku 5.5</span></div></li>
+      <li><i></i><div>21 regras com a base legal de cada uma <span>· 17 rodam nas consultas públicas</span></div></li>
+      <li><i></i><div>Evidência guardada <span>· captura, data e hash SHA-256</span></div></li>
+      <li><i></i><div>Fila priorizada e pesos editáveis</div></li>
+      <li><i></i><div>Analisar lista, painel e exportação PDF e CSV</div></li>
+    </ul>
+    <h3 style="margin-top:22px">ENTRA NA POC</h3><ul>
+      <li class="next"><i></i><div>Bases internas do CAU/SP, mediante autorização <span>· hoje com dado de exemplo</span></div></li>
+      <li class="next"><i></i><div>Login por fiscal e trilha de quem fez o quê</div></li>
+      <li class="next"><i></i><div>Hospedagem em servidor no Brasil</div></li>
+    </ul></div>
+    <div class="side">
+      <div class="card stat"><div class="big">32 <small>indícios reais na fila</small></div><p>Coletados pelo próprio sistema, cada um com evidência e regra</p>
+        <div class="mini"><div><b>14</b>alta</div><div><b>15</b>média</div><div><b>3</b>baixa</div></div>
+        <div class="mini" style="grid-template-columns:1fr 1fr;margin-bottom:0"><div><b>18</b>Biblioteca de Anúncios da Meta</div><div><b>14</b>marketplaces de serviços</div></div>
+      </div>
+      <div class="card links"><b>gambitstudiotech.com/fiscalizacao-documentos/monitor</b><br>Fila · Painel · Analisar lista · Critérios e pesos</div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · Modelo -->
+<section class="slide" data-n="8">
+  <p class="kicker">Critério 3 · Modelo de negócio <span class="w">peso 2</span></p>
+  <h2>Modelo de negócio</h2>
+  <div class="biz">
+    <div class="card"><div class="tag">PoC · preço fechado</div><h3>3 meses</h3><p class="when">26/04 a 26/07/2027</p><ul><li>Sistema completo no ar</li><li>Integração com as bases do CAU/SP</li><li>Fiscais usando no dia a dia a partir de junho</li><li>Relatório final com os resultados medidos</li></ul></div>
+    <div class="arrow"><i></i></div>
+    <div class="card"><div class="tag">Depois</div><h3>Assinatura mensal</h3><p class="when">do mesmo sistema, se o CAU/SP decidir seguir</p><ul><li>Hospedagem no Brasil, coleta, IA e manutenção</li><li>Regras e fontes novas quando a fiscalização pedir</li><li>Suporte aos fiscais</li><li>Mesmo sistema serve a outros CAU/UF</li></ul></div>
+  </div>
+  <div class="card strip"><b>Sem amarra:</b> dados exportáveis, modelo de IA trocável, regras e pesos do CAU/SP. Se não seguir, exportamos tudo.</div>
+</section>
+
+<!-- 9 · Custos -->
+<section class="slide" data-n="9">
+  <p class="kicker">Critério 4 · Viabilidade econômica <span class="w">peso 1</span></p>
+  <h2>Requisitos e custo de operação</h2>
+  <div class="card"><table class="req"><thead><tr><th>Requisito</th><th>Como</th><th>Estimativa / mês</th></tr></thead><tbody>
+    <tr><td>IA nos trechos filtrados<sup>1</sup></td><td>Claude Haiku 5.5: classifica só o trecho ou a imagem que passou pelo filtro <span>· ~150 trechos por dia</span></td><td>até R$ 120</td></tr>
+    <tr><td>Servidor de coleta</td><td>Coleta diária, filtro, consultas às bases, regras e fila <span>· nuvem no Brasil</span></td><td>R$ 150</td></tr>
+    <tr><td>Banco de dados</td><td>Indícios, consultas, decisões e histórico <span>· PostgreSQL gerenciado em São Paulo</span></td><td>US$ 33</td></tr>
+    <tr><td>Evidências</td><td>Capturas com data e hash <span>· armazenamento com criptografia</span></td><td>R$ 20</td></tr>
+    <tr><td>Login dos fiscais</td><td>Conta por fiscal, integrável ao login do CAU/SP</td><td>R$ 0</td></tr>
+    <tr><td>Domínio e certificado</td><td>Subdomínio do CAU/SP ou próprio</td><td>até R$ 4</td></tr>
+    <tr><td>Backup</td><td>Diário, guardado 30 dias</td><td>US$ 5</td></tr>
+    <tr><td>Bases do CAU/SP</td><td>Consulta direta, mediante autorização</td><td>sem custo extra</td></tr>
+    <tr class="tot"><td>Total</td><td></td><td>até ~R$ 500</td></tr>
+  </tbody></table></div>
+  <div class="below">
+    <div class="card"><span class="big">~R$ 1.500</span>de operação nos 90 dias da PoC, estimado</div>
+    <div class="card"><b>Por que o Haiku</b><div class="models"><div><b>Haiku</b>dá conta de classificar o trecho com citação</div><div><b>Trocável</b>outro modelo entra sem refazer o sistema</div><div><b>Script</b>regra, consulta e conta: custo zero</div></div></div>
+  </div>
+  <div class="foot"><span class="src">1. Estimativa com folga: ~150 trechos lidos por dia depois do filtro, texto e imagem de anúncio, preço público do Claude Haiku 5.5. Câmbio R$ 5,50: banco US$ 33 (~R$ 180) e backup US$ 5 (~R$ 28).</span></div>
+</section>
+
+<!-- 10 · Investimento -->
+<section class="slide" data-n="10">
+  <p class="kicker">Critério 4 · Viabilidade econômica <span class="w">peso 1</span></p>
+  <h2>Investimento e disponibilidade</h2>
+  <div class="inv">
+    <div class="card lines">
+      <div class="line"><div class="v">R$ 72 mil<small>~480 h · 3 meses</small></div><div><h4>Desenvolvimento e integração</h4><p>Integração com as bases do CAU/SP, login por fiscal, fontes e regras ajustadas com os fiscais</p></div></div>
+      <div class="line"><div class="v">R$ 8 mil<small>90 dias</small></div><div><h4>Nuvem e IA</h4><p>Servidor, banco, evidências e a IA dos trechos lidos</p></div></div>
+      <div class="line"><div class="v">R$ 10 mil<small>uso diário</small></div><div><h4>Treinamento, acompanhamento e relatório</h4><p>Treino dos fiscais, ajustes semanais de regras e pesos, relatório final</p></div></div>
+      <div class="line"><div class="v">R$ 5 mil<small>reserva</small></div><div><h4>Imprevistos</h4><p>Fonte, formato de base ou ajuste que aparecer no caminho</p></div></div>
+      <div class="line total"><div class="v">R$ 95 mil</div><div><h4>Total da PoC, com impostos</h4></div></div>
+    </div>
+    <div class="card avail"><h3>DISPONIBILIDADE</h3>
+      <div class="bar"><span class="tick l"><b>26/04</b> início</span><span class="tick" style="left:48%"><b>junho</b> fiscais usando</span><span class="tick r"><b>26/07/2027</b></span><div class="use"></div></div>
+      <div class="legend"><span><i class="g"></i>montagem e integração</span><span><i></i>uso diário pelos fiscais</span></div>
+      <ul><li>Desde o 1º dia: coleta diária, fila, regras e evidência</li><li>Até junho: bases do CAU/SP e login por fiscal</li><li>De junho a 26/07/2027: fiscais usando no dia a dia</li></ul>
+      <div class="pay"><div><b>30% · R$ 28.500</b>na Ordem de Início</div><div><b>35% · R$ 33.250</b>perto do dia 45</div><div><b>35% · R$ 33.250</b>no relatório final</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · Economia -->
+<section class="slide" data-n="11">
+  <p class="kicker">Critério 5 · Economia para o CAU/SP <span class="w">peso 1</span></p>
+  <h2>O que o fiscal ganha</h2>
+  <div class="eco3">
+    <div class="card"><div class="tag">Busca</div><div class="num">Fila diária priorizada</div><p class="cap">A busca que hoje é feita à mão, perfil por perfil, chega pronta e em ordem de prioridade.</p><ul class="calc"><li><span>Hoje</span><b>espera a denúncia</b></li><li><span>Com o Monitor</span><b>coleta todo dia</b></li></ul></div>
+    <div class="card"><div class="tag">Processo</div><div class="num">Pronto pra abrir</div><p class="cap">Cada indício chega com o que o processo pede.</p><ul class="calc"><li><span>Evidência</span><b>data e hash</b></li><li><span>Consulta ao cadastro</span><b>com link</b></li><li><span>Possível responsável</span><b>com fonte</b></li></ul></div>
+    <div class="card"><div class="tag">Padrão</div><div class="num">1 régua pra todos</div><p class="cap">Mesmos critérios e pesos em todo indício, definidos pelo CAU/SP.</p><ul class="calc"><li><span>Regra e norma</span><b>auditável</b></li><li><span>Estado de cada indício</span><b>histórico</b></li></ul></div>
+  </div>
+  <div class="foot"><span class="src">O tempo economizado é medido durante a PoC e entra no relatório final.</span></div>
+</section>
+
+<!-- 12 · Quem sou -->
+<section class="slide" data-n="12">
+  <p class="kicker">Quem sou</p>
+  <h2 style="margin-bottom:40px">João Flores</h2>
+  <div class="card person">
+    <h3>Engenheiro de software há mais de 7 anos</h3>
+    <p class="role">Formado na UNICAMP · São Paulo/SP</p>
+    <div class="chips"><span class="chip">PicPay</span><span class="chip">Itaú</span><span class="chip">Magalu</span><span class="chip">Instituto Eldorado</span></div>
+    <ul>
+      <li>Produtos digitais em banco, pagamentos e varejo</li>
+      <li>Automação com dados públicos e leitura de documentos com IA</li>
+      <li>Eu mesmo construo e acompanho o sistema com a fiscalização</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 13 · Obrigado -->
+<section class="slide s-title" data-n="13">
+  <div class="logo"><i></i></div>
+  <h1>Obrigado</h1>
+  <p class="sub">Monitor do Exercício Profissional em Ambientes Digitais<br>InovaCAU/SP · Desafio 1</p>
+  <div class="url">gambitstudiotech.com/fiscalizacao-documentos/monitor</div>
+</section>
+
+</div>
+<div class="nav">← → para trocar · F para tela cheia</div>
+<script>
+// Deck navigation: arrows/click to move, F for fullscreen, #n deep link.
+const slides=[...document.querySelectorAll('.slide')];
+let i=0;
+function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080);document.getElementById('stage').style.transform=`translate(-50%,-50%) scale(${s})`}
+function show(n){i=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,k)=>s.classList.toggle('on',k===i));history.replaceState(null,'','#'+slides[i].dataset.n)}
+addEventListener('resize',fit);
+addEventListener('keydown',e=>{
+  if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();show(i+1)}
+  else if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();show(i-1)}
+  else if(e.key==='Home')show(0);else if(e.key==='End')show(slides.length-1);
+  else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+});
+addEventListener('click',e=>show(i+(e.clientX>innerWidth/3?1:-1)));
+fit();
+const h=location.hash.slice(1);const k=slides.findIndex(s=>s.dataset.n===h);show(k>=0?k:0);
+</script>
+</body>
+</html>
