@@ -1,0 +1,2306 @@
+{
+ "gerado_em": "2026-12-16T17:27:10-03:00",
+ "metodo": "apply_rules.py: regex sobre a ficha (stand-in da leitura por IA nas regras que pedem leitura) + consultas reais em lookups.py (busca pública do CAU, PNCP). Estados das consultas: ok / not_found / not_verified; not_verified nunca conta como não encontrado.",
+ "aviso": "Indícios a verificar pela fiscalização (TR 4.3.2). Nada aqui é prova de infração.",
+ "resumo": {
+  "d1_casos": 15,
+  "d2_casos": 12,
+  "d1_disparos_por_regra": {
+   "D1-01": 3,
+   "D1-06": 3,
+   "D1-07": 4,
+   "D1-09": 11,
+   "D1-10": 3,
+   "D1-11": 2,
+   "D1-12": 1,
+   "D1-14": 11,
+   "D1-15": 13
+  },
+  "d2_disparos_por_regra": {
+   "D2-01": 8,
+   "D2-02": 2,
+   "D2-03": 3,
+   "D2-04": 2,
+   "D2-05": 8,
+   "D2-06": 2,
+   "D2-07": 6,
+   "D2-08": 1,
+   "D2-14": 1
+  },
+  "consultas": {
+   "cau_busca_publica:not_found": 9,
+   "cau_busca_publica:ok": 4,
+   "d2.pncp_compra:ok": 12,
+   "d2.pncp_resultado:not_found": 10,
+   "d2.pncp_resultado:ok": 2,
+   "d2.cau_busca_publica:not_found": 2
+  }
+ },
+ "d1": [
+  {
+   "caso": "D1-001",
+   "fonte": "Meta Ads (biblioteca publica de anuncios)",
+   "tipo_indicio_amostra": "empresa_sem_registro",
+   "regras_disparadas": [
+    "D1-09",
+    "D1-10",
+    "D1-14",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Projeto arquitetonico 2D/3D + estrutural + eletrico/hidraulico + aprovacao na prefeitura, vinculado a construcao"
+    },
+    {
+     "regra": "D1-10",
+     "campo": "sinais",
+     "evidencia": "construtora/incorporadora sem arquiteto ou RT nomeado"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "3 anuncios ativos (Meta)"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Capital SP (DDD 11), atende litoral e interior"
+    }
+   ],
+   "consultas_reais": [],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-002",
+   "fonte": "Meta Ads (biblioteca publica de anuncios)",
+   "tipo_indicio_amostra": "empresa_sem_registro",
+   "regras_disparadas": [
+    "D1-07",
+    "D1-09",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-07",
+     "campo": "anunciante+cau_busca_publica",
+     "evidencia": "razão/nome 'Avante Arquitetura e Regularizacao Imobiliaria' com termo de arquitetura; busca pública PJ: não encontrado"
+    },
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Regularizacao pela anistia de SP: projeto e protocolo na prefeitura"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Capital SP"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Avante Arquitetura e Regularizacao Imobiliaria",
+     "estado": "not_found",
+     "detalhe": "",
+     "registros": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-003",
+   "fonte": "Marketplace de servicos (perfil de prestador)",
+   "tipo_indicio_amostra": "empresa_sem_registro",
+   "regras_disparadas": [
+    "D1-09",
+    "D1-10",
+    "D1-14",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Arquitetura, construcao e reformas (\"solucoes completas em arquitetura\")"
+    },
+    {
+     "regra": "D1-10",
+     "campo": "sinais",
+     "evidencia": "construtora vende arquitetura"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "9 contratacoes"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Capital SP, Zona Sul"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Construtora Mundial Quality",
+     "estado": "not_found",
+     "detalhe": "",
+     "registros": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-004",
+   "fonte": "Meta Ads (biblioteca publica de anuncios)",
+   "tipo_indicio_amostra": "empresa_sem_registro",
+   "regras_disparadas": [
+    "D1-07",
+    "D1-14",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-07",
+     "campo": "anunciante+cau_busca_publica",
+     "evidencia": "razão/nome 'Arqanc Arquitetura' com termo de arquitetura; busca pública PJ: não encontrado"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "anuncio ativo desde mai/2026"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Grande SP (DDD 11)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Arqanc Arquitetura",
+     "estado": "not_found",
+     "detalhe": "",
+     "registros": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-005",
+   "fonte": "Marketplace de servicos (perfil de prestador)",
+   "tipo_indicio_amostra": "exercicio_ilegal",
+   "regras_disparadas": [
+    "D1-09",
+    "D1-14",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Projeto executivo (planta baixa, eletrica, iluminacao) e projetos 3D"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "13 contratacoes"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Capital SP, Zona Oeste"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Arquitetura Engenharia Interiores",
+     "estado": "not_found",
+     "detalhe": "",
+     "registros": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-02/D1-07",
+     "motivo": "nome genérico 'Arquitetura Engenharia Interiores': a busca não identifica ninguém; precisa CNPJ, perfil ou base do CAU/SP"
+    },
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-006",
+   "fonte": "Marketplace de servicos (perfil de prestador)",
+   "tipo_indicio_amostra": "exercicio_ilegal",
+   "regras_disparadas": [
+    "D1-09",
+    "D1-14",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Projeto arquitetonico com instalacoes eletricas e hidraulicas, interiores, paisagismo, acompanhamento de obra"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "14 contratacoes"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Barueri (Alphaville)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Arquitetura E Interiores",
+     "estado": "ok",
+     "detalhe": "",
+     "registros": [
+      [
+       "aiana Arquitetura e Interiores",
+       "67.315.745/0001-10",
+       "ATIVO"
+      ],
+      [
+       "AL ARQUITETURA E INTERIORES LTDA",
+       "70.279.629/0001-06",
+       "ATIVO"
+      ],
+      [
+       "AMA Studio de Arquitetura e Interiores",
+       "40.882.654/0001-00",
+       "ATIVO"
+      ],
+      [
+       "Anna Beatriz Arquitetura e Interiores",
+       "64.974.030/0001-81",
+       "ATIVO"
+      ],
+      [
+       "Aresta arquitetura e interiores",
+       "47.380.251/0001-02",
+       "ATIVO"
+      ]
+     ]
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-02/D1-07",
+     "motivo": "nome genérico 'Arquitetura E Interiores': a busca não identifica ninguém; precisa CNPJ, perfil ou base do CAU/SP"
+    },
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-007",
+   "fonte": "Marketplace de servicos (perfil de prestador)",
+   "tipo_indicio_amostra": "uso_indevido_titulo",
+   "regras_disparadas": [
+    "D1-01",
+    "D1-09",
+    "D1-14",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-01",
+     "campo": "sinais",
+     "evidencia": "avaliacoes chamam o prestador de \"Arquiteto\""
+    },
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Projetos residenciais/comerciais, regularizacao de imoveis, laudos"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "5 contratacoes"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Santo Andre (ABC)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Projeto Unico",
+     "estado": "not_found",
+     "detalhe": "",
+     "registros": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-008",
+   "fonte": "Marketplace de servicos (perfil de prestador)",
+   "tipo_indicio_amostra": "empresa_sem_registro",
+   "regras_disparadas": [
+    "D1-06",
+    "D1-09",
+    "D1-10",
+    "D1-14",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-06",
+     "campo": "sinais",
+     "evidencia": "cita \"arq.\" so com primeiro nome, sem numero"
+    },
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Obra completa \"desde a aprovacao em orgaos competentes\""
+    },
+    {
+     "regra": "D1-10",
+     "campo": "sinais",
+     "evidencia": "construtora ME cuida da aprovacao"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "1 contratacao"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Sao Bernardo do Campo (ABC)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Construtora",
+     "estado": "ok",
+     "detalhe": "",
+     "registros": [
+      [
+       "2D construtora e incorporadora",
+       "35.764.001/0001-97",
+       "ATIVO"
+      ],
+      [
+       "ADX Construtora",
+       "62.718.633/0001-97",
+       "ATIVO"
+      ],
+      [
+       "AK MAR CONSTRUTORA E INCORPORADORA LTDA",
+       "45.097.665/0001-01",
+       "ATIVO"
+      ],
+      [
+       "BW CONSTRUTORA E INCORPORADORA LTDA",
+       "13.365.586/0001-30",
+       "ATIVO"
+      ],
+      [
+       "CLETAM CONSTRUTORA E INCORPORADORA EIRELI",
+       "12.240.539/0001-05",
+       "ATIVO"
+      ]
+     ]
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-02/D1-07",
+     "motivo": "nome genérico 'Construtora': a busca não identifica ninguém; precisa CNPJ, perfil ou base do CAU/SP"
+    },
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-009",
+   "fonte": "Marketplace de servicos (perfil de prestador)",
+   "tipo_indicio_amostra": "uso_indevido_titulo",
+   "regras_disparadas": [
+    "D1-01",
+    "D1-06",
+    "D1-07",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-01",
+     "campo": "sinais",
+     "evidencia": "afirma CAU ativo sem informar numero ou nome"
+    },
+    {
+     "regra": "D1-06",
+     "campo": "sinais",
+     "evidencia": "afirma CAU ativo sem informar numero ou nome"
+    },
+    {
+     "regra": "D1-07",
+     "campo": "anunciante+cau_busca_publica",
+     "evidencia": "razão/nome 'Artpix Arquitetura' com termo de arquitetura; busca pública PJ: não encontrado"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Jundiai"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Artpix Arquitetura",
+     "estado": "not_found",
+     "detalhe": "",
+     "registros": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-010",
+   "fonte": "Marketplace de servicos (perfil de prestador)",
+   "tipo_indicio_amostra": "uso_indevido_titulo",
+   "regras_disparadas": [
+    "D1-01",
+    "D1-14",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-01",
+     "campo": "sinais",
+     "evidencia": "titulo usado como nome do perfil"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "3 contratacoes"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Ribeirao Preto"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Arquiteto E Urbanista",
+     "estado": "not_found",
+     "detalhe": "",
+     "registros": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-02/D1-07",
+     "motivo": "nome genérico 'Arquiteto E Urbanista': a busca não identifica ninguém; precisa CNPJ, perfil ou base do CAU/SP"
+    },
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-011",
+   "fonte": "Marketplace de servicos (perfil de prestador)",
+   "tipo_indicio_amostra": "exercicio_ilegal",
+   "regras_disparadas": [
+    "D1-06",
+    "D1-09",
+    "D1-14",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-06",
+     "campo": "sinais",
+     "evidencia": "diz \"formados em arquitetura\" sem nome"
+    },
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Projeto de arquitetura e interiores, gerenciamento"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "10 contratacoes"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Maua (ABC)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Arquitetura Interiores",
+     "estado": "ok",
+     "detalhe": "",
+     "registros": [
+      [
+       "aiana Arquitetura e Interiores",
+       "67.315.745/0001-10",
+       "ATIVO"
+      ],
+      [
+       "AL ARQUITETURA E INTERIORES LTDA",
+       "70.279.629/0001-06",
+       "ATIVO"
+      ],
+      [
+       "AMA Studio de Arquitetura e Interiores",
+       "40.882.654/0001-00",
+       "ATIVO"
+      ],
+      [
+       "Anna Beatriz Arquitetura e Interiores",
+       "64.974.030/0001-81",
+       "ATIVO"
+      ],
+      [
+       "Aresta arquitetura e interiores",
+       "47.380.251/0001-02",
+       "ATIVO"
+      ]
+     ]
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-02/D1-07",
+     "motivo": "nome genérico 'Arquitetura Interiores': a busca não identifica ninguém; precisa CNPJ, perfil ou base do CAU/SP"
+    },
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-012",
+   "fonte": "Marketplace de produtos digitais",
+   "tipo_indicio_amostra": "servico_sem_rt",
+   "regras_disparadas": [
+    "D1-09",
+    "D1-11"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Planta pronta (casa 33 m2, DWG/SKP/PDF) por R$ 80"
+    },
+    {
+     "regra": "D1-11",
+     "campo": "servico_anunciado",
+     "evidencia": "Planta pronta (casa 33 m2, DWG/SKP/PDF) por R$ 80"
+    }
+   ],
+   "consultas_reais": [],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-013",
+   "fonte": "Meta Ads (biblioteca publica de anuncios)",
+   "tipo_indicio_amostra": "servico_sem_rt",
+   "regras_disparadas": [
+    "D1-09",
+    "D1-11",
+    "D1-14"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Pacote de 30 projetos prontos de area gourmet (plantas, eletrico, hidraulico)"
+    },
+    {
+     "regra": "D1-11",
+     "campo": "servico_anunciado",
+     "evidencia": "Pacote de 30 projetos prontos de area gourmet (plantas, eletrico, hidraulico)"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "anuncio ativo desde out/2026"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Ana Santos",
+     "estado": "ok",
+     "detalhe": "",
+     "registros": [
+      [
+       "Ana Beatriz Santos",
+       "A317664-9",
+       "ATIVO"
+      ],
+      [
+       "Ana Almara Santos De Oliveira",
+       "A208714-6",
+       "INTERROMPIDO"
+      ],
+      [
+       "Ana Amelia Lessa Santos Mendonca",
+       "A200915-3",
+       "INTERROMPIDO"
+      ],
+      [
+       "Ana Angelica Megiani de Paula Santos",
+       "A118039-8",
+       "ATIVO"
+      ],
+      [
+       "Ana Beatriz Barros Santos",
+       "A334240-9",
+       "ATIVO"
+      ]
+     ]
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-014",
+   "fonte": "Marketplace de servicos (perfil de prestador)",
+   "tipo_indicio_amostra": "outro",
+   "regras_disparadas": [
+    "D1-12",
+    "D1-14",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-12",
+     "campo": "sinais",
+     "evidencia": "designer de interiores oferece \"projetos executivos\" e obra"
+    },
+    {
+     "regra": "D1-14",
+     "campo": "alcance/sinais",
+     "evidencia": "8 contratacoes"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Ribeirao Preto"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Rafael Tosetti Designer de Interiores",
+     "estado": "not_found",
+     "detalhe": "",
+     "registros": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  },
+  {
+   "caso": "D1-015",
+   "fonte": "Meta Ads (biblioteca publica de anuncios)",
+   "tipo_indicio_amostra": "empresa_sem_registro",
+   "regras_disparadas": [
+    "D1-07",
+    "D1-09",
+    "D1-15"
+   ],
+   "evidencias": [
+    {
+     "regra": "D1-07",
+     "campo": "anunciante+cau_busca_publica",
+     "evidencia": "razão/nome 'Spaco Criativo Arquitetura e Engenharia' com termo de arquitetura; busca pública PJ: não encontrado"
+    },
+    {
+     "regra": "D1-09",
+     "campo": "servico_anunciado+sinais",
+     "evidencia": "Regularizacao pela anistia de Guarulhos, \"do inicio ao fim\", em parceria com imobiliaria"
+    },
+    {
+     "regra": "D1-15",
+     "campo": "municipio_regiao",
+     "evidencia": "Guarulhos"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "Spaco Criativo Arquitetura e Engenharia",
+     "estado": "not_found",
+     "detalhe": "",
+     "registros": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D1-04",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-05",
+     "motivo": "o anúncio não cita número CAU"
+    },
+    {
+     "regra": "D1-08",
+     "motivo": "o anúncio não mostra CNPJ"
+    },
+    {
+     "regra": "D1-13",
+     "motivo": "o anúncio não mostra domínio .br"
+    },
+    {
+     "regra": "D1-18",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D1-19",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D1-20",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D1-21",
+     "motivo": "precisa da base de PJ do CAU/SP (nome fantasia)"
+    }
+   ]
+  }
+ ],
+ "d2": [
+  {
+   "caso": "D2-caso-01",
+   "orgao": "Município de Mairiporã",
+   "pncp": "https://pncp.gov.br/app/editais/46523163000150/2026/257",
+   "regra_checklist_original": "1 - habilitação exige só CREA",
+   "regras_disparadas": [
+    "D2-01",
+    "D2-03",
+    "D2-05",
+    "D2-07",
+    "D2-08"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital 9.8.1 p.15: Certidão de registro no CREA em nome da licitante e certidão de registro no CREA em nome do responsável técnico. Para efeito de assinatura de Contrato, tanto o responsável técnico quanto a empresa licitante deverão apres"
+    },
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital 9.8.4 p.15: Certidões de Acervo Operacionais – CAO emitida pelo CREA (Resolução CONFEA nº 1.137/2023)"
+    },
+    {
+     "regra": "D2-03",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital 9.8.4 p.15: Certidões de Acervo Operacionais – CAO emitida pelo CREA (Resolução CONFEA nº 1.137/2023)"
+    },
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital 21.12 p.28: registro do Contrato junto ao CREA/SP"
+    },
+    {
+     "regra": "D2-05",
+     "campo": "contraponto",
+     "evidencia": "aceita em Edital 9.8.2: profissional de nível superior ( Arquiteto ou Engenheiro ), devidamente registrado na entidade profissional competente, (CAU/SP ou CREA/SP)"
+    },
+    {
+     "regra": "D2-08",
+     "campo": "historico",
+     "evidencia": "Mesmo objeto já licitado como CE 017/2026 (processo 21057/2026, R$ 34.940.209,78, https://pncp.gov.br/app/editais/46523163000150/2026/247), hoje Revogada; o edital republicado em 16/12/2026 repete as mesmas cláusulas 9.8.1 e 9.8.4."
+    },
+    {
+     "regra": "D2-07",
+     "campo": "pncp.dataEncerramentoProposta",
+     "evidencia": "abertura 2027-02-23T10:00:00; impugnação (art. 164) até 2027-02-18 (Divulgada no PNCP)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "46523163000150/2026/257",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2027-02-23T10:00:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "46523163000150/2026/257/item 1",
+     "estado": "not_found",
+     "detalhe": "sem resultado publicado",
+     "vencedores": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "sem resultado publicado no PNCP"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-02",
+   "orgao": "Prefeitura de São Paulo - Secretaria Municipal de Esportes e Lazer (SEME)",
+   "pncp": "https://pncp.gov.br/app/editais/46392122000171/2027/14",
+   "regra_checklist_original": "1 - RT 'engenheiro civil' e PJ no CREA",
+   "regras_disparadas": [
+    "D2-01",
+    "D2-02",
+    "D2-05",
+    "D2-07"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-02",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital (nº 14) 6.3 p.7: A visita técnica ao local das obras será realizada diretamente pelos licitantes, na pessoa do responsável técnico da empresa (ENGENHEIRO CIVIL)"
+    },
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital (nº 14) 6.3/6.4 p.7-8: Registro de Pessoa Jurídica no CREA, comprovando sua condição técnica e, a comprovação do vinculo com a empresa licitante"
+    },
+    {
+     "regra": "D2-02",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital (nº 13 e nº 9) 6.3 p.7 e 9: na pessoa do responsável técnico da empresa (ENGENHEIRO CIVIL)"
+    },
+    {
+     "regra": "D2-05",
+     "campo": "contraponto",
+     "evidencia": "aceita em Edital (nº 14) 10.12.4.3: Certidão(ões) ou Atestado(s) regularmente emitidos pelo conselho profissional competente"
+    },
+    {
+     "regra": "D2-07",
+     "campo": "pncp.dataEncerramentoProposta",
+     "evidencia": "abertura 2027-02-12T11:00:00; impugnação (art. 164) até 2027-02-09 (Divulgada no PNCP)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "46392122000171/2027/14",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2027-02-12T11:00:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "46392122000171/2027/14/item 1",
+     "estado": "not_found",
+     "detalhe": "sem resultado publicado",
+     "vencedores": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "sem resultado publicado no PNCP"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-03",
+   "orgao": "Município de Iguape",
+   "pncp": "https://pncp.gov.br/app/editais/45550167000164/2026/805",
+   "regra_checklist_original": "1 - habilitação exige só CREA (centro histórico)",
+   "regras_disparadas": [
+    "D2-01"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital 15.8.5.1 p.19: Registro ou inscrição da empresa, no Conselho Regional de Engenharia e Agronomia - CREA da região"
+    },
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital 15.8.5.4 p.19: Registro ou inscrição do profissional, no Conselho Regional de Engenharia e Agronomia - CREA"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "45550167000164/2026/805",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2026-11-11T08:00:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "45550167000164/2026/805/item 1",
+     "estado": "not_found",
+     "detalhe": "sem resultado publicado",
+     "vencedores": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "sem resultado publicado no PNCP"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-04",
+   "orgao": "Secretaria de Infraestrutura e Meio Ambiente do Estado de SP - Fundação Florestal",
+   "pncp": "https://pncp.gov.br/app/editais/56089790000188/2026/318",
+   "regra_checklist_original": "1 - TR exige só CREA/CRT (bem tombado)",
+   "regras_disparadas": [
+    "D2-01",
+    "D2-05",
+    "D2-14"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Termo de Referência 8.28 p.32: Comprovante de registro ou inscrição da EMPRESA LICITANTE junto ao CREA (Conselho Regional de Engenharia e Agronomia) ou CRT (Conselho Regional dos Técnicos Industriais)"
+    },
+    {
+     "regra": "D2-05",
+     "campo": "contraponto",
+     "evidencia": "aceita em Edital 14.2.1.5.3: CREA ou ... CAU (e TR p.35: 'CREA/CAU')"
+    },
+    {
+     "regra": "D2-14",
+     "campo": "pncp_resultado+cau_busca_publica",
+     "evidencia": "CHG ENGENHARIA E CONSTRUCOES LTDA (08698415000192) venceu 'Execução de obras de reforma, conservação e restauro da Igreja Santo Antônio dos Eucaliptos e do Sanitário Público da Fl' e não está no CAU"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "56089790000188/2026/318",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2026-11-23T09:00:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "56089790000188/2026/318/item 1",
+     "estado": "ok",
+     "detalhe": "",
+     "vencedores": [
+      [
+       "CHG ENGENHARIA E CONSTRUCOES LTDA",
+       "08698415000192"
+      ]
+     ]
+    },
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "08698415000192",
+     "estado": "not_found",
+     "detalhe": "CNPJ sem registro PJ no CAU"
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-05",
+   "orgao": "Município de São José dos Campos",
+   "pncp": "https://pncp.gov.br/app/editais/46643466000106/2026/1171",
+   "regra_checklist_original": "1/2 - memorial exige engenheiro civil e ART (restauro)",
+   "regras_disparadas": [
+    "D2-02",
+    "D2-04",
+    "D2-05"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-02",
+     "campo": "evidencias.trecho",
+     "evidencia": "Memorial descritivo (anexo do edital) - p.69: A supervisão dos trabalhos, tanto da FISCALIZAÇÃO como da CONTRATADA, deverá estar sempre a cargo de um engenheiro civil, devidamente habilitado e registrado no CREA-SP."
+    },
+    {
+     "regra": "D2-02",
+     "campo": "evidencias.trecho",
+     "evidencia": "Memorial descritivo (anexo do edital) - p.82: Todos os documentos técnicos (Laudos, Projetos, ART) deverão ser emitidos por engenheiro civil registrado no CREA, com a devida ART de autoria dos projetos e laudos."
+    },
+    {
+     "regra": "D2-04",
+     "campo": "evidencias.trecho",
+     "evidencia": "Memorial descritivo (anexo do edital) - p.82: Todos os documentos técnicos (Laudos, Projetos, ART) deverão ser emitidos por engenheiro civil registrado no CREA, com a devida ART de autoria dos projetos e laudos."
+    },
+    {
+     "regra": "D2-05",
+     "campo": "contraponto",
+     "evidencia": "aceita em Edital 12.2.4.1: aceita registro no CREA ou no CAU"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "46643466000106/2026/1171",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2026-12-14T08:30:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "46643466000106/2026/1171/item 1",
+     "estado": "not_found",
+     "detalhe": "sem resultado publicado",
+     "vencedores": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "sem resultado publicado no PNCP"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-06",
+   "orgao": "Município de Jacareí",
+   "pncp": "https://pncp.gov.br/app/editais/46694139000183/2026/1010",
+   "regra_checklist_original": "3 - acervo só por CAT do CREA",
+   "regras_disparadas": [
+    "D2-01",
+    "D2-03",
+    "D2-05",
+    "D2-07"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital (duas versões publicadas) 9.6.4 p.101: Certidão expedida pelo CREA constando a CAT devidamente averbada em nome do profissional responsável"
+    },
+    {
+     "regra": "D2-03",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital (duas versões publicadas) 9.6.4 p.101: Certidão expedida pelo CREA constando a CAT devidamente averbada em nome do profissional responsável"
+    },
+    {
+     "regra": "D2-05",
+     "campo": "contraponto",
+     "evidencia": "aceita em Edital 9.6.1: aceita registro no CREA ou no CAU"
+    },
+    {
+     "regra": "D2-07",
+     "campo": "pncp.dataEncerramentoProposta",
+     "evidencia": "abertura 2027-01-14T09:29:00; impugnação (art. 164) até 2027-01-11 (Divulgada no PNCP)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "46694139000183/2026/1010",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2027-01-14T09:29:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "46694139000183/2026/1010/item 1",
+     "estado": "not_found",
+     "detalhe": "sem resultado publicado",
+     "vencedores": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "sem resultado publicado no PNCP"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-07",
+   "orgao": "Câmara Municipal de Caraguatatuba",
+   "pncp": "https://pncp.gov.br/app/editais/50444108000141/2026/37",
+   "regra_checklist_original": "1 - empresa só no CREA (contratação integrada com projeto)",
+   "regras_disparadas": [
+    "D2-01",
+    "D2-07"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital/TR 10.3.4.1.7 p.106: registro e regularidade da empresa junto ao Conselho Regional de Engenharia e Agronomia – CREA"
+    },
+    {
+     "regra": "D2-07",
+     "campo": "pncp.dataEncerramentoProposta",
+     "evidencia": "abertura 2026-12-24T00:00:00; impugnação (art. 164) até 2026-12-21 (Divulgada no PNCP)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "50444108000141/2026/37",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2026-12-24T00:00:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "50444108000141/2026/37/item 1",
+     "estado": "not_found",
+     "detalhe": "sem resultado publicado",
+     "vencedores": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "sem resultado publicado no PNCP"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-08",
+   "orgao": "Prefeitura de São Paulo - Subprefeitura São Mateus",
+   "pncp": "https://pncp.gov.br/app/editais/05639268000191/2026/20",
+   "regra_checklist_original": "3 - RT arquiteto aceito, mas PJ só no CREA",
+   "regras_disparadas": [
+    "D2-01",
+    "D2-05"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital 3.3.4 p.8: ENGENHEIRO CIVIL E/OU ARQUITETO ... Certidão de Registro de Pessoa Jurídica no CREA"
+    },
+    {
+     "regra": "D2-05",
+     "campo": "contraponto",
+     "evidencia": "aceita em Edital 9.2.4.1: CREA/CONFEA e/ou Conselho competente"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "05639268000191/2026/20",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2026-12-10T09:00:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "05639268000191/2026/20/item 1",
+     "estado": "not_found",
+     "detalhe": "sem resultado publicado",
+     "vencedores": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "sem resultado publicado no PNCP"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-09",
+   "orgao": "Câmara Municipal de Ribeirão Preto",
+   "pncp": "https://pncp.gov.br/app/editais/49217383000143/2027/1",
+   "regra_checklist_original": "3 - documento-chave fora do PNCP (restauro de fachada)",
+   "regras_disparadas": [
+    "D2-06"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-06",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital 8.1 p.None: nos documentos previstos no Termo de Referência (arquivo apartado disponibilizado no site)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "49217383000143/2027/1",
+     "estado": "ok",
+     "situacao": "Suspensa",
+     "dataEncerramentoProposta": "2026-12-08T10:30:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "49217383000143/2027/1/item 1",
+     "estado": "not_found",
+     "detalhe": "sem resultado publicado",
+     "vencedores": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "sem resultado publicado no PNCP"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-10",
+   "orgao": "Município de Mauá",
+   "pncp": "https://pncp.gov.br/app/editais/46522959000198/2026/127",
+   "regra_checklist_original": "3 - documento-chave fora do PNCP (REURB)",
+   "regras_disparadas": [
+    "D2-06",
+    "D2-07"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-06",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital qualificação técnica p.None: remete ao Termo de Referência (Anexo V), que não consta dos arquivos do PNCP"
+    },
+    {
+     "regra": "D2-07",
+     "campo": "pncp.dataEncerramentoProposta",
+     "evidencia": "abertura 2027-01-12T13:50:00; impugnação (art. 164) até 2027-01-07 (Divulgada no PNCP)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "46522959000198/2026/127",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2027-01-12T13:50:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "46522959000198/2026/127/item 1",
+     "estado": "not_found",
+     "detalhe": "sem resultado publicado",
+     "vencedores": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "sem resultado publicado no PNCP"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-11",
+   "orgao": "Município de Serra Negra",
+   "pncp": "https://pncp.gov.br/app/editais/44847663000111/2026/829",
+   "regra_checklist_original": "2 - contrato exige ART do CREA-SP (escadão urbano)",
+   "regras_disparadas": [
+    "D2-04",
+    "D2-05"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-04",
+     "campo": "evidencias.trecho",
+     "evidencia": "Especificação técnica c) p.3: Fornecer à CONTRATANTE... uma via quitada da ART - Anotação de Responsabilidade Técnica, formalizada pelo CREA-SP., sob pena de rescisão do contrato"
+    },
+    {
+     "regra": "D2-05",
+     "campo": "contraponto",
+     "evidencia": "aceita em Edital qualificação técnica: aceita CREA ou CAU (Súmula 24 TCE/SP)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "44847663000111/2026/829",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2026-10-06T08:59:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "44847663000111/2026/829/item 1",
+     "estado": "ok",
+     "detalhe": "",
+     "vencedores": [
+      [
+       "MSB CONSTRUÇÕES LTDA",
+       "41183042000192"
+      ]
+     ]
+    },
+    {
+     "fonte": "cau_busca_publica",
+     "termo": "41183042000192",
+     "estado": "not_found",
+     "detalhe": "CNPJ sem registro PJ no CAU"
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "MSB CONSTRUÇÕES LTDA não está no CAU, mas o objeto é execução de obra (área compartilhada): conferir RT ou registro no CREA"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  },
+  {
+   "caso": "D2-caso-12",
+   "orgao": "Município de Guaratinguetá",
+   "pncp": "https://pncp.gov.br/app/editais/46680500000112/2026/406",
+   "regra_checklist_original": "3 - inconsistências menores (projeto de restauro)",
+   "regras_disparadas": [
+    "D2-01",
+    "D2-03",
+    "D2-05",
+    "D2-07"
+   ],
+   "evidencias": [
+    {
+     "regra": "D2-01",
+     "campo": "evidencias.trecho",
+     "evidencia": "Termo de Referência - p.38: número de registro no CREA"
+    },
+    {
+     "regra": "D2-03",
+     "campo": "evidencias.trecho",
+     "evidencia": "Edital - p.63: CATs necessariamente em nome da licitante"
+    },
+    {
+     "regra": "D2-05",
+     "campo": "contraponto",
+     "evidencia": "aceita em Edital qualificação técnica: aceita CREA ou CAU; equipe com Arquiteto Especialista em Restauro"
+    },
+    {
+     "regra": "D2-07",
+     "campo": "pncp.dataEncerramentoProposta",
+     "evidencia": "abertura 2027-01-08T08:59:00; impugnação (art. 164) até 2027-01-05 (Divulgada no PNCP)"
+    }
+   ],
+   "consultas_reais": [
+    {
+     "fonte": "pncp_compra",
+     "consulta": "46680500000112/2026/406",
+     "estado": "ok",
+     "situacao": "Divulgada no PNCP",
+     "dataEncerramentoProposta": "2027-01-08T08:59:00",
+     "detalhe": ""
+    },
+    {
+     "fonte": "pncp_resultado",
+     "consulta": "46680500000112/2026/406/item 1",
+     "estado": "not_found",
+     "detalhe": "sem resultado publicado",
+     "vencedores": []
+    }
+   ],
+   "nao_avaliadas": [
+    {
+     "regra": "D2-14",
+     "motivo": "sem resultado publicado no PNCP"
+    },
+    {
+     "regra": "D2-09",
+     "motivo": "o caso não traz RRT, placa ou declaração para conferir campos obrigatórios"
+    },
+    {
+     "regra": "D2-10",
+     "motivo": "o edital não cita número + código de RRT"
+    },
+    {
+     "regra": "D2-11",
+     "motivo": "sem RRT válido para comparar"
+    },
+    {
+     "regra": "D2-12",
+     "motivo": "o edital não nomeia profissional ou empresa contratada"
+    },
+    {
+     "regra": "D2-13",
+     "motivo": "sem CNPJ de PJ registrada no CAU no caso"
+    },
+    {
+     "regra": "D2-15",
+     "motivo": "precisa da base de RRT do CAU/SP"
+    },
+    {
+     "regra": "D2-16",
+     "motivo": "precisa da base de denúncias e processos do CAU/SP"
+    },
+    {
+     "regra": "D2-17",
+     "motivo": "precisa da base de PJ e RT do CAU/SP"
+    },
+    {
+     "regra": "D2-18",
+     "motivo": "sem RRT válido com datas"
+    }
+   ]
+  }
+ ]
+}
