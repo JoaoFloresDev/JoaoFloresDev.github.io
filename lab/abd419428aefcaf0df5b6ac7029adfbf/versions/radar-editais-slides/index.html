@@ -263,7 +263,7 @@ body:hover .nav{opacity:.8}
     </ul></div>
     <div class="side">
       <div class="card"><div class="shotmini crop"><img src="shots/d2_fila.jpg" alt="Fila de casos"></div></div>
-      <div class="card"><div class="shotmini"><img src="shots/d2_historico.jpg" alt="Histórico"></div></div>
+      <div class="card"><div class="shotmini crop"><img src="shots/d2_historico.jpg" alt="Histórico"></div></div>
       <div class="card links"><b>gambitstudiotech.com/fiscalizacao-documentos</b><br>Sistema · Bases · Documentação técnica</div>
     </div>
   </div>
@@ -286,7 +286,7 @@ body:hover .nav{opacity:.8}
   <p class="kicker">Critério 3 <span class="w">peso 2</span></p>
   <h2>Requisitos e custo de operação</h2>
   <div class="card"><table class="req"><thead><tr><th>Requisito</th><th>Como</th><th>Estimativa / mês</th></tr></thead><tbody>
-    <tr><td>IA nas análises<sup>1</sup></td><td>Claude Haiku: extração de cada documento, resumo e notificação sob demanda <span>· ~US$ 0,002 por documento</span></td><td>até R$ 30</td></tr>
+    <tr><td>IA nas análises<sup>1</sup></td><td>Claude Haiku: extração de cada documento, resumo e notificação sob demanda <span>· ~US$ 0,03 por documento, ~1.000 documentos/mês</span></td><td>R$ 170</td></tr>
     <tr><td>Servidor de análise</td><td>Recebe arquivos e e-mail, lê o texto, roda checklist e fila <span>· nuvem no Brasil</span></td><td>R$ 150</td></tr>
     <tr><td>Banco de dados</td><td>Casos, campos, decisões e histórico <span>· PostgreSQL gerenciado</span></td><td>US$ 33</td></tr>
     <tr><td>Arquivos</td><td>PDFs e fotos recebidos <span>· armazenamento com criptografia</span></td><td>R$ 20</td></tr>
@@ -294,13 +294,13 @@ body:hover .nav{opacity:.8}
     <tr><td>Domínio e certificado</td><td>Subdomínio do CAU/SP ou próprio</td><td>até R$ 4</td></tr>
     <tr><td>Backup</td><td>Diário, guardado 30 dias</td><td>US$ 5</td></tr>
     <tr><td>Bases do CAU/SP</td><td>Consulta direta, mediante autorização</td><td>sem custo extra</td></tr>
-    <tr class="tot"><td>Total</td><td></td><td>~R$ 430</td></tr>
+    <tr class="tot"><td>Total</td><td></td><td>~R$ 560</td></tr>
   </tbody></table></div>
   <div class="below">
-    <div class="card"><span class="big">~R$ 1.300</span>de operação nos 90 dias, com folga pra ~10 mil documentos analisados</div>
-    <div class="card"><b>Por que o Haiku</b><div class="models"><div><b>Haiku</b>mais barato que dá conta de extrair com trecho</div><div><b>Sonnet</b>~20× o custo, só se a extração errar</div><div><b>Script</b>tudo que é regra, conta e prioridade: custo zero</div></div></div>
+    <div class="card"><span class="big">~R$ 1.700</span>de operação nos 90 dias, com ~3.000 documentos analisados</div>
+    <div class="card"><b>Por que o Haiku</b><div class="models"><div><b>Haiku</b>mais barato que dá conta de extrair com trecho</div><div><b>Sonnet</b>~3× o custo, só se a extração errar</div><div><b>Script</b>tudo que é regra, conta e prioridade: custo zero</div></div></div>
   </div>
-  <div class="foot"><span class="src">1. ~20 mil tokens de entrada e ~1 mil de saída por documento, preço público da Anthropic, câmbio R$ 5,50.</span></div>
+  <div class="foot"><span class="src">1. ~20 mil tokens de entrada e ~1 mil de saída por documento, preço público do Claude Haiku, câmbio R$ 5,50. Dólar: banco US$ 33 e backup US$ 5.</span></div>
 </section>
 
 <!-- 10 · Investimento -->
