@@ -1,0 +1,464 @@
+{
+  "gerado_em": "2026-12-16",
+  "escopo": "PNCP, UF=SP, publicações de 17/09 a 16/12/2026, arquitetura e urbanismo",
+  "aviso": "Indícios a verificar pela fiscalização. Nenhum item afirma irregularidade; cada caso traz a cláusula literal para conferência no PNCP.",
+  "ressalva_juridica": "A Res. CAU/BR 51/2013 (atividades privativas) foi suspensa e declarada inconstitucional pela JF/SC (ACP 5015134-10.2013.404.7200/SC), e a Res. CAU/BR 210/2021 revogou parte dela. O STJ (decisão monocrática) reconheceu que engenheiros podem fazer projeto arquitetônico. Por isso os casos se apoiam na restrição à competição (CAU excluído onde a atividade é ao menos compartilhada), não em 'atividade privativa'.",
+  "total": 12,
+  "casos": [
+    {
+      "rank": 1,
+      "regra_checklist": "1 - habilitação exige só CREA",
+      "confianca": "alta",
+      "situacao": "ABERTO: propostas de 16/12/2026 a 23/02/2027 (janela de impugnação aberta)",
+      "orgao": "Município de Mairiporã",
+      "municipio": "Mairiporã",
+      "modalidade_numero": "Concorrência Eletrônica 021/2026",
+      "processo": "26856/2026",
+      "valor_estimado": 34954341.3,
+      "pncp": "https://pncp.gov.br/app/editais/46523163000150/2026/257",
+      "objeto": "Contratação semi-integrada: projeto executivo e execução de obra do Parque Público Multifuncional (Rod. Arão Sahm, SP-008, Rio Acima)",
+      "achado": "Registro da empresa e do responsável técnico exigido só no CREA; acervo operacional (CAO) só do CREA; registro do contrato junto ao CREA/SP. A mesma peça aceita arquiteto com CAU no item 9.8.2, o que deixa o edital contraditório.",
+      "evidencias": [
+        {
+          "documento": "Edital",
+          "pagina": 15,
+          "clausula": "9.8.1",
+          "trecho": "Certidão de registro no CREA em nome da licitante e certidão de registro no CREA em nome do responsável técnico. Para efeito de assinatura de Contrato, tanto o responsável técnico quanto a empresa licitante deverão apresentar registro no CREA/SP ou visto deste Órgão"
+        },
+        {
+          "documento": "Edital",
+          "pagina": 15,
+          "clausula": "9.8.4",
+          "trecho": "Certidões de Acervo Operacionais – CAO emitida pelo CREA (Resolução CONFEA nº 1.137/2023)"
+        },
+        {
+          "documento": "Edital",
+          "pagina": 28,
+          "clausula": "21.12",
+          "trecho": "registro do Contrato junto ao CREA/SP"
+        }
+      ],
+      "contraponto": {
+        "documento": "Edital",
+        "pagina": 15,
+        "clausula": "9.8.2",
+        "trecho": "profissional de nível superior ( Arquiteto ou Engenheiro ), devidamente registrado na entidade profissional competente, (CAU/SP ou CREA/SP)"
+      },
+      "historico": "Mesmo objeto já licitado como CE 017/2026 (processo 21057/2026, R$ 34.940.209,78, https://pncp.gov.br/app/editais/46523163000150/2026/247), hoje Revogada; o edital republicado em 16/12/2026 repete as mesmas cláusulas 9.8.1 e 9.8.4.",
+      "regra": [
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')",
+        "Lei 14.133/2021, art. 9º, I, a (cláusula que restrinja o caráter competitivo)",
+        "Lei 12.378/2010, art. 2º (atribuições do arquiteto e urbanista, incl. projeto, execução de obra e patrimônio)",
+        "Lei 14.133/2021, art. 164 (impugnação até 3 dias úteis antes da abertura do certame)"
+      ],
+      "proximo_passo": "Certame aberto: pedido de esclarecimento ou impugnação (art. 164) pedindo que 9.8.1 e 9.8.4 aceitem CAU/RRT e certidões do CAU, coerente com 9.8.2. Depois, na execução, conferir o RRT/ART do projeto executivo do parque.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 2,
+      "regra_checklist": "1 - RT 'engenheiro civil' e PJ no CREA",
+      "confianca": "média",
+      "situacao": "ABERTO: três concorrências com propostas até 01/02, 04/02 e 12/02/2027",
+      "orgao": "Prefeitura de São Paulo - Secretaria Municipal de Esportes e Lazer (SEME)",
+      "municipio": "São Paulo",
+      "modalidade_numero": "Concorrências Eletrônicas 9, 13 e 14 (2027)",
+      "processo": "6019.2024/0001794-5; 6019.2026/0000471-5; 6019.2026/0000884-2",
+      "valor_estimado": 10330340.370000001,
+      "pncp": "https://pncp.gov.br/app/editais/46392122000171/2027/14",
+      "pncp_relacionados": [
+        "https://pncp.gov.br/app/editais/46392122000171/2027/13",
+        "https://pncp.gov.br/app/editais/46392122000171/2027/9"
+      ],
+      "objeto": "Projeto executivo + execução: arquibancada com cobertura e salão multiuso (CDC Lourenço Cabreira, nº 14); revitalização de quadra (CDC Jardim Manacá, nº 13); revitalização de espaço público com arquibancada e sanitário PNE (CDC Guarani, nº 9)",
+      "achado": "A visita técnica tem de ser feita pelo responsável técnico 'ENGENHEIRO CIVIL' e a declaração de visita pede Certidão de Registro de Pessoa Jurídica no CREA. A habilitação (10.12.4) fala em 'Conselho competente', então a restrição está na visita, que é condição para participar. Mesmo modelo nos três editais.",
+      "evidencias": [
+        {
+          "documento": "Edital (nº 14)",
+          "pagina": 7,
+          "clausula": "6.3",
+          "trecho": "A visita técnica ao local das obras será realizada diretamente pelos licitantes, na pessoa do responsável técnico da empresa (ENGENHEIRO CIVIL)"
+        },
+        {
+          "documento": "Edital (nº 14)",
+          "pagina": "7-8",
+          "clausula": "6.3/6.4",
+          "trecho": "Registro de Pessoa Jurídica no CREA, comprovando sua condição técnica e, a comprovação do vinculo com a empresa licitante"
+        },
+        {
+          "documento": "Edital (nº 13 e nº 9)",
+          "pagina": "7 e 9",
+          "clausula": "6.3",
+          "trecho": "na pessoa do responsável técnico da empresa (ENGENHEIRO CIVIL)"
+        }
+      ],
+      "contraponto": {
+        "documento": "Edital (nº 14)",
+        "pagina": 12,
+        "clausula": "10.12.4.3",
+        "trecho": "Certidão(ões) ou Atestado(s) regularmente emitidos pelo conselho profissional competente"
+      },
+      "regra": [
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')",
+        "Lei 14.133/2021, art. 9º, I, a (cláusula que restrinja o caráter competitivo)",
+        "Lei 12.378/2010, art. 2º (atribuições do arquiteto e urbanista, incl. projeto, execução de obra e patrimônio)",
+        "Lei 14.133/2021, art. 164 (impugnação até 3 dias úteis antes da abertura do certame)"
+      ],
+      "proximo_passo": "Certames abertos: ofício/esclarecimento à SEME para aceitar arquiteto com registro no CAU na visita técnica (o objeto tem projeto executivo de edificação). Um pedido cobre os três editais, que usam o mesmo modelo.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 3,
+      "regra_checklist": "1 - habilitação exige só CREA (centro histórico)",
+      "confianca": "alta",
+      "situacao": "Propostas abertas desde 26/10/2026; sessão provavelmente já realizada (conferir no PNCP)",
+      "orgao": "Município de Iguape",
+      "municipio": "Iguape",
+      "modalidade_numero": "Concorrência Eletrônica 017",
+      "processo": "732/2026",
+      "valor_estimado": 2573732.8,
+      "pncp": "https://pncp.gov.br/app/editais/45550167000164/2026/805",
+      "objeto": "Restauro e modernização da Praça Eng. Greenhalgh (Praça São Benedito), centro histórico de Iguape",
+      "achado": "Registro da empresa e do profissional só no CREA, atestados registrados no CREA. Não há menção a CAU no edital, embora o objeto seja restauro de espaço público em centro histórico.",
+      "evidencias": [
+        {
+          "documento": "Edital",
+          "pagina": 19,
+          "clausula": "15.8.5.1",
+          "trecho": "Registro ou inscrição da empresa, no Conselho Regional de Engenharia e Agronomia - CREA da região"
+        },
+        {
+          "documento": "Edital",
+          "pagina": 19,
+          "clausula": "15.8.5.4",
+          "trecho": "Registro ou inscrição do profissional, no Conselho Regional de Engenharia e Agronomia - CREA"
+        }
+      ],
+      "contraponto": null,
+      "observacoes": "Conferir o tombamento do centro histórico (IPHAN/CONDEPHAAT) para reforçar o enquadramento como patrimônio.",
+      "regra": [
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')",
+        "Lei 14.133/2021, art. 9º, I, a (cláusula que restrinja o caráter competitivo)",
+        "Lei 12.378/2010, art. 2º (atribuições do arquiteto e urbanista, incl. projeto, execução de obra e patrimônio)"
+      ],
+      "proximo_passo": "Ofício orientativo ao município sobre aceitar CAU/RRT em obras de restauro; na execução, verificar se há arquiteto e RRT para o restauro da praça.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 4,
+      "regra_checklist": "1 - TR exige só CREA/CRT (bem tombado)",
+      "confianca": "alta",
+      "situacao": "Propostas abertas desde 14/10/2026; sessão provavelmente já realizada (conferir no PNCP)",
+      "orgao": "Secretaria de Infraestrutura e Meio Ambiente do Estado de SP - Fundação Florestal",
+      "municipio": "São Paulo (FEENA, Rio Claro)",
+      "modalidade_numero": "Concorrência Eletrônica 143",
+      "processo": "262.00004832/2026-80",
+      "valor_estimado": 1000000.0,
+      "pncp": "https://pncp.gov.br/app/editais/56089790000188/2026/318",
+      "objeto": "Restauro da Igreja Santo Antônio dos Eucaliptos (bem tombado, deliberação CONDEPHAAT em anexo; TAC com MP-GAEMA)",
+      "achado": "O Termo de Referência exige registro da empresa no CREA ou no CRT, sem CAU, para restauro de bem tombado. O edital (14.2.1.5.3) e outro trecho do próprio TR aceitam CREA ou CAU, o que deixa os documentos contraditórios.",
+      "evidencias": [
+        {
+          "documento": "Termo de Referência",
+          "pagina": 32,
+          "clausula": "8.28",
+          "trecho": "Comprovante de registro ou inscrição da EMPRESA LICITANTE junto ao CREA (Conselho Regional de Engenharia e Agronomia) ou CRT (Conselho Regional dos Técnicos Industriais)"
+        }
+      ],
+      "contraponto": {
+        "documento": "Edital",
+        "pagina": 9,
+        "clausula": "14.2.1.5.3",
+        "trecho": "CREA ou ... CAU (e TR p.35: 'CREA/CAU')"
+      },
+      "regra": [
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')",
+        "Lei 14.133/2021, art. 9º, I, a (cláusula que restrinja o caráter competitivo)",
+        "Lei 12.378/2010, art. 2º (atribuições do arquiteto e urbanista, incl. projeto, execução de obra e patrimônio)"
+      ],
+      "proximo_passo": "Ofício à Fundação Florestal pedindo alinhar o TR ao edital; na execução, exigir arquiteto com RRT de restauro (bem tombado).",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 5,
+      "regra_checklist": "1/2 - memorial exige engenheiro civil e ART (restauro)",
+      "confianca": "alta",
+      "situacao": "Propostas abertas desde 19/10/2026; sessão provavelmente já realizada (conferir no PNCP)",
+      "orgao": "Município de São José dos Campos",
+      "municipio": "São José dos Campos",
+      "modalidade_numero": "Concorrência Eletrônica 25 AB 1",
+      "processo": "107602/2026",
+      "valor_estimado": 13737564.69,
+      "pncp": "https://pncp.gov.br/app/editais/46643466000106/2026/1171",
+      "objeto": "Restauração da Igreja São Benedito",
+      "achado": "A habilitação aceita CREA ou CAU, mas o memorial descritivo põe a supervisão da obra a cargo de engenheiro civil do CREA-SP e diz que laudos e projetos devem ser emitidos por engenheiro civil com ART. Isso deixa o arquiteto fora da autoria e da supervisão de um restauro.",
+      "evidencias": [
+        {
+          "documento": "Memorial descritivo (anexo do edital)",
+          "pagina": 69,
+          "clausula": "-",
+          "trecho": "A supervisão dos trabalhos, tanto da FISCALIZAÇÃO como da CONTRATADA, deverá estar sempre a cargo de um engenheiro civil, devidamente habilitado e registrado no CREA-SP."
+        },
+        {
+          "documento": "Memorial descritivo (anexo do edital)",
+          "pagina": 82,
+          "clausula": "-",
+          "trecho": "Todos os documentos técnicos (Laudos, Projetos, ART) deverão ser emitidos por engenheiro civil registrado no CREA, com a devida ART de autoria dos projetos e laudos."
+        }
+      ],
+      "contraponto": {
+        "documento": "Edital",
+        "pagina": 19,
+        "clausula": "12.2.4.1",
+        "trecho": "aceita registro no CREA ou no CAU"
+      },
+      "regra": [
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')",
+        "Lei 14.133/2021, art. 9º, I, a (cláusula que restrinja o caráter competitivo)",
+        "Lei 12.378/2010, art. 2º (atribuições do arquiteto e urbanista, incl. projeto, execução de obra e patrimônio)"
+      ],
+      "proximo_passo": "Ofício ao município sobre a contradição; na execução do restauro, verificar quem assina projetos e laudos e se há RRT.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 6,
+      "regra_checklist": "3 - acervo só por CAT do CREA",
+      "confianca": "média-alta",
+      "situacao": "Propostas abertas desde 06/11/2026; sessão provavelmente já realizada (conferir no PNCP)",
+      "orgao": "Município de Jacareí",
+      "municipio": "Jacareí",
+      "modalidade_numero": "Concorrência Eletrônica 008",
+      "processo": "77483/2026",
+      "valor_estimado": 8123115.38,
+      "pncp": "https://pncp.gov.br/app/editais/46694139000183/2026/1010",
+      "objeto": "Contratação semi-integrada: projetos executivos e construção de nova creche no Portal Alvorada",
+      "achado": "O registro (9.6.1) aceita CREA ou CAU, mas a capacidade técnica (9.6.4) pede certidão do CREA com CAT averbada. O arquiteto, cujo acervo é emitido pelo CAU, fica sem como comprovar. Editais posteriores do mesmo município (UMSF Jd. Yolanda, UMSF Bandeira Branca) não repetem a exigência, o que mostra que dá para corrigir.",
+      "evidencias": [
+        {
+          "documento": "Edital (duas versões publicadas)",
+          "pagina": 101,
+          "clausula": "9.6.4",
+          "trecho": "Certidão expedida pelo CREA constando a CAT devidamente averbada em nome do profissional responsável"
+        }
+      ],
+      "contraponto": {
+        "documento": "Edital",
+        "pagina": null,
+        "clausula": "9.6.1",
+        "trecho": "aceita registro no CREA ou no CAU"
+      },
+      "observacoes": "A EMEF Tito Máximo (CE 012/2026, processo 113628/2026, R$ 8.316.436,14, https://pncp.gov.br/app/editais/46694139000183/2026/1032) é do mesmo período; o edital está dentro de um zip e não foi lido.",
+      "regra": [
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')",
+        "Lei 14.133/2021, art. 9º, I, a (cláusula que restrinja o caráter competitivo)"
+      ],
+      "proximo_passo": "Ofício orientativo ao município (modelo de edital); conferir se a CE 012 repete a 9.6.4; na execução da creche, verificar RRT/ART do projeto executivo.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 7,
+      "regra_checklist": "1 - empresa só no CREA (contratação integrada com projeto)",
+      "confianca": "média",
+      "situacao": "Propostas abertas desde 12/11/2026; sessão provavelmente já realizada (conferir no PNCP)",
+      "orgao": "Câmara Municipal de Caraguatatuba",
+      "municipio": "Caraguatatuba",
+      "modalidade_numero": "Concorrência Eletrônica 1",
+      "processo": "PC 000042/2026",
+      "valor_estimado": 625592.04,
+      "pncp": "https://pncp.gov.br/app/editais/50444108000141/2026/37",
+      "objeto": "Contratação integrada: projetos básico e executivo e execução da adequação de dois mezaninos",
+      "achado": "Registro e regularidade da empresa exigidos só no CREA numa contratação integrada que inclui projeto de adequação de edificação.",
+      "evidencias": [
+        {
+          "documento": "Edital/TR",
+          "pagina": 106,
+          "clausula": "10.3.4.1.7",
+          "trecho": "registro e regularidade da empresa junto ao Conselho Regional de Engenharia e Agronomia – CREA"
+        }
+      ],
+      "contraponto": null,
+      "observacoes": "O escopo pesa para estrutura (mezaninos); a confiança fica média.",
+      "regra": [
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')",
+        "Lei 14.133/2021, art. 9º, I, a (cláusula que restrinja o caráter competitivo)"
+      ],
+      "proximo_passo": "Ofício orientativo; na execução, verificar o responsável pelo projeto de adequação e o RRT/ART.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 8,
+      "regra_checklist": "3 - RT arquiteto aceito, mas PJ só no CREA",
+      "confianca": "média-baixa",
+      "situacao": "Conferir no PNCP",
+      "orgao": "Prefeitura de São Paulo - Subprefeitura São Mateus",
+      "municipio": "São Paulo",
+      "modalidade_numero": "Concorrência Presencial 90023/SUB-SM/2026",
+      "processo": "6054.2026/0002581-0",
+      "valor_estimado": 1499397.5,
+      "pncp": "https://pncp.gov.br/app/editais/05639268000191/2026/20",
+      "objeto": "Requalificação e ampliação da UBS Cidade Satélite Santa Bárbara",
+      "achado": "O responsável técnico pode ser 'ENGENHEIRO CIVIL E/OU ARQUITETO', mas o item pede Certidão de Registro de Pessoa Jurídica no CREA. Uma empresa só de arquitetura (registrada no CAU) não atende.",
+      "evidencias": [
+        {
+          "documento": "Edital",
+          "pagina": 8,
+          "clausula": "3.3.4",
+          "trecho": "ENGENHEIRO CIVIL E/OU ARQUITETO ... Certidão de Registro de Pessoa Jurídica no CREA"
+        }
+      ],
+      "contraponto": {
+        "documento": "Edital",
+        "pagina": null,
+        "clausula": "9.2.4.1",
+        "trecho": "CREA/CONFEA e/ou Conselho competente"
+      },
+      "regra": [
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')",
+        "Lei 14.133/2021, art. 9º, I, a (cláusula que restrinja o caráter competitivo)"
+      ],
+      "proximo_passo": "Ofício orientativo à Subprefeitura para padronizar 'CREA ou CAU' também no item 3.3.4.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 9,
+      "regra_checklist": "3 - documento-chave fora do PNCP (restauro de fachada)",
+      "confianca": "média",
+      "situacao": "Suspensa no PNCP",
+      "orgao": "Câmara Municipal de Ribeirão Preto",
+      "municipio": "Ribeirão Preto",
+      "modalidade_numero": "Concorrência Eletrônica 1",
+      "processo": "54437/2026",
+      "valor_estimado": 10276765.38,
+      "pncp": "https://pncp.gov.br/app/editais/49217383000143/2027/1",
+      "objeto": "Reforma dos plenários e restauração das fachadas do Palácio Antonio Machado Santana",
+      "achado": "O edital publicado no PNCP não traz a qualificação técnica: remete ao Termo de Referência, que é 'arquivo apartado disponibilizado no site' e não está no PNCP. O fiscal não consegue verificar se o CAU é aceito num restauro de fachada sem buscar o documento fora.",
+      "evidencias": [
+        {
+          "documento": "Edital",
+          "pagina": null,
+          "clausula": "8.1",
+          "trecho": "nos documentos previstos no Termo de Referência (arquivo apartado disponibilizado no site)"
+        }
+      ],
+      "contraponto": null,
+      "regra": [
+        "Lei 14.133/2021, art. 25, §3º e art. 54 (publicidade do edital e anexos)",
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')"
+      ],
+      "proximo_passo": "Buscar o TR no site da Câmara e rodar o checklist; como a licitação está suspensa, é uma boa hora para um ofício orientativo.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 10,
+      "regra_checklist": "3 - documento-chave fora do PNCP (REURB)",
+      "confianca": "média",
+      "situacao": "Propostas abertas desde 05/11/2026; conferir no PNCP",
+      "orgao": "Município de Mauá",
+      "municipio": "Mauá",
+      "modalidade_numero": "Concorrência Eletrônica 15/2026",
+      "processo": "15/2026",
+      "valor_estimado": 3817896.37,
+      "pncp": "https://pncp.gov.br/app/editais/46522959000198/2026/127",
+      "objeto": "Regularização fundiária (REURB) de assentamento precário, técnica e preço",
+      "achado": "Mesmo padrão de Ribeirão Preto: o edital não traz a qualificação técnica e o TR (Anexo V) não está no PNCP. REURB é atividade de arquitetura e urbanismo (compartilhada).",
+      "evidencias": [
+        {
+          "documento": "Edital",
+          "pagina": null,
+          "clausula": "qualificação técnica",
+          "trecho": "remete ao Termo de Referência (Anexo V), que não consta dos arquivos do PNCP"
+        }
+      ],
+      "contraponto": null,
+      "regra": [
+        "Lei 14.133/2021, art. 25, §3º e art. 54",
+        "Lei 12.378/2010, art. 2º (atribuições do arquiteto e urbanista, incl. projeto, execução de obra e patrimônio)"
+      ],
+      "proximo_passo": "Pedir o Anexo V ao município e rodar o checklist; na execução, verificar RRT do urbanismo da REURB.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 11,
+      "regra_checklist": "2 - contrato exige ART do CREA-SP (escadão urbano)",
+      "confianca": "baixa",
+      "situacao": "Propostas abertas desde 17/09/2026; certame provavelmente encerrado",
+      "orgao": "Município de Serra Negra",
+      "municipio": "Serra Negra",
+      "modalidade_numero": "Concorrência Eletrônica 021/2026",
+      "processo": "820/2026",
+      "valor_estimado": 256804.5,
+      "pncp": "https://pncp.gov.br/app/editais/44847663000111/2026/829",
+      "objeto": "Requalificação do Escadão",
+      "achado": "O edital aceita CREA ou CAU (cita a Súmula 24 do TCE/SP), mas a especificação técnica exige a ART do CREA-SP sob pena de rescisão, sem prever RRT. Se a vencedora tiver RT arquiteto, a cláusula contratual não fecha.",
+      "evidencias": [
+        {
+          "documento": "Especificação técnica",
+          "pagina": 3,
+          "clausula": "c)",
+          "trecho": "Fornecer à CONTRATANTE... uma via quitada da ART - Anotação de Responsabilidade Técnica, formalizada pelo CREA-SP., sob pena de rescisão do contrato"
+        }
+      ],
+      "contraponto": {
+        "documento": "Edital",
+        "pagina": 7,
+        "clausula": "qualificação técnica",
+        "trecho": "aceita CREA ou CAU (Súmula 24 TCE/SP)"
+      },
+      "regra": [
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')"
+      ],
+      "proximo_passo": "Na execução: verificar quem é o RT contratado e se o documento de responsabilidade é ART ou RRT.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    },
+    {
+      "rank": 12,
+      "regra_checklist": "3 - inconsistências menores (projeto de restauro)",
+      "confianca": "baixa",
+      "situacao": "Propostas abertas desde 06/11/2026; conferir no PNCP",
+      "orgao": "Município de Guaratinguetá",
+      "municipio": "Guaratinguetá",
+      "modalidade_numero": "Concorrência Eletrônica 11",
+      "processo": "PC 000428/2026",
+      "valor_estimado": 513440.92,
+      "pncp": "https://pncp.gov.br/app/editais/46680500000112/2026/406",
+      "objeto": "Projeto executivo de restauro do Teatro Carlos Gomes (técnica e preço)",
+      "achado": "O edital é bom (aceita CREA ou CAU e prevê 'Arquiteto Especialista em Restauro'), mas o TR pede 'número de registro no CREA' nas pranchas e exige CATs 'necessariamente em nome da licitante', sendo que a CAT sai em nome do profissional.",
+      "evidencias": [
+        {
+          "documento": "Termo de Referência",
+          "pagina": 38,
+          "clausula": "-",
+          "trecho": "número de registro no CREA"
+        },
+        {
+          "documento": "Edital",
+          "pagina": 63,
+          "clausula": "-",
+          "trecho": "CATs necessariamente em nome da licitante"
+        }
+      ],
+      "contraponto": {
+        "documento": "Edital",
+        "pagina": null,
+        "clausula": "qualificação técnica",
+        "trecho": "aceita CREA ou CAU; equipe com Arquiteto Especialista em Restauro"
+      },
+      "regra": [
+        "Lei 14.133/2021, art. 67, II e V (registro e atestados na 'entidade profissional competente')"
+      ],
+      "proximo_passo": "Na entrega do projeto: conferir se as pranchas trazem registro CAU e RRT do arquiteto de restauro.",
+      "status_fiscal": "indício a verificar pela fiscalização",
+      "fonte": "PNCP (dados abertos, sem login), coleta 16/12/2026"
+    }
+  ]
+}
