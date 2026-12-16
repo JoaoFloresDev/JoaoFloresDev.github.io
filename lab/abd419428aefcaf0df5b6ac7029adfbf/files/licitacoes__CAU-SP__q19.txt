@@ -2,6 +2,6 @@ A Gambit Studio (João Victor Flores da Costa LTDA, CNPJ 68.351.187/0001-01) é 
 
 Responsável técnico: João Victor Flores da Costa, engenheiro de software sênior com mais de 7 anos de experiência, formado em Engenharia de Computação e Ciência da Computação pela UNICAMP, com passagem por fintechs (PicPay, Itaú), e-commerce de grande porte (Magalu) e pesquisa (Instituto Eldorado).
 
-Experiência relevante para a solução: as peças técnicas do Radar já são usadas em produção pela Gambit Studio, como a coleta automática de editais públicos, a leitura de documentos com IA e a operação de aplicativos com usuários pagantes.
+Experiência relevante para a solução: as peças técnicas da solução já são usadas em produção pela Gambit Studio, como a leitura e extração de documentos com IA, a consulta automática a fontes públicas e a operação de aplicativos com usuários pagantes.
 
-Forma de trabalho: time enxuto, com desenvolvimento assistido por IA, entregas semanais visíveis no painel e um ponto de contato único com a fiscalização do CAU/SP.
+Forma de trabalho: time enxuto, com desenvolvimento assistido por IA, entregas semanais visíveis no próprio sistema e um ponto de contato único com a fiscalização do CAU/SP.

@@ -1,8 +1,9 @@
-- Cruzamento automático com as bases do CAU/SP: ferramentas genéricas de busca de editais encontram documentos, mas não validam quem é citado neles. O Radar lê o documento, extrai o profissional, a empresa e a exigência técnica e já confere o registro e a RRT na base do CAU/SP.
-- Evidência rastreável em cada alerta: todo dado extraído guarda a página e o trecho de onde saiu, ao lado do dado da base que não bate. O fiscal confere em segundos, em vez de abrir o PDF e consultar a base caso a caso.
-- Fila priorizada, e não lista bruta: os casos chegam ordenados por gravidade e valor, para o fiscal saber o que olhar primeiro.
-- Aprende com o fiscal: cada confirmação ou descarte ajusta as regras e a prioridade dos próximos alertas.
-- Fiscalização proativa: o fiscal passa a olhar todos os editais do recorte, e não só os que chegam por denúncia.
-- Humano no controle: o sistema aponta indícios, e quem decide é o fiscal.
+- Um lugar só para todas as fontes: PDF, imagem, link e e-mail entram como caso, em vez de ficarem espalhados entre caixa de entrada, pastas e planilhas.
+- Evidência em cada indício: trecho, página, regra que disparou e dado da base que não confere. O fiscal confere em segundos, sem reabrir o documento.
+- Checklist por tipo de documento: os requisitos obrigatórios que o CAU/SP define viram uma conferência automática, sempre a mesma, para todo documento.
+- Validação direta nas bases do CAU/SP: cada profissional, empresa e RRT citado é conferido no cadastro, sem busca nome por nome.
+- Script primeiro, IA onde agrega: o que é regra roda por script (rápido, barato e previsível); a IA lê imagem e texto livre e sempre cita o trecho.
+- Regras na mão do CAU/SP: critérios configuráveis e ajustados com os fiscais ao longo da PoC.
+- Relatório exportável e fila de casos com histórico, para acompanhar o fluxo documental e as análises feitas.
+- Apoio, não sentença: todo resultado sai como indício para análise do fiscal.
 - Sem amarra: modelo de IA trocável, dados exportáveis e integração por API.
-- Prova rápida: em vez de meses de especificação de um sistema sob medida contratado do jeito tradicional, o CAU/SP vê o sistema rodando com fiscais reais em 45 dias.

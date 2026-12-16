@@ -1,3 +1,3 @@
 Não. A solução completa, voltada à fiscalização do CAU/SP, ainda não foi testada em outra organização, e a PoC existe para provar essa combinação.
 
-As peças técnicas já são usadas em produção pela própria Gambit Studio: coleta automática de editais públicos, leitura de documentos com IA e aplicativos em produção com usuários pagantes. O que é novo é juntá-las e cruzar os dados com as bases do CAU/SP.
+As peças técnicas já são usadas em produção pela Gambit Studio: leitura e extração de documentos com IA, consulta automática a fontes públicas e aplicativos em produção com usuários pagantes. O que é novo é juntá-las num fluxo de fiscalização e validar os dados nas bases do CAU/SP.

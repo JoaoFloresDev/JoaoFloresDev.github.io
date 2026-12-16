@@ -1,11 +1,10 @@
 Do CAU/SP:
 - Acesso de leitura ao cadastro de profissionais, ao cadastro de empresas e às RRTs, por API, exportação periódica ou cópia de leitura, no formato que a TI do CAU/SP definir no Plano de Trabalho.
-- Uma amostra de casos já fiscalizados, para calibrar as regras de alerta.
-- Um ponto focal da fiscalização e a participação de fiscais no uso assistido do painel (dias 46 a 80 da PoC).
-- Definição, no início da PoC, de 2 ou 3 tipos de irregularidade e do recorte (municípios e período).
+- Os tipos de documento da PoC e os requisitos obrigatórios de cada um (base dos checklists e das regras).
+- Uma amostra de documentos já fiscalizados, com o resultado que a fiscalização chegou, para calibrar as regras.
+- Uma caixa de e-mail (ou encaminhamento) autorizada como fonte de entrada.
+- Um ponto focal da fiscalização e a participação de fiscais no uso na rotina (dias 46 a 80).
 
-Fontes públicas: PNCP, diários oficiais e portais de compras de municípios paulistas, sem login e sem custo para o CAU/SP.
+Para os fiscais: apenas navegador e internet. Não é preciso instalar nada nos computadores do CAU/SP.
 
-Para os fiscais: apenas navegador e acesso à internet, para usar o painel web com login. Não é preciso instalar nada nos computadores do CAU/SP.
-
-Infraestrutura e licenças: por conta da Gambit Studio e dentro do valor proposto (nuvem na região Brasil, São Paulo, e uso de modelo de linguagem de provedor comercial por API). O uso do sistema durante a PoC não tem custo extra para o CAU/SP.
+Infraestrutura e licenças: por conta da Gambit Studio e dentro do valor proposto (nuvem na região Brasil, São Paulo, e modelo de linguagem de provedor comercial por API). O uso do sistema durante a PoC não tem custo extra para o CAU/SP.

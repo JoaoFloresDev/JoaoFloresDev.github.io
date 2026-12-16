@@ -1,17 +1,17 @@
 Papéis: o CAU/SP é o controlador dos dados e a Gambit Studio a operadora, nos termos da LGPD. A Gambit Studio assina o termo de confidencialidade do edital.
 
-Controle de acesso: painel web com login individual e acesso por perfil, restrito aos fiscais e gestores indicados pelo CAU/SP.
+Controle de acesso: sistema web com login individual e acesso por perfil, restrito aos fiscais e gestores indicados pelo CAU/SP.
 
-Rastreabilidade: registro de quem consultou o quê e de cada decisão (confirmar ou descartar) tomada sobre os alertas. Todo alerta guarda a origem do dado (documento, página e trecho) e a consulta à base que o gerou.
+Rastreabilidade: registro de quem consultou o quê e de cada ação sobre os casos (análise, encaminhamento, arquivamento). Todo indício guarda a origem (documento, página e trecho), a regra que o gerou e a consulta à base.
 
-Armazenamento e transmissão: banco e arquivos em nuvem na região Brasil (São Paulo). Os dados das bases do CAU/SP ficam só na região Brasil. A comunicação com o painel e com as bases é feita por conexões criptografadas. Credenciais de acesso às bases do CAU/SP ficam guardadas fora do código, com acesso restrito.
+Armazenamento e transmissão: banco e arquivos em nuvem na região Brasil (São Paulo). Comunicação por conexões criptografadas. Credenciais de acesso às bases do CAU/SP guardadas fora do código, com acesso restrito.
 
-Uso de IA: a leitura dos editais públicos pode passar pela API do provedor do modelo de linguagem, sem uso dos dados para treinar o modelo. Os dados das bases do CAU/SP não são enviados para treino de modelos.
+Uso de IA: só o trecho necessário do documento é enviado ao provedor do modelo de linguagem, sem uso dos dados para treinar modelos. O que regra resolve não passa pela IA. Os dados das bases do CAU/SP não são enviados ao provedor.
 
-Dados pessoais: o sistema usa só dados públicos (editais e documentos publicados) e as bases autorizadas pelo CAU/SP, com acesso mínimo necessário (somente leitura) e no formato definido pela TI do CAU/SP.
+Dados pessoais: os documentos enviados pela fiscalização podem conter dados pessoais; eles são tratados apenas para a finalidade de fiscalização, com acesso mínimo necessário e somente leitura nas bases, no formato definido pela TI do CAU/SP.
 
-Parceiros e subcontratados: não há subcontratados com acesso às bases do CAU/SP. Os únicos componentes de terceiros são a infraestrutura de nuvem, o provedor do modelo de linguagem (que recebe apenas o texto de editais públicos) e bibliotecas de código aberto com licenças permissivas, listadas no relatório final.
+Parceiros e subcontratados: não há subcontratados com acesso às bases do CAU/SP. Os componentes de terceiros são a infraestrutura de nuvem, o provedor do modelo de linguagem e bibliotecas de código aberto com licenças permissivas, listadas no relatório final.
 
 Incidentes: qualquer incidente de segurança é comunicado ao ponto focal do CAU/SP assim que identificado, com a descrição do ocorrido e das medidas tomadas.
 
-Fim da PoC: descarte dos dados das bases do CAU/SP ao término da prova de conceito, salvo outra orientação do CAU/SP.
+Fim da PoC: descarte dos documentos e dos dados das bases do CAU/SP ao término, salvo outra orientação do CAU/SP.
