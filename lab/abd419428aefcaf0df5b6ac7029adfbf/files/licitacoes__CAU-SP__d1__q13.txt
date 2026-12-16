@@ -8,7 +8,7 @@ Hoje o fiscal reage à denúncia: procura o perfil, tira print, consulta o SICCA
 
 4. Correlação: cada nome, número CAU, CNPJ e site extraído é cruzado com o registro de profissionais e empresas do CAU/SP, com o CNPJ na Receita (razão social, CNAE, situação) e com o titular do domínio no Registro.br.
 
-5. Indícios e prioridade: regras configuráveis pelo CAU/SP marcam cada achado (título de arquiteto sem registro ativo, serviço privativo oferecido por quem não é profissional, anúncio de projeto sem responsável técnico, número CAU que não existe ou é de outra pessoa) e uma nota de prioridade com pesos editáveis (tipo de indício, alcance, anúncio pago ativo, reincidência, risco do serviço, região).
+5. Indícios e prioridade: regras configuráveis pelo CAU/SP marcam cada achado (título de arquiteto sem registro ativo, serviço de arquitetura (Lei 12.378, art. 2º) oferecido por quem não tem registro profissional, anúncio de projeto sem responsável técnico, número CAU que não existe ou é de outra pessoa) e uma nota de prioridade com pesos editáveis (tipo de indício, alcance, anúncio pago ativo, reincidência, risco do serviço, região).
 
 6. Fila, ficha e acompanhamento: ficha do achado com evidência congelada (captura da página, HTML, hash SHA-256 e carimbo de data, para não sumir se o post for apagado), bloco de possíveis responsáveis com a fonte de cada ligação, linha do tempo com estado (novo, em análise, notificado, regularizado, arquivado) e recoleta semanal para ver se o anúncio saiu do ar.
 
