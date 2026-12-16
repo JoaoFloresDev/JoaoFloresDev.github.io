@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="lab-standalone" content="1">
-<title>Radar de Editais · slides</title>
+<title>Fiscalização de Documentos · slides</title>
 <style>
 /* Single palette for every slide (Apple light) */
 :root{--bg:#F5F5F7;--card:#FFFFFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3;--acc2:rgba(0,113,227,.08);--sh:0 2px 10px rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.04)}
@@ -173,236 +173,170 @@ body:hover .nav{opacity:.8}
 <!-- 1 · Title -->
 <section class="slide s-title" data-n="1">
   <div class="logo"><i></i></div>
-  <h1>Radar de Editais</h1>
-  <p class="sub">Acha os editais públicos de São Paulo que envolvem arquitetura, lê as exigências técnicas com IA, cruza com os registros do CAU/SP e entrega ao fiscal os casos prontos para análise.</p>
-  <div class="url">gambitstudiotech.com/radar-editais</div>
+  <h1>Fiscalização de Documentos</h1>
+  <p class="sub">O fiscal envia um link, PDF, foto, texto ou e-mail. A IA extrai os campos, o checklist do tipo de documento roda sozinho, cada inconsistência vem com a regra e o trecho, e o responsável técnico é conferido nas bases do CAU/SP.</p>
+  <div class="url">gambitstudiotech.com/fiscalizacao-documentos</div>
   <div class="by"><b>Gambit Studio</b> · São Paulo/SP · InovaCAU/SP · Desafio 2</div>
 </section>
 
-<!-- 2 · Potencial 1/3 -->
+<!-- 2 · Como funciona -->
 <section class="slide" data-n="2">
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">1/4</span></p>
-  <h2>Potencial de resolver o desafio</h2>
-  <p class="lead">Prefeituras de SP publicam, toda semana, centenas de obras e projetos que exigem arquiteto. Hoje, conferir cada um é trabalho manual.</p>
-  <div class="card today">
-    <div class="lab">Hoje</div>
-    <ol>
-      <li>Abrir o edital, de 30 a 300 páginas, e achar o que ele exige de responsável técnico, RRT e atestado</li>
-      <li>Consultar no cadastro, um por um, cada profissional e empresa citados</li>
-      <li>Só os editais que chegam por denúncia ou amostra são olhados</li>
-    </ol>
-  </div>
+  <h2>Do documento recebido ao encaminhamento</h2>
+  <p class="lead">Seis passos. O fiscal só entra onde a decisão é dele.</p>
+  <div class="card today"><div class="lab">Hoje</div><ol><li>Cada documento é lido inteiro, à mão</li><li>Registro e RRT consultados um a um</li><li>Sem checklist padrão por tipo de documento</li></ol></div>
   <div class="flow">
-    <div class="card node"><div class="n">1</div><h3>Coleta no PNCP</h3><p>Uma vez ao dia, busca os editais novos de SP de obra e projeto</p></div>
-    <div class="card node"><div class="n">2</div><h3>IA lê o edital</h3><p>Marca cada exigência com a página e o trecho literal, conferido no PDF</p></div>
-    <div class="card node"><div class="n">3</div><h3>Cruza com o CAU/SP</h3><p>Profissionais, empresas, RRTs e CATs nos registros</p></div>
-    <div class="card node"><div class="n">4</div><h3>Caso com nota de risco</h3><p>Fila ordenada, com a evidência do edital e do registro</p></div>
-    <div class="card node"><div class="n">5</div><h3>Fiscal confirma ou descarta</h3><p>Ou pede um documento à empresa</p></div>
-    <div class="card node"><div class="n">6</div><h3>O sistema aprende</h3><p>Cada decisão ajusta o peso da regra nos próximos casos</p></div>
+    <div class="card node"><div class="n">1</div><h3>Recebe</h3><p>Link, PDF, foto, texto colado ou e-mail encaminhado</p></div>
+    <div class="card node"><div class="n">2</div><h3>IA extrai</h3><p>Objeto, órgão, responsável técnico, registro, RRT, datas, cada um com o trecho</p></div>
+    <div class="card node"><div class="n">3</div><h3>Checklist</h3><p>Regras do tipo: edital, contrato, placa, anúncio ou denúncia</p></div>
+    <div class="card node"><div class="n">4</div><h3>Inconsistências</h3><p>Cada indício com a regra que disparou e o trecho do documento</p></div>
+    <div class="card node"><div class="n">5</div><h3>Bases</h3><p>Registro, situação e RRT conferidos no CAU/SP</p></div>
+    <div class="card node"><div class="n">6</div><h3>Fiscal decide</h3><p>Confirma, descarta ou encaminha, com relatório pronto</p></div>
   </div>
-  <div class="loop"><span>as decisões reordenam a fila</span></div>
+  <div class="loop"><span>As decisões do fiscal ajustam as regras e a ordem da fila</span></div>
 </section>
 
-<!-- 3 · Potencial: where the AI works -->
+<!-- 3 · IA -->
 <section class="slide" data-n="3">
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">2/4</span></p>
-  <h2>Onde a IA entra no trabalho do fiscal</h2>
-  <p class="lead">A API de IA é o <b>Claude Haiku 5.5</b>. Ela lê; os scripts fazem o mecânico. Toda resposta vem com o trecho e a página.</p>
+  <h2>Onde a IA trabalha</h2>
+  <p class="lead">Leitura e redação ficam com a IA. Regra, conta e prioridade ficam com script, que é exato e não custa nada.</p>
   <div class="ai">
-    <div class="card"><div class="n">1</div><h3>É arquitetura?</h3><p>Classifica o escopo do contrato e diz qual atividade de arquitetura ou urbanismo é, mesmo com o objeto vago.</p><div class="ev">Motivo + trecho</div><span class="crit">Potencial · acha o que importa</span></div>
-    <div class="card"><div class="n">2</div><h3>O que o edital exige</h3><p>Lê o edital e o TR: registro no CAU ou só CREA, RRT, responsável técnico e qualificação técnica.</p><div class="ev">Cada campo com trecho e página</div><span class="crit">Potencial · uso na fiscalização</span></div>
-    <div class="card"><div class="n">3</div><h3>Resumo em 5 linhas</h3><p>O edital inteiro em cinco linhas, para o fiscal decidir em segundos se abre o caso.</p><div class="ev">Triagem rápida</div><span class="crit">Economia · tempo do fiscal</span></div>
-    <div class="card"><div class="n">4</div><h3>Rascunho de notificação</h3><p>Quando o edital parece irregular, a IA escreve o ofício ao órgão citando o trecho. O fiscal revisa e envia.</p><div class="ev">Ofício pronto para revisar</div><span class="crit">Economia · do indício à ação</span></div>
-    <div class="card"><div class="n">5</div><h3>Pergunte ao documento</h3><p>Perguntas sobre o edital ou um arquivo enviado. A resposta vem só daquele documento.</p><div class="ev">Resposta com trecho e página</div><span class="crit">Grau · inovação com evidência</span></div>
+    <div class="card"><div class="n">1</div><h3>Classifica o documento</h3><p>Diz se é edital, contrato, placa, anúncio ou denúncia e escolhe o checklist.</p><div class="ev">Funciona com foto torta e PDF escaneado</div><span class="crit">leitura</span></div>
+    <div class="card"><div class="n">2</div><h3>Extrai os campos</h3><p>Cada campo volta com o trecho exato de onde saiu, pra conferir em um clique.</p><div class="ev">Campo sem trecho fica marcado como não encontrado</div><span class="crit">leitura</span></div>
+    <div class="card"><div class="n">3</div><h3>Resume o caso</h3><p>Cinco linhas sobre o que é o documento e o que chamou atenção.</p><div class="ev">O fiscal decide se abre o documento inteiro</div><span class="crit">leitura</span></div>
+    <div class="card"><div class="n">4</div><h3>Redige a notificação</h3><p>Rascunho com os indícios confirmados, a regra e o trecho de cada um.</p><div class="ev">O fiscal revisa e assina</div><span class="crit">redação</span></div>
+    <div class="card"><div class="n">5</div><h3>Pergunte ao documento</h3><p>"Quem assina o projeto?" "Tem RRT citado?" A resposta vem com o trecho.</p><div class="ev">Sem trecho, a resposta é "não consta"</div><span class="crit">consulta</span></div>
   </div>
-  <div class="card aistrip"><b>Scripts, sem IA</b><span>PNCP uma vez ao dia, edital repetido ou sem mudança descartado, texto extraído do PDF, filtro de regras, nota de prioridade e conferência do trecho.</span><b>Custo da IA</b><span>Só lê o que o script já filtrou: até ~US$ 20 por mês com ~100 editais por dia (estimativa).</span></div>
+  <div class="card aistrip"><b>Script:</b><span>leitura do texto do PDF, regras do checklist, conferência nas bases, prioridade da fila</span><b>IA por documento:</b><span>uma chamada de extração e, quando o fiscal pede, resumo, notificação ou pergunta</span></div>
 </section>
 
-<!-- 3 · Potencial 2/3 -->
+<!-- 4 · Telas 1 -->
 <section class="slide" data-n="4">
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">3/4</span></p>
-  <h2>Potencial de resolver o desafio</h2>
-  <p class="lead">O dia do fiscal, na tela do sistema.</p>
+  <h2>Enviar e ler</h2>
   <div class="shots">
-    <figure class="shot">
-      <div class="frame"><img src="shots/radar.jpg" alt="Tela Radar com os editais de SP"></div>
-      <figcaption><span class="n">1</span><div><b>Abre o radar do dia</b><span>Editais reais de SP, com valor, prazo e prioridade. Filtra por município, tipo e prazo.</span></div></figcaption>
-    </figure>
-    <figure class="shot">
-      <div class="frame"><img src="shots/leitura_hab.jpg" alt="Leitura da IA com página e trecho"></div>
-      <figcaption><span class="n">2</span><div><b>Vê o que a IA leu</b><span>Cada exigência com a página, o item e o trecho literal, conferido no PDF do PNCP.</span></div></figcaption>
-    </figure>
+    <figure class="shot"><div class="frame"><img src="shots/d2_novo.jpg" alt="Analisar documento"></div><figcaption><span class="n">1</span><div><b>Analisar documento</b><span>Arquivo, link ou texto colado. Fontes: PNCP uma vez ao dia, e-mail contínuo, link e upload sob demanda.</span></div></figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="shots/d2_extracao.jpg" alt="Extração"></div><figcaption><span class="n">2</span><div><b>Extração</b><span>Cada campo com o trecho de origem. O fiscal confere sem abrir o PDF.</span></div></figcaption></figure>
   </div>
 </section>
 
-<!-- 4 · Potencial 3/3 -->
+<!-- 5 · Telas 2 -->
 <section class="slide" data-n="5">
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">4/4</span></p>
-  <h2>Potencial de resolver o desafio</h2>
-  <p class="lead">Do edital ao caso pronto, sem abrir PDF nem consultar base à mão.</p>
+  <h2>Conferir e decidir</h2>
   <div class="shots">
-    <figure class="shot">
-      <div class="frame"><img src="shots/painel.jpg" alt="Fila de casos por risco"></div>
-      <figcaption><span class="n">3</span><div><b>Fila de casos por risco</b><span>O trecho do edital e o dado do registro lado a lado, com o motivo do alerta.</span></div></figcaption>
-    </figure>
-    <figure class="shot">
-      <div class="frame"><img src="shots/decisao.jpg" alt="Decisão e aprendizado"></div>
-      <figcaption><span class="n">4</span><div><b>Confirma, descarta ou pede documento</b><span>O sistema ajusta o peso da regra e reordena a fila. Tudo fica no histórico.</span></div></figcaption>
-    </figure>
+    <figure class="shot"><div class="frame"><img src="shots/d2_checklist.jpg" alt="Checklist"></div><figcaption><span class="n">3</span><div><b>Checklist do tipo</b><span>Itens obrigatórios do edital, presentes ou ausentes, cada um com a regra.</span></div></figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="shots/d2_inconsistencias.jpg" alt="Inconsistências"></div><figcaption><span class="n">4</span><div><b>Inconsistências</b><span>Ex.: edital de projeto arquitetônico que só aceita CREA. Confirmar ou descartar.</span></div></figcaption></figure>
   </div>
 </section>
 
-<!-- 5 · Grau de desenvolvimento -->
+<!-- 6 · Telas 3 -->
 <section class="slide" data-n="6">
-  <p class="kicker">Critério 2 <span class="w">peso 2</span></p>
-  <h2>Grau de desenvolvimento da solução</h2>
-  <p class="lead">O sistema já está no ar e funciona de ponta a ponta com editais reais.</p>
+  <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">extra</span></p>
+  <h2>Bases, relatório e fila</h2>
+  <div class="shots">
+    <figure class="shot"><div class="frame"><img src="shots/d2_bases.jpg" alt="Bases"></div><figcaption><span class="n">5</span><div><b>Validação nas bases</b><span>Registro, situação e RRT do responsável, conferidos no CAU/SP.</span></div></figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="shots/d2_relatorio.jpg" alt="Relatório"></div><figcaption><span class="n">6</span><div><b>Relatório</b><span>PDF e CSV com campos, indícios confirmados, trechos e histórico.</span></div></figcaption></figure>
+  </div>
+</section>
+
+<!-- 7 · Dev -->
+<section class="slide" data-n="7">
+  <p class="kicker">Critério 2 <span class="w">peso 3</span></p>
+  <h2>O que já funciona e o que entra na PoC</h2>
   <div class="dev">
-    <div class="card list">
-      <h3>FUNCIONA HOJE</h3>
-      <ul>
-        <li><i></i><div>Coleta no PNCP, uma vez ao dia <span>· editais de obra e projeto de SP, sem reler o que não mudou</span></div></li>
-        <li><i></i><div>Leitura com IA, exigência por exigência <span>· página e trecho literal, conferidos no PDF do PNCP</span></div></li>
-        <li><i></i><div>9 regras de alerta <span>· registro, RT, RRT, CAT, autoria, sanção, com casamento de nomes abreviados</span></div></li>
-        <li><i></i><div>Analisar documento <span>· solta um PDF ou cola o link do PNCP; a leitura e o cruzamento com a base saem na hora</span></div></li>
-        <li><i></i><div>Painel com nota de risco e aprendizado por regra</div></li>
-        <li><i></i><div>Registro de auditoria, dossiê em PDF e fila em CSV</div></li>
-      </ul>
-      <h3 style="margin-top:22px">ENTRA NA POC</h3>
-      <ul>
-        <li class="next"><i></i><div>Integração com a base do CAU/SP mediante autorização <span>· pelo acesso que a TI definir · login por fiscal · hospedagem na região São Paulo</span></div></li>
-      </ul>
-    </div>
+    <div class="card list"><h3>FUNCIONA HOJE</h3><ul>
+      <li><i></i><div>Análise de link, PDF, texto colado e e-mail <span>· leitura do texto por script</span></div></li>
+      <li><i></i><div>Extração de campos com trecho <span>· IA, Claude Haiku</span></div></li>
+      <li><i></i><div>Checklist por tipo <span>· edital, contrato, placa, anúncio, denúncia</span></div></li>
+      <li><i></i><div>Inconsistências com regra e trecho <span>· confirmar ou descartar</span></div></li>
+      <li><i></i><div>Fila por estado <span>· novo, em análise, encaminhado, arquivado</span></div></li>
+      <li><i></i><div>Relatório PDF e CSV, histórico de cada caso</div></li>
+      <li><i></i><div>PNCP uma vez ao dia como fonte de editais</div></li>
+    </ul>
+    <h3 style="margin-top:22px">ENTRA NA POC</h3><ul>
+      <li class="next"><i></i><div>Integração com as bases do CAU/SP, mediante autorização</div></li>
+      <li class="next"><i></i><div>Login por fiscal e trilha de quem decidiu o quê</div></li>
+      <li class="next"><i></i><div>Caixa de e-mail do CAU/SP como entrada contínua</div></li>
+      <li class="next"><i></i><div>Hospedagem em servidor no Brasil</div></li>
+    </ul></div>
     <div class="side">
-      <div class="card"><div class="shotmini crop"><img src="shots/analisar.jpg" alt="Analisar documento: PDF ou link lido na hora"></div></div>
-      <div class="card"><div class="shotmini"><img src="shots/auditoria.jpg" alt="Exportação e registro de auditoria"></div></div>
-      <div class="card links"><b>gambitstudiotech.com/radar-editais</b><br>Sistema · Bases · Documentação técnica</div>
+      <div class="card"><div class="shotmini crop"><img src="shots/d2_fila.jpg" alt="Fila de casos"></div></div>
+      <div class="card"><div class="shotmini"><img src="shots/d2_historico.jpg" alt="Histórico"></div></div>
+      <div class="card links"><b>gambitstudiotech.com/fiscalizacao-documentos</b><br>Sistema · Bases · Documentação técnica</div>
     </div>
   </div>
 </section>
 
-<!-- 6 · Modelo de negócio -->
-<section class="slide" data-n="7">
+<!-- 8 · Modelo -->
+<section class="slide" data-n="8">
   <p class="kicker">Critério 3 <span class="w">peso 2</span></p>
   <h2>Modelo de negócio</h2>
-  <p class="lead">Prova de conceito com preço fechado. Depois, assinatura do mesmo sistema, sem refazer nada.</p>
   <div class="biz">
-    <div class="card">
-      <div class="tag">PROVA DE CONCEITO</div>
-      <h3>R$ 95.000</h3>
-      <p class="when">preço fechado, impostos inclusos · 26/04 a 26/07/2027</p>
-      <ul>
-        <li>Sistema construído e integrado aos registros do CAU/SP</li>
-        <li>Nuvem e modelos de IA pagos por nós durante a PoC</li>
-        <li>Treinamento dos fiscais e acompanhamento semanal</li>
-        <li>Relatório final com os resultados medidos</li>
-      </ul>
-    </div>
+    <div class="card"><div class="tag">PoC</div><h3>3 meses</h3><p class="when">26/04 a 26/07/2027</p><ul><li>Sistema completo no ar</li><li>Integração com as bases do CAU/SP</li><li>Fiscais usando no dia a dia a partir da metade</li><li>Relatório final com tempo medido por documento</li></ul></div>
     <div class="arrow"><i></i></div>
-    <div class="card">
-      <div class="tag">DEPOIS DA POC</div>
-      <h3>Assinatura mensal</h3>
-      <p class="when">continua no dia seguinte, com os mesmos dados</p>
-      <ul>
-        <li>Hospedagem e banco no Brasil, backup e segurança</li>
-        <li>Coleta no PNCP uma vez ao dia e leitura com IA de todo edital novo</li>
-        <li>Manutenção, suporte aos fiscais e evolução das regras</li>
-        <li>Novos fiscais, municípios e fontes sem projeto novo</li>
-      </ul>
-    </div>
+    <div class="card"><div class="tag">Depois</div><h3>Assinatura mensal</h3><p class="when">se o CAU/SP decidir seguir</p><ul><li>Hospedagem, IA e manutenção num valor fixo</li><li>Regras novas e tipos de documento novos</li><li>Suporte aos fiscais</li><li>Mesmo modelo serve a outros CAU/UF</li></ul></div>
   </div>
-  <div class="card strip"><b>Sem amarra:</b> dados exportáveis em CSV e por API, modelo de IA trocável. O valor da assinatura sai do custo medido na PoC e entra no relatório final.</div>
+  <div class="card strip"><b>Sem amarra:</b> código, dados e regras ficam com o CAU/SP. Se não seguir, exportamos tudo.</div>
 </section>
 
-<!-- 7 · Viabilidade econômica 1/2 -->
-<section class="slide" data-n="8">
-  <p class="kicker">Critério 4 <span class="w">peso 1</span><span class="pg">1/2</span></p>
-  <h2>Viabilidade econômica</h2>
-  <p class="lead" style="margin-bottom:22px">O que o sistema precisa para rodar, com o custo estimado por mês.</p>
-  <div class="card">
-    <table class="req">
-      <thead><tr><th>Requisito</th><th>Como</th><th>Estimativa / mês</th></tr></thead>
-      <tbody>
-        <tr><td>API de IA<sup>1</sup></td><td>Claude Haiku 5.5, só nos trechos que os scripts filtram: ~10-20 mil tokens de entrada e ~1,5 mil de saída <span>· até ~100 editais/dia</span></td><td>US$ 9-20 · até R$ 120</td></tr>
-        <tr><td>Coleta na nuvem<sup>2</sup></td><td>PNCP, uma vez ao dia: baixa os PDFs, pula o que não mudou e aplica as regras <span>· servidor 2 GB</span></td><td>US$ 12 · R$ 72</td></tr>
-        <tr><td>Banco no Brasil<sup>2</sup></td><td>Região São Paulo (LGPD): banco gerenciado com alta disponibilidade e arquivo dos PDFs</td><td>US$ 33 · R$ 198</td></tr>
-        <tr><td>Login dos fiscais<sup>3</sup></td><td>Conta individual com segundo fator; até 10 mil usuários/mês sem custo</td><td>R$ 0</td></tr>
-        <tr><td>Domínio e TLS<sup>4</sup></td><td>Subdomínio do CAU/SP ou domínio .br de R$ 40/ano; certificado gratuito</td><td>até R$ 4</td></tr>
-        <tr><td>Backup e logs<sup>2</sup></td><td>Cópia do banco por 30 dias, logs de acesso e de auditoria</td><td>US$ 5 · R$ 30</td></tr>
-        <tr><td>Base do CAU/SP</td><td>Integração com a base do CAU/SP mediante autorização, pelo acesso que a TI definir</td><td>sem custo extra</td></tr>
-        <tr class="tot"><td>Total por mês</td><td><span>câmbio de R$ 6,00 por dólar, com IOF e margem</span></td><td>até ~R$ 430</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="below">
-    <div class="card"><span class="big">~R$ 1.300 em 90 dias</span>Com a leitura inicial dos ~3.000 editais já abertos (~R$ 60), a PoC usa <b>~R$ 1.400 dos R$&nbsp;8.000</b> da linha de nuvem e IA. A sobra cobre picos de volume e leituras mais longas nos editais difíceis.</div>
-    <div class="card"><b>API de IA: Claude Haiku 5.5</b> · custo estimado<div class="models"><div><b>~US$ 0,003</b>por edital lido</div><div><b>US$ 9-20</b>por mês, sem lote nem cache</div><div><b>~US$ 5-10</b>por mês, em lote (Batch API) e com cache</div></div></div>
-  </div>
-  <div class="foot"><span class="src">Estimativas. 1. Haiku 5.5: US$ 0,10/M tokens de entrada, US$ 0,50/M de saída (platform.claude.com); volume do PNCP (UF=SP). 2. aws.amazon.com/lightsail. 3. aws.amazon.com/cognito. 4. registro.br.</span></div>
-</section>
-
-<!-- 8 · Viabilidade econômica 2/2 -->
+<!-- 9 · Custos -->
 <section class="slide" data-n="9">
-  <p class="kicker">Critério 4 <span class="w">peso 1</span><span class="pg">2/2</span></p>
-  <h2>Viabilidade econômica</h2>
-  <p class="lead" style="margin-bottom:26px">Investimento de <b>R$ 95.000</b> com impostos, abaixo do teto de R$ 100.000.</p>
+  <p class="kicker">Critério 3 <span class="w">peso 2</span></p>
+  <h2>Requisitos e custo de operação</h2>
+  <div class="card"><table class="req"><thead><tr><th>Requisito</th><th>Como</th><th>Estimativa / mês</th></tr></thead><tbody>
+    <tr><td>IA nas análises<sup>1</sup></td><td>Claude Haiku: extração de cada documento, resumo e notificação sob demanda <span>· ~US$ 0,002 por documento</span></td><td>até R$ 30</td></tr>
+    <tr><td>Servidor de análise</td><td>Recebe arquivos e e-mail, lê o texto, roda checklist e fila <span>· nuvem no Brasil</span></td><td>R$ 150</td></tr>
+    <tr><td>Banco de dados</td><td>Casos, campos, decisões e histórico <span>· PostgreSQL gerenciado</span></td><td>US$ 33</td></tr>
+    <tr><td>Arquivos</td><td>PDFs e fotos recebidos <span>· armazenamento com criptografia</span></td><td>R$ 20</td></tr>
+    <tr><td>Login dos fiscais</td><td>Conta por fiscal, integrável ao login do CAU/SP</td><td>R$ 0</td></tr>
+    <tr><td>Domínio e certificado</td><td>Subdomínio do CAU/SP ou próprio</td><td>até R$ 4</td></tr>
+    <tr><td>Backup</td><td>Diário, guardado 30 dias</td><td>US$ 5</td></tr>
+    <tr><td>Bases do CAU/SP</td><td>Consulta direta, mediante autorização</td><td>sem custo extra</td></tr>
+    <tr class="tot"><td>Total</td><td></td><td>~R$ 430</td></tr>
+  </tbody></table></div>
+  <div class="below">
+    <div class="card"><span class="big">~R$ 1.300</span>de operação nos 90 dias, com folga pra ~10 mil documentos analisados</div>
+    <div class="card"><b>Por que o Haiku</b><div class="models"><div><b>Haiku</b>mais barato que dá conta de extrair com trecho</div><div><b>Sonnet</b>~20× o custo, só se a extração errar</div><div><b>Script</b>tudo que é regra, conta e prioridade: custo zero</div></div></div>
+  </div>
+  <div class="foot"><span class="src">1. ~20 mil tokens de entrada e ~1 mil de saída por documento, preço público da Anthropic, câmbio R$ 5,50.</span></div>
+</section>
+
+<!-- 10 · Investimento -->
+<section class="slide" data-n="10">
+  <p class="kicker">Critério 3 <span class="w">peso 2</span></p>
+  <h2>Investimento e disponibilidade</h2>
   <div class="inv">
     <div class="card lines">
-      <div class="line"><div class="v">R$ 72 mil<small>~480 h · 3 meses</small></div><div><h4>Desenvolvimento e integração</h4><p>Coleta no PNCP uma vez ao dia, leitura com IA, regras de alerta, painel com login e auditoria, e a integração com a base do CAU/SP mediante autorização, no formato da TI. Entregas semanais.</p></div></div>
-      <div class="line"><div class="v">R$ 8 mil<small>90 dias</small></div><div><h4>Nuvem e modelos de IA</h4><p>Servidor, banco e arquivos na região São Paulo, backup e o uso da IA na leitura dos editais, do primeiro ao último dia da PoC.</p></div></div>
-      <div class="line"><div class="v">R$ 10 mil<small>~65 h</small></div><div><h4>Acompanhamento, treinamento e relatório</h4><p>Treinamento dos fiscais, acompanhamento semanal no uso diário, ajuste das regras e relatório final com os resultados medidos.</p></div></div>
-      <div class="line"><div class="v">R$ 5 mil<small>~30 h</small></div><div><h4>Reserva técnica</h4><p>Ajustes que a fiscalização pedir durante a PoC: uma regra nova, um filtro, um relatório.</p></div></div>
-      <div class="line total"><div class="v">R$ 95 mil</div><div><h4>Total com impostos</h4><p>Preço fechado. Sem custo extra de nuvem ou IA para o CAU/SP durante a PoC.</p></div></div>
+      <div class="line"><div class="v">R$ 72 mil<small>~480 h · 3 meses</small></div><div><h4>Desenvolvimento</h4><p>Integração com as bases do CAU/SP, login por fiscal, entrada por e-mail, ajuste das regras com os fiscais</p></div></div>
+      <div class="line"><div class="v">R$ 8 mil<small>90 dias</small></div><div><h4>Nuvem e IA</h4><p>Servidor, banco, arquivos e a IA de cada documento analisado</p></div></div>
+      <div class="line"><div class="v">R$ 10 mil<small>uso diário</small></div><div><h4>Acompanhamento</h4><p>Treino dos fiscais, ajustes semanais, medição do tempo por documento</p></div></div>
+      <div class="line"><div class="v">R$ 5 mil<small>reserva</small></div><div><h4>Imprevistos</h4><p>Formato de base ou documento que aparecer no caminho</p></div></div>
+      <div class="line total"><div class="v">R$ 95 mil</div><div><h4>Total da PoC</h4></div></div>
     </div>
-    <div class="card avail">
-      <h3>DISPONIBILIDADE</h3>
+    <div class="card avail"><h3>DISPONIBILIDADE</h3>
       <div class="bar"><span class="tick l"><b>26/04</b> início</span><span class="tick" style="left:48%"><b>~10/06</b> fiscais usando</span><span class="tick r"><b>26/07/2027</b></span><div class="use"></div></div>
       <div class="legend"><span><i class="g"></i>montagem e integração</span><span><i></i>uso diário pelos fiscais</span></div>
-      <ul>
-        <li><b>Nuvem e IA incluídas</b> até 26/07/2027, o último dia da PoC.</li>
-        <li><b>Depois:</b> assinatura mensal, sem interrupção e sem refazer o sistema.</li>
-        <li><b>Dados:</b> editais lidos, casos e decisões exportáveis em CSV. Os registros do CAU/SP são apagados no fim, salvo outra orientação.</li>
-        <li><b>Código:</b> a TI do CAU/SP pode auditar o repositório; titularidade conforme o contrato do CPSI.</li>
-      </ul>
+      <ul><li>Desde o 1º dia: análise de link, PDF, texto e e-mail</li><li>Até ~10/06: bases do CAU/SP e login por fiscal</li><li>De ~10/06 ao fim: fiscais usando no dia a dia, tempo medido por documento</li></ul>
       <div class="pay"><div><b>30% · R$ 28.500</b>na Ordem de Início</div><div><b>35% · R$ 33.250</b>perto do dia 45</div><div><b>35% · R$ 33.250</b>no relatório final</div></div>
     </div>
   </div>
 </section>
 
-<!-- 9 · Economia -->
-<section class="slide" data-n="10">
-  <p class="kicker">Critério 5 <span class="w">peso 1</span></p>
-  <h2>Economia para o CAU/SP</h2>
-  <p class="lead">Duas estimativas, com a conta à vista. A PoC mede as duas com fiscais de verdade.</p>
+<!-- 11 · Economia -->
+<section class="slide" data-n="11">
+  <p class="kicker">Critério 4 <span class="w">peso 1</span></p>
+  <h2>O que o fiscal ganha</h2>
   <div class="eco">
-    <div class="card">
-      <div class="tag">TEMPO DO FISCAL POR CASO</div>
-      <div class="num">~45 min <small>a menos</small></div>
-      <p class="cap">de ~60 min no processo manual para ~15 min com o Radar</p>
-      <ul class="calc">
-        <li><span>Achar as exigências no PDF</span><b>~25 min → 0</b></li>
-        <li><span>Consultar 3 a 5 nomes no cadastro</span><b>~20 min → 0</b></li>
-        <li><span>Conferir a evidência e decidir</span><b>~15 min → ~15 min</b></li>
-        <li><span>A cada 100 casos por mês</span><b>~75 h de fiscal liberadas</b></li>
-      </ul>
-    </div>
-    <div class="card">
-      <div class="tag">CASOS QUE HOJE PASSAM</div>
-      <div class="num">~16 <small>casos/mês</small></div>
-      <p class="cap">se só 1% dos editais de obra e projeto de SP virar caso confirmado</p>
-      <ul class="calc">
-        <li><span>Editais novos de SP no PNCP</span><b>~270 por dia</b></li>
-        <li><span>De obra, reforma ou projeto</span><b>~1.600 por mês</b></li>
-        <li><span>Olhados hoje</span><b>só denúncia ou amostra</b></li>
-        <li><span>Nos ~45 dias de uso na PoC</span><b>~24 casos novos</b></li>
-      </ul>
-    </div>
+    <div class="card"><div class="tag">Por documento</div><div class="num">~45 min <small>a menos</small></div><p class="cap">Estimativa sobre ~60 min de análise manual hoje</p><ul class="calc"><li><span>Leitura e anotação dos campos</span><b>~25 min</b></li><li><span>Consultas de registro e RRT</span><b>~10 min</b></li><li><span>Checklist e redação da notificação</span><b>~10 min</b></li></ul></div>
+    <div class="card"><div class="tag">Padrão</div><div class="num">1 régua <small>pra todos</small></div><p class="cap">Mesmo checklist e mesmas regras em todo documento do mesmo tipo</p><ul class="calc"><li><span>Cada indício com regra e trecho</span><b>auditável</b></li><li><span>Quem decidiu, quando e por quê</span><b>histórico</b></li><li><span>Tempo real por documento</span><b>medido na PoC</b></li></ul></div>
   </div>
-  <div class="foot"><span class="src">Estimativas da Gambit Studio. Tempos a partir de editais reais de 26 a 329 páginas; volume pela API pública do PNCP (UF=SP: concorrências, pregões, concursos e leilões).</span></div>
+  <div class="foot"><span class="src">A economia real é medida durante a PoC e entra no relatório final.</span></div>
 </section>
 
-<!-- 10 · Quem sou -->
-<section class="slide" data-n="11">
+<!-- 12 · Quem sou -->
+<section class="slide" data-n="12">
   <p class="kicker">Quem sou</p>
   <h2 style="margin-bottom:40px">João Flores</h2>
   <div class="card person">
@@ -417,13 +351,12 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 11 · Obrigado -->
-<section class="slide s-title" data-n="12">
+<!-- 13 · Obrigado -->
+<section class="slide s-title" data-n="13">
   <div class="logo"><i></i></div>
-  <h1>Obrigado.</h1>
-  <p class="sub">Radar de Editais · InovaCAU/SP · Desafio 2</p>
-  <div class="url">gambitstudiotech.com/radar-editais</div>
-  <div class="by"><b>Gambit Studio</b> · São Paulo/SP</div>
+  <h1>Obrigado</h1>
+  <p class="sub">Fiscalização de Documentos · InovaCAU/SP · Desafio 2</p>
+  <div class="url">gambitstudiotech.com/fiscalizacao-documentos</div>
 </section>
 
 </div>
