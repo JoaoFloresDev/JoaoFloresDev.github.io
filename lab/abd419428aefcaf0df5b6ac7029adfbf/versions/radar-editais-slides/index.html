@@ -172,7 +172,7 @@ body:hover .nav{opacity:.8}
 <section class="slide" data-n="2">
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">1/3</span></p>
   <h2>Potencial de resolver o desafio</h2>
-  <p class="lead">Prefeituras de SP publicam todo dia obras e projetos que exigem arquiteto. Hoje, conferir cada um é trabalho manual.</p>
+  <p class="lead">Prefeituras de SP publicam, toda semana, centenas de obras e projetos que exigem arquiteto. Hoje, conferir cada um é trabalho manual.</p>
   <div class="card today">
     <div class="lab">Hoje</div>
     <ol>
@@ -182,7 +182,7 @@ body:hover .nav{opacity:.8}
     </ol>
   </div>
   <div class="flow">
-    <div class="card node"><div class="n">1</div><h3>Coleta diária</h3><p>Todo dia busca no PNCP os editais novos de SP de obra e projeto</p></div>
+    <div class="card node"><div class="n">1</div><h3>Coleta no PNCP</h3><p>Uma vez ao dia, busca os editais novos de SP de obra e projeto</p></div>
     <div class="card node"><div class="n">2</div><h3>IA lê o edital</h3><p>Marca cada exigência com a página e o trecho literal, conferido no PDF</p></div>
     <div class="card node"><div class="n">3</div><h3>Cruza com o CAU/SP</h3><p>Profissionais, empresas, RRTs e CATs nos registros</p></div>
     <div class="card node"><div class="n">4</div><h3>Caso com nota de risco</h3><p>Fila ordenada, com a evidência do edital e do registro</p></div>
@@ -235,8 +235,8 @@ body:hover .nav{opacity:.8}
     <div class="card list">
       <h3>FUNCIONA HOJE</h3>
       <ul>
-        <li><i></i><div>Coleta real no PNCP <span>· 3.189 contratações de SP varridas, 15 editais de obra e projeto no escopo</span></div></li>
-        <li><i></i><div>Leitura com IA de 3 editais reais <span>· 39 de 39 trechos conferidos na página citada</span></div></li>
+        <li><i></i><div>Coleta no PNCP, uma vez ao dia <span>· editais de obra e projeto de SP, sem reler o que não mudou</span></div></li>
+        <li><i></i><div>Leitura com IA, exigência por exigência <span>· página e trecho literal, conferidos no PDF do PNCP</span></div></li>
         <li><i></i><div>9 regras de alerta <span>· registro, RT, RRT, CAT, autoria, sanção, com casamento de nomes abreviados</span></div></li>
         <li><i></i><div>Analisar documento <span>· solta um PDF ou cola o link do PNCP; a leitura e o cruzamento com a base saem na hora</span></div></li>
         <li><i></i><div>Painel com nota de risco e aprendizado por regra</div></li>
@@ -244,7 +244,7 @@ body:hover .nav{opacity:.8}
       </ul>
       <h3 style="margin-top:22px">ENTRA NA POC</h3>
       <ul>
-        <li class="next"><i></i><div>Coleta e leitura automáticas todo dia <span>· bases reais do CAU/SP pelo acesso que a TI definir · login por fiscal</span></div></li>
+        <li class="next"><i></i><div>Integração com a base do CAU/SP mediante autorização <span>· pelo acesso que a TI definir · login por fiscal · hospedagem na região São Paulo</span></div></li>
       </ul>
     </div>
     <div class="side">
@@ -279,7 +279,7 @@ body:hover .nav{opacity:.8}
       <p class="when">continua no dia seguinte, com os mesmos dados</p>
       <ul>
         <li>Hospedagem e banco no Brasil, backup e segurança</li>
-        <li>Coleta e leitura com IA de todo edital novo, todo dia</li>
+        <li>Coleta no PNCP uma vez ao dia e leitura com IA de todo edital novo</li>
         <li>Manutenção, suporte aos fiscais e evolução das regras</li>
         <li>Novos fiscais, municípios e fontes sem projeto novo</li>
       </ul>
@@ -297,21 +297,22 @@ body:hover .nav{opacity:.8}
     <table class="req">
       <thead><tr><th>Requisito</th><th>Como</th><th>Estimativa / mês</th></tr></thead>
       <tbody>
-        <tr><td>Leitura com IA<sup>1</sup></td><td>~1.600 editais/mês de obra e projeto em SP, ~90 páginas cada (~70 mil tokens), lidos em lote <span>· triagem dos ~8.100 editais/mês com modelo pequeno</span></td><td>US$ 145 · R$ 870</td></tr>
-        <tr><td>Coleta diária na nuvem<sup>2</sup></td><td>1 vez por dia: busca no PNCP, baixa os PDFs, lê os novos e atualiza o painel <span>· servidor 2 GB</span></td><td>US$ 12 · R$ 72</td></tr>
-        <tr><td>Hospedagem e banco no Brasil<sup>2</sup></td><td>Região São Paulo (LGPD): banco gerenciado com alta disponibilidade e arquivo dos PDFs</td><td>US$ 33 · R$ 198</td></tr>
+        <tr><td>Leitura com IA<sup>1</sup></td><td>Claude Haiku 5.5 nos trechos filtrados: ~10-20 mil tokens de entrada e ~1,5 mil de saída <span>· até ~100 editais/dia</span></td><td>US$ 9-20 · até R$ 120</td></tr>
+        <tr><td>Coleta na nuvem<sup>2</sup></td><td>PNCP, uma vez ao dia: baixa os PDFs, pula o que não mudou e aplica as regras <span>· servidor 2 GB</span></td><td>US$ 12 · R$ 72</td></tr>
+        <tr><td>Banco no Brasil<sup>2</sup></td><td>Região São Paulo (LGPD): banco gerenciado com alta disponibilidade e arquivo dos PDFs</td><td>US$ 33 · R$ 198</td></tr>
         <tr><td>Login dos fiscais<sup>3</sup></td><td>Conta individual com segundo fator; até 10 mil usuários/mês sem custo</td><td>R$ 0</td></tr>
         <tr><td>Domínio e TLS<sup>4</sup></td><td>Subdomínio do CAU/SP ou domínio .br de R$ 40/ano; certificado gratuito</td><td>até R$ 4</td></tr>
-        <tr><td>Backup e logs<sup>2</sup></td><td>Cópia diária do banco por 30 dias, logs de acesso e de auditoria</td><td>US$ 5 · R$ 30</td></tr>
-        <tr class="tot"><td>Total por mês</td><td><span>câmbio de R$ 6,00 por dólar (PTAX de 16/12/2026 de R$ 5,77 mais IOF e margem)</span></td><td>~R$ 1.200</td></tr>
+        <tr><td>Backup e logs<sup>2</sup></td><td>Cópia do banco por 30 dias, logs de acesso e de auditoria</td><td>US$ 5 · R$ 30</td></tr>
+        <tr><td>Base do CAU/SP</td><td>Integração com a base do CAU/SP mediante autorização, pelo acesso que a TI definir</td><td>sem custo extra</td></tr>
+        <tr class="tot"><td>Total por mês</td><td><span>câmbio de R$ 6,00 por dólar, com IOF e margem</span></td><td>até ~R$ 430</td></tr>
       </tbody>
     </table>
   </div>
   <div class="below">
-    <div class="card"><span class="big">~R$ 3.600 em 90 dias</span>Com a leitura inicial dos ~3.000 editais já abertos (~R$ 1.600), a PoC usa <b>~R$ 5.200 dos R$ 8.000</b> da linha de nuvem e IA. A sobra cobre picos, preço maior na região São Paulo ou um modelo mais forte.</div>
-    <div class="card"><b>Custo por edital lido, preço de tabela</b><div class="models"><div><b>US$ 0,09</b>Claude Sonnet 5.5, em lote</div><div><b>US$ 0,14</b>Gemini 3.8 Flash, preço 2027</div><div><b>US$ 0,01</b>Claude Haiku 5.5, triagem</div></div></div>
+    <div class="card"><span class="big">~R$ 1.300 em 90 dias</span>Com a leitura inicial dos ~3.000 editais já abertos (~R$ 60), a PoC usa <b>~R$ 1.400 dos R$&nbsp;8.000</b> da linha de nuvem e IA. A sobra cobre picos de volume e um modelo mais forte nos editais difíceis.</div>
+    <div class="card"><b>Custo de IA por edital · estimativa</b><div class="models"><div><b>~US$ 0,003</b>Claude Haiku 5.5, só nos trechos filtrados</div><div><b>−50%</b>em lote (Batch API) e com cache de prompt</div><div><b>sem IA</b>coleta, dedup, regras, nota e verificação</div></div></div>
   </div>
-  <div class="foot"><span class="src">Estimativas. 1. Volume medido na API pública do PNCP (UF=SP, 16/11 a 15/12/2026: 8.123 editais competitivos); tokens de 5 editais reais. Preços de tabela em 16/12/2026: platform.claude.com e aistudio.google.com. 2. aws.amazon.com/lightsail/pricing. 3. aws.amazon.com/cognito/pricing. 4. registro.br.</span></div>
+  <div class="foot"><span class="src">Estimativas. 1. Haiku 5.5: US$ 0,10/M tokens de entrada, US$ 0,50/M de saída (platform.claude.com); volume do PNCP (UF=SP). 2. aws.amazon.com/lightsail. 3. aws.amazon.com/cognito. 4. registro.br.</span></div>
 </section>
 
 <!-- 8 · Viabilidade econômica 2/2 -->
@@ -321,7 +322,7 @@ body:hover .nav{opacity:.8}
   <p class="lead" style="margin-bottom:26px">Investimento de <b>R$ 95.000</b> com impostos, abaixo do teto de R$ 100.000.</p>
   <div class="inv">
     <div class="card lines">
-      <div class="line"><div class="v">R$ 72 mil<small>~480 h · 3 meses</small></div><div><h4>Desenvolvimento e integração</h4><p>Coleta diária, leitura com IA, regras de alerta, painel com login e auditoria, e a integração com os registros do CAU/SP no formato da TI. Entregas semanais.</p></div></div>
+      <div class="line"><div class="v">R$ 72 mil<small>~480 h · 3 meses</small></div><div><h4>Desenvolvimento e integração</h4><p>Coleta no PNCP uma vez ao dia, leitura com IA, regras de alerta, painel com login e auditoria, e a integração com a base do CAU/SP mediante autorização, no formato da TI. Entregas semanais.</p></div></div>
       <div class="line"><div class="v">R$ 8 mil<small>90 dias</small></div><div><h4>Nuvem e modelos de IA</h4><p>Servidor, banco e arquivos na região São Paulo, backup e o uso da IA na leitura dos editais, do primeiro ao último dia da PoC.</p></div></div>
       <div class="line"><div class="v">R$ 10 mil<small>~65 h</small></div><div><h4>Acompanhamento, treinamento e relatório</h4><p>Treinamento dos fiscais, acompanhamento semanal no uso diário, ajuste das regras e relatório final com os resultados medidos.</p></div></div>
       <div class="line"><div class="v">R$ 5 mil<small>~30 h</small></div><div><h4>Reserva técnica</h4><p>Ajustes que a fiscalização pedir durante a PoC: uma regra nova, um filtro, um relatório.</p></div></div>
@@ -371,7 +372,7 @@ body:hover .nav{opacity:.8}
       </ul>
     </div>
   </div>
-  <div class="foot"><span class="src">Estimativas da Gambit Studio. Tempos a partir de editais reais de 26 a 329 páginas; volume medido na API pública do PNCP (UF=SP, 16/11 a 15/12/2026, concorrências, pregões, concursos e leilões).</span></div>
+  <div class="foot"><span class="src">Estimativas da Gambit Studio. Tempos a partir de editais reais de 26 a 329 páginas; volume pela API pública do PNCP (UF=SP: concorrências, pregões, concursos e leilões).</span></div>
 </section>
 
 <!-- 10 · Quem sou -->
