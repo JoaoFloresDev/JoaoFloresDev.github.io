@@ -1,0 +1,43 @@
+Hoje o fiscal reage à denúncia: procura o perfil, tira print, consulta o SICCAU nome por nome e anota numa planilha. A solução inverte isso. Ela vai buscar o anúncio que ninguém denunciou, junta a prova e entrega uma fila ordenada. Cada achado passa por seis etapas:
+
+1. Coleta, uma vez ao dia: buscadores (por API oficial de busca), sites e classificados de serviços, perfis e páginas públicas de Instagram e Facebook e a Biblioteca de Anúncios da Meta (anúncios ativos por termo e região), com termos do ofício como "projeto arquitetônico", "planta para prefeitura", "regularização de imóvel" e "arquiteta". Só conteúdo público, nada atrás de login de terceiros.
+
+2. Filtro por script: descarta o que não é oferta de serviço em SP e o que já foi visto. A IA só lê o que passou, o que mantém o custo previsível.
+
+3. Leitura por IA: que serviço é oferecido, quem diz ser, qual número CAU, CNPJ, telefone ou site aparece, sempre devolvendo o trecho citado, para o fiscal conferir.
+
+4. Correlação: cada nome, número CAU, CNPJ e site extraído é cruzado com o registro de profissionais e empresas do CAU/SP, com o CNPJ na Receita (razão social, CNAE, situação) e com o titular do domínio no Registro.br.
+
+5. Indícios e prioridade: regras configuráveis pelo CAU/SP marcam cada achado (título de arquiteto sem registro ativo, serviço privativo oferecido por quem não é profissional, anúncio de projeto sem responsável técnico, número CAU que não existe ou é de outra pessoa) e uma nota de prioridade com pesos editáveis (tipo de indício, alcance, anúncio pago ativo, reincidência, risco do serviço, região).
+
+6. Fila, ficha e acompanhamento: ficha do achado com evidência congelada (captura da página, HTML, hash SHA-256 e carimbo de data, para não sumir se o post for apagado), bloco de possíveis responsáveis com a fonte de cada ligação, linha do tempo com estado (novo, em análise, notificado, regularizado, arquivado) e recoleta semanal para ver se o anúncio saiu do ar.
+
+Modo reativo: o fiscal cola um link, um perfil ou sobe uma planilha de denúncias, e o sistema analisa cada linha pelo mesmo caminho.
+
+Visão de conjunto: filtros por indício, fonte, cidade, prioridade e estado, mapa por município, painel com contagens e relatório do caso em PDF e CSV.
+
+Uso de IA: o que é regra roda por script (consulta à base, formato de número, prioridade). A IA lê texto livre e imagem de anúncio, onde regra não resolve, e sempre cita o trecho. A mesma plataforma pode receber também a análise de documentos do Desafio 2 (mesmo login e mesma fila), e um achado pode virar caso com um clique.
+
+Arquitetura: aplicação web em nuvem com login, banco de dados relacional, coleta agendada em fila, modelo de linguagem de provedor comercial por API (trocável sem refazer o sistema) e bibliotecas de código aberto com licenças permissivas (MIT, Apache 2.0 e BSD).
+
+Princípios:
+- Rastreável: todo indício mostra a fonte, a evidência e a regra que o gerou.
+- Apoio à fiscalização: o sistema aponta indícios; não afirma infração nem identidade e não aplica sanção.
+- Só ambiente público e LGPD: tratamento para a finalidade de fiscalização, mínimo necessário, registro de acessos.
+- Sem amarra: regras e pesos editáveis pelo CAU/SP, dados exportáveis e integração por API.
+
+Prova de conceito em 90 dias:
+- Dias 1 a 15, alinhamento: com a fiscalização, escolha das fontes, dos termos e das regras da PoC, critérios de prioridade e acesso às bases do CAU/SP.
+- Dias 16 a 45, primeira versão: coleta diária, filtro, leitura, correlação com as bases, fila priorizada e ficha com evidência funcionando. Entrega parcial com os primeiros achados.
+- Dias 46 a 80, uso na rotina: os fiscais analisam a fila pelo sistema, usam o modo reativo nas denúncias que chegam e as regras e pesos são ajustados toda semana com o que eles apontarem.
+- Dias 81 a 90, avaliação: relatório final com os resultados medidos e o plano para uso contínuo.
+
+Metas propostas, a ajustar com a fiscalização no início:
+- Achados novos por semana em SP, com evidência guardada: todos os das fontes escolhidas.
+- Indícios confirmados pelos fiscais: 50% ou mais dos revisados no topo da fila.
+- Achados correlacionados automaticamente com a base do CAU/SP: 90% ou mais dos que citam nome, CAU ou CNPJ.
+- Tempo do fiscal por achado: menos da metade do processo atual.
+
+Entregáveis: sistema em nuvem com login, fontes, regras e pesos configurados, documentação de uso, base de achados e evidências exportável e relatório final.
+
+Valor proposto: R$ 95.000,00 (impostos inclusos), abaixo do teto de R$ 100.000,00: desenvolvimento da coleta, das regras e da integração com as bases do CAU/SP (R$ 70.000,00), nuvem, API de busca e uso de modelos de IA durante os 90 dias (R$ 10.000,00), acompanhamento dos fiscais, treinamento e relatório final (R$ 10.000,00) e reserva técnica para ajustes pedidos na PoC (R$ 5.000,00). Depois da PoC, o CAU/SP pode seguir com uma assinatura mensal com hospedagem, coleta, manutenção e evolução das regras.

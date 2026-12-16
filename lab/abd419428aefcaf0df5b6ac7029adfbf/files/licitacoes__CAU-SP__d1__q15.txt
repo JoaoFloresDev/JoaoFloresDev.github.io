@@ -1,0 +1,10 @@
+- Proativo, não só reativo: o sistema vai atrás do anúncio que ninguém denunciou, todo dia, em vez de esperar a denúncia chegar.
+- Evidência que não some: captura, HTML, hash e data guardados no momento da coleta, mesmo que o post seja apagado depois.
+- Correlação automática com as bases do CAU/SP: cada nome, número CAU e CNPJ encontrado é conferido no registro, sem busca nome por nome.
+- Possíveis responsáveis com a fonte de cada ligação: CNPJ da bio ou do site, titular do domínio, mesmo telefone ou perfil em outros achados, sem afirmar identidade.
+- Fila já priorizada por critérios que o próprio CAU/SP define e ajusta, com a nota mudando na hora.
+- Script primeiro, IA onde agrega: coleta, filtro, consulta e prioridade rodam por script (rápido, barato e previsível); a IA lê texto livre e imagem de anúncio e sempre cita o trecho.
+- Histórico e recoleta: cada achado tem linha do tempo e é revisitado para ver se saiu do ar ou foi regularizado.
+- Mesma plataforma da análise de documentos (Desafio 2): um achado vira caso com um clique, no mesmo login e na mesma fila.
+- Apoio, não sentença: todo resultado sai como indício para análise do fiscal.
+- Sem amarra: modelo de IA trocável, dados exportáveis e integração por API.

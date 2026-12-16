@@ -695,6 +695,18 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "2c5aa952-2fd3-4230-b5d0-c86dc2aeed10"
+    },
+    {
+      "registered_at": "2026-12-16T18:37:52Z",
+      "app_id": "6847776572",
+      "app": "Hiddo",
+      "bundle_id": "com.gambitstudio.tuck",
+      "build": "2",
+      "version": "1.0.0",
+      "commit": "91cb5b60187f873311a611769f4dd5ec55d07983",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }

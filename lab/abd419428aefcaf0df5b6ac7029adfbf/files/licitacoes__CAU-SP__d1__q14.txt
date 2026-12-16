@@ -1,0 +1,10 @@
+Do CAU/SP:
+- Acesso de leitura ao cadastro de profissionais e de empresas (nome, número de registro, situação), por API, exportação periódica ou cópia de leitura, no formato que a TI do CAU/SP definir no Plano de Trabalho.
+- Os critérios de priorização e os tipos de indício que a fiscalização quer na PoC (base das regras e dos pesos).
+- Uma amostra de casos já fiscalizados de exercício irregular na internet, com o resultado a que a fiscalização chegou, para calibrar as regras.
+- Listas ou planilhas de denúncias recebidas, para o modo reativo.
+- Um ponto focal da fiscalização e a participação de fiscais no uso na rotina (dias 46 a 80).
+
+Para os fiscais: apenas navegador e internet. Não é preciso instalar nada nos computadores do CAU/SP.
+
+Infraestrutura e licenças: por conta da Gambit Studio e dentro do valor proposto (nuvem na região Brasil, São Paulo, API de busca e modelo de linguagem de provedor comercial por API). O uso do sistema durante a PoC não tem custo extra para o CAU/SP.

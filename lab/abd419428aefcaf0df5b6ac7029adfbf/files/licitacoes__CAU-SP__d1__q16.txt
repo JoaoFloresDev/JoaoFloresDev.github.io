@@ -1,0 +1,3 @@
+Não. A solução completa, voltada à fiscalização do exercício profissional do CAU/SP, ainda não foi testada em outra organização, e a PoC existe para provar essa combinação.
+
+As peças técnicas já são usadas em produção pela Gambit Studio: coleta e monitoramento automático de fontes públicas, leitura e extração de conteúdo com IA e aplicativos em produção com usuários pagantes. O que é novo é juntá-las num fluxo de fiscalização e correlacionar os achados com as bases do CAU/SP.
