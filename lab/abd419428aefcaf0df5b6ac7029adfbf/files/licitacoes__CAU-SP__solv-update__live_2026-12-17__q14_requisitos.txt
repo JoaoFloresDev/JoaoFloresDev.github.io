@@ -1,0 +1,8 @@
+- Cruzamento automático com as bases do CAU/SP: ferramentas genéricas de busca de editais encontram documentos, mas não validam quem é citado neles. O Radar lê o documento, extrai o profissional, a empresa e a exigência técnica e já confere o registro e a RRT na base do CAU/SP.
+- Evidência rastreável em cada alerta: todo dado extraído guarda a página e o trecho de onde saiu, ao lado do dado da base que não bate. O fiscal confere em segundos, em vez de abrir o PDF e consultar a base caso a caso.
+- Fila priorizada, e não lista bruta: os casos chegam ordenados por gravidade e valor, para o fiscal saber o que olhar primeiro.
+- Aprende com o fiscal: cada confirmação ou descarte ajusta as regras e a prioridade dos próximos alertas.
+- Fiscalização proativa: o fiscal passa a olhar todos os editais do recorte, e não só os que chegam por denúncia.
+- Humano no controle: o sistema aponta indícios, e quem decide é o fiscal.
+- Sem amarra: modelo de IA trocável, dados exportáveis e integração por API.
+- Prova rápida: em vez de meses de especificação de um sistema sob medida contratado do jeito tradicional, o CAU/SP vê o sistema rodando com fiscais reais em 45 dias.

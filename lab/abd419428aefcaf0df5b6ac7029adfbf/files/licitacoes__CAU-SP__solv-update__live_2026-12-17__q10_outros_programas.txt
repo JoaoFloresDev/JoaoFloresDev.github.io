@@ -1,0 +1,3 @@
+O Radar de Editais CAU/SP é um sistema que lê editais e documentos públicos, extrai com inteligência artificial os profissionais, as empresas e as exigências técnicas citadas (responsável técnico, RRT) e cruza esses dados com as bases do CAU/SP (registro de profissionais, de empresas e RRTs).
+
+O resultado é uma fila priorizada de indícios para a fiscalização, e cada indício traz a evidência: o trecho e a página do documento de onde o dado saiu e o dado da base que não bate. O sistema não decide nem autua. O fiscal confirma ou descarta cada caso, e essas decisões ajustam as regras e a prioridade dos próximos alertas.
