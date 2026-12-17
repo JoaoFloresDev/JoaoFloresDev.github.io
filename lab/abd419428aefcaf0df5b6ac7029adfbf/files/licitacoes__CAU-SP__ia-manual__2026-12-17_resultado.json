@@ -1,0 +1,516 @@
+{
+ "data": "2026-12-17",
+ "modo": "leitura assistida por IA feita à mão (sem API, sem crédito)",
+ "contagem_publica": {
+  "D2 /fiscalizacao-documentos/achados/": "antes 12 casos + 9 itens de triagem -> depois 7 casos (6 da re-auditoria + 1 novo da varredura, CRECI/SP)",
+  "D1 /fiscalizacao-documentos/monitor/achados/": "antes 12 grupos de anunciantes + tabela de 56 indícios -> depois 5 casos"
+ },
+ "d2_mantidos": [
+  {
+   "rank": 1,
+   "id": "caso-01",
+   "municipio": "Mairiporã",
+   "objeto": "Contratação semi-integrada: projeto executivo e execução de obra do Parque Público Multifuncional (Rod. Arão Sahm, SP-008, Rio Acima)",
+   "pncp": "https://pncp.gov.br/app/editais/46523163000150/2026/257",
+   "situacao": "ABERTO: propostas de 16/12/2026 a 23/02/2027 (janela de impugnação aberta)",
+   "prazo_impugnacao": "2027-02-18",
+   "confianca": "alta",
+   "por_que": "Projeto executivo e obra de parque público com habilitação que pede CREA para a empresa, para o responsável técnico e para o acervo, sem CAU.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "projeto arquitetônico",
+    "motivo": "O objeto inclui o projeto executivo de um parque público (contratação semi-integrada), trabalho de arquitetura e urbanismo.",
+    "requisitos": [
+     {
+      "item": "Registro da empresa no CAU",
+      "status": "ausente",
+      "pagina": 15,
+      "trecho": "Certidão de registro no CREA em nome da licitante"
+     },
+     {
+      "item": "Registro do responsável técnico no CAU",
+      "status": "duvida",
+      "pagina": 15,
+      "trecho": "9.8.1 pede CREA; 9.8.2 aceita (CAU/SP ou CREA/SP)"
+     },
+     {
+      "item": "Acervo técnico emitido pelo CAU",
+      "status": "ausente",
+      "pagina": 15,
+      "trecho": "Certidões de Acervo Operacionais – CAO emitida pelo CREA"
+     },
+     {
+      "item": "Registro do contrato no conselho",
+      "status": "ausente",
+      "pagina": 28,
+      "trecho": "registro do Contrato junto ao CREA/SP"
+     }
+    ]
+   },
+   "verificacao": [
+    "Trechos conferidos no PDF do edital baixado do PNCP (p. 15 e p. 28).",
+    "PNCP: certame aberto, abertura em 23/02/2027; resultado ainda não publicado."
+   ],
+   "proximo_passo": "Certame aberto: pedido de esclarecimento ou impugnação (art. 164) pedindo que 9.8.1 e 9.8.4 aceitem CAU/RRT e certidões do CAU, coerente com 9.8.2. Depois, na execução, conferir o RRT/ART do projeto executivo do parque."
+  },
+  {
+   "rank": 2,
+   "id": "caso-13",
+   "municipio": "São Paulo",
+   "objeto": "Reforma, retrofit e ampliação do Bloco A da sede (Av. Indianópolis, 1.706, São Paulo), com requalificação da fachada preservando os elementos arquitetônicos originais",
+   "pncp": "https://pncp.gov.br/app/editais/62655246000159/2026/64",
+   "situacao": "Certame aberto: abertura em 04/01/2027; impugnação até 3 dias úteis antes da abertura (edital 10.1)",
+   "prazo_impugnacao": "2026-12-29",
+   "confianca": "alta",
+   "por_que": "Certame aberto de reforma e retrofit com requalificação de fachada: a empresa pode ser do CAU, mas o responsável técnico tem de ser engenheiro civil com acervo no CREA, em três pontos do edital.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "reforma e retrofit de edificação (fachada com preservação de elementos arquitetônicos)",
+    "motivo": "O objeto inclui requalificação de fachada com preservação dos elementos arquitetônicos originais, revisão de layout, revestimentos, forros e esquadrias, trabalho que também está nas atribuições do arquiteto e urbanista.",
+    "requisitos": [
+     {
+      "item": "Registro da empresa no CAU aceito",
+      "status": "presente",
+      "pagina": 54,
+      "trecho": "9.31: CREA-SP ou no Conselho de Arquitetura e Urbanismo de São Paulo – CAU/SP"
+     },
+     {
+      "item": "Arquiteto aceito como responsável técnico",
+      "status": "ausente",
+      "pagina": 54,
+      "trecho": "9.33: Engenheiro civil, devidamente registrado no CREA com certidão de acervo técnico - CAT"
+     },
+     {
+      "item": "Acervo técnico do CAU aceito",
+      "status": "ausente",
+      "pagina": 54,
+      "trecho": "9.33: certidão de acervo técnico - CAT (CREA)"
+     },
+     {
+      "item": "Arquiteto aceito na execução e no contrato",
+      "status": "ausente",
+      "pagina": 133,
+      "trecho": "9.3: manter Engenheiro Civil responsável técnico registrado no CREA"
+     },
+     {
+      "item": "Arquiteto na equipe técnica pontuada",
+      "status": "ausente",
+      "pagina": 98,
+      "trecho": "Equipe pontuada: engenheiro civil, engenheiro eletricista, engenheiro e técnico de segurança"
+     }
+    ]
+   },
+   "verificacao": [
+    "Trechos conferidos no PDF do edital baixado do PNCP (p. 26, 29, 54, 98 e 133).",
+    "A justificativa do próprio órgão no edital (p. 95) marca registro no CREA e/ou no CAU.",
+    "PNCP: certame aberto, abertura em 04/01/2027; impugnação até 3 dias úteis antes (edital 10.1, p. 18)."
+   ],
+   "proximo_passo": "Antes do prazo de impugnação (até 3 dias úteis antes de 04/01/2027, por volta de 29/12/2026; conferir expediente de fim de ano): pedido de esclarecimento ou ofício orientativo para que o 9.33, o 3.6.4 e o contrato aceitem também arquiteto com registro e acervo no CAU como responsável técnico, coerente com o 9.31."
+  },
+  {
+   "rank": 3,
+   "id": "caso-04",
+   "municipio": "São Paulo (FEENA, Rio Claro)",
+   "objeto": "Restauro da Igreja Santo Antônio dos Eucaliptos (bem tombado, deliberação CONDEPHAAT em anexo; TAC com MP-GAEMA)",
+   "pncp": "https://pncp.gov.br/app/editais/56089790000188/2026/318",
+   "situacao": "Propostas abertas desde 14/10/2026; sessão provavelmente já realizada (conferir no PNCP)",
+   "prazo_impugnacao": null,
+   "confianca": "alta",
+   "por_que": "Restauro de igreja tombada pelo CONDEPHAAT: o Termo de Referência pede registro da empresa no CREA ou no CRT, e a vencedora não aparece no CAU.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "restauro",
+    "motivo": "Reforma, conservação e restauro de bem tombado, com deliberação do CONDEPHAAT anexada ao processo.",
+    "requisitos": [
+     {
+      "item": "Registro da empresa no CAU",
+      "status": "ausente",
+      "pagina": 32,
+      "trecho": "registro ou inscrição da EMPRESA LICITANTE junto ao CREA (...) ou CRT"
+     },
+     {
+      "item": "Registro no CAU aceito em outra peça",
+      "status": "presente",
+      "pagina": 9,
+      "trecho": "Edital 14.2.1.5.3: CREA ou CAU"
+     }
+    ]
+   },
+   "verificacao": [
+    "Trecho conferido no PDF do Termo de Referência baixado do PNCP (p. 32, item 8.28).",
+    "Vencedora no PNCP: CHG ENGENHARIA E CONSTRUCOES LTDA, CNPJ 08.698.415/0001-92 (Santos/SP).",
+    "Busca pública do CAU pelo CNPJ, por \"CHG\" e pela razão social: nenhum registro.",
+    "Receita Federal (BrasilAPI): CNAE principal 4120-4/00 Construção de edifícios; secundários de engenharia e obras, nenhum de arquitetura (7111-1/00)."
+   ],
+   "proximo_passo": "Ofício à Fundação Florestal pedindo alinhar o TR ao edital; na execução, exigir arquiteto com RRT de restauro (bem tombado)."
+  },
+  {
+   "rank": 4,
+   "id": "caso-05",
+   "municipio": "São José dos Campos",
+   "objeto": "Restauração da Igreja São Benedito",
+   "pncp": "https://pncp.gov.br/app/editais/46643466000106/2026/1171",
+   "situacao": "Propostas abertas desde 19/10/2026; sessão provavelmente já realizada (conferir no PNCP)",
+   "prazo_impugnacao": null,
+   "confianca": "alta",
+   "por_que": "Restauro de igreja em que o memorial põe laudos, projetos e supervisão só a cargo de engenheiro civil com ART.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "restauro",
+    "motivo": "Restauração de edificação religiosa; o memorial descritivo trata de laudos e projetos do restauro.",
+    "requisitos": [
+     {
+      "item": "Autoria de laudos e projetos aberta a arquiteto (RRT)",
+      "status": "ausente",
+      "pagina": 82,
+      "trecho": "deverão ser emitidos por engenheiro civil registrado no CREA, com a devida ART"
+     },
+     {
+      "item": "Supervisão aberta a arquiteto",
+      "status": "ausente",
+      "pagina": 69,
+      "trecho": "deverá estar sempre a cargo de um engenheiro civil"
+     },
+     {
+      "item": "Registro no CAU aceito na habilitação",
+      "status": "presente",
+      "pagina": 19,
+      "trecho": "Edital 12.2.4.1: CREA ou CAU"
+     }
+    ]
+   },
+   "verificacao": [
+    "Trechos conferidos no memorial descritivo anexo ao edital no PNCP (p. 69 e p. 82).",
+    "PNCP: abertura em 14/12/2026; resultado ainda não publicado na última consulta."
+   ],
+   "proximo_passo": "Ofício ao município sobre a contradição; na execução do restauro, verificar quem assina projetos e laudos e se há RRT."
+  },
+  {
+   "rank": 5,
+   "id": "caso-02",
+   "municipio": "São Paulo",
+   "objeto": "Projeto executivo + execução: arquibancada com cobertura e salão multiuso (CDC Lourenço Cabreira, nº 14); revitalização de quadra (CDC Jardim Manacá, nº 13); revitalização de espaço público com arquibancada e sanitário PNE (CDC Guarani, nº 9)",
+   "pncp": "https://pncp.gov.br/app/editais/46392122000171/2027/14",
+   "situacao": "ABERTO: três concorrências com propostas até 01/02, 04/02 e 12/02/2027",
+   "prazo_impugnacao": "2027-02-09",
+   "confianca": "média",
+   "por_que": "Projeto executivo e obra em três centros esportivos: a visita técnica, condição para participar, é só do engenheiro civil com registro da empresa no CREA.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "projeto arquitetônico",
+    "motivo": "Projeto executivo de arquibancada com cobertura, salão multiuso e revitalização de espaço público.",
+    "requisitos": [
+     {
+      "item": "Visita técnica aberta a arquiteto",
+      "status": "ausente",
+      "pagina": 7,
+      "trecho": "na pessoa do responsável técnico da empresa (ENGENHEIRO CIVIL)"
+     },
+     {
+      "item": "Registro da empresa no CAU na declaração de visita",
+      "status": "ausente",
+      "pagina": 8,
+      "trecho": "Registro de Pessoa Jurídica no CREA"
+     },
+     {
+      "item": "Conselho na habilitação",
+      "status": "presente",
+      "pagina": 12,
+      "trecho": "conselho profissional competente"
+     }
+    ]
+   },
+   "verificacao": [
+    "Trechos conferidos nos PDFs dos três editais (nº 9, 13 e 14) baixados do PNCP.",
+    "PNCP: certames abertos; o primeiro prazo de impugnação é 09/02/2027."
+   ],
+   "proximo_passo": "Certames abertos: ofício/esclarecimento à SEME para aceitar arquiteto com registro no CAU na visita técnica (o objeto tem projeto executivo de edificação). Um pedido cobre os três editais, que usam o mesmo modelo."
+  },
+  {
+   "rank": 6,
+   "id": "caso-06",
+   "municipio": "Jacareí",
+   "objeto": "Contratação semi-integrada: projetos executivos e construção de nova creche no Portal Alvorada",
+   "pncp": "https://pncp.gov.br/app/editais/46694139000183/2026/1010",
+   "situacao": "Certame aberto: abertura em 14/01/2027, impugnação até 11/01/2027 (edital, item 13.1)",
+   "prazo_impugnacao": "2027-01-11",
+   "confianca": "média-alta",
+   "por_que": "Projetos executivos e obra de creche: o registro aceita CAU, mas a capacidade técnica só vale com CAT averbada no CREA. Certame aberto até 14/01/2027.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "projeto arquitetônico",
+    "motivo": "Contratação semi-integrada com projetos executivos de uma creche.",
+    "requisitos": [
+     {
+      "item": "Acervo técnico emitido pelo CAU",
+      "status": "ausente",
+      "pagina": 101,
+      "trecho": "Certidão expedida pelo CREA constando a CAT devidamente averbada"
+     },
+     {
+      "item": "Registro no CAU aceito",
+      "status": "presente",
+      "pagina": null,
+      "trecho": "9.6.1: CREA ou CAU"
+     }
+    ]
+   },
+   "verificacao": [
+    "Trecho conferido nas duas versões do edital publicadas no PNCP (p. 101, item 9.6.4).",
+    "Edital, item 13.1: impugnação até 3 dias úteis antes da abertura (14/01/2027), ou seja, até 11/01/2027."
+   ],
+   "proximo_passo": "Ofício orientativo ao município (modelo de edital); conferir se a CE 012 repete a 9.6.4; na execução da creche, verificar RRT/ART do projeto executivo."
+  },
+  {
+   "rank": 7,
+   "id": "caso-03",
+   "municipio": "Iguape",
+   "objeto": "Restauro e modernização da Praça Eng. Greenhalgh (Praça São Benedito), centro histórico de Iguape",
+   "pncp": "https://pncp.gov.br/app/editais/45550167000164/2026/805",
+   "situacao": "Propostas abertas desde 26/10/2026; sessão provavelmente já realizada (conferir no PNCP)",
+   "prazo_impugnacao": null,
+   "confianca": "media",
+   "por_que": "Restauro de praça em centro histórico: o edital pede registro só no CREA, enquanto o Termo de Referência do mesmo processo aceita CREA ou CAU e o projeto foi assinado por arquiteto.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "restauro",
+    "motivo": "Restauro e modernização de praça em centro histórico.",
+    "requisitos": [
+     {
+      "item": "Registro da empresa no CAU",
+      "status": "ausente",
+      "pagina": 19,
+      "trecho": "Registro ou inscrição da empresa, no Conselho Regional de Engenharia e Agronomia - CREA da região"
+     },
+     {
+      "item": "Registro do profissional no CAU",
+      "status": "ausente",
+      "pagina": 19,
+      "trecho": "Registro ou inscrição do profissional, no Conselho Regional de Engenharia e Agronomia - CREA"
+     },
+     {
+      "item": "Registro no CAU aceito no Termo de Referência",
+      "status": "presente",
+      "pagina": 26,
+      "trecho": "registrada ou inscrita no Conselho Regional de Engenharia e Agronomia – CREA ou no Conselho de Arquitetura e Urbanismo – CAU"
+     }
+    ]
+   },
+   "verificacao": [
+    "Trechos conferidos no PDF do edital baixado do PNCP (p. 19) e no Anexo B, Termo de Referência (p. 26).",
+    "Leitura dos 5 documentos publicados no PNCP: o edital não cita o CAU; o Termo de Referência e a planilha orçamentária citam (projeto com RRT de arquiteto, Anexo C, p. 1)."
+   ],
+   "proximo_passo": "Ofício orientativo ao município apontando a divergência entre o edital (só CREA) e o Termo de Referência (CREA ou CAU); na execução, verificar a RRT do restauro."
+  }
+ ],
+ "d1_mantidos": [
+  {
+   "rank": 1,
+   "id": "M-20261216-030",
+   "por_que": "O próprio anúncio vende projeto arquitetônico completo e avisa que não inclui RRT nem responsável técnico.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "projeto arquitetônico",
+    "motivo": "Planta baixa, cortes, fachada e detalhamento técnico vendidos como projeto arquitetônico completo.",
+    "trecho": "Não inclui ART/RRT, assinatura de responsável técnico ou aprovação na prefeitura."
+   },
+   "verificacao": [
+    "Busca pública do CAU por \"Caik Arquiteto\": nenhum registro com esse nome.",
+    "Busca por \"Caik\": há um arquiteto com registro ativo (Caik Arraes Neves do Carmo, A229115-0); não dá para afirmar que é o anunciante. Se for, o ponto é o projeto vendido sem RRT; se não for, é oferta de projeto sem profissional registrado."
+   ]
+  },
+  {
+   "rank": 2,
+   "id": "M-20261216-001",
+   "por_que": "Venda de projeto de arquitetura completo, com pacote que inclui a aprovação na prefeitura, sem nome de profissional nem número CAU.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "projeto arquitetônico",
+    "motivo": "Planta pronta com planta baixa, cortes, fachadas e telhado, e o pacote \"Sua Planta + Aprovação\".",
+    "trecho": "Você recebe o projeto de arquitetura completo: planta baixa com todas as medidas, cortes (...), fachadas (...) e planta do telhado"
+   },
+   "verificacao": [
+    "Busca pública do CAU por \"VilarK\", \"Vilark\" e \"VilarK - Arquitetura e Interiores\": nenhum registro.",
+    "Busca por \"Vilar\": só pessoas físicas com sobrenome parecido e empresas de outros ramos; nenhuma ligada a Limeira ou ao nome do anúncio."
+   ]
+  },
+  {
+   "rank": 3,
+   "id": "M-20261216-012",
+   "por_que": "Escritório com \"Arquitetura\" no nome e endereço em Itaquaquecetuba anuncia que faz o projeto e a regularização até o Habite-se, sem responsável à vista.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "regularização",
+    "motivo": "Oferta de projeto para regularização de imóvel na prefeitura até o Habite-se.",
+    "trecho": "A Realize resolve tudo pra você: faz o projeto, cuida da regularização na prefeitura e vai até o Habite-se."
+   },
+   "verificacao": [
+    "Busca pública do CAU por \"Realize Engenharia & Arquitetura\" e \"Realize Engenharia\": nenhum registro.",
+    "Busca por \"Realize\": só duas empresas de outro ramo; a REALIZE EMPREENDIMENTOS LTDA é de Florianópolis/SC (Receita Federal, CNAE incorporação imobiliária), não o escritório de Itaquaquecetuba."
+   ]
+  },
+  {
+   "rank": 4,
+   "id": "D1-001",
+   "por_que": "Construtora sem nome de profissional anuncia projetos arquitetônicos e aprovação na prefeitura em três anúncios iguais.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "projeto arquitetônico",
+    "motivo": "Projetos arquitetônicos em 2D e 3D e aprovação na prefeitura oferecidos por construtora.",
+    "trecho": "Projetos arquitetonicos em 2D e 3D ... Aprovacao na prefeitura"
+   },
+   "verificacao": [
+    "Busca pública do CAU pelo nome do perfil: nenhum registro de empresa ou responsável técnico correspondente.",
+    "Nenhum CNPJ, nome de arquiteto ou número CAU nos três anúncios."
+   ]
+  },
+  {
+   "rank": 5,
+   "id": "M-20261216-040",
+   "por_que": "Projeto arquitetônico \"padrão prefeitura\" pronto para aprovação, vendido por perfil sem nome de pessoa, empresa ou registro.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "projeto arquitetônico",
+    "motivo": "Projeto arquitetônico personalizado para construção e regularização, entregue pronto para aprovação.",
+    "trecho": "Nós desenvolvemos seu projeto arquitetônico personalizado, pronto para aprovação na prefeitura"
+   },
+   "verificacao": [
+    "O anúncio não traz nome de pessoa, CNPJ nem número CAU, então a busca pública do CAU não tem por onde começar.",
+    "Busca por \"Projeto Acessivel\": dois registros de pessoas sem relação com o nome do perfil."
+   ]
+  }
+ ],
+ "removidos": [
+  {
+   "pagina": "D2",
+   "caso": "caso-07 Caraguatatuba (Câmara)",
+   "motivo": "escopo ambíguo, com peso estrutural; o CREA para a empresa tem justificativa técnica possível"
+  },
+  {
+   "pagina": "D2",
+   "caso": "caso-08 São Paulo, UBS (Subprefeitura São Mateus)",
+   "motivo": "o edital aceita CREA/CONFEA/CAU (3.3.6.1); o achado era de modelo de anexo"
+  },
+  {
+   "pagina": "D2",
+   "caso": "caso-09 Ribeirão Preto (Câmara)",
+   "motivo": "sem prova em documento: o termo de referência não está no PNCP"
+  },
+  {
+   "pagina": "D2",
+   "caso": "caso-10 Mauá",
+   "motivo": "sem prova em documento: o termo de referência não está no PNCP"
+  },
+  {
+   "pagina": "D2",
+   "caso": "caso-11 Serra Negra",
+   "motivo": "o edital aceita CAU"
+  },
+  {
+   "pagina": "D2",
+   "caso": "caso-12 Guaratinguetá",
+   "motivo": "o edital aceita CAU; só o modelo de prancha cita o CREA"
+  },
+  {
+   "pagina": "D2",
+   "caso": "9 itens da triagem",
+   "motivo": "só acerto de palavra-chave, sem leitura que sustente"
+  },
+  {
+   "pagina": "D1",
+   "caso": "Ficotto",
+   "motivo": "o próprio anúncio mostra registro no CAU (PJ e profissional)"
+  },
+  {
+   "pagina": "D1",
+   "caso": "Carol Castro",
+   "motivo": "diz ser arquiteta; ambíguo sem nome completo para conferir"
+  },
+  {
+   "pagina": "D1",
+   "caso": "Prumo",
+   "motivo": "a PJ está ATIVA no CAU"
+  },
+  {
+   "pagina": "D1",
+   "caso": "Aries Reformas",
+   "motivo": "reforma sem oferta de projeto; não é atividade de arquitetura no anúncio"
+  },
+  {
+   "pagina": "D1",
+   "caso": "Progetto Di Arte",
+   "motivo": "decoração/marcenaria sem oferta de projeto"
+  },
+  {
+   "pagina": "D1",
+   "caso": "Gr Decor, Suna, Casa B, Arquiteto Agora, Islany",
+   "motivo": "conteúdo de marketing, sem venda de serviço identificável"
+  },
+  {
+   "pagina": "D1",
+   "caso": "Crialt (Cuiabá), Rande (Natal)",
+   "motivo": "fora de SP"
+  },
+  {
+   "pagina": "D1",
+   "caso": "marketplaces de arquitetos autodeclarados",
+   "motivo": "o anunciante é a plataforma, os profissionais têm registro a conferir um a um"
+  },
+  {
+   "pagina": "D1",
+   "caso": "consultorias de regularização (KL, Tag, Vallarta, Aurea, Avante, Spaco, M Arquitetura, aireslicenciamento, Arqanc, Presalino)",
+   "motivo": "escopo vago (licença, alvará, documentação), sem projeto claro no anúncio"
+  },
+  {
+   "pagina": "D1",
+   "caso": "D1-013 Ana Santos",
+   "motivo": "alcance nacional e nome comum; sem como conferir"
+  },
+  {
+   "pagina": "D1",
+   "caso": "D1-012 Hotmart",
+   "motivo": "a própria página diz que só profissional habilitado pode assinar"
+  },
+  {
+   "pagina": "D1",
+   "caso": "D1-010",
+   "motivo": "anúncio sem descrição"
+  },
+  {
+   "pagina": "D1",
+   "caso": "D1-003 Mundial Quality",
+   "motivo": "oferta vaga"
+  },
+  {
+   "pagina": "D1",
+   "caso": "D1-011, D1-007",
+   "motivo": "anúncios genéricos"
+  }
+ ],
+ "varredura_60d": [
+  "PNCP SP, 18/10 a 17/12/2026: 1.637 compras listadas, 152 candidatas por objeto (arquitetura, projeto, reforma, restauro, praça, parque), ordenadas por pontuação.",
+  "Lidas no corte: as mais bem pontuadas primeiro (sweep.log e sweep_triage.json têm o número exato de processos e páginas); os documentos brutos ficam em d2-casos/_privado/.",
+  "Novo forte: CRECI/SP, Concorrência Eletrônica 54/2026 (retrofit com fachada preservada), aberta, abertura 04/01/2027: empresa pode ser do CAU (9.31), mas o responsável técnico tem de ser engenheiro civil com CAT do CREA (9.33, 3.6.4, contrato 9.3). Publicado como caso-13, 2º da página.",
+  "Novo médio (só no lab): São Luiz do Paraitinga, EMEI João Batista Cardoso, CE 9/2026 semi-integrada: edital 11.5 aceita CREA/CAU, o termo de referência pede só CREA (5.4, p. 46; habilitação p. 48). Abertura 21/12/2026, prazo de impugnação já passou.",
+  "O resto ou já estava no painel (SJC, Iguape, UBS, Guaratinguetá, Caraguatatuba, Jacareí, Serra Negra) ou aceita CAU em algum ponto do edital: Carapicuíba (CREA 'ou entidade competente'), parques da SVMA (CREA e CAU, arquiteto como RT), subprefeituras de SP (CREA; CAU), Lupércio, Hortolândia, Ibaté, Embu-Guaçu (engenheiro civil é o fiscal da própria Prefeitura), Campo Limpo (engenheiro civil só para fundações e estruturas)."
+ ],
+ "medicao": [
+  "Só scripts: 12 casos D2 + 9 de triagem e os 56 indícios D1 iam ao ar. Com a leitura: 7 casos D2 (6 dos 12 + 1 novo) e 5 de 56 no D1. A leitura derrubou 50% dos casos D2 e 91% dos indícios D1.",
+  "Correção que só a leitura do processo inteiro pegou: Iguape. Script e uma leitura parcial (2 de 5 documentos) diziam 'nenhuma menção ao CAU'; o termo de referência (p. 26) aceita CREA ou CAU e o projeto tem RRT de arquiteto. O caso virou divergência edital x termo de referência, confiança média, último da página.",
+  "Achado que o script não ranqueia: o CRECI/SP aceita CAU na empresa (o script contaria como 'aceita CAU') e trava o arquiteto no responsável técnico. Só a leitura das cláusulas 9.31 x 9.33 separa as duas coisas.",
+  "Contrapontos de SJC e Jacareí estavam parafraseados; viraram citação literal com página.",
+  "Tempo: re-auditoria e publicação curada das duas páginas em ~13 min (13:59-14:12); leitura de cada processo novo da varredura de 1 a 4 min, por triagem de cláusula + leitura das páginas de habilitação e de execução. É leitura do modelo, não de fiscal: cada caso traz a página para conferência."
+ ],
+ "fortes_para_solv_e_video": [
+  "Mairiporã CE 021/2026 (aberta, impugnação até 18/02/2027): projeto executivo + obra de parque com CREA para empresa, RT e acervo.",
+  "CRECI/SP CE 54/2026 (aberta, impugnação até 3 dias úteis antes de 04/01/2027, ~29/12/2026): CAU aceito na empresa e recusado no responsável técnico de um retrofit com fachada preservada. O mais didático para o vídeo: o mesmo edital diz sim e não.",
+  "SEME SP CE 9/13/14 (aberta, 09/02/2027).",
+  "FEENA (Rio Claro), CE 143: vencedora sem registro no CAU e sem CNAE de arquitetura.",
+  "Jacareí CE 008 (aberta, impugnação até 11/01/2027).",
+  "D1: anúncio da Caik que vende projeto arquitetônico e avisa 'Não inclui ART/RRT'."
+ ],
+ "joao_decide": [
+  "Se manda pedido de esclarecimento ou ofício orientativo nos certames abertos, CRECI/SP primeiro (prazo ~29/12/2026, conferir expediente de fim de ano).",
+  "Se atualiza o Solv e o roteiro do vídeo com o CRECI/SP (não mexi no Solv)."
+ ]
+}

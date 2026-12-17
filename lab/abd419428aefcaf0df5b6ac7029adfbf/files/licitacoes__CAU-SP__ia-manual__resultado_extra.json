@@ -1,0 +1,55 @@
+{
+ "contagem_publica": {
+  "D2 /fiscalizacao-documentos/achados/": "antes 12 casos + 9 itens de triagem -> depois 7 casos (6 da re-auditoria + 1 novo da varredura, CRECI/SP)",
+  "D1 /fiscalizacao-documentos/monitor/achados/": "antes 12 grupos de anunciantes + tabela de 56 indícios -> depois 5 casos"
+ },
+ "removidos": [
+  {"pagina": "D2", "caso": "caso-07 Caraguatatuba (Câmara)", "motivo": "escopo ambíguo, com peso estrutural; o CREA para a empresa tem justificativa técnica possível"},
+  {"pagina": "D2", "caso": "caso-08 São Paulo, UBS (Subprefeitura São Mateus)", "motivo": "o edital aceita CREA/CONFEA/CAU (3.3.6.1); o achado era de modelo de anexo"},
+  {"pagina": "D2", "caso": "caso-09 Ribeirão Preto (Câmara)", "motivo": "sem prova em documento: o termo de referência não está no PNCP"},
+  {"pagina": "D2", "caso": "caso-10 Mauá", "motivo": "sem prova em documento: o termo de referência não está no PNCP"},
+  {"pagina": "D2", "caso": "caso-11 Serra Negra", "motivo": "o edital aceita CAU"},
+  {"pagina": "D2", "caso": "caso-12 Guaratinguetá", "motivo": "o edital aceita CAU; só o modelo de prancha cita o CREA"},
+  {"pagina": "D2", "caso": "9 itens da triagem", "motivo": "só acerto de palavra-chave, sem leitura que sustente"},
+  {"pagina": "D1", "caso": "Ficotto", "motivo": "o próprio anúncio mostra registro no CAU (PJ e profissional)"},
+  {"pagina": "D1", "caso": "Carol Castro", "motivo": "diz ser arquiteta; ambíguo sem nome completo para conferir"},
+  {"pagina": "D1", "caso": "Prumo", "motivo": "a PJ está ATIVA no CAU"},
+  {"pagina": "D1", "caso": "Aries Reformas", "motivo": "reforma sem oferta de projeto; não é atividade de arquitetura no anúncio"},
+  {"pagina": "D1", "caso": "Progetto Di Arte", "motivo": "decoração/marcenaria sem oferta de projeto"},
+  {"pagina": "D1", "caso": "Gr Decor, Suna, Casa B, Arquiteto Agora, Islany", "motivo": "conteúdo de marketing, sem venda de serviço identificável"},
+  {"pagina": "D1", "caso": "Crialt (Cuiabá), Rande (Natal)", "motivo": "fora de SP"},
+  {"pagina": "D1", "caso": "marketplaces de arquitetos autodeclarados", "motivo": "o anunciante é a plataforma, os profissionais têm registro a conferir um a um"},
+  {"pagina": "D1", "caso": "consultorias de regularização (KL, Tag, Vallarta, Aurea, Avante, Spaco, M Arquitetura, aireslicenciamento, Arqanc, Presalino)", "motivo": "escopo vago (licença, alvará, documentação), sem projeto claro no anúncio"},
+  {"pagina": "D1", "caso": "D1-013 Ana Santos", "motivo": "alcance nacional e nome comum; sem como conferir"},
+  {"pagina": "D1", "caso": "D1-012 Hotmart", "motivo": "a própria página diz que só profissional habilitado pode assinar"},
+  {"pagina": "D1", "caso": "D1-010", "motivo": "anúncio sem descrição"},
+  {"pagina": "D1", "caso": "D1-003 Mundial Quality", "motivo": "oferta vaga"},
+  {"pagina": "D1", "caso": "D1-011, D1-007", "motivo": "anúncios genéricos"}
+ ],
+ "varredura_60d": [
+  "PNCP SP, 18/10 a 17/12/2026: 1.637 compras listadas, 152 candidatas por objeto (arquitetura, projeto, reforma, restauro, praça, parque), ordenadas por pontuação.",
+  "Lidas no corte: as mais bem pontuadas primeiro (sweep.log e sweep_triage.json têm o número exato de processos e páginas); os documentos brutos ficam em d2-casos/_privado/.",
+  "Novo forte: CRECI/SP, Concorrência Eletrônica 54/2026 (retrofit com fachada preservada), aberta, abertura 04/01/2027: empresa pode ser do CAU (9.31), mas o responsável técnico tem de ser engenheiro civil com CAT do CREA (9.33, 3.6.4, contrato 9.3). Publicado como caso-13, 2º da página.",
+  "Novo médio (só no lab): São Luiz do Paraitinga, EMEI João Batista Cardoso, CE 9/2026 semi-integrada: edital 11.5 aceita CREA/CAU, o termo de referência pede só CREA (5.4, p. 46; habilitação p. 48). Abertura 21/12/2026, prazo de impugnação já passou.",
+  "O resto ou já estava no painel (SJC, Iguape, UBS, Guaratinguetá, Caraguatatuba, Jacareí, Serra Negra) ou aceita CAU em algum ponto do edital: Carapicuíba (CREA 'ou entidade competente'), parques da SVMA (CREA e CAU, arquiteto como RT), subprefeituras de SP (CREA; CAU), Lupércio, Hortolândia, Ibaté, Embu-Guaçu (engenheiro civil é o fiscal da própria Prefeitura), Campo Limpo (engenheiro civil só para fundações e estruturas)."
+ ],
+ "medicao": [
+  "Só scripts: 12 casos D2 + 9 de triagem e os 56 indícios D1 iam ao ar. Com a leitura: 7 casos D2 (6 dos 12 + 1 novo) e 5 de 56 no D1. A leitura derrubou 50% dos casos D2 e 91% dos indícios D1.",
+  "Correção que só a leitura do processo inteiro pegou: Iguape. Script e uma leitura parcial (2 de 5 documentos) diziam 'nenhuma menção ao CAU'; o termo de referência (p. 26) aceita CREA ou CAU e o projeto tem RRT de arquiteto. O caso virou divergência edital x termo de referência, confiança média, último da página.",
+  "Achado que o script não ranqueia: o CRECI/SP aceita CAU na empresa (o script contaria como 'aceita CAU') e trava o arquiteto no responsável técnico. Só a leitura das cláusulas 9.31 x 9.33 separa as duas coisas.",
+  "Contrapontos de SJC e Jacareí estavam parafraseados; viraram citação literal com página.",
+  "Tempo: re-auditoria e publicação curada das duas páginas em ~13 min (13:59-14:12); leitura de cada processo novo da varredura de 1 a 4 min, por triagem de cláusula + leitura das páginas de habilitação e de execução. É leitura do modelo, não de fiscal: cada caso traz a página para conferência."
+ ],
+ "fortes_para_solv_e_video": [
+  "Mairiporã CE 021/2026 (aberta, impugnação até 18/02/2027): projeto executivo + obra de parque com CREA para empresa, RT e acervo.",
+  "CRECI/SP CE 54/2026 (aberta, impugnação até 3 dias úteis antes de 04/01/2027, ~29/12/2026): CAU aceito na empresa e recusado no responsável técnico de um retrofit com fachada preservada. O mais didático para o vídeo: o mesmo edital diz sim e não.",
+  "SEME SP CE 9/13/14 (aberta, 09/02/2027).",
+  "FEENA (Rio Claro), CE 143: vencedora sem registro no CAU e sem CNAE de arquitetura.",
+  "Jacareí CE 008 (aberta, impugnação até 11/01/2027).",
+  "D1: anúncio da Caik que vende projeto arquitetônico e avisa 'Não inclui ART/RRT'."
+ ],
+ "joao_decide": [
+  "Se manda pedido de esclarecimento ou ofício orientativo nos certames abertos, CRECI/SP primeiro (prazo ~29/12/2026, conferir expediente de fim de ano).",
+  "Se atualiza o Solv e o roteiro do vídeo com o CRECI/SP (não mexi no Solv)."
+ ]
+}
