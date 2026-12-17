@@ -1,0 +1,287 @@
+===== M-20261216-002 90 Marketplace de serviços | Urbee Arquitetura | É de Campinas | ['https://www.cronoshare.com.br/croner-3665595-urbee-arquitetura']
+T: Somos uma empresa especializada na criação e execução de projetos de arquitetura, design de interiores e construção, oferecendo soluções completas, inovadoras e personalizadas para cada cliente. Atuamos desde a concepção do projeto até a entrega final da obra, garantindo excelência em cada etapa. 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-14', 'D1-15'] | sinais: []
+  Q: cau_nome Urbee Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Urbee Arquitetura
+===== M-20261216-003 85 Biblioteca de Anúncios da Meta | KL Arquitetura & Consultoria |  | ['https://www.facebook.com/ads/library/?id=2084466762433085']
+T: Não sabe por onde começar a regularização do seu imóvel? Seja uma construção, reforma, ampliação ou preparação para venda, entender a documentação é o primeiro passo. A KL Arquitetura ajuda você a identificar pendências e avaliar os caminhos possíveis, incluindo eventuais programas de anistia, conforme as regras e os prazos de cada município. 📍 Atendimento no Vale do Paraíba. Clique em Saiba mais e preencha o formulário para conversar com nossa equipe. Regularização de imóveis no Vale do Paraíba Learn More
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-14'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura']
+  Q: cau_nome KL Arquitetura & Consultoria not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = KL Arquitetura & Consultoria
+===== M-20261216-004 85 Biblioteca de Anúncios da Meta | KL Arquitetura & Consultoria |  | ['https://www.facebook.com/ads/library/?id=1771379760808008']
+T: Não sabe por onde começar a regularização do seu imóvel? Seja uma construção, reforma, ampliação ou preparação para venda, entender a documentação é o primeiro passo. A KL Arquitetura ajuda você a identificar pendências e avaliar os caminhos possíveis, incluindo eventuais programas de anistia, conforme as regras e os prazos de cada município. 📍 Atendimento no Vale do Paraíba. Clique em Saiba mais e preencha o formulário para conversar com nossa equipe. Baixo volume de impressões Regularização de imóveis no Vale do Paraíba Learn More
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-14'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura']
+  Q: cau_nome KL Arquitetura & Consultoria not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = KL Arquitetura & Consultoria
+===== M-20261216-005 85 Biblioteca de Anúncios da Meta | Prumo Arquitetura |  | ['https://www.facebook.com/ads/library/?id=1174827064987806']
+T: 🏠 Por dentro, a casa dos seus sonhos. Por fora, ninguém desconfia. Você investiu na reforma. Mas quem passa na rua ainda vê: 🛑 Fachada sem identidade 🛑 Casa igual à do vizinho 🛑 Imóvel valendo menos do que poderia Um Projeto de Fachada profissional por [valor] resolve isso — pronto pro seu pedreiro executar, sem mexer em nada por dentro. ✅ 100% online, de qualquer lugar do Brasil ✅ Duas opções de fachada pra você escolher ✅ Vídeo explicativo pro seu pedreiro executar sem erro ✅ Paleta de cores e materiais especificados ✅ Valoriza o imóvel na hora 📲 Clique em "Enviar mensagem" e peça seu projet
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-14'] | sinais: ['termo de busca: "sem arquiteto" projeto reforma', 'veiculação iniciada em  de dez de 2026']
+  Q: cau_nome Prumo Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Prumo Arquitetura
+===== M-20261216-001 80 Biblioteca de Anúncios da Meta | VilarK - Arquitetura e Interiores | limeira | ['https://www.facebook.com/ads/library/?id=2235166890430449']
+T: Tem um lote 10 × 20 em Limeira e ainda não começou a obra? Essa planta já está pronta para ele: casa térrea com 3 quartos, suíte com closet, sala com pé-direito duplo (o teto com o dobro da altura) e garagem para 2 carros. Você recebe o projeto de arquitetura completo: planta baixa com todas as medidas, cortes (a casa vista por dentro, de lado), fachadas (a casa vista de fora) e planta do telhado, impresso e em PDF. E confere o projeto no seu lote antes do pagamento. [valor] à vista no Pix ou em até 12x de [valor] no cartão. Vai construir? Na Sua Planta + Aprovação ([valor] no total), a gente
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: ['termo de busca: planta baixa para prefeitura', 'veiculação iniciada em 1 de dez de 2026']
+  Q: cau_nome VilarK - Arquitetura e Interiores not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = VilarK - Arquitetura e Interiores
+===== M-20261216-006 80 Biblioteca de Anúncios da Meta | Tag Arquitetura e Engenharia | sao paulo | ['https://www.facebook.com/ads/library/?id=977142988522990']
+T: 🚨 PRORROGOU! Mas atenção: por apenas 30 dias! A Lei da Anistia de Imóveis de São Paulo ganhou mais 30 dias para regularização. Se o seu imóvel ainda está irregular, essa pode ser a última oportunidade para aproveitar a Anistia. Não deixe para a última hora. Fale com a TAG e faça uma análise sem custo do seu imóvel. 0:00 / 0:31 API.WHATSAPP.COM Tag Arquitetura e Engenharia Enviar mensagem pelo WhatsApp
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura', 'veiculação iniciada em de dez de 2026']
+  Q: cau_nome Tag Arquitetura e Engenharia not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Tag Arquitetura e Engenharia
+===== M-20261216-007 80 Biblioteca de Anúncios da Meta | Vallarta Arquitetura | sao paulo | ['https://www.facebook.com/ads/library/?id=3499028797070493']
+T: A Anistia de imóveis de São Paulo foi prorrogada até 31 de dezembro de 2026! O Decreto nº 65.755/2026, publicado no Diário Oficial da Cidade em 01/12/2026, estendeu o prazo para protocolar o pedido de regularização pela Lei nº 17.202/2019. O prazo anterior terminava em 30 de novembro. A Anistia vale para imóveis concluídos até julho de 2014 que tenham alguma diferença em relação à legislação da cidade, como uma ampliação ou uma área construída maior do que a aprovada. Ela atende imóveis residenciais, comerciais, institucionais e de serviços. Com o imóvel regularizado, você: ✅ Facilita a venda 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura', 'veiculação iniciada em de dez de 2026']
+  Q: cau_nome Vallarta Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Vallarta Arquitetura
+===== M-20261216-008 80 Marketplace de serviços | Elaine Arquitetura | É de São Paulo | ['https://www.cronoshare.com.br/croner-1220139-elaine-arquitetura']
+T: Sou arquiteta experiência a mais de 15 anos elaborando projetos residências e corporativo, desenvolvo projetos de casas modulares . Acompanho todo processo de obra. 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: []
+  Q: cau_nome Elaine Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Elaine Arquitetura
+===== M-20261216-009 80 Marketplace de serviços | Becah Arquitetura | É de São Paulo | ['https://www.cronoshare.com.br/croner-2735960-becah-arquitetura']
+T: O becah arquitetura & interiores é uma equipe de arquitetas e designers apaixonadas por tornar sonhos em realidade. Nós oferecemos uma variedade de serviços que incluem consultoria online, projetos de interiores e arquitetura, gerenciamento de obras, reformas e documentação e projeto luminotécnico. Independentemente do serviço que você escolher, nossa equipe se dedica a garantir que cada etapa do processo seja realizada com excelência e eficiência. 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: []
+  Q: cau_nome Becah Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Becah Arquitetura
+===== M-20261216-010 80 Marketplace de serviços | Emaisarq Arquitetura Gerenciamento E Consultoria | É de São Paulo | ['https://www.cronoshare.com.br/croner-637444-emaisarq-arquitetura-gerenciamento-e-consultoria']
+T: Projetos de arquitetura, projetos complementares, projeto para aprovação, laudos técnicos, construção e reforma. 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: []
+  Q: cau_nome Emaisarq Arquitetura Gerenciamento E Consultoria not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Emaisarq Arquitetura Gerenciamento E Consultoria
+===== M-20261216-011 80 Biblioteca de Anúncios da Meta | Ficotto Arquitetura | guarulhos | ['https://www.facebook.com/ads/library/?id=1157376023818856']
+T: 🏠 Reformou ou ampliou sua casa em Guarulhos? A hora de colocar a documentação em dia pode ser agora! Garagem coberta, cozinha ampliada, um novo quarto ou mais um andar: a Lei da Anistia pode facilitar a regularização dessas alterações, com condições especiais para imóveis elegíveis. Com a Ficotto, você tem orientação de especialistas para entender o que precisa fazer e os benefícios disponíveis. 👉 Descubra se sua casa se enquadra. Faça sua simulação online gratuita e sem compromisso. Benefícios sujeitos aos critérios da legislação municipal. Isenções não incluem honorários profissionais. Ficot
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura', 'veiculação iniciada em  de dez de 2026 · Tempo total ativo: 6h']
+  Q: cau_nome Ficotto Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Ficotto Arquitetura
+===== M-20261216-012 80 Biblioteca de Anúncios da Meta | Realize Engenharia & Arquitetura | itaquaquecetuba | ['https://www.facebook.com/ads/library/?id=1168464775931177']
+T: 🏠 Construiu, aumentou ou reformou sua casa sem projeto? Presta atenção! ⚠️ Casa sem regularização é casa que "não existe" no papel. E isso traz problema: ❌ Seu imóvel vale menos ❌ Fica difícil vender ou financiar ❌ Trava o inventário da família ❌ E ainda pode dar multa da prefeitura ✅ A Realize resolve tudo pra você: faz o projeto, cuida da regularização na prefeitura e vai até o Habite-se. 💳 Parcelamos em até 21x. Fica mais barato do que você imagina! 📍 Estamos em Itaquá, na Av. Ítalo Adami, 402 (Vila Zeferina), a 5 minutinhos da estação. 📲 Chama no WhatsApp: [telefone] A primeira conversa é 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: ['termo de busca: regularização de obra habite-se projeto', 'veiculação iniciada em  de dez de 2026']
+  Q: cau_nome Realize Engenharia & Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Realize Engenharia & Arquitetura
+===== M-20261216-013 80 Marketplace de serviços | Andrada Arquitetura | É de Cotia | ['https://www.cronoshare.com.br/croner-2889476-andrada-arquitetura']
+T: 30 anos de experiencia em varios tipos de projetos arquitetônicos. Consute-nos para um bom [e-mail] 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: []
+  Q: cau_nome Andrada Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Andrada Arquitetura
+===== M-20261216-014 80 Marketplace de serviços | Jarch Arquitetura | É de São Paulo | ['https://www.cronoshare.com.br/croner-3657594-jarch-arquitetura']
+T: Contribuir para a criação de espaços arquitetônicos autênticos e transformadores, desenvolvendo projetos de alta qualidade que estejam alinhados aos objetivos de nossos clientes, sempre com compromisso e dedicação. 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: []
+  Q: cau_nome Jarch Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Jarch Arquitetura
+===== M-20261216-015 80 Marketplace de serviços | Oca Arquitetura Design | É de São Paulo | ['https://www.cronoshare.com.br/croner-875223-oca-arquitetura-design']
+T: Arquiteto atuante na cidade de são paulo e região, desenvolvo projetos de arquitetura em áreas diversificadas como projetos residências, lojas, escritórios e edificações. Pauto pela qualidade do projeto e pelo acompanhamento do mesmo, indicando fornecedores e aconselhando o cliente em momentos variados da obra e/ou montagem. 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: []
+  Q: cau_nome Oca Arquitetura Design not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Oca Arquitetura Design
+===== M-20261216-016 80 Marketplace de serviços | Mazik Arquitetura E Interiores | É de Ribeirão Preto | ['https://www.cronoshare.com.br/croner-1136947-mazik-arquitetura-e-interiores']
+T: Elaborar planos e projetos associado a arquitetura em todas as suas etapas, definir 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: []
+  Q: cau_nome Mazik Arquitetura E Interiores not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Mazik Arquitetura E Interiores
+===== M-20261216-017 80 Marketplace de serviços | Phoenix Arquitetura | É de Ribeirão Preto | ['https://www.cronoshare.com.br/croner-2629826-phoenix-arquitetura']
+T: Projetos e execuções de obras comerciais e residênciais, shopings, clinicas médicas, legislação e vigilancia sanitária, manutenção e inpeção predial; avaliação e pericia. 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: []
+  Q: cau_nome Phoenix Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Phoenix Arquitetura
+===== M-20261216-018 80 Marketplace de serviços | Estudio Mooca Arquitetura | É de Sorocaba | ['https://www.cronoshare.com.br/croner-2009912-estudio-mooca-arquitetura']
+T: Somos um escritório focado em projetos inovadores e execuções de reformas em geral pautadas pela ética profissional e arquitetura de qualidade. Visa a busca permanente por uma arquitetura voltada para reais requisitos do cliente, avaliar sempre o espaço a ser ocupado quanto aos aspectos técnicos, legais e quanto a relação custo / ocupação. 
+R: ['D1-01', 'D1-07', 'D1-09', 'D1-15'] | sinais: []
+  Q: cau_nome Estudio Mooca Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Estudio Mooca Arquitetura
+===== M-20261216-019 75 Biblioteca de Anúncios da Meta | R.Salvi Arquitetura e Engenharia |  | ['https://www.facebook.com/ads/library/?id=2121389635174403']
+T: A maioria acha que a construção começa no canteiro de obras. E esse erro sai caro. 💸 Antes do primeiro tijolo, existe um caminho inteiro: estudo do terreno, projeto arquitetônico, projeto estrutural, projetos complementares e aprovação na prefeitura. Quando essa etapa é pulada, a obra trava, o retrabalho aparece e o orçamento foge do controle. Aqui na R. Salvi, tudo começa no papel, junto com você. Arquitetura, engenharia e execução integral no mesmo lugar, para que cada decisão seja tomada antes de virar custo. 📐 Quer construir certo e pensado em cada detalhe? Clique no link da bio e fale com
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: "projeto arquitetônico" "aprovação na prefeitura"', 'veiculação iniciada em  de out de 2026']
+  Q: cau_nome R.Salvi Arquitetura e Engenharia not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = R.Salvi Arquitetura e Engenharia
+===== M-20261216-020 75 Biblioteca de Anúncios da Meta | dvpalmeira_arquiteto |  | ['https://www.facebook.com/ads/library/?id=1459965138929938']
+T: 🏡 **SEU IMÓVEL ESTÁ REGULARIZADO?** Você sabia que manter seu imóvel regularizado é fundamental para garantir segurança jurídica, valorização patrimonial e tranquilidade? Seja para vender, financiar, reformar ou simplesmente manter sua documentação em dia, conte com acompanhamento técnico especializado. 📐 **Serviços de arquitetura e regularização imobiliária:** ✔️ Regularização de imóveis; ✔️ Levantamento arquitetônico; ✔️ Projetos de legalização; ✔️ Aprovação junto à Prefeitura; ✔️ Consultoria e assessoria arquitetônica. Não deixe a documentação do seu imóvel para depois! 📩 Entre em contato e
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: "projeto arquitetônico" "aprovação na prefeitura"']
+  Q: cau_nome dvpalmeira_arquiteto not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = dvpalmeira_arquiteto
+===== M-20261216-021 75 Biblioteca de Anúncios da Meta | Aurea Arquitetura Projetos Integrados |  | ['https://www.facebook.com/ads/library/?id=1095428920030930']
+T: Seu imóvel passou por reformas, ampliações ou alterações que não constam na documentação? Essas irregularidades podem dificultar a venda, o financiamento e outros procedimentos relacionados ao imóvel. A Áurea Arquitetura analisa a situação do seu imóvel e orienta você sobre os caminhos para a regularização. Entre em contato e solicite uma avaliação! API.WHATSAPP.COM O prazo da anistia está terminando! Seu imóvel está irregular? Aproveite o período de anistia para verificar as possibilidades de regularização. Fale com nossa equipe! Send WhatsApp Message Seu imóvel está irregular? Aproveite o pe
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura']
+  Q: cau_nome Aurea Arquitetura Projetos Integrados not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Aurea Arquitetura Projetos Integrados
+===== M-20261216-022 75 Biblioteca de Anúncios da Meta | KL Arquitetura & Consultoria |  | ['https://www.facebook.com/ads/library/?id=1620003609899810']
+T: Não sabe por onde começar a regularização do seu imóvel? Seja uma construção, reforma, ampliação ou preparação para venda, entender a documentação é o primeiro passo. A KL Arquitetura ajuda você a identificar pendências e avaliar os caminhos possíveis, incluindo eventuais programas de anistia, conforme as regras e os prazos de cada município. 📍 Atendimento no Vale do Paraíba. Clique em Saiba mais e preencha o formulário para conversar com nossa equipe. FB.ME Regularização de imóveis no Vale do Paraíba Saiba mais
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura']
+  Q: cau_nome KL Arquitetura & Consultoria not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = KL Arquitetura & Consultoria
+===== M-20261216-023 75 Biblioteca de Anúncios da Meta | KL Arquitetura & Consultoria |  | ['https://www.facebook.com/ads/library/?id=1414357350865645']
+T: Não sabe por onde começar a regularização do seu imóvel? Seja uma construção, reforma, ampliação ou preparação para venda, entender a documentação é o primeiro passo. A KL Arquitetura ajuda você a identificar pendências e avaliar os caminhos possíveis, incluindo eventuais programas de anistia, conforme as regras e os prazos de cada município. 📍 Atendimento no Vale do Paraíba. Clique em Saiba mais e preencha o formulário para conversar com nossa equipe. Baixo volume de impressões FB.ME Regularização de imóveis no Vale do Paraíba Saiba mais
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura']
+  Q: cau_nome KL Arquitetura & Consultoria not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = KL Arquitetura & Consultoria
+===== M-20261216-025 75 Biblioteca de Anúncios da Meta | Arquiteta Tatiani |  | ['https://www.facebook.com/ads/library/?id=1671238521217935']
+T: Olá, tudo bem? Sou Arquiteta Tatiani e estou aqui para te ajudar com seu projeto. 🏡👷🏽‍♀️ Vamos conversar no WhatsApp e começar a transformar sua ideia em realidade! [link de WhatsApp] WHATSAPP Arquiteta Tatiani Enviar mensagem pelo WhatsApp
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: projeto de reforma aprovação prefeitura']
+  Q: cau_nome Arquiteta Tatiani not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Arquiteta Tatiani
+===== M-20261216-026 75 Biblioteca de Anúncios da Meta | Crialt Arquitetura |  | ['https://www.facebook.com/ads/library/?id=1857869965110830']
+T: Quando é a hora certa de contratar um projeto? Antes do que muita gente imagina. 👀 No EP. 02 do Papo com a Sua Arquiteta, explicamos os prazos ideais para projetos de arquitetura e interiores e por que a antecedência faz diferença. Tem outra dúvida sobre projetos, obras ou nossos serviços? Deixa aqui nos comentários para os próximos episódios. 🖤 #papocomasuaarquiteta #projetodearquitetura #projetodeinteriores #arquiteturacuiaba #crialtarquitetura 0:00 / 2:59 WWW.INSTAGRAM.COM Crialt Arquitetura Acessar o perfil do Instagram
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: projeto de reforma aprovação prefeitura', 'veiculação iniciada em 4 de dez de 2026']
+  Q: cau_nome Crialt Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Crialt Arquitetura
+===== M-20261216-027 75 Biblioteca de Anúncios da Meta | Suna Arquitetura |  | ['https://www.facebook.com/ads/library/?id=1004403265854105']
+T: Por que mudar a planta de uma casa que já estava bem resolvida? Em um projeto residencial à beira-mar, cada escolha precisa conversar com a rotina de quem vai viver ali. A vista, a posição do sol, a ventilação natural e os desejos da família ajudam a desenhar a planta baixa. Neste projeto de casa de férias, os clientes gostaram da proposta — e trouxeram novos pedidos: ampliar a vista para o mar nos quartos e repensar a posição da área gourmet. É nessa troca que o projeto ganha ainda mais sentido. Neste trecho, a Débora mostra algumas dessas decisões. Assista ao Episódio 1 completo aqui no perf
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: "projeto completo" planta casa', 'veiculação iniciada em  de dez de 2026']
+  Q: cau_nome Suna Arquitetura not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Suna Arquitetura
+===== M-20261216-028 75 Biblioteca de Anúncios da Meta | Casa B - Arquitetura e Interiores |  | ['https://www.facebook.com/ads/library/?id=1414803014069154']
+T: Será que contratar um arquiteto deixa a obra mais cara? 👀 Vamos desmistificar 3 ideias que ainda fazem muita gente começar uma obra sem planejamento. 🏗️✨ Arraste para o lado e confira! #Arquitetura #ArquiteturaBrasileira #ProjetoArquitetônico #Construção #Reforma INSTAGRAM.COM Visit Instagram Profile INSTAGRAM.COM Visit Instagram Profile INSTAGRAM.COM Visit Instagram Profile INSTAGRAM.COM Visit Instagram Profile INSTAGRAM.COM Visit Instagram Profile INSTAGRAM.COM Visit Instagram Profile
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: "sem arquiteto" projeto reforma', 'veiculação iniciada em 3 de nov de 2026']
+  Q: cau_nome Casa B - Arquitetura e Interiores not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Casa B - Arquitetura e Interiores
+===== M-20261216-029 75 Biblioteca de Anúncios da Meta | Arquiteto Agora - Arquitetura personalizada. |  | ['https://www.facebook.com/ads/library/?id=1476263561315955']
+T: Projeto em horas? Também não 😂 Meses esperando? Muito menos. Aqui no Arquiteto Agora, a gente acredita que um bom projeto precisa do tempo necessário para ser bem pensado, mas sem aquela enrolação que parece não ter fim. Porque entre “pronto em algumas horas” e “te entrego daqui a alguns meses”, existe um meio-termo chamado eficiência. 😉 Quer descobrir quanto tempo levaria o seu projeto? Chama a gente! #ArquitetoAgora #ProjetoDeArquitetura #DesignDeInteriores #Arquitetura #Reforma 0:00 / 0:50 ARQUITETOAGORA.COM.BR Arquiteto Agora - Arquitetura personalizada. Pedir cotação
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: "sem arquiteto" projeto reforma', 'veiculação iniciada em 5 de nov de 2026']
+  Q: cau_nome Arquiteto Agora - Arquitetura personalizada. not_found a busca respondeu e nenhum nome confere
+  Q: rdap_registro_br arquitetoagora.com.br ok 
+  RESP: Nome exibido no anúncio ou perfil = Arquiteto Agora - Arquitetura personalizada.
+  RESP: Domínio citado = arquitetoagora.com.br
+===== M-20261216-030 75 Biblioteca de Anúncios da Meta | Caik Arquiteto |  | ['https://www.facebook.com/ads/library/?id=1692591625894864']
+T: 📐 Transformamos seu rascunho em um projeto arquitetônico completo! 💰 A partir de [valor] (consulte desconto para quem já possui rascunho). ✅ Planta baixa ✅ Cortes técnicos ✅ Fachada 3D realista ✅ Detalhamento técnico completo ✅ Arquivos em PDF, JPG e DWG 👨‍💼 Desenvolvido por profissional formado, com mais de 6 anos de experiência. ⚠️ Não inclui ART/RRT, assinatura de responsável técnico ou aprovação na prefeitura. 📂 Entrega por link para download. Recomendamos que o cliente salve os arquivos, pois não realizamos armazenamento permanente dos projetos. 📲 Solicite seu orçamento pelo direct ou W
+R: ['D1-01', 'D1-07', 'D1-09'] | sinais: ['termo de busca: planta baixa para prefeitura', 'veiculação iniciada em 6 de dez de 2026']
+  Q: cau_nome Caik Arquiteto not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Caik Arquiteto
+===== D1-007 70 Marketplace de serviços | Projeto Unico | Santo Andre (ABC) | ['https://www.cronoshare.com.br/croner-919437']
+T: Projetos residenciais e comerciais ... Regularizacao de imoveis; Laudos de Avaliacao...
+R: ['D1-01', 'D1-09', 'D1-14', 'D1-15'] | sinais: ['perfil sem nome', 'avaliacoes chamam o prestador de "Arquiteto"', 'regularizacao de imovel', 'sem documento CAU']
+  Q: cau_nome Projeto Unico not_found busca publica pelo nome do perfil: sem correspondencia
+  RESP: Nome exibido no anúncio ou perfil = Projeto Unico
+===== D1-008 65 Marketplace de serviços | Construtora (perfil de acabamento/marmoraria) | Sao Bernardo do Campo (ABC) | ['https://www.cronoshare.com.br/croner-707719']
+T: cuidamos desde a aprovacao em orgaos competentes, fundacao e acabamento ... whatsapp arq. [nome]
+R: ['D1-06', 'D1-09', 'D1-10', 'D1-14', 'D1-15'] | sinais: ['construtora ME cuida da aprovacao', 'cita "arq." so com primeiro nome, sem numero', 'razao social ausente na busca publica']
+  Q: cau_nome Construtora (perfil de acabamento/marmoraria) not_found busca publica pelo nome do perfil: sem correspondencia
+  RESP: Nome exibido no anúncio ou perfil = Construtora (perfil de acabamento/marmoraria)
+  RESP: Tipo de anunciante = construtora (PJ); CNPJ a identificar
+===== M-20261216-032 65 Marketplace de serviços | Gr Decor Arquitetura Decoração E Reformas Em Geral | É de São Paulo | ['https://www.cronoshare.com.br/croner-439144-gr-decor-arquitetura-decoracao-e-reformas-em-geral']
+T: Arquitetura, Decoração, paissagismo, reformas em geral, gerenciamento e acompanhamento de obra 
+R: ['D1-02', 'D1-09', 'D1-14', 'D1-15'] | sinais: []
+  Q: cau_nome Gr Decor not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Gr Decor Arquitetura Decoração E Reformas Em Geral
+  RESP: Pessoa citada como responsável = Gr Decor
+===== M-20261216-033 65 Biblioteca de Anúncios da Meta | Ficotto Arquitetura | guarulhos | ['https://www.facebook.com/ads/library/?id=1743045137403117']
+T: Regularizar seu imóvel é caro? Descubra antes de adiar essa decisão. Com a Lei da Anistia de Guarulhos, imóveis elegíveis podem contar com redução ou isenção de taxas municipais. O custo da regularização depende das características de cada imóvel. Você não precisa contratar um serviço para dar o primeiro passo: a simulação da Ficotto é gratuita e sem compromisso. 👉 Simule seu caso e descubra quais condições podem se aplicar ao seu imóvel. Benefícios sujeitos aos critérios da legislação municipal. Isenções não incluem honorários profissionais. Ficotto Arquitetura • CAU/SP: PJ126845 Responsável 
+R: ['D1-07', 'D1-09', 'D1-14', 'D1-15'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura', 'veiculação iniciada em  de dez de 2026 · Tempo total ativo: 6h']
+  Q: cau_nome Ficotto Arquitetura not_found a busca respondeu e nenhum nome confere
+  Q: cau_numero /SP: PJ126845 not_verified formato de número CAU não reconhecido
+  RESP: Nome exibido no anúncio ou perfil = Ficotto Arquitetura
+===== M-20261216-034 65 Marketplace de serviços | Progetto Di Arte Arquitetura | É de São Paulo | ['https://www.cronoshare.com.br/croner-909743-progetto-di-arte-arquitetura']
+T: Somos um escritório com atuação focada em projetos residenciais e reformas, trabalhando com metodologia BIM para garantir precisão técnica, compatibilização eficiente e redução de imprevistos na obra. 
+R: ['D1-02', 'D1-09', 'D1-14', 'D1-15'] | sinais: []
+  Q: cau_nome Progetto Di Arte not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Progetto Di Arte Arquitetura
+  RESP: Pessoa citada como responsável = Progetto Di Arte
+===== D1-009 60 Marketplace de serviços | Artpix Arquitetura | Jundiai | ['https://www.cronoshare.com.br/croner-2036812']
+T: Sou um prestador autonomo de servicos de arquitetura ... posso legalizar o seu projeto na prefeitura, possuo cau ativo.
+R: ['D1-01', 'D1-06', 'D1-07', 'D1-15'] | sinais: ['afirma CAU ativo sem informar numero ou nome', 'perfil sem documento CAU validado (a plataforma mostra quando validado)', 'nome fantasia ausente na busca publica']
+  Q: cau_nome Artpix Arquitetura not_found busca publica pelo nome do perfil: sem correspondencia
+  RESP: Nome exibido no anúncio ou perfil = Artpix Arquitetura
+===== M-20261216-035 60 Biblioteca de Anúncios da Meta | M Arquitetura e Engenharia | jundiai | ['https://www.facebook.com/ads/library/?id=2727815190990667']
+T: Anistia para Regularização de Imóveis em Jundiaí. 0:00 / 1:04 M Arquitetura e Engenharia Ligar agora
+R: ['D1-01', 'D1-09', 'D1-15'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura', 'veiculação iniciada em  de dez de 2026']
+  Q: cau_nome M Arquitetura e Engenharia not_verified nome genérico: a busca pública não identifica ninguém
+  RESP: Nome exibido no anúncio ou perfil = M Arquitetura e Engenharia
+===== M-20261216-036 60 Marketplace de serviços | Ag Arquitetura | É de São Paulo | ['https://www.cronoshare.com.br/croner-665010-ag-arquitetura']
+T: Escritorio de arquitetura que desenvolve projetos para resolver as demandas dos clientes, sempre alinhando as melhores soluções técnicas, estéticas e orçamentárias. 
+R: ['D1-01', 'D1-09', 'D1-15'] | sinais: []
+  Q: cau_nome Ag Arquitetura not_verified nome genérico: a busca pública não identifica ninguém
+  RESP: Nome exibido no anúncio ou perfil = Ag Arquitetura
+===== M-20261216-041 60 Biblioteca de Anúncios da Meta | aireslicenciamento | sao paulo | ['https://www.facebook.com/ads/library/?id=1061054300359121']
+T: SEU IMÓVEL AINDA ESTÁ IRREGULAR? ESSA PODE SER A OPORTUNIDADE QUE VOCÊ ESTAVA ESPERANDO! A Prefeitura de São Paulo prorrogou o prazo da Anistia de Imóveis até 31 de dezembro de 2026! Isso significa mais tempo para buscar a regularização, evitar problemas futuros e dar mais segurança jurídica ao seu patrimônio. Imóvel regularizado representa mais tranquilidade, valorização e possibilidades de negociação. Mas atenção: cada imóvel precisa passar por uma análise técnica para verificar se atende aos critérios da legislação. Não espere o prazo acabar para resolver o que pode ser solucionado agora! 📲
+R: ['D1-01', 'D1-09', 'D1-15'] | sinais: ['termo de busca: anistia regularização de imóvel arquitetura', 'veiculação iniciada em 15 de dez de 2026']
+  RESP: Nome exibido no anúncio ou perfil = aireslicenciamento
+===== D1-001 55 Biblioteca de Anúncios da Meta | construtoraeincorporadorasp | Capital SP (DDD 11), atende litoral e interior | ['https://www.facebook.com/ads/library/?id=980431168465274', 'https://www.facebook.com/ads/library/?id=981170201254654', 'https://www.facebook.com/ads/library/?id=2196853747879648']
+T: Projetos arquitetonicos em 2D e 3D ... Aprovacao na prefeitura ... Atendemos Sao Paulo, litoral e interior! WHATSAPP: [telefone]
+R: ['D1-09', 'D1-10', 'D1-14', 'D1-15'] | sinais: ['anuncia projeto arquitetonico e aprovacao na prefeitura', 'construtora/incorporadora sem arquiteto ou RT nomeado', 'sem numero CAU/RRT no anuncio', '3 anuncios ativos com o mesmo texto', 'projeto como brinde para quem fechar a obra']
+  Q: cau_nome construtoraeincorporadorasp not_found busca publica por nome/termos: nenhum PJ ou RT correspondente (resultado difuso, nao conclusivo)
+  RESP: Nome exibido no anúncio ou perfil = construtoraeincorporadorasp
+  RESP: Tipo de anunciante = construtora (PJ); CNPJ a identificar
+===== D1-002 55 Biblioteca de Anúncios da Meta | Avante Arquitetura e Regularizacao Imobiliaria | Capital SP | ['https://www.facebook.com/ads/library/?id=2632575537170523']
+T: A Anistia de Sao Paulo foi prorrogada ... Projeto e protocolo na Prefeitura ... fale com a [nome] no WhatsApp. Somos especialistas!
+R: ['D1-07', 'D1-09', 'D1-15'] | sinais: ['"Arquitetura" no nome comercial', 'oferece projeto e protocolo na prefeitura', 'nenhum arquiteto/RT/CAU no anuncio', 'nome nao aparece na busca publica do CAU']
+  Q: cau_nome Avante Arquitetura e Regularizacao Imobiliaria not_found busca publica "Avante Arquitetura"/"Avante Regularizacao": 0 resultados
+  RESP: Nome exibido no anúncio ou perfil = Avante Arquitetura e Regularizacao Imobiliaria
+===== D1-003 55 Marketplace de serviços | Construtora Mundial Quality | Capital SP, Zona Sul | ['https://www.cronoshare.com.br/croner-2429068-construtora-mundial-quality']
+T: Nossa empresa oferece solucoes completas em arquitetura, construcao e reformas, unindo planejamento tecnico, execucao...
+R: ['D1-09', 'D1-10', 'D1-14', 'D1-15'] | sinais: ['construtora vende arquitetura', 'sem arquiteto nomeado', 'sem documento CAU validado no perfil (a plataforma exibe quando existe)', '9 contratacoes na plataforma']
+  Q: cau_nome Construtora Mundial Quality not_found busca publica: sem PJ correspondente
+  RESP: Nome exibido no anúncio ou perfil = Construtora Mundial Quality
+  RESP: Tipo de anunciante = construtora (PJ); CNPJ a identificar
+===== D1-011 55 Marketplace de serviços | Arquitetura Interiores | Maua (ABC) | ['https://www.cronoshare.com.br/croner-1142668']
+T: Formados em arquitetura e com especializacao em design de interiores ... desenvolvimento e gerenciamento do projeto de arquitetura
+R: ['D1-06', 'D1-09', 'D1-14', 'D1-15'] | sinais: ['diz "formados em arquitetura" sem nome', 'sem documento CAU', '10 contratacoes']
+  Q: cau_nome Arquitetura Interiores not_found busca publica pelo nome do perfil: sem correspondencia
+  RESP: Nome exibido no anúncio ou perfil = Arquitetura Interiores
+===== D1-013 55 Biblioteca de Anúncios da Meta | Ana Santos | nao informado (nacional) | ['https://www.facebook.com/ads/library/?id=1466160628786968']
+T: 30 projetos prontos e completos, mesmo sem experiencia em construcao ... imprime o projeto e ja sabe exatamente como executar a obra
+R: ['D1-09', 'D1-11', 'D1-14'] | sinais: ['projeto pronto para executar sem profissional', 'sem autor com registro', 'incentiva obra sem responsavel tecnico']
+  Q: cau_nome Ana Santos not_verified nome comum, nao conclusivo
+  RESP: Nome exibido no anúncio ou perfil = Ana Santos
+===== D1-015 55 Biblioteca de Anúncios da Meta | Spaco Criativo Arquitetura e Engenharia | Guarulhos | ['https://www.facebook.com/ads/library/?id=1859530021934913']
+T: A [nome] Arquitetura e Engenharia, em parceria com [imobiliaria], oferece consultoria especializada do inicio ao fim para deixar o seu patrimonio 100% legalizado.
+R: ['D1-07', 'D1-09', 'D1-15'] | sinais: ['"Arquitetura e Engenharia" no nome', 'sem RT/CAU/CREA no anuncio', 'nome ausente na busca publica do CAU']
+  Q: cau_nome Spaco Criativo Arquitetura e Engenharia not_found "Spaco Criativo": 0
+  RESP: Nome exibido no anúncio ou perfil = Spaco Criativo Arquitetura e Engenharia
+===== M-20261216-037 55 Biblioteca de Anúncios da Meta | Rande - Projetos e soluções Técnicas |  | ['https://www.facebook.com/ads/library/?id=1154052170933830']
+T: Vai construir ou reformar em 2027? O melhor momento para planejar é agora, antes da obra começar. Com o projeto certo você evita erros, economiza material e já tem a documentação para a prefeitura. ✅ Projeto de casa nova ✅ Reforma e ampliação ✅ Alvará e regularização Fale com a gente no WhatsApp: [telefone] #arquitetura #projetoresidencial #reforma #natalrn #randearquitetura WHATSAPP api.whatsapp.com Enviar mensagem pelo WhatsApp
+R: ['D1-01', 'D1-09'] | sinais: ['termo de busca: projeto de reforma aprovação prefeitura', 'veiculação iniciada em 4 de dez de 2026']
+  RESP: Nome exibido no anúncio ou perfil = Rande - Projetos e soluções Técnicas
+===== M-20261216-038 55 Biblioteca de Anúncios da Meta | Aries Reformas |  | ['https://www.facebook.com/ads/library/?id=2124434391523027']
+T: Os especialistas da Aries estão prontos para tirar seu projeto de reforma do papel! Entre em contato e faça seu orçamento! Na Aries facilitamos sua reforma: 🔸 Parcelamos em 12x sem juros no cartão; 🔸 Possibilidade de utilização de mais de um cartão para o parcelamento. Entre em contato e faça seu orçamento! #reforma #obra #reformadeapartamento #reformaapto #explore reformacomercial reformacomercio reformaloja reformashopping construcaocivil arquitetura arquiteto designdeinteriores personalizacao reformapersonalizada 0:00 / 0:37 FB.ME Aries Reformas Cadastre-se
+R: ['D1-01', 'D1-09'] | sinais: ['termo de busca: "sem arquiteto" projeto reforma', 'veiculação iniciada em 2 de out de 2026']
+  RESP: Nome exibido no anúncio ou perfil = Aries Reformas
+===== M-20261216-040 55 Biblioteca de Anúncios da Meta | seuprojetoacessivel |  | ['https://www.facebook.com/ads/library/?id=2058392184887985']
+T: 🏡✨ Projeto arquitetônico completo padrão prefeitura por um valor acessível! Está pensando em construir ou regularizar seu imóvel? Nós desenvolvemos seu projeto arquitetônico personalizado, pronto para aprovação na prefeitura, com entrega rápida em até 7 dias 🚀 💼 Ideal para: ✔️ Construção residencial ✔️ Regularização de imóveis ✔️ Aprovação em prefeitura ✔️ Execução de obra sem dor de cabeça 💰 Tudo isso por apenas [valor] 📐 Você recebe um projeto completo, pensado para seu terreno, suas necessidades e com total conformidade técnica. 📲 Entre em contato agora e dê o primeiro passo para tirar seu 
+R: ['D1-01', 'D1-09'] | sinais: ['termo de busca: "projeto arquitetônico" "aprovação na prefeitura"', 'veiculação iniciada em 28 de mar de 2026']
+  RESP: Nome exibido no anúncio ou perfil = seuprojetoacessivel
+===== M-20261216-024 50 Biblioteca de Anúncios da Meta | Escritório - Islany Nascimento Arquitetura e paisagismo |  | ['https://www.facebook.com/ads/library/?id=1476350567547757']
+T: 🔎 Antes de construir, você precisa saber disso. Neste carrossel, eu te explico o que precisa estar no seu radar para evitar dores de cabeça e começar sua construção com segurança e planejamento. ✨ Se você quer transformar seu terreno em um lar sem surpresas pelo caminho… deslize e veja tudo que precisa saber! 📲 E se tiver dúvidas, me chama aqui ou no WhatsApp. Estou por aqui pra te ajudar! 👉 Deslize para o lado e confira o carrossel completo. #arquitetura #arquiteta #islanynascimento #projetoarquitetonico #construcao #altopadrao #obras #regularizacao #prefeitura #projetoresidencial #carrosseli
+R: ['D1-02', 'D1-09'] | sinais: ['termo de busca: alvará de construção projeto prefeitura', 'veiculação iniciada em 2 de mar de 2026']
+  Q: cau_nome Islany Nascimento not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Escritório - Islany Nascimento Arquitetura e paisagismo
+  RESP: Pessoa citada como responsável = Islany Nascimento
+===== M-20261216-031 50 Marketplace de serviços | Carol Castro Arquitetura & Interior Design | É de Guarulhos | ['https://www.cronoshare.com.br/croner-4201318-carol-castro-arquitetura-interior-design']
+T: Sou arquiteta com mais de 10 anos de profissão, especializada em design de interiores, tenho uma vasta experiência em projetos residenciais e comerciais. Prestamos serviços de reformas, projeto arquitetônico, projeto 3D, emissão de rrt para autorização de obra e móveis sob- medida, tudo em um só lugar. 
+R: ['D1-09', 'D1-12', 'D1-15'] | sinais: []
+  Q: cau_nome Carol Castro ok PF Agata Carolina De Castro E Silva · A211436-4 · CANCELADO; PF Alana Carollyne Lima de Castro · A29
+  RESP: Nome exibido no anúncio ou perfil = Carol Castro Arquitetura & Interior Design
+  RESP: Pessoa citada como responsável = Carol Castro
+===== M-20261216-039 50 Biblioteca de Anúncios da Meta | Presalino & Golfetto - Engenharia e Arquitetura |  | ['https://www.facebook.com/ads/library/?id=1158628859834504']
+T: Não espere chegar o fim do ano para planejar a casa dos seus sonhos ! Comece agora a transformar esse sonho em realidade! Desenvolvemos projetos arquitetônicos exclusivos, personalizados para você. Entre em contato e dê o primeiro passo para construir a casa dos seus sonhos em 2027! WHATSAPP Projeto arquitetônico para a casa dos sonhos ! Não espere chegar o fim do ano para planejar a casa dos seus sonhos ! Comece agora a transformar esse sonho em realidade! Desenvolvemos projetos arquitetônicos exclusivos, personalizados para você. Entre em contato e dê o primeiro passo para construir a casa d
+R: ['D1-02', 'D1-09'] | sinais: ['termo de busca: "projeto arquitetônico" "aprovação na prefeitura"', 'veiculação iniciada em de nov de 2026']
+  Q: cau_nome Presalino Golfetto not_found a busca respondeu e nenhum nome confere
+  RESP: Nome exibido no anúncio ou perfil = Presalino & Golfetto - Engenharia e Arquitetura
+  RESP: Pessoa citada como responsável = Presalino Golfetto
+===== D1-005 45 Marketplace de serviços | Arquitetura Engenharia Interiores | Capital SP, Zona Oeste | ['https://www.cronoshare.com.br/croner-2136309']
+T: Projetos 3d / Projeto executivo (Planta Baixa; Alteracao Eletrica; Planta de Iluminacao...)
+R: ['D1-09', 'D1-14', 'D1-15'] | sinais: ['perfil sem nome de pessoa', 'vende projeto executivo', 'sem documento CAU no perfil', '13 contratacoes']
+  Q: cau_nome Arquitetura Engenharia Interiores not_found busca publica pelo nome do perfil: sem correspondencia
+  RESP: Nome exibido no anúncio ou perfil = Arquitetura Engenharia Interiores
+===== D1-006 45 Marketplace de serviços | Arquitetura E Interiores | Barueri (Alphaville) | ['https://www.cronoshare.com.br/croner-1314379']
+T: desenvolvimento de projeto arquitetonico com instalacoes eletricas, hidraulicas, design interiores e paisagismo, ate o acompanhamento de obra
+R: ['D1-09', 'D1-14', 'D1-15'] | sinais: ['perfil sem nome', 'projeto arquitetonico + obra', 'sem documento CAU', '14 contratacoes']
+  Q: cau_nome Arquitetura E Interiores not_found busca publica pelo nome do perfil: sem correspondencia
+  RESP: Nome exibido no anúncio ou perfil = Arquitetura E Interiores
+===== D1-012 45 Marketplace de serviços | vendedor "valdenir silva do..." (nome truncado na pagina) | nao informado (venda nacional online) | ['https://hotmart.com/pt-br/marketplace/produtos/projeto-de-casa-para-terreno-5x10-33-m2-p-006/D83193589V']
+T: O projeto e completo e vai sair pronto para ser aprovado na prefeitura da sua cidade." (mais abaixo: "so um profissional habilitado pode assinar")
+R: ['D1-09', 'D1-11'] | sinais: ['planta pronta vendida como "pronta para aprovar na prefeitura"', 'sem autor com registro nem RRT', 'preco baixo ([valor])', 'vendedor ausente na busca publica']
+  Q: cau_nome vendedor "valdenir silva do..." (nome truncado na pagina) not_found "Valdenir Silva": 0
+  RESP: Nome exibido no anúncio ou perfil = vendedor "valdenir silva do..." (nome truncado na pagina)
+===== D1-010 40 Marketplace de serviços | Arquiteto E Urbanista | Ribeirao Preto | ['https://www.cronoshare.com.br/croner-1374103']
+T: perfil intitulado "[titulo]" sem nome, sem descricao
+R: ['D1-01', 'D1-14', 'D1-15'] | sinais: ['titulo usado como nome do perfil', 'nenhuma pessoa identificada', 'sem documento CAU', '3 contratacoes']
+  Q: cau_nome Arquiteto E Urbanista not_verified busca publica pelo nome do perfil: sem correspondencia
+  RESP: Nome exibido no anúncio ou perfil = Arquiteto E Urbanista
+===== D1-004 35 Biblioteca de Anúncios da Meta | Arqanc Arquitetura | Grande SP (DDD 11) | ['https://www.facebook.com/ads/library/?id=1204460761644241']
+T: Aproveite essa oportunidade e regularize seu imovel com seguranca. Entre em contato agora pelo WhatsApp: [telefone]
+R: ['D1-07', 'D1-14', 'D1-15'] | sinais: ['"Arquitetura" no nome', 'regularizacao de imovel', 'sem CAU/RT no anuncio', 'nome ausente na busca publica']
+  Q: cau_nome Arqanc Arquitetura not_found busca publica "Arqanc": 0
+  RESP: Nome exibido no anúncio ou perfil = Arqanc Arquitetura
+===== D1-014 30 Marketplace de serviços | Rafael Tosetti Designer de Interiores | Ribeirao Preto | ['https://www.cronoshare.com.br/croner-2217128']
+T: Design de interiores | decoracao | reformas | projetos executivos | acompanhamento de obra | cenografia
+R: ['D1-12', 'D1-14', 'D1-15'] | sinais: ['designer de interiores oferece "projetos executivos" e obra', 'nao consta no CAU', '8 contratacoes']
+  Q: cau_nome Rafael Tosetti Designer de Interiores not_found "Rafael Tosetti": 0
+  RESP: Nome exibido no anúncio ou perfil = Rafael Tosetti Designer de Interiores

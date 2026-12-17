@@ -1,0 +1,325 @@
+{
+ "caso-01": {
+  "files": 1,
+  "res": [
+   {
+    "trecho": "Certidão de registro no CREA em nome da licitante e certidão de registro no CREA",
+    "pagina_caso": 15,
+    "hits": [
+     [
+      "46523163000150_2026_257_23f7da9560.txt",
+      15
+     ]
+    ]
+   },
+   {
+    "trecho": "Certidões de Acervo Operacionais – CAO emitida pelo CREA (Resolução CONFEA nº 1.",
+    "pagina_caso": 15,
+    "hits": [
+     [
+      "46523163000150_2026_257_23f7da9560.txt",
+      15
+     ]
+    ]
+   },
+   {
+    "trecho": "registro do Contrato junto ao CREA/SP",
+    "pagina_caso": 28,
+    "hits": [
+     [
+      "46523163000150_2026_257_23f7da9560.txt",
+      28
+     ],
+     [
+      "46523163000150_2026_257_23f7da9560.txt",
+      40
+     ]
+    ]
+   },
+   {
+    "trecho": "profissional de nível superior ( Arquiteto ou Engenheiro ), devidamente registra",
+    "pagina_caso": 15,
+    "hits": [
+     [
+      "46523163000150_2026_257_23f7da9560.txt",
+      15
+     ]
+    ]
+   }
+  ]
+ },
+ "caso-02": {
+  "files": 3,
+  "res": [
+   {
+    "trecho": "A visita técnica ao local das obras será realizada diretamente pelos licitantes,",
+    "pagina_caso": 7,
+    "hits": [
+     [
+      "46392122000171_2027_14_042ddd284c.txt",
+      7
+     ],
+     [
+      "46392122000171_2027_13_170434072b.txt",
+      7
+     ],
+     [
+      "46392122000171_2027_9_c5d9a20bcd.txt",
+      9
+     ]
+    ]
+   },
+   {
+    "trecho": "Registro de Pessoa Jurídica no CREA, comprovando sua condição técnica e, a compr",
+    "pagina_caso": "7-8",
+    "hits": [
+     [
+      "46392122000171_2027_14_042ddd284c.txt",
+      7
+     ],
+     [
+      "46392122000171_2027_14_042ddd284c.txt",
+      8
+     ],
+     [
+      "46392122000171_2027_13_170434072b.txt",
+      7
+     ],
+     [
+      "46392122000171_2027_13_170434072b.txt",
+      8
+     ]
+    ]
+   },
+   {
+    "trecho": "na pessoa do responsável técnico da empresa (ENGENHEIRO CIVIL)",
+    "pagina_caso": "7 e 9",
+    "hits": [
+     [
+      "46392122000171_2027_14_042ddd284c.txt",
+      7
+     ],
+     [
+      "46392122000171_2027_13_170434072b.txt",
+      7
+     ],
+     [
+      "46392122000171_2027_9_c5d9a20bcd.txt",
+      9
+     ]
+    ]
+   },
+   {
+    "trecho": "Certidão(ões) ou Atestado(s) regularmente emitidos pelo conselho profissional co",
+    "pagina_caso": 12,
+    "hits": [
+     [
+      "46392122000171_2027_14_042ddd284c.txt",
+      12
+     ],
+     [
+      "46392122000171_2027_13_170434072b.txt",
+      12
+     ],
+     [
+      "46392122000171_2027_9_c5d9a20bcd.txt",
+      15
+     ]
+    ]
+   }
+  ]
+ },
+ "caso-03": {
+  "files": 2,
+  "res": [
+   {
+    "trecho": "Registro ou inscrição da empresa, no Conselho Regional de Engenharia e Agronomia",
+    "pagina_caso": 19,
+    "hits": [
+     [
+      "45550167000164_2026_805_c3ca6ce493.txt",
+      19
+     ]
+    ]
+   },
+   {
+    "trecho": "Registro ou inscrição do profissional, no Conselho Regional de Engenharia e Agro",
+    "pagina_caso": 19,
+    "hits": [
+     [
+      "45550167000164_2026_805_c3ca6ce493.txt",
+      19
+     ]
+    ]
+   }
+  ]
+ },
+ "caso-04": {
+  "files": 1,
+  "res": [
+   {
+    "trecho": "Comprovante de registro ou inscrição da EMPRESA LICITANTE junto ao CREA (Conselh",
+    "pagina_caso": 32,
+    "hits": [
+     [
+      "56089790000188_2026_318_9f7d9f91cb.txt",
+      32
+     ]
+    ]
+   },
+   {
+    "trecho": "CREA ou ... CAU (e TR p.35: 'CREA/CAU')",
+    "pagina_caso": 9,
+    "hits": []
+   }
+  ]
+ },
+ "caso-05": {
+  "files": 3,
+  "res": [
+   {
+    "trecho": "A supervisão dos trabalhos, tanto da FISCALIZAÇÃO como da CONTRATADA, deverá est",
+    "pagina_caso": 69,
+    "hits": [
+     [
+      "46643466000106_2026_1171_e829a330d3.txt",
+      69
+     ]
+    ]
+   },
+   {
+    "trecho": "Todos os documentos técnicos (Laudos, Projetos, ART) deverão ser emitidos por en",
+    "pagina_caso": 82,
+    "hits": [
+     [
+      "46643466000106_2026_1171_e829a330d3.txt",
+      82
+     ]
+    ]
+   },
+   {
+    "trecho": "aceita registro no CREA ou no CAU",
+    "pagina_caso": 19,
+    "hits": []
+   }
+  ]
+ },
+ "caso-06": {
+  "files": 2,
+  "res": [
+   {
+    "trecho": "Certidão expedida pelo CREA constando a CAT devidamente averbada em nome do prof",
+    "pagina_caso": 101,
+    "hits": [
+     [
+      "46694139000183_2026_1010_147f4b7091.txt",
+      101
+     ],
+     [
+      "46694139000183_2026_1010_5813183ae8.txt",
+      97
+     ]
+    ]
+   },
+   {
+    "trecho": "aceita registro no CREA ou no CAU",
+    "pagina_caso": null,
+    "hits": []
+   }
+  ]
+ },
+ "caso-07": {
+  "files": 2,
+  "res": [
+   {
+    "trecho": "registro e regularidade da empresa junto ao Conselho Regional de Engenharia e Ag",
+    "pagina_caso": 106,
+    "hits": [
+     [
+      "50444108000141_2026_37_79365e701d.txt",
+      106
+     ]
+    ]
+   }
+  ]
+ },
+ "caso-08": {
+  "files": 2,
+  "res": [
+   {
+    "trecho": "ENGENHEIRO CIVIL E/OU ARQUITETO ... Certidão de Registro de Pessoa Jurídica no C",
+    "pagina_caso": 8,
+    "hits": []
+   },
+   {
+    "trecho": "CREA/CONFEA e/ou Conselho competente",
+    "pagina_caso": null,
+    "hits": [
+     [
+      "05639268000191_2026_20_03e11d44fe.txt",
+      17
+     ],
+     [
+      "05639268000191_2026_20_03e11d44fe.txt",
+      56
+     ]
+    ]
+   }
+  ]
+ },
+ "caso-09": {
+  "files": 1,
+  "res": [
+   {
+    "trecho": "nos documentos previstos no Termo de Referência (arquivo apartado disponibilizad",
+    "pagina_caso": null,
+    "hits": []
+   }
+  ]
+ },
+ "caso-10": {
+  "files": 1,
+  "res": [
+   {
+    "trecho": "remete ao Termo de Referência (Anexo V), que não consta dos arquivos do PNCP",
+    "pagina_caso": null,
+    "hits": []
+   }
+  ]
+ },
+ "caso-11": {
+  "files": 6,
+  "res": [
+   {
+    "trecho": "Fornecer à CONTRATANTE... uma via quitada da ART - Anotação de Responsabilidade ",
+    "pagina_caso": 3,
+    "hits": []
+   },
+   {
+    "trecho": "aceita CREA ou CAU (Súmula 24 TCE/SP)",
+    "pagina_caso": 7,
+    "hits": []
+   }
+  ]
+ },
+ "caso-12": {
+  "files": 2,
+  "res": [
+   {
+    "trecho": "número de registro no CREA",
+    "pagina_caso": 38,
+    "hits": []
+   },
+   {
+    "trecho": "CATs necessariamente em nome da licitante",
+    "pagina_caso": 63,
+    "hits": []
+   },
+   {
+    "trecho": "aceita CREA ou CAU; equipe com Arquiteto Especialista em Restauro",
+    "pagina_caso": null,
+    "hits": []
+   }
+  ]
+ }
+}
