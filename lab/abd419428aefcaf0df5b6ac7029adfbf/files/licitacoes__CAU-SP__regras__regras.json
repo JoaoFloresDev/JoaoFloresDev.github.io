@@ -1,11 +1,11 @@
 {
  "versao": 1,
  "escopo": "Edital CAU/SP InovaCAU #475. D1 = TR 4.3.1 I-X (atuação irregular em ambientes digitais). D2 = TR 4.4.1 I-IX (análise e validação de documentos de fiscalização).",
- "aviso": "Resultados são apoio à fiscalização e não comprovam infração (TR 4.3.2). Toda regra produz indício, nunca conclusão.",
+ "aviso": "Cada regra disparada gera um indício (TR 4.3.2).",
  "estados_de_consulta": {
   "ok": "achou",
   "not_found": "a fonte respondeu e não achou",
-  "not_verified": "não deu para ler; nunca conta como não encontrado"
+  "not_verified": "sem resposta da fonte"
  },
  "pesos": "Soma dos pesos das regras disparadas. >= 70 alta, 45-69 média, < 45 baixa. Pesos editáveis pelo CAU/SP (TR 4.3.1 V).",
  "bases_legais": {
@@ -320,7 +320,7 @@
    "peso": 25,
    "gravidade": "alta",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o anúncio usa o título profissional sem identificar quem responde por ele.",
-   "proximo_passo_fiscal": "Identificar o titular do perfil (D1-08/D1-13) e conferir o registro antes de qualquer contato."
+   "proximo_passo_fiscal": "Identificar o titular do perfil (D1-08/D1-13) e conferir o registro."
   },
   {
    "id": "D1-02",
@@ -331,7 +331,7 @@
     "4.3.1 VIII"
    ],
    "tipo": "indicio",
-   "gatilho": "Nome próprio (não genérico) apresentado como arquiteto(a) e a busca pública do CAU por esse nome volta 'não encontrado' (estado not_found; falha de leitura nunca conta).",
+   "gatilho": "Nome próprio (não genérico) apresentado como arquiteto(a) e a busca pública do CAU por esse nome volta 'não encontrado' (estado not_found).",
    "base_legal": [
     "lei12378_art5",
     "lei12378_art7",
@@ -1138,7 +1138,7 @@
     "4.4.1 VII"
    ],
    "tipo": "indicio",
-   "gatilho": "Número + código de autenticidade do RRT consultados no CAU e a resposta é 'inválido' (estado not_found). Sem código = não verificado, nunca 'inválido'.",
+   "gatilho": "Número + código de autenticidade do RRT consultados no CAU e a resposta é 'inválido' (estado not_found). Sem código = não verificado.",
    "base_legal": [
     "lei12378_art47_48",
     "res91_art1"
