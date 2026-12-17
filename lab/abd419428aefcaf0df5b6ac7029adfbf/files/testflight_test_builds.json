@@ -730,8 +730,9 @@
       "build": "8",
       "version": "2.0.0",
       "commit": "ec28f25120263d839dffe4d615e5cd2c51c0aab9",
-      "state": "uploading",
-      "channel": "testflight-internal-only"
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "49ba330d-499f-46a7-9dc1-0e9268d6e7bb"
     }
   ]
 }
