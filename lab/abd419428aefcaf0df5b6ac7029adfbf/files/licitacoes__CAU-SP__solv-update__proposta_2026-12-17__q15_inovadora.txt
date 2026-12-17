@@ -1,0 +1,9 @@
+- Uma plataforma para os dois desafios: documentos, anúncios, publicações e sites passam pelo mesmo motor de regras, pelo mesmo quadro e pelo mesmo login.
+- Regras com pontuação como núcleo: cada documento é conferido regra a regra, cada regra tem peso e base legal, e a soma define a prioridade (alta, média ou baixa). O fiscal sabe o que olhar primeiro e por quê.
+- Evidência em cada indício: trecho, página, regra que o gerou, peso e resultado da consulta. O fiscal confere em segundos, sem reabrir o documento.
+- Integrações que ampliam as regras: as bases do CAU/SP habilitam regras novas (vínculo de responsável técnico, RRT da obra, histórico de denúncias) e tornam mais precisas as que hoje dependem do nome ou do número escrito no documento.
+- Leitura de cláusula a cláusula: a plataforma separa, no mesmo edital, o que aceita o CAU e o que restringe ao CREA, como no edital do CRECI/SP (item 9.31 aceita a empresa registrada no CAU; item 9.33 restringe o responsável técnico a engenheiro civil).
+- Leitura de vários editais juntos: modelos de edital repetidos aparecem como um caso só, como nos três editais de Campos do Jordão, tratados com um único ofício orientativo.
+- Script primeiro, IA onde agrega: o que é regra objetiva roda por script (rápido, barato e previsível); a IA lê imagem e texto livre e sempre cita o trecho.
+- Regras na mão do CAU/SP: pesos e limites configuráveis e ajustados com os fiscais ao longo da PoC.
+- Quadro por fiscal: Backlog, Em verificação, Notificado, Encaminhado e Arquivado, com histórico de cada ação e exportação.

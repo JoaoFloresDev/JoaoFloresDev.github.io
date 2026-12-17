@@ -1,7 +1,17 @@
-A Gambit Studio (João Victor Flores da Costa LTDA, CNPJ 68.351.187/0001-01) é uma empresa de desenvolvimento de software de São Paulo/SP, com atividades de desenvolvimento e licenciamento de programas de computador (CNAE 62.03-1-00) e desenvolvimento de software sob encomenda (CNAE 62.01-5-01). A empresa desenvolve e mantém um portfólio de aplicativos publicados na App Store, em produção e com usuários pagantes.
+Papéis: o CAU/SP é o controlador dos dados e a Gambit Studio a operadora, nos termos da LGPD. A Gambit Studio assina o termo de confidencialidade do edital.
 
-Responsável técnico: João Victor Flores da Costa, engenheiro de software sênior com mais de 7 anos de experiência, formado em Engenharia de Computação e Ciência da Computação pela UNICAMP, com passagem por fintechs (PicPay, Itaú), e-commerce de grande porte (Magalu) e pesquisa (Instituto Eldorado).
+Controle de acesso: painel web com login individual e acesso por perfil, restrito aos fiscais e gestores indicados pelo CAU/SP.
 
-Experiência relevante para a solução: as peças técnicas do Radar já são usadas em produção pela Gambit Studio, como a coleta automática de editais públicos, a leitura de documentos com IA e a operação de aplicativos com usuários pagantes.
+Rastreabilidade: registro de quem consultou o quê e de cada decisão (confirmar ou descartar) tomada sobre os alertas. Todo alerta guarda a origem do dado (documento, página e trecho) e a consulta à base que o gerou.
 
-Forma de trabalho: time enxuto, com desenvolvimento assistido por IA, entregas semanais visíveis no painel e um ponto de contato único com a fiscalização do CAU/SP.
+Armazenamento e transmissão: banco e arquivos em nuvem na região Brasil (São Paulo). Os dados das bases do CAU/SP ficam só na região Brasil. A comunicação com o painel e com as bases é feita por conexões criptografadas. Credenciais de acesso às bases do CAU/SP ficam guardadas fora do código, com acesso restrito.
+
+Uso de IA: a leitura dos editais públicos pode passar pela API do provedor do modelo de linguagem, sem uso dos dados para treinar o modelo. Os dados das bases do CAU/SP não são enviados para treino de modelos.
+
+Dados pessoais: o sistema usa só dados públicos (editais e documentos publicados) e as bases autorizadas pelo CAU/SP, com acesso mínimo necessário (somente leitura) e no formato definido pela TI do CAU/SP.
+
+Parceiros e subcontratados: não há subcontratados com acesso às bases do CAU/SP. Os únicos componentes de terceiros são a infraestrutura de nuvem, o provedor do modelo de linguagem (que recebe apenas o texto de editais públicos) e bibliotecas de código aberto com licenças permissivas, listadas no relatório final.
+
+Incidentes: qualquer incidente de segurança é comunicado ao ponto focal do CAU/SP assim que identificado, com a descrição do ocorrido e das medidas tomadas.
+
+Fim da PoC: descarte dos dados das bases do CAU/SP ao término da prova de conceito, salvo outra orientação do CAU/SP.

@@ -1,36 +1,3 @@
-O Radar de Editais transforma documentos soltos em uma fila de casos para o fiscal, cada caso com a evidência e o motivo do alerta. A solução tem quatro partes:
+O Radar de Editais CAU/SP é um sistema que lê editais e documentos públicos, extrai com inteligência artificial os profissionais, as empresas e as exigências técnicas citadas (responsável técnico, RRT) e cruza esses dados com as bases do CAU/SP (registro de profissionais, de empresas e RRTs).
 
-1. Coleta: busca automática e diária de editais e anexos em fontes públicas (PNCP, diários oficiais e portais de compras de municípios paulistas), filtrando os que envolvem arquitetura e urbanismo (obras, reformas e projetos).
-
-2. Extração com IA: leitura dos PDFs por modelos de linguagem, que extraem órgão, objeto, valor, prazo, município, empresas e profissionais citados, exigências de responsável técnico e de RRT. Cada dado extraído guarda a página e o trecho de onde saiu, para conferência.
-
-3. Correlação: consulta às bases que o CAU/SP disponibilizar (registro de profissionais, de empresas e RRTs) para validar cada nome e número citado. Regras claras geram o alerta, por exemplo: profissional sem registro ativo, empresa sem registro no CAU, objeto de arquitetura sem exigência de responsável técnico.
-
-4. Painel do fiscal: fila priorizada por gravidade e valor, com filtros por município e período, o trecho do edital, o dado da base que não bate e um botão para confirmar ou descartar. As decisões do fiscal ajustam as regras e a prioridade.
-
-Fluxo: o fiscal só recebe um caso depois que o dado do documento foi cruzado com a base do CAU/SP, e cada decisão dele melhora as regras de alerta.
-
-Arquitetura e stack: aplicação em nuvem com processamento agendado, banco de dados relacional, modelos de linguagem para leitura dos PDFs (provedor comercial usado por API e trocável por outro sem refazer o sistema), bibliotecas de código aberto com licenças permissivas (MIT, Apache 2.0 e BSD) e um painel web com login para os fiscais.
-
-Princípios do projeto:
-- Rastreável: todo alerta mostra de onde veio, para o fiscal conferir em segundos.
-- Humano no controle: o sistema aponta indícios e não emite autuação.
-- LGPD: usa só dados públicos e bases autorizadas pelo CAU/SP, com acesso restrito aos fiscais e registro de quem consultou o quê.
-- Sem amarra: dados exportáveis e integração por API, para o CAU/SP usar os resultados em outros sistemas. A base de editais processados e os relatórios são exportáveis.
-
-Prova de conceito em 90 dias, com o sistema funcionando com fiscais reais por pelo menos quatro semanas:
-- Dias 1 a 15, alinhamento e dados: reunião com a fiscalização, escolha de 2 ou 3 tipos de irregularidade para a PoC, acesso às bases do CAU/SP e definição do recorte (municípios e período).
-- Dias 16 a 45, primeira versão: coleta e extração rodando todos os dias, correlação com as bases e painel com login. Entrega parcial com os primeiros alertas.
-- Dias 46 a 80, uso assistido: fiscais usam o painel no dia a dia, confirmam ou descartam casos, e as regras são ajustadas toda semana.
-- Dias 81 a 90, avaliação: relatório final com os resultados medidos, lições aprendidas e plano para uso contínuo.
-
-Metas propostas, a ajustar com a fiscalização no início da PoC:
-- Editais lidos e organizados automaticamente: todos os do recorte, sem triagem manual.
-- Dados extraídos corretamente (amostra conferida): 90% ou mais.
-- Alertas confirmados pelos fiscais: 50% ou mais dos alertas revisados.
-- Tempo do fiscal por caso: menos da metade do processo manual atual.
-- Casos que a fiscalização não tinha identificado: ao menos 10.
-
-Entregáveis: sistema em nuvem com painel, documentação de uso, base de editais processados exportável e relatório final.
-
-Valor proposto: R$ 95.000,00 (impostos inclusos), abaixo do teto de R$ 100.000,00 por CPSI: desenvolvimento e integração com as bases do CAU/SP (R$ 72.000,00), nuvem e uso de modelos de IA durante os 90 dias (R$ 8.000,00), acompanhamento dos fiscais, treinamento e relatório final (R$ 10.000,00) e reserva técnica para ajustes pedidos na PoC (R$ 5.000,00). Depois da PoC, o CAU/SP pode seguir com uma assinatura mensal com hospedagem, manutenção e evolução das regras, sem construir nada do zero.
+O resultado é uma fila priorizada de indícios para a fiscalização, e cada indício traz a evidência: o trecho e a página do documento de onde o dado saiu e o dado da base que não bate. O sistema não decide nem autua. O fiscal confirma ou descarta cada caso, e essas decisões ajustam as regras e a prioridade dos próximos alertas.

@@ -1,0 +1,7 @@
+A Gambit Studio (João Victor Flores da Costa LTDA, CNPJ 68.351.187/0001-01) é uma empresa de desenvolvimento de software de São Paulo/SP, com atividades de desenvolvimento e licenciamento de programas de computador (CNAE 62.03-1-00) e desenvolvimento de software sob encomenda (CNAE 62.01-5-01). A empresa desenvolve e mantém um portfólio de aplicativos publicados na App Store, em produção e com usuários pagantes.
+
+Responsável técnico: João Victor Flores da Costa, engenheiro de software sênior com mais de 7 anos de experiência, formado em Engenharia de Computação e Ciência da Computação pela UNICAMP, com passagem por fintechs (PicPay, Itaú), e-commerce de grande porte (Magalu) e pesquisa (Instituto Eldorado).
+
+Experiência relevante para a solução: a Gambit Studio construiu e opera a plataforma de fiscalização apresentada nesta inscrição, que já roda com dados reais (coleta diária do PNCP e de anúncios, motor de regras com pontuação, login Google e quadro por fiscal), além de usar em produção a leitura e extração de documentos com IA, a consulta automática a fontes públicas e a operação de aplicativos com usuários pagantes.
+
+Forma de trabalho: time enxuto, com desenvolvimento assistido por IA, entregas semanais visíveis na própria plataforma e um ponto de contato único com a fiscalização do CAU/SP.

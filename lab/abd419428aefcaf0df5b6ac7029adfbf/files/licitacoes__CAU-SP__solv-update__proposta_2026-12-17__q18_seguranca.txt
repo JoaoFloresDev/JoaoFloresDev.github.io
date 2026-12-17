@@ -1,0 +1,17 @@
+Papéis: o CAU/SP é o controlador dos dados e a Gambit Studio a operadora, nos termos da LGPD. A Gambit Studio assina o termo de confidencialidade do edital.
+
+Controle de acesso: login com Google (Firebase Authentication), uma conta por fiscal, restrito às contas indicadas pelo CAU/SP. Perfis fiscal, coordenação e leitura. As regras de segurança do banco negam a cada conta o acesso ao que não é dela.
+
+Rastreabilidade: registro de cada ação sobre os casos (verificação, mudança de coluna no quadro, nota, encaminhamento, arquivamento), com a conta e o horário. Todo indício guarda a origem (documento, página e trecho), a regra que o gerou, o peso e a consulta à base. Cada evidência publicada leva o hash SHA-256 do texto lido.
+
+Armazenamento e transmissão: banco (Cloud Firestore) na região Brasil, São Paulo. Comunicação por conexões criptografadas. Credenciais de acesso às bases do CAU/SP e chaves de serviço guardadas no servidor, fora do código e fora do navegador, com acesso restrito.
+
+Uso de IA: só o trecho necessário do documento é enviado ao provedor do modelo de linguagem, sem uso dos dados para treinar modelos. O que regra resolve não passa pela IA. Os dados das bases do CAU/SP não são enviados ao provedor.
+
+Dados pessoais: os documentos enviados pela fiscalização podem conter dados pessoais; eles são tratados apenas para a finalidade de fiscalização (Lei 13.709/2018, art. 7º, III, e art. 23), com acesso mínimo necessário e somente leitura nas bases, no formato definido pela TI do CAU/SP. Telefone, e-mail e CPF de pessoas não aparecem nos casos. Pedidos e textos enviados são apagados 90 dias após o envio.
+
+Parceiros e subcontratados: não há subcontratados com acesso às bases do CAU/SP. Os componentes de terceiros são a infraestrutura de nuvem (Google Cloud), o provedor do modelo de linguagem e bibliotecas de código aberto com licenças permissivas, listadas no relatório final.
+
+Incidentes: qualquer incidente de segurança é comunicado ao ponto focal do CAU/SP assim que identificado, com a descrição do ocorrido e das medidas tomadas.
+
+Fim da PoC: descarte dos documentos e dos dados das bases do CAU/SP ao término, salvo outra orientação do CAU/SP. Quadro, decisões e pedidos podem ser exportados antes, em arquivo JSON.
