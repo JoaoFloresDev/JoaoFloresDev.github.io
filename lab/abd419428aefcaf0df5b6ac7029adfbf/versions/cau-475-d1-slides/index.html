@@ -146,12 +146,14 @@ table.req{width:100%;border-collapse:collapse;font-size:21px}
 .calc li span{color:var(--mut)}
 .calc li b{white-space:nowrap;font-variant-numeric:tabular-nums}
 /* who */
-.person{padding:48px 52px;max-width:1240px}
-.person h3{font-size:46px;margin:0 0 8px;letter-spacing:-.02em}
-.person .role{font-size:28px;color:var(--mut);margin:0 0 34px}
-.chips{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:36px}
-.chip{font-size:26px;font-weight:600;padding:12px 24px;border-radius:14px;background:#F5F5F7;color:var(--ink)}
-.person ul{margin:0;padding:0 0 0 30px;font-size:29px;line-height:1.65}
+.bio{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:28px;max-width:1680px}
+.bio .card{padding:38px 44px 30px}
+.bio .lbl{font-size:18px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:0 0 14px}
+.bio .row{padding:20px 0;border-top:1px solid var(--line)}
+.bio .row b{display:block;font-size:31px;font-weight:600;letter-spacing:-.015em;line-height:1.2}
+.bio .row span{display:block;font-size:22px;color:var(--mut);margin-top:4px}
+.bio .exp{display:grid;grid-template-columns:1fr 1fr;column-gap:36px}
+.bio .note{font-size:22px;line-height:1.45;color:var(--mut);padding-top:20px;border-top:1px solid var(--line);margin:0}
 .nav{position:fixed;right:18px;bottom:14px;font:13px -apple-system,sans-serif;color:#86868B;opacity:0;transition:opacity .3s}
 body:hover .nav{opacity:.8}
 
@@ -484,16 +486,28 @@ body:hover .nav{opacity:.8}
 <!-- 12 · Quem sou -->
 <section class="slide" data-n="12">
   <p class="kicker">Proponente</p>
-  <h2 style="margin-bottom:40px">João Flores</h2>
-  <div class="card person">
-    <h3>Engenheiro de software há mais de 7 anos</h3>
-    <p class="role">Formado na UNICAMP · São Paulo/SP</p>
-    <div class="chips"><span class="chip">PicPay</span><span class="chip">Itaú</span><span class="chip">Magalu</span><span class="chip">Instituto Eldorado</span></div>
-    <ul>
-      <li>Produtos digitais em banco, pagamentos e varejo</li>
-      <li>Automação com dados públicos e leitura de documentos com IA</li>
-      <li>Responsável direto pelo desenvolvimento e pela implantação, junto à equipe de fiscalização</li>
-    </ul>
+  <h2>João Flores</h2>
+  <p class="lead">Engenheiro de software · São Paulo/SP</p>
+  <div class="bio">
+    <div class="card">
+      <p class="lbl">Acadêmico</p>
+      <div class="row"><b>Engenheiro de Computação</b><span>UNICAMP</span></div>
+      <div class="row"><b>Cientista da Computação</b><span>UNICAMP</span></div>
+    </div>
+    <div class="card">
+      <p class="lbl">Background profissional</p>
+      <div class="exp">
+        <div class="row"><b>Itaú</b><span>Banco</span></div>
+        <div class="row"><b>PicPay</b><span>Pagamentos</span></div>
+        <div class="row"><b>Magalu</b><span>Varejo</span></div>
+        <div class="row"><b>Ci&amp;T</b><span>Tecnologia</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="lbl">Empresa</p>
+      <div class="row"><b>Gambit Studio</b><span>Sócio-fundador</span></div>
+      <p class="note">Responsável direto pelo desenvolvimento e pela implantação, junto à equipe de fiscalização</p>
+    </div>
   </div>
 </section>
 
