@@ -2,7 +2,7 @@
  "data": "2026-12-17",
  "modo": "leitura assistida por IA feita à mão (sem API, sem crédito)",
  "contagem_publica": {
-  "D2 /fiscalizacao-documentos/achados/": "antes 12 casos + 9 itens de triagem -> depois 7 casos (6 da re-auditoria + 1 novo da varredura, CRECI/SP)",
+  "D2 /fiscalizacao-documentos/achados/": "antes 12 casos + 9 itens de triagem -> depois 8 casos (6 da re-auditoria + 2 novos da varredura: CRECI/SP e Campos do Jordão)",
   "D1 /fiscalizacao-documentos/monitor/achados/": "antes 12 grupos de anunciantes + tabela de 56 indícios -> depois 5 casos"
  },
  "d2_mantidos": [
@@ -263,6 +263,53 @@
   },
   {
    "rank": 7,
+   "id": "caso-14",
+   "municipio": "Campos do Jordão",
+   "objeto": "Construção de pista de skate/BMX (Vila Paulista), executada conforme projeto arquitetônico com acessibilidade pela NBR 9050, e reforma de escadão ao lado da EM Laurinda da Matta (Vila Albertina)",
+   "pncp": "https://pncp.gov.br/app/editais/45699626000176/2026/580",
+   "situacao": "Certames encerrados: pista de skate aberta em 11/11/2026, suspensa \"para revisão do Edital\" e reaberta em 19/11/2026 com as mesmas cláusulas; escadão aberto em 07/12/2026",
+   "prazo_impugnacao": null,
+   "confianca": "alta",
+   "por_que": "Modelo de edital repetido em três certames do município: empresa e responsável técnico só no CREA, com o nome antigo do conselho que ainda inclui \"Arquitetura\"; a suspensão para revisão não mudou essas cláusulas.",
+   "ia": {
+    "arquitetura": true,
+    "atividade": "execução de equipamento urbano com projeto arquitetônico (pista de skate) e reforma de escadaria pública",
+    "requisitos": [
+     {
+      "item": "empresa registrada no CAU aceita",
+      "status": "ausente",
+      "pagina": 59,
+      "trecho": "Registro ou Inscrição do licitante no Conselho Regional de Engenharia, Agronomia e Arquitetura – CREA"
+     },
+     {
+      "item": "arquiteto aceito como responsável técnico",
+      "status": "ausente",
+      "pagina": 59,
+      "trecho": "Registro ou Inscrição do responsável técnico indicado no Conselho Regional de Engenharia, Agronomia e Arquitetura – CREA"
+     },
+     {
+      "item": "CAT do CAU aceita",
+      "status": "ausente",
+      "pagina": 60,
+      "trecho": "profissional devidamente reconhecido pelo CREA [...] detentor de no mínimo 1 (uma) Certidão de Acervo Técnico"
+     },
+     {
+      "item": "qualquer menção ao CAU no edital",
+      "status": "ausente",
+      "pagina": null,
+      "trecho": "nenhuma ocorrência de \"CAU\" ou \"Conselho de Arquitetura\" nos três editais"
+     }
+    ]
+   },
+   "verificacao": [
+    "Trechos conferidos nos PDFs dos três editais baixados do PNCP (016/2026 p. 58-59; reabertura p. 59-60; 015/2026 p. 27-28).",
+    "Busca no texto integral dos três editais: nenhuma ocorrência de \"CAU\" nem de \"Conselho de Arquitetura\".",
+    "PNCP: suspensão de 27/10/2026 \"para revisão do Edital\" e reabertura com cláusulas idênticas; certames já encerrados."
+   ],
+   "proximo_passo": "Ofício orientativo à Secretaria de Obras de Campos do Jordão para atualizar o modelo de qualificação técnica (registro no CREA ou no CAU, acervo do conselho competente) antes dos próximos certames de obras e espaços públicos."
+  },
+  {
+   "rank": 8,
    "id": "caso-03",
    "municipio": "Iguape",
    "objeto": "Restauro e modernização da Praça Eng. Greenhalgh (Praça São Benedito), centro histórico de Iguape",
@@ -489,21 +536,26 @@
  ],
  "varredura_60d": [
   "PNCP SP, 18/10 a 17/12/2026: 1.637 compras listadas, 152 candidatas por objeto (arquitetura, projeto, reforma, restauro, praça, parque), ordenadas por pontuação.",
-  "Lidas no corte: as mais bem pontuadas primeiro (sweep.log e sweep_triage.json têm o número exato de processos e páginas); os documentos brutos ficam em d2-casos/_privado/.",
+  "Lidos no corte (15:25): 147 de 152 candidatas com todos os documentos, 14.926 páginas de texto; 5 ficaram sem texto (Itaquaquecetuba x2, Guarulhos, viveiro SP, Mairiporã 257). Documentos brutos em d2-casos/_privado/.",
   "Novo forte: CRECI/SP, Concorrência Eletrônica 54/2026 (retrofit com fachada preservada), aberta, abertura 04/01/2027: empresa pode ser do CAU (9.31), mas o responsável técnico tem de ser engenheiro civil com CAT do CREA (9.33, 3.6.4, contrato 9.3). Publicado como caso-13, 2º da página.",
   "Novo médio (só no lab): São Luiz do Paraitinga, EMEI João Batista Cardoso, CE 9/2026 semi-integrada: edital 11.5 aceita CREA/CAU, o termo de referência pede só CREA (5.4, p. 46; habilitação p. 48). Abertura 21/12/2026, prazo de impugnação já passou.",
-  "O resto ou já estava no painel (SJC, Iguape, UBS, Guaratinguetá, Caraguatatuba, Jacareí, Serra Negra) ou aceita CAU em algum ponto do edital: Carapicuíba (CREA 'ou entidade competente'), parques da SVMA (CREA e CAU, arquiteto como RT), subprefeituras de SP (CREA; CAU), Lupércio, Hortolândia, Ibaté, Embu-Guaçu (engenheiro civil é o fiscal da própria Prefeitura), Campo Limpo (engenheiro civil só para fundações e estruturas)."
+  "O resto ou já estava no painel (SJC, Iguape, UBS, Guaratinguetá, Caraguatatuba, Jacareí, Serra Negra) ou aceita CAU em algum ponto do edital: Carapicuíba (CREA 'ou entidade competente'), parques da SVMA (CREA e CAU, arquiteto como RT), subprefeituras de SP (CREA; CAU), Lupércio, Hortolândia, Ibaté, Embu-Guaçu (engenheiro civil é o fiscal da própria Prefeitura), Campo Limpo (engenheiro civil só para fundações e estruturas).",
+  "Novo forte: Campos do Jordão, 3 editais do mesmo modelo (pista de skate CE 016/2026 e reabertura, escadão CE 015/2026): empresa e RT só no 'Conselho Regional de Engenharia, Agronomia e Arquitetura – CREA' (nome anterior à Lei 12.378/2010), CAT só do CREA, nenhuma menção ao CAU; suspenso 'para revisão do Edital' e reaberto igual. Encerrados. Publicado como caso-14, 7º da página (ofício orientativo ao modelo).",
+  "Novos médios (só no lab): Santo Expedito CE (estádio, edital 14.1 aceita CAU x TR p47 'engenheiro registrado no CREA/SP', encerrado 14/12); São Paulo 51174001000193/374 (reforma geral, habilitação 14.1.5 aceita CAU x 8.5.2.1 assinatura do contrato só com registro no CREA/SP, abertura 15/01/2027: cabe esclarecimento).",
+  "Descartados na re-triagem: objetos de engenharia (canalização, elevadores, poda, solar, contenção, controle de inundação, ETA), editais que aceitam CAU, e SEME 9/14-2027 (já no caso-02)."
  ],
  "medicao": [
   "Só scripts: 12 casos D2 + 9 de triagem e os 56 indícios D1 iam ao ar. Com a leitura: 7 casos D2 (6 dos 12 + 1 novo) e 5 de 56 no D1. A leitura derrubou 50% dos casos D2 e 91% dos indícios D1.",
   "Correção que só a leitura do processo inteiro pegou: Iguape. Script e uma leitura parcial (2 de 5 documentos) diziam 'nenhuma menção ao CAU'; o termo de referência (p. 26) aceita CREA ou CAU e o projeto tem RRT de arquiteto. O caso virou divergência edital x termo de referência, confiança média, último da página.",
   "Achado que o script não ranqueia: o CRECI/SP aceita CAU na empresa (o script contaria como 'aceita CAU') e trava o arquiteto no responsável técnico. Só a leitura das cláusulas 9.31 x 9.33 separa as duas coisas.",
   "Contrapontos de SJC e Jacareí estavam parafraseados; viraram citação literal com página.",
-  "Tempo: re-auditoria e publicação curada das duas páginas em ~13 min (13:59-14:12); leitura de cada processo novo da varredura de 1 a 4 min, por triagem de cláusula + leitura das páginas de habilitação e de execução. É leitura do modelo, não de fiscal: cada caso traz a página para conferência."
+  "Tempo: re-auditoria e publicação curada das duas páginas em ~13 min (13:59-14:12); leitura de cada processo novo da varredura de 1 a 4 min, por triagem de cláusula + leitura das páginas de habilitação e de execução. É leitura do modelo, não de fiscal: cada caso traz a página para conferência.",
+  "Achado que só aparece lendo vários editais juntos: Campos do Jordão repete o mesmo bloco de qualificação em três certames e a revisão após a suspensão não mexeu nele. Script de um edital por vez dá 3 alertas soltos; a leitura mostra um modelo de edital a corrigir com um ofício só."
  ],
  "fortes_para_solv_e_video": [
   "Mairiporã CE 021/2026 (aberta, impugnação até 18/02/2027): projeto executivo + obra de parque com CREA para empresa, RT e acervo.",
   "CRECI/SP CE 54/2026 (aberta, impugnação até 3 dias úteis antes de 04/01/2027, ~29/12/2026): CAU aceito na empresa e recusado no responsável técnico de um retrofit com fachada preservada. O mais didático para o vídeo: o mesmo edital diz sim e não.",
+  "Campos do Jordão (3 editais, modelo com o nome antigo do CREA que ainda inclui 'Arquitetura'; suspenso para revisão e reaberto igual): bom para o vídeo como 'modelo de edital parado em 2010'.",
   "SEME SP CE 9/13/14 (aberta, 09/02/2027).",
   "FEENA (Rio Claro), CE 143: vencedora sem registro no CAU e sem CNAE de arquitetura.",
   "Jacareí CE 008 (aberta, impugnação até 11/01/2027).",

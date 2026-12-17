@@ -1,4 +1,4 @@
-- Um lugar só para todas as fontes: PDF, imagem, link e e-mail entram como caso, em vez de ficarem espalhados entre caixa de entrada, pastas e planilhas.
+- Um lugar só para todas as fontes: o fiscal sobe o PDF, a foto ou o link e vira caso, em vez de ficar espalhado entre e-mails, pastas e planilhas.
 - Evidência em cada indício: trecho, página, regra que disparou e dado da base que não confere. O fiscal confere em segundos, sem reabrir o documento.
 - Checklist por tipo de documento: os requisitos obrigatórios que o CAU/SP define viram uma conferência automática, sempre a mesma, para todo documento.
 - Validação direta nas bases do CAU/SP: cada profissional, empresa e RRT citado é conferido no cadastro, sem busca nome por nome.

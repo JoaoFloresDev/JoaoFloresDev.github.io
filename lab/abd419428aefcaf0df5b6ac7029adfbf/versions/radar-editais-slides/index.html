@@ -174,7 +174,7 @@ body:hover .nav{opacity:.8}
 <section class="slide s-title" data-n="1">
   <div class="logo"><i></i></div>
   <h1>Fiscalização de Documentos</h1>
-  <p class="sub">O fiscal envia um link, PDF, foto, texto ou e-mail. A IA extrai os campos, o checklist do tipo de documento roda sozinho, cada inconsistência vem com a regra e o trecho, e o responsável técnico é conferido nas bases do CAU/SP.</p>
+  <p class="sub">O fiscal sobe um PDF, uma foto ou um link. A IA extrai os campos, o checklist do tipo de documento roda sozinho, cada inconsistência vem com a regra e o trecho, e o responsável técnico é conferido nas bases do CAU/SP.</p>
   <div class="url">gambitstudiotech.com/fiscalizacao-documentos</div>
   <div class="by"><b>Gambit Studio</b> · São Paulo/SP · InovaCAU/SP · Desafio 2</div>
 </section>
@@ -186,7 +186,7 @@ body:hover .nav{opacity:.8}
   <p class="lead">Seis passos. O fiscal só entra onde a decisão é dele.</p>
   <div class="card today"><div class="lab">Hoje</div><ol><li>Cada documento é lido inteiro, à mão</li><li>Registro e RRT consultados um a um</li><li>Sem checklist padrão por tipo de documento</li></ol></div>
   <div class="flow">
-    <div class="card node"><div class="n">1</div><h3>Recebe</h3><p>Link, PDF, foto, texto colado ou e-mail encaminhado</p></div>
+    <div class="card node"><div class="n">1</div><h3>Recebe</h3><p>PDF, foto ou link</p></div>
     <div class="card node"><div class="n">2</div><h3>IA extrai</h3><p>Objeto, órgão, responsável técnico, registro, RRT, datas, cada um com o trecho</p></div>
     <div class="card node"><div class="n">3</div><h3>Checklist</h3><p>Regras do tipo: edital, contrato, placa, anúncio ou denúncia</p></div>
     <div class="card node"><div class="n">4</div><h3>Inconsistências</h3><p>Cada indício com a regra que disparou e o trecho do documento</p></div>
@@ -216,7 +216,7 @@ body:hover .nav{opacity:.8}
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">3/4</span></p>
   <h2>Enviar e ler</h2>
   <div class="shots">
-    <figure class="shot"><div class="frame"><img src="shots/d2_novo.jpg" alt="Analisar documento"></div><figcaption><span class="n">1</span><div><b>Analisar documento</b><span>Arquivo, link ou texto colado. Fontes: PNCP uma vez ao dia, e-mail contínuo, link e upload sob demanda.</span></div></figcaption></figure>
+    <figure class="shot"><div class="frame"><img src="shots/d2_novo.jpg" alt="Analisar documento"></div><figcaption><span class="n">1</span><div><b>Analisar documento</b><span>Arquivo, link ou texto colado. Fontes: PNCP uma vez ao dia, link e upload sob demanda.</span></div></figcaption></figure>
     <figure class="shot"><div class="frame"><img src="shots/d2_extracao.jpg" alt="Extração"></div><figcaption><span class="n">2</span><div><b>Extração</b><span>Cada campo com o trecho de origem. O fiscal confere sem abrir o PDF.</span></div></figcaption></figure>
   </div>
 </section>
@@ -247,7 +247,7 @@ body:hover .nav{opacity:.8}
   <h2>O que já funciona e o que entra na PoC</h2>
   <div class="dev">
     <div class="card list"><h3>FUNCIONA HOJE</h3><ul>
-      <li><i></i><div>Análise de link, PDF, texto colado e e-mail <span>· leitura do texto por script</span></div></li>
+      <li><i></i><div>Análise de PDF, foto, link e texto colado <span>· leitura do texto por script</span></div></li>
       <li><i></i><div>Extração de campos com trecho <span>· IA, Claude Haiku</span></div></li>
       <li><i></i><div>Checklist por tipo <span>· edital, contrato, placa, anúncio, denúncia</span></div></li>
       <li><i></i><div>Inconsistências com regra e trecho <span>· confirmar ou descartar</span></div></li>
@@ -258,7 +258,6 @@ body:hover .nav{opacity:.8}
     <h3 style="margin-top:22px">ENTRA NA POC</h3><ul>
       <li class="next"><i></i><div>Integração com as bases do CAU/SP, mediante autorização</div></li>
       <li class="next"><i></i><div>Login por fiscal e trilha de quem decidiu o quê</div></li>
-      <li class="next"><i></i><div>Caixa de e-mail do CAU/SP como entrada contínua</div></li>
       <li class="next"><i></i><div>Hospedagem em servidor no Brasil</div></li>
     </ul></div>
     <div class="side">
@@ -287,10 +286,10 @@ body:hover .nav{opacity:.8}
   <h2>Requisitos e custo de operação</h2>
   <div class="card"><table class="req"><thead><tr><th>Requisito</th><th>Como</th><th>Estimativa / mês</th></tr></thead><tbody>
     <tr><td>IA nas análises<sup>1</sup></td><td>Claude Haiku: extração de cada documento, resumo e notificação sob demanda <span>· ~US$ 0,003 por documento lido inteiro, ~1.000 documentos/mês; a verba tem folga pra resumos e reprocessamento</span></td><td>R$ 170</td></tr>
-    <tr><td>Servidor de análise</td><td>Recebe arquivos e e-mail, lê o texto, roda checklist e fila <span>· nuvem no Brasil</span></td><td>R$ 150</td></tr>
+    <tr><td>Servidor de análise</td><td>Recebe arquivos e links, lê o texto, roda checklist e fila <span>· nuvem no Brasil</span></td><td>R$ 150</td></tr>
     <tr><td>Banco de dados</td><td>Casos, campos, decisões e histórico <span>· PostgreSQL gerenciado</span></td><td>US$ 33</td></tr>
     <tr><td>Arquivos</td><td>PDFs e fotos recebidos <span>· armazenamento com criptografia</span></td><td>R$ 20</td></tr>
-    <tr><td>Login dos fiscais</td><td>Conta por fiscal, integrável ao login do CAU/SP</td><td>R$ 0</td></tr>
+    <tr><td>Login dos fiscais</td><td>Login com Google, uma conta por fiscal</td><td>R$ 0</td></tr>
     <tr><td>Domínio e certificado</td><td>Subdomínio do CAU/SP ou próprio</td><td>até R$ 4</td></tr>
     <tr><td>Backup</td><td>Diário, guardado 30 dias</td><td>US$ 5</td></tr>
     <tr><td>Bases do CAU/SP</td><td>Consulta direta, mediante autorização</td><td>sem custo extra</td></tr>
@@ -309,7 +308,7 @@ body:hover .nav{opacity:.8}
   <h2>Investimento e disponibilidade</h2>
   <div class="inv">
     <div class="card lines">
-      <div class="line"><div class="v">R$ 72 mil<small>~480 h · 3 meses</small></div><div><h4>Desenvolvimento</h4><p>Integração com as bases do CAU/SP, login por fiscal, entrada por e-mail, ajuste das regras com os fiscais</p></div></div>
+      <div class="line"><div class="v">R$ 72 mil<small>~480 h · 3 meses</small></div><div><h4>Desenvolvimento</h4><p>Integração com as bases do CAU/SP, login com Google, ajuste das regras com os fiscais</p></div></div>
       <div class="line"><div class="v">R$ 8 mil<small>90 dias</small></div><div><h4>Nuvem e IA</h4><p>Servidor, banco, arquivos e a IA de cada documento analisado</p></div></div>
       <div class="line"><div class="v">R$ 10 mil<small>uso diário</small></div><div><h4>Acompanhamento</h4><p>Treino dos fiscais, ajustes semanais, medição do tempo por documento</p></div></div>
       <div class="line"><div class="v">R$ 5 mil<small>reserva</small></div><div><h4>Imprevistos</h4><p>Formato de base ou documento que aparecer no caminho</p></div></div>
@@ -318,7 +317,7 @@ body:hover .nav{opacity:.8}
     <div class="card avail"><h3>DISPONIBILIDADE</h3>
       <div class="bar"><span class="tick l"><b>26/04</b> início</span><span class="tick" style="left:48%"><b>~10/06</b> fiscais usando</span><span class="tick r"><b>26/07/2027</b></span><div class="use"></div></div>
       <div class="legend"><span><i class="g"></i>montagem e integração</span><span><i></i>uso diário pelos fiscais</span></div>
-      <ul><li>Desde o 1º dia: análise de link, PDF, texto e e-mail</li><li>Até ~10/06: bases do CAU/SP e login por fiscal</li><li>De ~10/06 ao fim: fiscais usando no dia a dia, tempo medido por documento</li></ul>
+      <ul><li>Desde o 1º dia: análise de PDF, foto, link e texto</li><li>Até ~10/06: bases do CAU/SP e login com Google</li><li>De ~10/06 ao fim: fiscais usando no dia a dia, tempo medido por documento</li></ul>
       <div class="pay"><div><b>30% · R$ 28.500</b>na Ordem de Início</div><div><b>35% · R$ 33.250</b>perto do dia 45</div><div><b>35% · R$ 33.250</b>no relatório final</div></div>
     </div>
   </div>
