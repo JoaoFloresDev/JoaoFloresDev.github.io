@@ -1,0 +1,7 @@
+Plataforma de fiscalização que monitora, todos os dias, os ambientes digitais públicos em que serviços de Arquitetura e Urbanismo são oferecidos no estado de São Paulo e transforma cada anúncio, publicação ou página com indício em um caso pronto para análise. A mesma plataforma atende também o Desafio 2 (análise de documentos), com o mesmo motor de regras e o mesmo quadro.
+
+Os canais são três: Meta Ads (busca pública da Biblioteca de Anúncios, sem login), Sites (páginas públicas de prestadores e marketplaces) e Publicações (Instagram, pela API oficial). O fiscal também envia um link, um texto colado ou um arquivo para análise na hora.
+
+O núcleo é um motor de regras com pontuação: cada anúncio é conferido regra a regra (21 regras do Desafio 1, cada uma com peso), as consultas públicas (CAU/BR, Receita Federal e Registro.br) apontam o possível responsável, e a soma dos pesos define a prioridade (70 pontos ou mais = alta; 45 a 69 = média; abaixo de 45 = baixa). As integrações com as bases do CAU/SP habilitam regras novas e tornam outras mais precisas.
+
+A plataforma já funciona com dados reais e com um quadro de acompanhamento dos casos compartilhado pela equipe de fiscalização, em gambitstudiotech.com/fiscalizacao-documentos/.

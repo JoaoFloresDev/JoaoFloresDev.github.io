@@ -1,0 +1,1 @@
+Solução desenvolvida, mas que necessita de pequenas adaptações para o início dos testes;

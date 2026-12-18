@@ -1,0 +1,12 @@
+Do CAU/SP:
+- Acesso de leitura ao cadastro de profissionais, ao cadastro de empresas (com os vínculos de responsável técnico e o nome fantasia), às RRTs e às denúncias, por API, exportação periódica (CSV) ou cópia de leitura, no formato que a TI do CAU/SP definir no Plano de Trabalho.
+- Os termos de busca, os tipos de serviço e as regras prioritárias da PoC, para configurar os canais e os pesos.
+- Uma amostra de denúncias e casos já fiscalizados, com o resultado a que a fiscalização chegou, para calibrar as regras.
+- Para o canal Publicações: conta Business do CAU/SP no Instagram, ligada ao aplicativo da plataforma na Meta (a revisão do aplicativo pela Meta é conduzida pela Gambit Studio na implantação).
+- Um ponto focal da fiscalização e a participação de fiscais no uso na rotina (dias 46 a 80).
+
+Para os fiscais: apenas navegador e internet, no computador ou no celular. Não é preciso instalar nada nos computadores do CAU/SP.
+
+Fontes públicas (Biblioteca de Anúncios da Meta, páginas públicas de prestadores e marketplaces, busca do CAU/BR, Receita Federal e Registro.br): sem custo para o CAU/SP.
+
+Infraestrutura e licenças: por conta da Gambit Studio (nuvem na região Brasil, São Paulo, e modelo de linguagem de provedor comercial por API). O uso da plataforma durante a PoC não tem custo extra para o CAU/SP.
