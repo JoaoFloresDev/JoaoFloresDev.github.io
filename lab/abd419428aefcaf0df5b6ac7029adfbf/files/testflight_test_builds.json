@@ -733,6 +733,18 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "49ba330d-499f-46a7-9dc1-0e9268d6e7bb"
+    },
+    {
+      "registered_at": "2026-12-18T02:21:30Z",
+      "app_id": "6767075189",
+      "app": "Velu",
+      "bundle_id": "tistao.MacroChalleng",
+      "build": "10",
+      "version": "2.0.0",
+      "commit": "b3009b57d297bcfe1e28929429ec44e3fa5e14ac",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
