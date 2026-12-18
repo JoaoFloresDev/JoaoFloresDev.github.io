@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="lab-standalone" content="1">
-<title>Monitor do Exercício Profissional · slides</title>
+<title>Monitor do Exercício Profissional · Desafio 1 · slides</title>
 <style>
 /* Single palette for every slide (Apple light) */
 :root{--bg:#F5F5F7;--card:#FFFFFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#1D1D1F;--acc2:rgba(0,0,0,.06);--sh:0 2px 10px rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.04)}
@@ -259,8 +259,8 @@ body:hover .nav{opacity:.8}
 
 <!-- 1 · Title -->
 <section class="slide s-title" data-n="1">
-  <div class="logo"><i></i></div>
-  <h1 class="long">Monitor do Exercício Profissional em Ambientes Digitais</h1>
+  <div class="logo" role="img" aria-label="Ícone do Monitor do Exercício Profissional"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><defs><mask id="cm" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff"/><circle cx="41" cy="39" r="17" fill="#000"/><path d="M48 46 61 59" stroke="#000" stroke-width="13" stroke-linecap="round"/></mask></defs><g mask="url(#cm)" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><rect x="5.5" y="5.5" width="40" height="40" rx="2.5"/><path d="M24.5 5.5v17.5h-8" stroke-linecap="round"/></g><circle cx="41" cy="39" r="11.5" fill="none" stroke="#fff" stroke-width="5"/><path d="M49.5 47.5 57.5 55.5" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg></div>
+  <h1 class="long" data-sys>Monitor do Exercício Profissional</h1>
   <p class="sub">Todo dia o sistema procura na internet quem oferece serviço de Arquitetura e Urbanismo em São Paulo, guarda a evidência, confere nas bases e entrega ao fiscal uma fila de indícios a verificar.</p>
   <div class="url">gambitstudiotech.com/fiscalizacao-documentos/monitor</div>
   <div class="by"><b>Gambit Studio</b> · São Paulo/SP · CAU/SP · InovaCAU/SP · Desafio 1</div>
@@ -514,15 +514,20 @@ body:hover .nav{opacity:.8}
 
 <!-- 13 · Obrigado -->
 <section class="slide s-title" data-n="13">
-  <div class="logo"><i></i></div>
+  <div class="logo" role="img" aria-label="Ícone do Monitor do Exercício Profissional"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><defs><mask id="om" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff"/><circle cx="41" cy="39" r="17" fill="#000"/><path d="M48 46 61 59" stroke="#000" stroke-width="13" stroke-linecap="round"/></mask></defs><g mask="url(#om)" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><rect x="5.5" y="5.5" width="40" height="40" rx="2.5"/><path d="M24.5 5.5v17.5h-8" stroke-linecap="round"/></g><circle cx="41" cy="39" r="11.5" fill="none" stroke="#fff" stroke-width="5"/><path d="M49.5 47.5 57.5 55.5" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg></div>
   <h1>Obrigado</h1>
-  <p class="sub">Monitor do Exercício Profissional em Ambientes Digitais<br>InovaCAU/SP · Desafio 1</p>
+  <p class="sub"><span data-sys>Monitor do Exercício Profissional</span><br>InovaCAU/SP · Desafio 1</p>
   <div class="url">gambitstudiotech.com/fiscalizacao-documentos/monitor</div>
 </section>
 
 </div>
 <div class="nav">← → para trocar · F para tela cheia</div>
 <script>
+// System name: the one place to change it (fills every [data-sys]).
+var SYSTEM_NAME = "Monitor do Exercício Profissional";
+document.querySelectorAll("[data-sys]").forEach(function (e) { e.textContent = SYSTEM_NAME; });
+document.title = SYSTEM_NAME + " · " + document.title.split(" · ").slice(1).join(" · ");
+
 // Deck navigation: arrows/click to move, F for fullscreen, #n deep link.
 const slides=[...document.querySelectorAll('.slide')];
 let i=0;
