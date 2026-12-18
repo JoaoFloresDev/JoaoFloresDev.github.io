@@ -1,0 +1,14 @@
+# desc248.bin
+kind=ClockWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=NextEventWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=DayProgressWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=EventWeatherWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=GreetingWeatherWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# desc249.bin
+kind=VerseOfDayWidget sizes=2054 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# desc193.bin
+kind=com.apple.CalendarWidget.CalendarUpNextWidget sizes=30 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.CalendarWidget.CalendarDateWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.CalendarWidget.CalendarMonthWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.CalendarWidget.CalendarListWidget sizes=8 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.CalendarWidget.CalendarNextEventComplication sizes=7168 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0

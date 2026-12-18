@@ -1,0 +1,93 @@
+# d178.bin
+# d179.bin
+# d182.bin
+kind=BalanceOneDayWidgetKind sizes=3074 bgRemovable=True dataProt=0 unsupLoca=[68] sdk=26.1 visibility=0 enablement=0
+kind=BalanceWidgetKind sizes=2050 bgRemovable=True dataProt=0 unsupLoca=[68] sdk=26.1 visibility=0 enablement=0
+# d183.bin
+kind=com.apple.Batteries.complication sizes=3072 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d184.bin
+# d185.bin
+# d186.bin
+kind=com.apple.Maps sizes=2062 bgRemovable=False dataProt=2 unsupLoca=[72, 72, 72, 72] sdk=26.1 visibility=0 enablement=0
+# d187.bin
+kind=BatteriesAvocadoWidget sizes=14 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d188.bin
+kind=com.apple.mobileslideshow.PhotosReliveWidget sizes=30 bgRemovable=False dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.mobileslideshow.PhotosReliveWidget.collections sizes=30 bgRemovable=False dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d189.bin
+kind=today sizes=2126 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d190.bin
+# d191.bin
+kind=topic sizes=2062 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d192.bin
+# d193.bin
+kind=com.apple.CalendarWidget.CalendarUpNextWidget sizes=30 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.CalendarWidget.CalendarDateWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.CalendarWidget.CalendarMonthWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.CalendarWidget.CalendarListWidget sizes=8 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.CalendarWidget.CalendarNextEventComplication sizes=7168 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d194.bin
+# d195.bin
+kind=com.apple.health.SleepScoreWidget sizes=3074 bgRemovable=True dataProt=0 unsupLoca=[68] sdk=26.1 visibility=0 enablement=1
+kind=com.apple.health.SleepWidget sizes=3074 bgRemovable=True dataProt=0 unsupLoca=[68] sdk=26.1 visibility=0 enablement=1
+kind=com.apple.health.SleepStageWidget sizes=3074 bgRemovable=True dataProt=0 unsupLoca=[68] sdk=26.1 visibility=0 enablement=1
+# d196.bin
+kind=com.apple.ScreenTimeWidgetApplication sizes=14 bgRemovable=True dataProt=0 unsupLoca=[64] sdk=26.1 visibility=0 enablement=0
+# d197.bin
+kind=com.apple.Fitness.Complication sizes=7168 bgRemovable=True dataProt=0 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.Fitness sizes=6 bgRemovable=True dataProt=0 unsupLoca=[68, 68] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.Fitness.QuickStartWorkout sizes=6 bgRemovable=True dataProt=0 unsupLoca=[76, 76] sdk=26.1 visibility=0 enablement=0
+# d198.bin
+kind=ReadingListWidget sizes=14 bgRemovable=True dataProt=2 unsupLoca=[72, 72, 72] sdk=26.1 visibility=0 enablement=0
+# d199.bin
+# d200.bin
+# d201.bin
+kind=PassbookAppleCardWidget sizes=2 bgRemovable=True dataProt=0 unsupLoca=[64] sdk=26.1 visibility=0 enablement=2
+kind=OrderTrackingWidget sizes=14 bgRemovable=True dataProt=0 unsupLoca=[64] sdk=26.1 visibility=0 enablement=0
+# d202.bin
+# d203.bin
+kind=CronosMatrixWidget sizes=6 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d207.bin
+# d208.bin
+kind=MentalHealthLauncherComplication sizes=1024 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=1
+# d209.bin
+# d210.bin
+kind=NanoMenstrualCyclesWidgetExtension sizes=2 bgRemovable=True dataProt=0 unsupLoca=[64] sdk=26.1 visibility=0 enablement=0
+# d211.bin
+# d212.bin
+kind=com.apple.passbook.cashDeviceTap.widget sizes=1024 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=2
+# d213.bin
+# d214.bin
+# d215.bin
+# d216.bin
+# d217.bin
+# d218.bin
+kind=NanoMedicationsWidgetExtension sizes=7168 bgRemovable=True dataProt=0 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d219.bin
+kind=PassbookAppleCardWidget sizes=2 bgRemovable=True dataProt=0 unsupLoca=[64] sdk=26.1 visibility=0 enablement=2
+# d220.bin
+kind=SingleContactWidget_iOS sizes=2 bgRemovable=True dataProt=2 unsupLoca=[72] sdk=26.1 visibility=0 enablement=0
+kind=MultipleContactWidget_iOS sizes=28 bgRemovable=True dataProt=2 unsupLoca=[8, 8, 8] sdk=26.1 visibility=0 enablement=0
+# d221.bin
+kind=com.apple.reminders.widget sizes=2062 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=com.apple.reminders.widget.today sizes=4096 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d222.bin
+# d223.bin
+# d226.bin
+kind=RunShortcutWidget sizes=1024 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d227.bin
+# d228.bin
+# d229.bin
+# d232.bin
+kind=MeusGastosQuickAdd sizes=12 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d246.bin
+kind=com.mocksteps.widget sizes=7182 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d247.bin
+# d248.bin
+kind=ClockWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=NextEventWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=DayProgressWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=EventWeatherWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+kind=GreetingWeatherWidget sizes=2 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
+# d249.bin
+kind=VerseOfDayWidget sizes=2054 bgRemovable=True dataProt=2 unsupLoca=[] sdk=26.1 visibility=0 enablement=0
