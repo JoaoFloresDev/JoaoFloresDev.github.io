@@ -727,7 +727,7 @@
    "consultas_publicas": [],
    "leitura": "script",
    "por_que_leitura": "Lista de municípios de SP.",
-   "peso": 5,
+   "peso": 15,
    "gravidade": "baixa",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o anúncio indica atuação no estado de São Paulo.",
    "proximo_passo_fiscal": "Fora de SP, encaminhar ao CAU/UF competente."
