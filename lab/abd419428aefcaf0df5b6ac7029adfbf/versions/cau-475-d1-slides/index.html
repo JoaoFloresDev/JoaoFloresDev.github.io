@@ -332,15 +332,15 @@ body:hover .nav{opacity:.8}
   <p class="lead">A fila sai ordenada pela nota. Cada indício abre uma ficha com tudo que o fiscal precisa para verificar.</p>
   <div class="qf">
     <div class="card queue"><h3>FILA · POR PRIORIDADE</h3>
-      <div class="qrow"><span class="pri a">alta</span><div><b>Empresa com "arquitetura" no nome oferece regularização</b><span>Biblioteca de Anúncios da Meta · várias versões do anúncio</span><span class="rid">D1-01</span><span class="rid">D1-07</span><span class="rid">D1-09</span><span class="rid">D1-14</span></div></div>
+      <div class="qrow"><span class="pri a">alta</span><div><b>Perfil contratado como arquiteto, sem nome nem registro</b><span>Marketplace de serviços · ABC</span><span class="rid">D1-01</span><span class="rid">D1-09</span><span class="rid">D1-14</span><span class="rid">D1-15</span></div></div>
+      <div class="qrow"><span class="pri m">média</span><div><b>Empresa com "arquitetura" no nome oferece regularização</b><span>Biblioteca de Anúncios da Meta · várias versões do anúncio</span><span class="rid">D1-01</span><span class="rid">D1-09</span><span class="rid">D1-14</span></div></div>
       <div class="qrow"><span class="pri m">média</span><div><b>Construtora oferece projeto junto com a obra</b><span>Marketplace de serviços · Capital</span><span class="rid">D1-09</span><span class="rid">D1-10</span><span class="rid">D1-14</span><span class="rid">D1-15</span></div></div>
-      <div class="qrow"><span class="pri m">média</span><div><b>Perfil se diz formado em arquitetura e não mostra o registro</b><span>Marketplace de serviços · ABC</span><span class="rid">D1-06</span><span class="rid">D1-09</span><span class="rid">D1-14</span><span class="rid">D1-15</span></div></div>
       <div class="qrow"><span class="pri b">baixa</span><div><b>Designer de interiores oferece projeto executivo</b><span>Marketplace de serviços · Interior</span><span class="rid">D1-12</span><span class="rid">D1-14</span><span class="rid">D1-15</span></div></div>
     </div>
     <div class="card ficha"><span class="st">Indício a verificar pela fiscalização</span><div class="fh">Ficha do indício</div>
       <div class="fld"><div class="k">Evidência</div><div class="v">Captura do anúncio com a <b>data da coleta</b> e a impressão digital do arquivo <span class="mono">sha256:7ddd99c8…3e08</span>. Se o post sair do ar, a prova fica.</div></div>
-      <div class="fld"><div class="k">Regras</div><div class="v"><b>D1-01</b> título sem pessoa identificável · <b>D1-07</b> "arquitetura" no nome sem registro de PJ · <b>D1-09</b> serviço sem profissional responsável · <b>D1-14</b> alcance alto</div></div>
-      <div class="fld"><div class="k">Consulta às bases</div><div class="v">Busca pública do CAU pelo nome: <b>nenhum registro confere</b>. Cada consulta guarda o link e a hora.</div></div>
+      <div class="fld"><div class="k">Regras</div><div class="v"><b>D1-01</b> título sem pessoa identificável · <b>D1-09</b> serviço sem profissional responsável · <b>D1-14</b> alcance alto</div></div>
+      <div class="fld"><div class="k">Consulta às bases</div><div class="v">Busca pública do CAU pelo nome: <b>nenhum registro confere</b>; registro da empresa <b>a confirmar na base do CAU</b>, sem ponto até a consulta. Cada consulta guarda o link e a hora.</div></div>
       <div class="fld"><div class="k">Possível responsável</div><div class="v">Nome exibido no anúncio · <b>fonte:</b> Biblioteca de Anúncios da Meta. Sem afirmar identidade.</div></div>
       <div class="fld"><div class="k">Próximo passo</div><div class="v">Obter o CNPJ (D1-08) e consultar a base de PJ do CAU/SP antes de notificar.</div></div>
     </div>
@@ -362,8 +362,8 @@ body:hover .nav{opacity:.8}
       <li><span class="id">D1-06</span><span>Alega registro sem mostrar o número</span><span class="w">+10</span></li>
     </ul></div>
     <div class="card"><h3>Empresa e CNPJ</h3><p class="law">Lei 12.378/2010 arts. 10 e 11 · Res. CAU/BR 28/2012 · Res. CAU/BR 198/2020 art. 39</p><ul>
-      <li><span class="id">D1-07</span><span>Empresa com "arquitetura" no nome sem registro de PJ</span><span class="w">+20</span></li>
-      <li><span class="id">D1-08</span><span>CNPJ com atividade de arquitetura sem registro no CAU</span><span class="w">+20</span></li>
+      <li class="cau"><span class="id">D1-07</span><span>Empresa com "arquitetura" no nome sem registro de PJ</span><span class="w">+20</span></li>
+      <li class="cau"><span class="id">D1-08</span><span>CNPJ com atividade de arquitetura sem registro no CAU</span><span class="w">+20</span></li>
       <li><span class="id">D1-13</span><span>Site .br cujo titular PJ não tem registro</span><span class="w">+15</span></li>
       <li class="cau"><span class="id">D1-18</span><span>Empresa registrada sem responsável técnico ativo</span><span class="w">+20</span></li>
       <li class="cau"><span class="id">D1-21</span><span>Empresa por nome fantasia</span><span class="w">+10</span></li>
@@ -397,14 +397,14 @@ body:hover .nav{opacity:.8}
       <ul><li>Cada linha passa pela mesma esteira da coleta</li><li>Mesmas regras, mesmos pesos, mesma ficha</li><li>Resultado exportado em CSV</li></ul>
     </div>
     <div class="card"><div class="tag">Visão de conjunto</div><h3>Painel</h3>
-      <div class="mini"><div><b>14</b>alta</div><div><b>15</b>média</div><div><b>3</b>baixa</div></div>
+      <div class="mini"><div><b>2</b>alta</div><div><b>48</b>média</div><div><b>6</b>baixa</div></div>
       <div class="bars">
-        <div class="r"><span>Capital</span><i style="width:90%"></i><b>9</b></div>
-        <div class="r"><span>Interior</span><i style="width:50%"></i><b>5</b></div>
-        <div class="r"><span>Grande SP</span><i style="width:40%"></i><b>4</b></div>
-        <div class="r"><span>ABC</span><i style="width:30%"></i><b>3</b></div>
-        <div class="r"><span>SP, sem cidade</span><i style="width:10%"></i><b>1</b></div>
-        <div class="r"><span>Sem praça no anúncio</span><i class="g" style="width:100%"></i><b>10</b></div>
+        <div class="r"><span>Capital</span><i style="width:67%"></i><b>14</b></div>
+        <div class="r"><span>Interior</span><i style="width:48%"></i><b>10</b></div>
+        <div class="r"><span>Grande SP</span><i style="width:33%"></i><b>7</b></div>
+        <div class="r"><span>ABC</span><i style="width:14%"></i><b>3</b></div>
+        <div class="r"><span>SP, sem cidade</span><i style="width:5%"></i><b>1</b></div>
+        <div class="r"><span>Sem praça no anúncio</span><i class="g" style="width:100%"></i><b>21</b></div>
       </div>
       <ul><li>Filtros por prioridade, regra, fonte e cidade</li><li>Exportar em PDF e CSV, com o histórico de cada indício</li></ul>
     </div>
@@ -419,7 +419,7 @@ body:hover .nav{opacity:.8}
     <div class="card list"><h3>FUNCIONA HOJE</h3><ul>
       <li><i></i><div>Coleta diária com os termos do ofício <span>· filtro por script</span></div></li>
       <li><i></i><div>Leitura do trecho filtrado <span>· IA, Claude Haiku 5.5</span></div></li>
-      <li><i></i><div>21 regras com a base legal de cada uma <span>· 17 rodam nas consultas públicas</span></div></li>
+      <li><i></i><div>21 regras com a base legal de cada uma <span>· 15 rodam nas consultas públicas</span></div></li>
       <li><i></i><div>Evidência guardada <span>· captura, data e hash SHA-256</span></div></li>
       <li><i></i><div>Fila priorizada e pesos editáveis</div></li>
       <li><i></i><div>Analisar lista, painel e exportação PDF e CSV</div></li>
@@ -430,9 +430,9 @@ body:hover .nav{opacity:.8}
       <li class="next"><i></i><div>Hospedagem em servidor no Brasil</div></li>
     </ul></div>
     <div class="side">
-      <div class="card stat"><div class="big">32 <small>indícios reais na fila</small></div><p>Coletados pelo próprio sistema, cada um com evidência e regra</p>
-        <div class="mini"><div><b>14</b>alta</div><div><b>15</b>média</div><div><b>3</b>baixa</div></div>
-        <div class="mini" style="grid-template-columns:1fr 1fr;margin-bottom:0"><div><b>18</b>Biblioteca de Anúncios da Meta</div><div><b>14</b>marketplaces de serviços</div></div>
+      <div class="card stat"><div class="big">56 <small>indícios reais na fila</small></div><p>Coletados pelo próprio sistema, cada um com evidência e regra</p>
+        <div class="mini"><div><b>2</b>alta</div><div><b>48</b>média</div><div><b>6</b>baixa</div></div>
+        <div class="mini" style="grid-template-columns:1fr 1fr;margin-bottom:0"><div><b>32</b>Biblioteca de Anúncios da Meta</div><div><b>24</b>marketplaces de serviços</div></div>
       </div>
       <div class="card links"><b>gambitstudiotech.com/fiscalizacao-documentos/monitor</b><br>Fila · Painel · Analisar lista · Critérios e pesos</div>
     </div>

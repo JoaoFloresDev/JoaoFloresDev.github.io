@@ -92,6 +92,13 @@ h2{font-size:60px;line-height:1.06;margin:0 0 14px;letter-spacing:-.025em;font-w
 .strip{margin-top:30px;padding:24px 34px;font-size:24px;line-height:1.4;color:var(--mut)}
 .strip b{color:var(--ink);font-weight:600}
 /* requirements table */
+.fh{font-size:27px}
+.fh td{padding:26px 28px;line-height:1.38}
+.fh td:first-child{width:250px}
+.fh td.nt{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}
+.fh td:last-child,.fh th:last-child{text-align:left;white-space:normal;width:auto}
+.fh a{color:var(--acc);font-weight:600;text-decoration:none}
+.fh td span{font-size:22px}
 table.req{width:100%;border-collapse:collapse;font-size:21px}
 .req th{font-size:18px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);text-align:left;font-weight:600;padding:18px 28px 12px}
 .req td{padding:11px 28px;border-top:1px solid var(--line);vertical-align:top;line-height:1.35}
@@ -205,8 +212,22 @@ body:hover .nav{opacity:.8}
   <div class="card spine-note">Canais e regras mudam conforme as integrações disponibilizadas pelo CAU/SP e a necessidade dos fiscais.</div>
 </section>
 
-<!-- 3 · Como funciona -->
+<!-- 3 · Funciona hoje -->
 <section class="slide" data-n="3">
+  <h2>Funciona hoje</h2>
+  <div class="card"><table class="req fh">
+    <thead><tr><th>Canal</th><th>Caso real</th><th>Nota</th><th>O que o fiscal faz</th></tr></thead>
+    <tbody>
+      <tr><td>Meta Ads</td><td><a href="https://gambitstudiotech.com/fiscalizacao-documentos/#/achados/M-20261216-001" target="_blank" rel="noopener">VilarK - Arquitetura e Interiores</a><span> · Limeira</span></td><td class="nt">60 · Média</td><td>Pede pelo perfil o nome e o registro no CAU do responsável técnico</td></tr>
+      <tr><td>Sites</td><td><a href="https://gambitstudiotech.com/fiscalizacao-documentos/#/achados/D1-007" target="_blank" rel="noopener">Projeto Uníco</a><span> · Santo André</span></td><td class="nt">70 · Alta</td><td>Pede pela plataforma o nome e o registro no CAU do responsável técnico</td></tr>
+      <tr><td>PNCP</td><td><a href="https://gambitstudiotech.com/fiscalizacao-documentos/#/achados/caso-01" target="_blank" rel="noopener">Município de Mairiporã</a><span> · Mairiporã</span></td><td class="nt">110 · Alta</td><td>Pede esclarecimento à comissão até 18/02/2027 para o edital aceitar o registro no CAU</td></tr>
+      <tr><td>Diários oficiais</td><td><a href="https://gambitstudiotech.com/fiscalizacao-documentos/#/achados/qd-3504503" target="_blank" rel="noopener">Prefeitura de Avaré</a><span> · Avaré</span></td><td class="nt">70 · Alta</td><td>Envia ofício ao Gabinete do Prefeito para o cargo de Arquiteto exigir registro no CAU</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 4 · Como funciona -->
+<section class="slide" data-n="4">
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">1/4</span></p>
   <h2>Do documento recebido ao encaminhamento</h2>
   <p class="lead">Seis passos. O fiscal só entra onde a decisão é dele.</p>
@@ -222,8 +243,8 @@ body:hover .nav{opacity:.8}
   <div class="loop"><span>As decisões do fiscal ajustam as regras e a ordem da fila</span></div>
 </section>
 
-<!-- 4 · IA -->
-<section class="slide" data-n="4">
+<!-- 5 · IA -->
+<section class="slide" data-n="5">
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">2/4</span></p>
   <h2>Onde a IA trabalha</h2>
   <p class="lead">Leitura e redação ficam com a IA. Regra, conta e prioridade ficam com script, que é exato e não custa nada.</p>
@@ -237,8 +258,8 @@ body:hover .nav{opacity:.8}
   <div class="card aistrip"><b>Script:</b><span>leitura do texto do PDF, regras do checklist, conferência nas bases, prioridade da fila</span><b>IA por documento:</b><span>uma chamada de extração e, quando o fiscal pede, resumo, notificação ou pergunta</span></div>
 </section>
 
-<!-- 5 · Telas 1 -->
-<section class="slide" data-n="5">
+<!-- 6 · Telas 1 -->
+<section class="slide" data-n="6">
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">3/4</span></p>
   <h2>Enviar e ler</h2>
   <div class="shots">
@@ -247,8 +268,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 6 · Telas 2 -->
-<section class="slide" data-n="6">
+<!-- 7 · Telas 2 -->
+<section class="slide" data-n="7">
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">4/4</span></p>
   <h2>Conferir e decidir</h2>
   <div class="shots">
@@ -257,8 +278,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 7 · Telas 3 -->
-<section class="slide" data-n="7">
+<!-- 8 · Telas 3 -->
+<section class="slide" data-n="8">
   <p class="kicker">Critério 1 <span class="w">peso 4</span><span class="pg">extra</span></p>
   <h2>Bases, relatório e fila</h2>
   <div class="shots">
@@ -267,8 +288,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 8 · Dev -->
-<section class="slide" data-n="8">
+<!-- 9 · Dev -->
+<section class="slide" data-n="9">
   <p class="kicker">Critério 2 <span class="w">peso 2</span></p>
   <h2>O que já funciona e o que entra na PoC</h2>
   <div class="dev">
@@ -294,8 +315,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 9 · Modelo -->
-<section class="slide" data-n="9">
+<!-- 10 · Modelo -->
+<section class="slide" data-n="10">
   <p class="kicker">Critério 3 <span class="w">peso 2</span></p>
   <h2>Modelo de negócio</h2>
   <div class="biz">
@@ -306,8 +327,8 @@ body:hover .nav{opacity:.8}
   <div class="card strip"><b>Sem amarra:</b> dados exportáveis, modelo de IA trocável, regras e pesos do CAU/SP. Se não seguir, exportamos tudo.</div>
 </section>
 
-<!-- 10 · Custos -->
-<section class="slide" data-n="10">
+<!-- 11 · Custos -->
+<section class="slide" data-n="11">
   <p class="kicker">Critério 3 <span class="w">peso 2</span></p>
   <h2>Requisitos e custo de operação</h2>
   <div class="card"><table class="req"><thead><tr><th>Requisito</th><th>Como</th><th>Estimativa / mês</th></tr></thead><tbody>
@@ -328,8 +349,8 @@ body:hover .nav{opacity:.8}
   <div class="foot"><span class="src">1. ~20 mil tokens de entrada e ~1 mil de saída por documento, preço público do Claude Haiku, câmbio R$ 5,50. Dólar: banco US$ 33 e backup US$ 5.</span></div>
 </section>
 
-<!-- 11 · Investimento -->
-<section class="slide" data-n="11">
+<!-- 12 · Investimento -->
+<section class="slide" data-n="12">
   <p class="kicker">Critério 3 <span class="w">peso 2</span></p>
   <h2>Investimento e disponibilidade</h2>
   <div class="inv">
@@ -349,8 +370,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 12 · Economia -->
-<section class="slide" data-n="12">
+<!-- 13 · Economia -->
+<section class="slide" data-n="13">
   <p class="kicker">Critério 4 <span class="w">peso 1</span></p>
   <h2>O que o fiscal ganha</h2>
   <div class="eco">
@@ -360,8 +381,8 @@ body:hover .nav{opacity:.8}
   <div class="foot"><span class="src">A economia real é medida durante a PoC e entra no relatório final.</span></div>
 </section>
 
-<!-- 13 · Quem sou -->
-<section class="slide" data-n="13">
+<!-- 14 · Quem sou -->
+<section class="slide" data-n="14">
   <p class="kicker">Proponente</p>
   <h2>João Flores</h2>
   <p class="lead">Responsável direto pelo desenvolvimento e pela implantação, junto à equipe de fiscalização</p>
@@ -388,8 +409,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 14 · Obrigado -->
-<section class="slide s-title" data-n="14">
+<!-- 15 · Obrigado -->
+<section class="slide s-title" data-n="15">
   <div class="logo" role="img" aria-label="Ícone do Monitor do Exercício Profissional"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><defs><mask id="om" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff"/><circle cx="41" cy="39" r="17" fill="#000"/><path d="M48 46 61 59" stroke="#000" stroke-width="13" stroke-linecap="round"/></mask></defs><g mask="url(#om)" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><rect x="5.5" y="5.5" width="40" height="40" rx="2.5"/><path d="M24.5 5.5v17.5h-8" stroke-linecap="round"/></g><circle cx="41" cy="39" r="11.5" fill="none" stroke="#fff" stroke-width="5"/><path d="M49.5 47.5 57.5 55.5" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg></div>
   <h1>Obrigado</h1>
   <p class="sub"><span data-sys>Monitor do Exercício Profissional</span> · InovaCAU/SP · Desafio 2</p>
@@ -416,7 +437,7 @@ addEventListener('keydown',e=>{
   else if(e.key==='Home')show(0);else if(e.key==='End')show(slides.length-1);
   else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
 });
-addEventListener('click',e=>show(i+(e.clientX>innerWidth/3?1:-1)));
+addEventListener('click',e=>{if(e.target.closest('a'))return;show(i+(e.clientX>innerWidth/3?1:-1))});
 fit();
 const h=location.hash.slice(1);const k=slides.findIndex(s=>s.dataset.n===h);show(k>=0?k:0);
 </script>
