@@ -1,0 +1,11 @@
+- Monitoramento diário, não só reação à denúncia: Meta Ads, Sites e Publicações são coletados todos os dias no estado de São Paulo, e a fila já chega priorizada.
+- Coleta de anúncios que funciona hoje: a busca pública da Biblioteca de Anúncios da Meta, sem login e sem token, alcança os anúncios de serviços que a API oficial não cobre no Brasil.
+- Regras com pontuação como núcleo: 21 regras do Desafio 1, cada uma com peso, incluindo regras que reduzem a prioridade (profissional com registro ativo, escopo fora da fiscalização do CAU). O fiscal sabe o que olhar primeiro e por quê.
+- Evidência em cada indício: imagem do anúncio, trecho, regra que o gerou, peso, resultado da consulta e hash SHA-256 do texto lido. O caso continua documentado mesmo se o anúncio sair do ar.
+- Possível responsável com a fonte de cada ligação: CNPJ publicado no site ou no perfil, titular do domínio no Registro.br, razão social e CNAE na Receita Federal e situação na busca do CAU/BR.
+- Integrações que ampliam as regras: as bases do CAU/SP habilitam regras novas (responsável técnico ativo, RRT da obra anunciada, reincidência, nome fantasia) e tornam mais precisas as que hoje dependem da busca pública.
+- Calibrado com dados reais: a amostra de 947 publicações orgânicas e a revisão de 56 indícios de anúncios, dos quais 5 casos foram mantidos, definiram onde estão os casos e como pesar cada canal.
+- Entrada por qualquer caminho que a fiscalização já usa: arquivo, texto, link de PDF, Google Drive, OneDrive/SharePoint ou página, e-mail encaminhado e formulário público de denúncias com anexos, com a leitura pronta em até 2 minutos. Registro CAU, RRT e CNPJ citados são conferidos automaticamente na busca pública do CAU.
+- Script primeiro, IA onde agrega: o que é regra objetiva roda por script (rápido, barato e previsível); a IA lê imagem e texto livre e sempre cita o trecho.
+- Uma plataforma para os dois desafios, o Monitor do Exercício Profissional: anúncios, publicações, sites e documentos passam pelo mesmo motor de regras e pelo mesmo quadro.
+- Quadro compartilhado pela equipe de fiscalização, sem cadastro: Backlog, Em verificação, Notificado, Encaminhado e Arquivado, com histórico de cada ação e exportação.

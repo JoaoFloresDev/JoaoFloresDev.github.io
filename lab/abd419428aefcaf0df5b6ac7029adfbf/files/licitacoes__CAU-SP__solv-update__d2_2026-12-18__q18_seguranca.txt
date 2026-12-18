@@ -1,0 +1,17 @@
+Papéis: o CAU/SP é o controlador dos dados e a Gambit Studio a operadora, nos termos da LGPD. A Gambit Studio assina o termo de confidencialidade do edital.
+
+Acesso: o quadro é compartilhado pela equipe de fiscalização indicada pelo CAU/SP, sem cadastro individual. A forma de restringir o acesso à equipe (rede do CAU/SP ou acesso institucional) é definida com a TI do CAU/SP no Plano de Trabalho.
+
+Rastreabilidade: registro de cada ação sobre os casos (verificação, mudança de coluna no quadro, nota, encaminhamento, arquivamento), com data e horário. Todo indício guarda a origem (documento, página e trecho), a regra que o gerou, o peso e a consulta à base. Cada evidência publicada leva o hash SHA-256 do texto lido.
+
+Armazenamento e transmissão: banco (Cloud Firestore) na região Brasil, São Paulo. Comunicação por conexões criptografadas. Credenciais de acesso às bases do CAU/SP e chaves de serviço guardadas no servidor, fora do código e fora do navegador, com acesso restrito.
+
+Uso de IA: só o trecho necessário do documento é enviado ao provedor do modelo de linguagem, sem uso dos dados para treinar modelos. O que regra resolve não passa pela IA. Os dados das bases do CAU/SP não são enviados ao provedor. PDF escaneado e foto são lidos por OCR local, sem envio da imagem a serviço externo.
+
+Dados pessoais: os documentos enviados pela fiscalização, os e-mails encaminhados e as denúncias recebidas pelo formulário público podem conter dados pessoais; eles são tratados apenas para a finalidade de fiscalização (Lei 13.709/2018, art. 7º, III, e art. 23), com acesso mínimo necessário e somente leitura nas bases, no formato definido pela TI do CAU/SP. Telefone, e-mail e CPF de pessoas não aparecem nos casos. Pedidos e textos enviados são apagados 90 dias após o envio.
+
+Parceiros e subcontratados: não há subcontratados com acesso às bases do CAU/SP. Os componentes de terceiros são a infraestrutura de nuvem (Google Cloud), o provedor do modelo de linguagem e bibliotecas de código aberto com licenças permissivas, listadas com as condições na resposta de requisitos (edital 4.3.4).
+
+Incidentes: qualquer incidente de segurança é comunicado ao ponto focal do CAU/SP assim que identificado, com a descrição do ocorrido e das medidas tomadas.
+
+Fim da PoC: dados, regras, pesos, evidências e resultados são do CAU/SP e podem ser exportados a qualquer momento em formato aberto (CSV e JSON), com as evidências. Se o CAU/SP não seguir com a assinatura, a plataforma fica 30 dias em modo de leitura para a exportação e, depois, os documentos e os dados das bases do CAU/SP são descartados com termo, salvo outra orientação do CAU/SP.
