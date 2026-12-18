@@ -92,13 +92,6 @@ h2{font-size:60px;line-height:1.06;margin:0 0 14px;letter-spacing:-.025em;font-w
 .strip{margin-top:30px;padding:24px 34px;font-size:24px;line-height:1.4;color:var(--mut)}
 .strip b{color:var(--ink);font-weight:600}
 /* requirements table */
-.fh{font-size:27px}
-.fh td{padding:26px 28px;line-height:1.38}
-.fh td:first-child{width:250px}
-.fh td.nt{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}
-.fh td:last-child,.fh th:last-child{text-align:left;white-space:normal;width:auto}
-.fh a{color:var(--acc);font-weight:600;text-decoration:none}
-.fh td span{font-size:22px}
 table.req{width:100%;border-collapse:collapse;font-size:21px}
 .req th{font-size:18px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);text-align:left;font-weight:600;padding:18px 28px 12px}
 .req td{padding:11px 28px;border-top:1px solid var(--line);vertical-align:top;line-height:1.35}
@@ -184,6 +177,14 @@ body:hover .nav{opacity:.8}
 .spine p{font-size:26px;line-height:1.42;color:var(--mut);margin:0;text-wrap:balance}
 .spine .card:not(:last-child):after{content:"";position:absolute;right:-37px;top:58px;width:16px;height:16px;border-top:4px solid #AEAEB2;border-right:4px solid #AEAEB2;transform:rotate(45deg)}
 .spine-note{margin-top:60px;padding:26px 36px;font-size:27px;line-height:1.4;color:var(--ink);font-weight:500}
+table.req.fh{font-size:30px}
+table.req.fh td{padding:30px 32px;line-height:1.36}
+table.req.fh td:first-child{width:260px}
+table.req.fh td.nt{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums;width:200px}
+table.req.fh td:last-child,table.req.fh th:last-child{text-align:left;white-space:normal;width:auto}
+table.req.fh a{color:var(--acc);font-weight:600;text-decoration:none}
+table.req.fh td span{font-size:24px}
+table.req.fh th{font-size:19px;padding:24px 32px 14px}
 </style>
 </head>
 <body>
@@ -203,7 +204,7 @@ body:hover .nav{opacity:.8}
   <p class="kicker">Como funciona</p>
   <h2>Do sinal público ao contato com o responsável</h2>
   <div class="spine">
-    <div class="card"><div class="n">1</div><h3>Canais</h3><p>Editais do PNCP, coletados todos os dias, e documentos enviados pelo fiscal</p></div>
+    <div class="card"><div class="n">1</div><h3>Canais</h3><p>Editais do PNCP e diários oficiais municipais, coletados todos os dias, e documentos enviados pelo fiscal</p></div>
     <div class="card"><div class="n">2</div><h3>Evidência</h3><p>Link, print, trecho e data de cada item</p></div>
     <div class="card"><div class="n">3</div><h3>Pontuação</h3><p>Regras com peso, editáveis pelo CAU/SP</p></div>
     <div class="card"><div class="n">4</div><h3>Prioridade</h3><p>Casos ordenados pela nota, no quadro da equipe</p></div>
@@ -215,7 +216,7 @@ body:hover .nav{opacity:.8}
 <!-- 3 · Funciona hoje -->
 <section class="slide" data-n="3">
   <h2>Funciona hoje</h2>
-  <div class="card"><table class="req fh">
+  <div class="card" style="margin-top:40px"><table class="req fh">
     <thead><tr><th>Canal</th><th>Caso real</th><th>Nota</th><th>O que o fiscal faz</th></tr></thead>
     <tbody>
       <tr><td>Meta Ads</td><td><a href="https://gambitstudiotech.com/fiscalizacao-documentos/#/achados/M-20261216-001" target="_blank" rel="noopener">VilarK - Arquitetura e Interiores</a><span> · Limeira</span></td><td class="nt">60 · Média</td><td>Pede pelo perfil o nome e o registro no CAU do responsável técnico</td></tr>
@@ -300,7 +301,7 @@ body:hover .nav{opacity:.8}
       <li><i></i><div>Inconsistências com regra e trecho <span>· confirmar ou descartar</span></div></li>
       <li><i></i><div>Fila por estado <span>· novo, em análise, encaminhado, arquivado</span></div></li>
       <li><i></i><div>Relatório PDF e CSV, histórico de cada caso</div></li>
-      <li><i></i><div>PNCP uma vez ao dia como fonte de editais</div></li>
+      <li><i></i><div>PNCP e diários oficiais uma vez ao dia <span>· editais e concursos públicos</span></div></li>
     </ul>
     <h3 style="margin-top:22px">ENTRA NA POC</h3><ul>
       <li class="next"><i></i><div>Integração com as bases do CAU/SP, mediante autorização</div></li>

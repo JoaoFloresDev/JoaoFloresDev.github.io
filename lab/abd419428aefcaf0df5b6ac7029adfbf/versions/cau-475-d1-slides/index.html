@@ -260,6 +260,14 @@ body:hover .nav{opacity:.8}
 .spine p{font-size:26px;line-height:1.42;color:var(--mut);margin:0;text-wrap:balance}
 .spine .card:not(:last-child):after{content:"";position:absolute;right:-37px;top:58px;width:16px;height:16px;border-top:4px solid #AEAEB2;border-right:4px solid #AEAEB2;transform:rotate(45deg)}
 .spine-note{margin-top:60px;padding:26px 36px;font-size:27px;line-height:1.4;color:var(--ink);font-weight:500}
+table.req.fh{font-size:30px}
+table.req.fh td{padding:30px 32px;line-height:1.36}
+table.req.fh td:first-child{width:260px}
+table.req.fh td.nt{white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums;width:200px}
+table.req.fh td:last-child,table.req.fh th:last-child{text-align:left;white-space:normal;width:auto}
+table.req.fh a{color:var(--acc);font-weight:600;text-decoration:none}
+table.req.fh td span{font-size:24px}
+table.req.fh th{font-size:19px;padding:24px 32px 14px}
 </style>
 </head>
 <body>
@@ -288,8 +296,22 @@ body:hover .nav{opacity:.8}
   <div class="card spine-note">Canais e regras mudam conforme as integrações disponibilizadas pelo CAU/SP e a necessidade dos fiscais.</div>
 </section>
 
-<!-- 3 · Como funciona -->
+<!-- 3 · Funciona hoje -->
 <section class="slide" data-n="3">
+  <h2>Funciona hoje</h2>
+  <div class="card" style="margin-top:40px"><table class="req fh">
+    <thead><tr><th>Canal</th><th>Caso real</th><th>Nota</th><th>O que o fiscal faz</th></tr></thead>
+    <tbody>
+      <tr><td>Meta Ads</td><td><a href="https://gambitstudiotech.com/fiscalizacao-documentos/#/achados/M-20261216-001" target="_blank" rel="noopener">VilarK - Arquitetura e Interiores</a><span> · Limeira</span></td><td class="nt">60 · Média</td><td>Pede pelo perfil o nome e o registro no CAU do responsável técnico</td></tr>
+      <tr><td>Sites</td><td><a href="https://gambitstudiotech.com/fiscalizacao-documentos/#/achados/D1-007" target="_blank" rel="noopener">Projeto Uníco</a><span> · Santo André</span></td><td class="nt">70 · Alta</td><td>Pede pela plataforma o nome e o registro no CAU do responsável técnico</td></tr>
+      <tr><td>PNCP</td><td><a href="https://gambitstudiotech.com/fiscalizacao-documentos/#/achados/caso-01" target="_blank" rel="noopener">Município de Mairiporã</a><span> · Mairiporã</span></td><td class="nt">110 · Alta</td><td>Pede esclarecimento à comissão até 18/02/2027 para o edital aceitar o registro no CAU</td></tr>
+      <tr><td>Diários oficiais</td><td><a href="https://gambitstudiotech.com/fiscalizacao-documentos/#/achados/qd-3504503" target="_blank" rel="noopener">Prefeitura de Avaré</a><span> · Avaré</span></td><td class="nt">70 · Alta</td><td>Envia ofício ao Gabinete do Prefeito para o cargo de Arquiteto exigir registro no CAU</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 4 · Como funciona -->
+<section class="slide" data-n="4">
   <p class="kicker">Critério 1 · Potencial de resolver o desafio <span class="w">peso 4</span><span class="pg">1/5</span></p>
   <h2>O ciclo diário</h2>
   <p class="lead">Uma vez ao dia, da coleta até a fila do fiscal. <b>A IA só entra no passo 3.</b></p>
@@ -305,8 +327,8 @@ body:hover .nav{opacity:.8}
   <div class="src-row"><span class="lab">Fontes públicas</span><span class="c">Buscadores</span><span class="c">Sites</span><span class="c">Classificados e marketplaces de serviços</span><span class="c">Perfis e páginas públicas</span><span class="c">Biblioteca de Anúncios da Meta</span></div>
 </section>
 
-<!-- 4 · IA -->
-<section class="slide" data-n="4">
+<!-- 5 · IA -->
+<section class="slide" data-n="5">
   <p class="kicker">Critério 1 · Potencial de resolver o desafio <span class="w">peso 4</span><span class="pg">2/5</span></p>
   <h2>Onde a IA trabalha</h2>
   <p class="lead">A IA, o <b>Claude Haiku 5.5</b>, só classifica o trecho ou a imagem que passou pelo filtro. Regra, consulta e conta ficam com script: exato, auditável e sem custo por item.</p>
@@ -325,8 +347,8 @@ body:hover .nav{opacity:.8}
   </div></div>
 </section>
 
-<!-- 5 · Fila e ficha -->
-<section class="slide" data-n="5">
+<!-- 6 · Fila e ficha -->
+<section class="slide" data-n="6">
   <p class="kicker">Critério 1 · Potencial de resolver o desafio <span class="w">peso 4</span><span class="pg">3/5</span></p>
   <h2>A fila e a ficha</h2>
   <p class="lead">A fila sai ordenada pela nota. Cada indício abre uma ficha com tudo que o fiscal precisa para verificar.</p>
@@ -347,8 +369,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 6 · Regras -->
-<section class="slide" data-n="6">
+<!-- 7 · Regras -->
+<section class="slide" data-n="7">
   <p class="kicker">Critério 1 · Potencial de resolver o desafio <span class="w">peso 4</span><span class="pg">4/5</span></p>
   <h2>Regras e critérios</h2>
   <p class="lead">21 regras, cada uma ligada à norma. O peso entra na nota de prioridade.</p>
@@ -386,8 +408,8 @@ body:hover .nav{opacity:.8}
   <div class="card rstrip"><span><b>Pesos editáveis pelo CAU/SP</b> na tela Critérios e pesos: a nota e a ordem da fila mudam na hora. Nota ≥ 70 alta, 45 a 69 média, abaixo de 45 baixa.</span><span class="leg"><i></i>usa as bases do CAU/SP</span></div>
 </section>
 
-<!-- 7 · Lista e painel -->
-<section class="slide" data-n="7">
+<!-- 8 · Lista e painel -->
+<section class="slide" data-n="8">
   <p class="kicker">Critério 1 · Potencial de resolver o desafio <span class="w">peso 4</span><span class="pg">5/5</span></p>
   <h2>Analisar lista e painel</h2>
   <p class="lead">Além da coleta diária, o fiscal traz a própria lista. E vê o conjunto num painel.</p>
@@ -411,8 +433,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 8 · Grau de desenvolvimento -->
-<section class="slide" data-n="8">
+<!-- 9 · Grau de desenvolvimento -->
+<section class="slide" data-n="9">
   <p class="kicker">Critério 2 · Grau de desenvolvimento da solução <span class="w">peso 2</span></p>
   <h2>O que já funciona e o que entra na PoC</h2>
   <div class="dev">
@@ -439,8 +461,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 9 · Modelo -->
-<section class="slide" data-n="9">
+<!-- 10 · Modelo -->
+<section class="slide" data-n="10">
   <p class="kicker">Critério 3 · Modelo de negócio <span class="w">peso 2</span></p>
   <h2>Modelo de negócio</h2>
   <div class="biz">
@@ -451,8 +473,8 @@ body:hover .nav{opacity:.8}
   <div class="card strip"><b>Sem amarra:</b> dados exportáveis, modelo de IA trocável, regras e pesos do CAU/SP. Se não seguir, exportamos tudo.</div>
 </section>
 
-<!-- 10 · Custos -->
-<section class="slide" data-n="10">
+<!-- 11 · Custos -->
+<section class="slide" data-n="11">
   <p class="kicker">Critério 4 · Viabilidade econômica <span class="w">peso 1</span></p>
   <h2>Requisitos e custo de operação</h2>
   <div class="card"><table class="req"><thead><tr><th>Requisito</th><th>Como</th><th>Estimativa / mês</th></tr></thead><tbody>
@@ -473,8 +495,8 @@ body:hover .nav{opacity:.8}
   <div class="foot"><span class="src">1. Estimativa com folga: ~150 trechos lidos por dia depois do filtro, texto e imagem de anúncio, preço público do Claude Haiku 5.5. Câmbio R$ 5,50: banco US$ 33 (~R$ 180) e backup US$ 5 (~R$ 28).</span></div>
 </section>
 
-<!-- 11 · Investimento -->
-<section class="slide" data-n="11">
+<!-- 12 · Investimento -->
+<section class="slide" data-n="12">
   <p class="kicker">Critério 4 · Viabilidade econômica <span class="w">peso 1</span></p>
   <h2>Investimento e disponibilidade</h2>
   <div class="inv">
@@ -494,8 +516,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 12 · Economia -->
-<section class="slide" data-n="12">
+<!-- 13 · Economia -->
+<section class="slide" data-n="13">
   <p class="kicker">Critério 5 · Economia para o CAU/SP <span class="w">peso 1</span></p>
   <h2>O que o fiscal ganha</h2>
   <div class="eco3">
@@ -506,8 +528,8 @@ body:hover .nav{opacity:.8}
   <div class="foot"><span class="src">O tempo economizado é medido durante a PoC e entra no relatório final.</span></div>
 </section>
 
-<!-- 13 · Quem sou -->
-<section class="slide" data-n="13">
+<!-- 14 · Quem sou -->
+<section class="slide" data-n="14">
   <p class="kicker">Proponente</p>
   <h2>João Flores</h2>
   <p class="lead">Responsável direto pelo desenvolvimento e pela implantação, junto à equipe de fiscalização</p>
@@ -534,8 +556,8 @@ body:hover .nav{opacity:.8}
   </div>
 </section>
 
-<!-- 14 · Obrigado -->
-<section class="slide s-title" data-n="14">
+<!-- 15 · Obrigado -->
+<section class="slide s-title" data-n="15">
   <div class="logo" role="img" aria-label="Ícone do Monitor do Exercício Profissional"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><defs><mask id="om" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff"/><circle cx="41" cy="39" r="17" fill="#000"/><path d="M48 46 61 59" stroke="#000" stroke-width="13" stroke-linecap="round"/></mask></defs><g mask="url(#om)" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><rect x="5.5" y="5.5" width="40" height="40" rx="2.5"/><path d="M24.5 5.5v17.5h-8" stroke-linecap="round"/></g><circle cx="41" cy="39" r="11.5" fill="none" stroke="#fff" stroke-width="5"/><path d="M49.5 47.5 57.5 55.5" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg></div>
   <h1>Obrigado</h1>
   <p class="sub"><span data-sys>Monitor do Exercício Profissional</span><br>InovaCAU/SP · Desafio 1</p>
@@ -562,7 +584,7 @@ addEventListener('keydown',e=>{
   else if(e.key==='Home')show(0);else if(e.key==='End')show(slides.length-1);
   else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
 });
-addEventListener('click',e=>show(i+(e.clientX>innerWidth/3?1:-1)));
+addEventListener('click',e=>{if(e.target.closest('a'))return;show(i+(e.clientX>innerWidth/3?1:-1))});
 fit();
 const h=location.hash.slice(1);const k=slides.findIndex(s=>s.dataset.n===h);show(k>=0?k:0);
 </script>
