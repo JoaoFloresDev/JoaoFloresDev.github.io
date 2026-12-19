@@ -1,0 +1,43 @@
+O Monitor do Exercício Profissional reúne, em um só lugar, o caminho que hoje o fiscal percorre entre o documento, a planilha e as bases do CAU/SP. O Monitor do Exercício Profissional atende o Desafio 1 e o Desafio 2. Cada documento ou anúncio vira um caso, e cada caso passa por seis etapas:
+
+1. Entrada: em "Analisar documento", o fiscal envia o arquivo (PDF, imagem, ZIP ou HTML), o texto colado ou o link (PDF, Google Drive, OneDrive/SharePoint ou página de edital). Também pode encaminhar o e-mail recebido, com anexos, para analise@gambitstudiotech.com, e o canal Denúncias recebe, por formulário público, denúncias com anexos. Cada envio vira um pedido de leitura e um caso, com origem e data registradas, e a leitura fica pronta em até 2 minutos após o envio. Além disso, cinco canais são coletados todos os dias: PNCP (contratações de São Paulo, com edital, termo de referência e anexos), Diários oficiais (leis, editais de concurso e convocações dos municípios de São Paulo, pela API pública do Querido Diário, com o registro das pessoas convocadas conferido na busca pública do CAU), Meta Ads (busca pública da Biblioteca de Anúncios), Sites (páginas públicas de prestadores e marketplaces) e Publicações (Instagram, pela API oficial com a conta do CAU/SP, na implantação). Uma seleção automática por regras monta a fila de cada canal e envia o restante para Descartados, com o motivo.
+
+2. Leitura: o texto é extraído por página. PDF com texto é lido por script; PDF escaneado e foto são lidos por OCR local (framework Vision), sem custo e sem envio da imagem a serviço externo. Cada dado extraído guarda a página e o trecho de onde saiu. Medição: um edital de 48 páginas foi lido em 82 segundos, com 6 regras acionadas, cada uma com página e trecho.
+
+3. Regras: o catálogo tem 41 regras (20 para documentos e 21 para anúncios, publicações e sites), cada uma com gatilho, forma de leitura (script, IA ou IA que extrai e script que decide), peso e base legal. Exemplos no Desafio 2: habilitação que exige registro só no CREA, responsável técnico restrito a engenheiro civil, acervo técnico aceito só por CAT do CREA, RRT que diverge do documento analisado, vencedora de contrato de projeto sem registro no CAU, cargo público de arquiteto com registro exigido só no CREA (D2-19, +45) e requisito ainda em vigor, em lei ou em concurso com convocação nos últimos 12 meses (D2-20, +25).
+
+4. Pontuação: a soma dos pesos das regras acionadas define a prioridade do caso: 70 pontos ou mais = alta, 45 a 69 = média, abaixo de 45 = baixa. O CAU/SP pode ajustar os pesos e os limites.
+
+5. Consultas e integrações: hoje rodam as consultas públicas (busca do CAU/BR por nome, registro ou CNPJ, autenticação de RRT no SICCAU, Receita Federal, Registro.br e PNCP), e cada resposta é registrada como encontrado, não encontrado ou não verificado. Todo registro CAU, RRT e CNPJ citado no documento é conferido automaticamente na busca pública do CAU, e o resultado entra na ficha do caso. A integração com as bases do CAU/SP (cadastro de profissionais e empresas com vínculos de responsável técnico, RRTs por profissional, empresa, endereço e contrato, e denúncias) habilita 7 regras novas e torna mais precisas as que hoje dependem do nome ou do número escrito no documento.
+
+6. Achados e quadro: cada caso traz evidência, regras, pontuação, verificação e próximo passo, com filtros por canal, prioridade, município e prazo aberto, exportação em planilha (CSV) e relatório em PDF, em Achados e no Quadro, e histórico exportável. O quadro de acompanhamento tem as colunas Backlog, Em verificação, Contato e Concluído, com nota, responsável e histórico de cada ação.
+
+Casos reais já analisados: no Desafio 2, o edital do CRECI/SP (certame aberto, com abertura em 04/01/2027), que aceita empresa registrada no CAU (item 9.31) e restringe o responsável técnico a engenheiro civil com acervo no CREA (item 9.33), e três editais de Campos do Jordão com o mesmo modelo de qualificação técnica restrito ao CREA, suspensos para revisão e reabertos sem alteração nessas cláusulas. No Desafio 1, cinco casos de anúncios, cada um com link e imagem com dados pessoais ocultos.
+
+Quadro compartilhado: a equipe de fiscalização trabalha em um quadro único, em que todos veem e movem os mesmos casos, sem cadastro. Quadro, decisões e pedidos ficam no Cloud Firestore (Google Cloud, região São Paulo).
+
+Arquitetura: interface web em HTML, CSS e JavaScript, para celular e computador; coletores diários em Python; servidor com as consultas públicas e a leitura por IA, sem chave no navegador; Cloud Firestore; modelo de linguagem de provedor comercial por API, trocável sem refazer o sistema; bibliotecas de código aberto com licenças permissivas (MIT, Apache 2.0 e BSD).
+
+Princípios:
+- Rastreável: todo indício mostra o trecho, a página, a regra que o gerou e o peso.
+- Regras na mão do CAU/SP: pesos e limites ajustáveis com a fiscalização.
+- LGPD: registro de cada ação e somente leitura nas bases.
+- Sem amarra: dados, regras, pesos, evidências e resultados são do CAU/SP, exportáveis a qualquer momento em formato aberto; integração por API ou exportação (CSV).
+
+Prova de conceito em 90 dias:
+- Dias 1 a 15, alinhamento: com a fiscalização, escolha dos tipos de documento, das regras e dos pesos da PoC e acesso às bases do CAU/SP.
+- Dias 16 a 45, integração: conexão com as bases do CAU/SP, ativação das regras que dependem delas e quadro compartilhado da equipe. Entrega parcial com os primeiros casos analisados com as bases.
+- Dias 46 a 80, uso na rotina: os fiscais analisam pela plataforma os documentos dos casos em andamento, e as regras e os pesos são ajustados toda semana com o que eles apontarem.
+- Dias 81 a 90, avaliação: relatório final com os resultados medidos e o plano para uso contínuo.
+
+Metas propostas, a ajustar com a fiscalização no início:
+- Documentos recebidos processados sem digitação manual: todos os dos tipos escolhidos.
+- Dados extraídos corretamente (amostra conferida): 90% ou mais.
+- Indícios confirmados pelos fiscais: 50% ou mais dos revisados.
+- Tempo do fiscal por documento: menos da metade do processo atual.
+
+Entregáveis: plataforma em nuvem com o quadro compartilhado pela equipe de fiscalização, regras e pesos configurados, integrações com as bases do CAU/SP, documentação de uso, documentação técnica completa, depósito do código-fonte em garantia (escrow), base de casos exportável e relatório final.
+
+Titularidade e continuidade: solução preexistente, de titularidade da Gambit Studio. O CAU/SP recebe licença de uso durante a Prova de Conceito e, depois, por assinatura mensal. Dados, regras, pesos, evidências e resultados são do CAU/SP, exportáveis a qualquer momento em formato aberto. Para a continuidade, a Gambit Studio entrega a documentação técnica completa e deposita o código-fonte em garantia (escrow), em cartório de Registro de Títulos e Documentos, atualizado a cada versão entregue e, no mínimo, a cada três meses, com liberação ao CAU/SP somente se a empresa encerrar as atividades ou deixar de prestar o serviço.
+
+Valor proposto: R$ 95.000,00 (impostos inclusos), abaixo do teto de R$ 100.000,00 por CPSI: desenvolvimento e integração com as bases do CAU/SP (R$ 72.000,00), nuvem e uso de modelos de IA durante os 90 dias (R$ 8.000,00), acompanhamento dos fiscais, treinamento e relatório final (R$ 10.000,00) e reserva técnica para ajustes pedidos na PoC (R$ 5.000,00). Pagamento por etapa (cronograma do Plano de Trabalho): implantação e integração, dias 1 a 45, R$ 42.750,00, com antecipação de até R$ 28.500,00 na Ordem de Início; operação assistida, dias 46 a 80, R$ 28.500,00; avaliação e Demo Day, R$ 14.250,00; relatório final, R$ 9.500,00. Depois da PoC, o CAU/SP pode seguir com uma assinatura mensal, sem nova implantação, com valor fixo por 12 meses e reajuste anual pelo IPCA. A assinatura inclui hospedagem na região São Paulo com backup diário guardado por 30 dias, leitura diária do PNCP e manutenção das entradas por link, arquivo, foto e e-mail, uso de IA dentro de uma franquia de até 1.000 documentos por mês, até 8 horas por mês de ajuste de pesos e termos e de regras novas pedidas pela fiscalização, suporte aos fiscais em dias úteis com resposta em até 1 dia útil e restabelecimento do serviço em até 1 dia útil, e relatório mensal de volume, indícios e tempo por item. Os dois desafios podem ser contratados em pacote, sobre uma infraestrutura única.
