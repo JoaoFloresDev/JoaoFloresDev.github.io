@@ -1,0 +1,733 @@
+{
+ "date": "2026-12-21",
+ "platform": "iphone",
+ "ideas": [
+  {
+   "rank": 1,
+   "name_pt": "Limpador de armazenamento",
+   "niche": "storage cleaner",
+   "head_terms": [
+    {
+     "term": "cleanup",
+     "pop": 61,
+     "diff": 51,
+     "market": "us"
+    },
+    {
+     "term": "storage cleaner",
+     "pop": 55,
+     "diff": 52,
+     "market": "us"
+    },
+    {
+     "term": "limpar celular",
+     "pop": 41,
+     "diff": 44,
+     "market": "br"
+    },
+    {
+     "term": "cleanup",
+     "pop": 21,
+     "diff": 38,
+     "market": "br"
+    }
+   ],
+   "leader": {
+    "name": "Cleanup: Phone Storage Cleaner",
+    "band": "$10m+",
+    "id": "1510944943",
+    "released": "2020-12-05",
+    "ratings": 793807,
+    "downloads": "1m-10m",
+    "url": "https://app.sensortower.com/overview/1510944943?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6759697123",
+     "name": "SmartClean AI: Storage Cleaner",
+     "band": "$100k-$500k",
+     "downloads": "100k-500k",
+     "released": "2026-03-08",
+     "ratings": 7786,
+     "url": "https://app.sensortower.com/overview/6759697123?country=US"
+    },
+    {
+     "id": "6833767677",
+     "name": "Happy Tidy Room",
+     "band": "< $5k",
+     "downloads": "5k-50k",
+     "released": "2026-11-22",
+     "ratings": 2963,
+     "url": "https://app.sensortower.com/overview/6833767677?country=US"
+    },
+    {
+     "id": "6813776797",
+     "name": "Storage Cleaner for Phone",
+     "band": "< $5k",
+     "downloads": "< 5k",
+     "released": "2026-10-07",
+     "ratings": 101,
+     "url": "https://app.sensortower.com/overview/6813776797?country=US"
+    }
+   ],
+   "wedge": "mostra o que vai apagar e o preço antes; sem semanal escondida",
+   "mvp_days": 10,
+   "score": 84,
+   "parts": {
+    "demanda": 20,
+    "dinheiro": 25,
+    "novato": 25,
+    "construcao": 11,
+    "risco": 3
+   },
+   "gate": "1 ✓ · 2 ✓ · 3 ✓ · 4 ✓ (risco 4.3)",
+   "mvp": [
+    "fotos parecidas e repetidas (Vision feature print) e capturas de tela",
+    "vídeos grandes ordenados por tamanho",
+    "contatos duplicados (Contacts)",
+    "um toque apaga em lote, com a lixeira do Fotos como desfazer"
+   ],
+   "apis": "PhotoKit, Vision (VNGenerateImageFeaturePrintRequest), Contacts, AVFoundation",
+   "monet": "semanal US$ 5-10 com teste nos líderes; lab: mensal + anual, apagar em lote no pago",
+   "risk": "categoria lotada que a diretriz 4.3 mira; receita dos líderes vem de mídia paga",
+   "others": [
+    {
+     "id": "1194582243",
+     "name": "Cleaner Kit - Clean Up Storage",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2017-01-26",
+     "ratings": 359842,
+     "url": "https://app.sensortower.com/overview/1194582243?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "name_pt": "Leitor de QR code",
+   "niche": "qr code reader",
+   "head_terms": [
+    {
+     "term": "qr code reader",
+     "pop": 63,
+     "diff": 68,
+     "market": "us"
+    },
+    {
+     "term": "qr code generator",
+     "pop": 46,
+     "diff": 40,
+     "market": "us"
+    },
+    {
+     "term": "qr code scanner",
+     "pop": 27,
+     "diff": 71,
+     "market": "us"
+    },
+    {
+     "term": "leitor qr code",
+     "pop": 28,
+     "diff": 49,
+     "market": "br"
+    }
+   ],
+   "leader": {
+    "name": "QR Code Barcode Ai Reader",
+    "band": "$100k-$500k",
+    "id": "6760985637",
+    "released": "2026-04-07",
+    "ratings": 2451,
+    "downloads": "< 5k",
+    "url": "https://app.sensortower.com/overview/6760985637?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6760985637",
+     "name": "QR Code Barcode Ai Reader",
+     "band": "$100k-$500k",
+     "downloads": "< 5k",
+     "released": "2026-04-07",
+     "ratings": 2451,
+     "url": "https://app.sensortower.com/overview/6760985637?country=US"
+    }
+   ],
+   "wedge": "lê e cria QR sem anúncio de tela cheia e sem assinatura pra ler",
+   "mvp_days": 5,
+   "score": 83,
+   "parts": {
+    "demanda": 21,
+    "dinheiro": 18,
+    "novato": 25,
+    "construcao": 15,
+    "risco": 4
+   },
+   "gate": "1 ✓ · 2 ✓ (pelo novato) · 3 ✓ · 4 ✓",
+   "mvp": [
+    "leitura pela câmera e por foto (VisionKit)",
+    "gerar QR de Wi-Fi, link, contato e texto, com cor e logo",
+    "histórico com busca",
+    "widget e atalho 'escanear'"
+   ],
+   "apis": "VisionKit DataScannerViewController, CoreImage CIQRCodeGenerator, SwiftData, WidgetKit, AppIntents",
+   "monet": "novato: assinatura com paywall na abertura; lab: leitura grátis, gerador com logo no pago",
+   "risk": "a câmera do iPhone já lê QR de graça; o líder antigo (163 mil avaliações) fatura < US$ 5k",
+   "others": [
+    {
+     "id": "1080558159",
+     "name": "QR Code Reader: Quick Scan",
+     "band": "< $5k",
+     "downloads": "50k-100k",
+     "released": "2016-03-19",
+     "ratings": 163105,
+     "url": "https://app.sensortower.com/overview/1080558159?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "name_pt": "Treino de academia",
+   "niche": "workout tracker",
+   "head_terms": [
+    {
+     "term": "workout tracker",
+     "pop": 58,
+     "diff": 72,
+     "market": "us"
+    },
+    {
+     "term": "gym log",
+     "pop": 37,
+     "diff": 48,
+     "market": "us"
+    },
+    {
+     "term": "treino academia",
+     "pop": 60,
+     "diff": 64,
+     "market": "br"
+    }
+   ],
+   "leader": {
+    "name": "MacroFactor Workouts: Tracker",
+    "band": "$100k-$500k",
+    "id": "6737156524",
+    "released": "2026-01-12",
+    "ratings": 5285,
+    "downloads": "< 5k",
+    "url": "https://app.sensortower.com/overview/6737156524?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6737156524",
+     "name": "MacroFactor Workouts: Tracker",
+     "band": "$100k-$500k",
+     "downloads": "< 5k",
+     "released": "2026-01-12",
+     "ratings": 5285,
+     "url": "https://app.sensortower.com/overview/6737156524?country=US"
+    },
+    {
+     "id": "6760785452",
+     "name": "Workout Tracker Gym Log: Gript",
+     "band": "< $5k",
+     "downloads": "< 5k",
+     "released": "2026-06-18",
+     "ratings": 103,
+     "url": "https://app.sensortower.com/overview/6760785452?country=US"
+    }
+   ],
+   "wedge": "registrar a série em 2 toques, sem conta, com descanso no Live Activity",
+   "mvp_days": 12,
+   "score": 72,
+   "parts": {
+    "demanda": 19,
+    "dinheiro": 18,
+    "novato": 20,
+    "construcao": 9,
+    "risco": 6
+   },
+   "gate": "1 ✓ · 2 ✓ · 3 ✓ (marca grande) · 4 ✓",
+   "mvp": [
+    "rotinas prontas + montar a própria",
+    "registrar série, carga e repetição com o último valor sugerido",
+    "cronômetro de descanso na tela bloqueada",
+    "gráfico de carga por exercício e recordes",
+    "grava no Saúde"
+   ],
+   "apis": "SwiftData, ActivityKit, HealthKit, Swift Charts, WidgetKit",
+   "monet": "assinatura mensal/anual; grátis com limite de rotinas",
+   "risk": "o novato que fatura é de marca já grande (MacroFactor); a biblioteca de exercícios com imagem consome o prazo",
+   "others": []
+  },
+  {
+   "rank": 4,
+   "name_pt": "Widget de vocabulário",
+   "niche": "vocabulary widget",
+   "head_terms": [
+    {
+     "term": "vocabulary",
+     "pop": 59,
+     "diff": 68,
+     "market": "us"
+    },
+    {
+     "term": "word of the day",
+     "pop": 52,
+     "diff": 51,
+     "market": "us"
+    },
+    {
+     "term": "vocabulário inglês",
+     "pop": 5,
+     "diff": 40,
+     "market": "br"
+    }
+   ],
+   "leader": {
+    "name": "Widget Vocabulary: Learn Words",
+    "band": "$50k-$100k",
+    "id": "6775767149",
+    "released": "2026-06-24",
+    "ratings": 743,
+    "downloads": "100k-500k",
+    "url": "https://app.sensortower.com/overview/6775767149?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6775767149",
+     "name": "Widget Vocabulary: Learn Words",
+     "band": "$50k-$100k",
+     "downloads": "100k-500k",
+     "released": "2026-06-24",
+     "ratings": 743,
+     "url": "https://app.sensortower.com/overview/6775767149?country=US"
+    },
+    {
+     "id": "6836857031",
+     "name": "Silbo: Daily Language Widgets",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2026-12-09",
+     "ratings": null,
+     "url": "https://app.sensortower.com/overview/6836857031?country=US"
+    }
+   ],
+   "wedge": "palavra nova na Tela de Início e na tela bloqueada, sem streak e sem conta",
+   "mvp_days": 10,
+   "score": 71,
+   "parts": {
+    "demanda": 18,
+    "dinheiro": 14,
+    "novato": 21,
+    "construcao": 11,
+    "risco": 7
+   },
+   "gate": "1 ✓ · 2 ✓ · 3 ✓ · 4 ✓",
+   "mvp": [
+    "banco de palavras com definição e exemplo embarcado (WordNet, licença livre)",
+    "widgets de Início e de bloqueio",
+    "revisão rápida de 5 palavras por dia",
+    "listas salvas e voz (AVSpeechSynthesizer)"
+   ],
+   "apis": "WidgetKit, AppIntents, SwiftData, AVSpeechSynthesizer",
+   "monet": "assinatura anual com temas e listas extras no pago",
+   "risk": "conteúdo: a lista de palavras precisa de licença livre; no Brasil o termo não tem busca",
+   "others": []
+  },
+  {
+   "rank": 5,
+   "name_pt": "Afinador de violão e guitarra",
+   "niche": "guitar tuner",
+   "head_terms": [
+    {
+     "term": "guitar tuner",
+     "pop": 70,
+     "diff": 74,
+     "market": "us"
+    },
+    {
+     "term": "tuner",
+     "pop": 63,
+     "diff": 68,
+     "market": "us"
+    },
+    {
+     "term": "afinador",
+     "pop": 64,
+     "diff": 52,
+     "market": "br"
+    }
+   ],
+   "leader": {
+    "name": "GuitarTuna: Tune & Play Guitar",
+    "band": "$1m-$10m",
+    "id": "527588389",
+    "released": "2012-11-02",
+    "ratings": 150811,
+    "downloads": "500k-1m",
+    "url": "https://app.sensortower.com/overview/527588389?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6761139037",
+     "name": "Guitar Tuner - Simple Tuner",
+     "band": "< $5k",
+     "downloads": "< 5k",
+     "released": "2026-04-06",
+     "ratings": 98,
+     "url": "https://app.sensortower.com/overview/6761139037?country=US"
+    }
+   ],
+   "wedge": "afinador que abre e afina sem cadastro e sem paywall na abertura",
+   "mvp_days": 7,
+   "score": 71,
+   "parts": {
+    "demanda": 25,
+    "dinheiro": 23,
+    "novato": 3,
+    "construcao": 13,
+    "risco": 7
+   },
+   "gate": "1 ✓ · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "detecção de nota em tempo real (vDSP, autocorrelação)",
+    "afinações alternativas (drop D, meio tom abaixo, ukulele, baixo)",
+    "metrônomo junto",
+    "modo automático por corda"
+   ],
+   "apis": "AVAudioEngine, Accelerate/vDSP, CoreHaptics",
+   "monet": "GuitarTuna vende aulas e acordes em assinatura; lab: afinador grátis, afinações extras e metrônomo no pago",
+   "risk": "nenhum novato conferido fatura; o dinheiro do líder vem de aulas, não do afinador",
+   "others": [
+    {
+     "id": "889571826",
+     "name": "Smart Metronome & Tuner",
+     "band": "< $5k",
+     "downloads": "100k-500k",
+     "released": "2014-06-24",
+     "ratings": 64126,
+     "url": "https://app.sensortower.com/overview/889571826?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "name_pt": "Scanner de documentos em PDF",
+   "niche": "pdf scanner",
+   "head_terms": [
+    {
+     "term": "scanner",
+     "pop": 65,
+     "diff": 86,
+     "market": "us"
+    },
+    {
+     "term": "pdf scanner",
+     "pop": 64,
+     "diff": 83,
+     "market": "us"
+    },
+    {
+     "term": "scanner",
+     "pop": 71,
+     "diff": 63,
+     "market": "br"
+    }
+   ],
+   "leader": {
+    "name": "iScanner: PDF Document Scanner",
+    "band": "$1m-$10m",
+    "id": "1040093707",
+    "released": "2015-09-23",
+    "ratings": 1417204,
+    "downloads": "100k-500k",
+    "url": "https://app.sensortower.com/overview/1040093707?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6776555663",
+     "name": "PDF Document Scanner: ScaniX",
+     "band": "< $5k",
+     "downloads": "< 5k",
+     "released": "2026-06-29",
+     "ratings": 101,
+     "url": "https://app.sensortower.com/overview/6776555663?country=US"
+    }
+   ],
+   "wedge": "escanear e exportar PDF sem marca d'água e sem semanal escondida",
+   "mvp_days": 7,
+   "score": 66,
+   "parts": {
+    "demanda": 24,
+    "dinheiro": 23,
+    "novato": 3,
+    "construcao": 13,
+    "risco": 3
+   },
+   "gate": "1 ✓ · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "captura com borda automática (VisionKit)",
+    "OCR no aparelho e texto pesquisável",
+    "assinar e juntar PDFs",
+    "compartilhar e salvar no Arquivos"
+   ],
+   "apis": "VisionKit VNDocumentCameraViewController, Vision OCR, PDFKit",
+   "monet": "semanal/anual nos líderes; lab: PDF grátis com limite, OCR e assinatura no pago",
+   "risk": "dificuldade 83-86 e líderes com mais de 1 milhão de avaliações; o Notas da Apple escaneia de graça",
+   "others": []
+  },
+  {
+   "rank": 7,
+   "name_pt": "Ruído branco",
+   "niche": "white noise",
+   "head_terms": [
+    {
+     "term": "white noise",
+     "pop": 65,
+     "diff": 77,
+     "market": "us"
+    },
+    {
+     "term": "brown noise",
+     "pop": 44,
+     "diff": 53,
+     "market": "us"
+    },
+    {
+     "term": "sleep sounds",
+     "pop": 53,
+     "diff": 78,
+     "market": "us"
+    },
+    {
+     "term": "ruído branco",
+     "pop": 5,
+     "diff": 15,
+     "market": "br"
+    }
+   ],
+   "leader": {
+    "name": "White Noise Deep Sleep Sounds",
+    "band": "$100k-$500k",
+    "id": "1083248251",
+    "released": "2016-02-17",
+    "ratings": 212807,
+    "downloads": "5k-50k",
+    "url": "https://app.sensortower.com/overview/1083248251?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6758032653",
+     "name": "Simple White Noise App",
+     "band": "< $5k",
+     "downloads": "< 5k",
+     "released": "2026-01-21",
+     "ratings": 15,
+     "url": "https://app.sensortower.com/overview/6758032653?country=US"
+    }
+   ],
+   "wedge": "sons gerados no aparelho, sem download e com timer, sem conta",
+   "mvp_days": 5,
+   "score": 63,
+   "parts": {
+    "demanda": 22,
+    "dinheiro": 18,
+    "novato": 3,
+    "construcao": 15,
+    "risco": 5
+   },
+   "gate": "1 ✓ · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "ruído branco, rosa e marrom gerados (AVAudioSourceNode)",
+    "ventilador, chuva e mar em loop",
+    "mixer de até 3 sons",
+    "timer de desligar e Live Activity"
+   ],
+   "apis": "AVAudioEngine, AVAudioSession em segundo plano, ActivityKit, WidgetKit",
+   "monet": "assinatura anual; sons extras no pago",
+   "risk": "vizinho do Slumber (sono) do lab; nenhum novato conferido fatura",
+   "others": []
+  },
+  {
+   "rank": 8,
+   "name_pt": "Calendário menstrual",
+   "niche": "period tracker",
+   "head_terms": [
+    {
+     "term": "period tracker",
+     "pop": 70,
+     "diff": 83,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "Stardust Period Tracker",
+    "band": "$100k-$500k",
+    "id": "1495829322",
+    "released": "2020-01-24",
+    "ratings": 123184,
+    "downloads": "100k-500k",
+    "url": "https://app.sensortower.com/overview/1495829322?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6757191912",
+     "name": "Melda Cycle & Period Tracker",
+     "band": "< $5k",
+     "downloads": "< 5k",
+     "released": "2026-04-21",
+     "ratings": 646,
+     "url": "https://app.sensortower.com/overview/6757191912?country=US"
+    }
+   ],
+   "wedge": "dados só no aparelho, sem conta, com previsão clara do próximo ciclo",
+   "mvp_days": 10,
+   "score": 60,
+   "parts": {
+    "demanda": 24,
+    "dinheiro": 18,
+    "novato": 3,
+    "construcao": 11,
+    "risco": 4
+   },
+   "gate": "1 ✓ · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "registro de dias e sintomas",
+    "previsão do próximo ciclo e da janela fértil",
+    "lembretes",
+    "leitura e gravação no Saúde"
+   ],
+   "apis": "HealthKit (ciclo menstrual), SwiftData, WidgetKit, UserNotifications",
+   "monet": "assinatura anual; relatórios e lembretes extras no pago",
+   "risk": "dado de saúde sensível (privacidade 5.1.3); Flo com 2 milhões de avaliações; o Saúde da Apple já faz o básico",
+   "others": []
+  },
+  {
+   "rank": 9,
+   "name_pt": "Diário pessoal",
+   "niche": "journal",
+   "head_terms": [
+    {
+     "term": "journal",
+     "pop": 64,
+     "diff": 75,
+     "market": "us"
+    },
+    {
+     "term": "diary",
+     "pop": 51,
+     "diff": 62,
+     "market": "us"
+    },
+    {
+     "term": "diário",
+     "pop": 39,
+     "diff": 57,
+     "market": "br"
+    }
+   ],
+   "leader": {
+    "name": "Day One: Daily Journal & Diary",
+    "band": "$100k-$500k",
+    "id": "1044867788",
+    "released": "2016-02-04",
+    "ratings": 119413,
+    "downloads": "5k-50k",
+    "url": "https://app.sensortower.com/overview/1044867788?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6806174631",
+     "name": "Journal: Notes, PDF & Planner",
+     "band": "< $5k",
+     "downloads": "5k-50k",
+     "released": "2026-10-21",
+     "ratings": 194,
+     "url": "https://app.sensortower.com/overview/6806174631?country=US"
+    }
+   ],
+   "wedge": "diário com cadeado (Face ID) e lembrete, sem conta e sem IA em servidor",
+   "mvp_days": 10,
+   "score": 58,
+   "parts": {
+    "demanda": 21,
+    "dinheiro": 18,
+    "novato": 3,
+    "construcao": 11,
+    "risco": 5
+   },
+   "gate": "1 ✓ · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "entrada com texto, foto e humor",
+    "cadeado com Face ID",
+    "calendário de entradas e busca",
+    "lembrete diário e widget"
+   ],
+   "apis": "SwiftData, LocalAuthentication, PhotosUI, WidgetKit, JournalingSuggestions",
+   "monet": "assinatura anual; temas, exportar PDF e fotos ilimitadas no pago",
+   "risk": "o app Diário da Apple é o #1 da busca e é grátis; nenhum novato conferido fatura",
+   "others": []
+  },
+  {
+   "rank": 10,
+   "name_pt": "Contagem regressiva",
+   "niche": "countdown",
+   "head_terms": [
+    {
+     "term": "countdown",
+     "pop": 69,
+     "diff": 73,
+     "market": "us"
+    },
+    {
+     "term": "contagem regressiva",
+     "pop": 47,
+     "diff": 44,
+     "market": "br"
+    }
+   ],
+   "leader": {
+    "name": "Countdown",
+    "band": "$5k-$50k",
+    "id": "1403367428",
+    "released": "2018-09-11",
+    "ratings": 195844,
+    "downloads": "100k-500k",
+    "url": "https://app.sensortower.com/overview/1403367428?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6756182989",
+     "name": "Countdown Widget: Days Until",
+     "band": "< $5k",
+     "downloads": "5k-50k",
+     "released": "2026-03-17",
+     "ratings": 759,
+     "url": "https://app.sensortower.com/overview/6756182989?country=US"
+    }
+   ],
+   "wedge": "widget de contagem bonito na tela bloqueada e no StandBy, sem anúncio",
+   "mvp_days": 5,
+   "score": 58,
+   "parts": {
+    "demanda": 23,
+    "dinheiro": 10,
+    "novato": 3,
+    "construcao": 15,
+    "risco": 7
+   },
+   "gate": "1 ✓ · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "eventos com data, emoji e foto",
+    "widgets de Início, bloqueio e StandBy",
+    "Live Activity no dia",
+    "compartilhar como imagem"
+   ],
+   "apis": "WidgetKit, ActivityKit, SwiftData, ImageRenderer",
+   "monet": "assinatura anual ou vitalícia; widgets extras no pago",
+   "risk": "teto baixo: o líder fatura US$ 5k-50k e o novato com 759 avaliações fica abaixo de US$ 5k",
+   "others": []
+  }
+ ]
+}

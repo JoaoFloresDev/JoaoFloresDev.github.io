@@ -1,0 +1,701 @@
+{
+ "date": "2026-12-21",
+ "platform": "mac",
+ "ideas": [
+  {
+   "rank": 1,
+   "name_pt": "Planner diário",
+   "niche": "daily planner",
+   "head_terms": [
+    {
+     "term": "to do list",
+     "pop": 64,
+     "diff": 53,
+     "market": "us"
+    },
+    {
+     "term": "planner",
+     "pop": 63,
+     "diff": 45,
+     "market": "us"
+    },
+    {
+     "term": "calendar",
+     "pop": 73,
+     "diff": 49,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "Structured: Daily Planner Todo",
+    "band": "$100k-$500k",
+    "id": "1499198946",
+    "released": "2020-04-09",
+    "ratings": 37651,
+    "downloads": "100k-500k",
+    "url": "https://app.sensortower.com/overview/1499198946?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6758015022",
+     "name": "Taska: To-Do List & Planner",
+     "band": "$5k-$50k",
+     "downloads": "5k-50k",
+     "released": "2026-01-22",
+     "ratings": 232,
+     "url": "https://app.sensortower.com/overview/6758015022?country=US"
+    }
+   ],
+   "wedge": "linha do tempo do dia na barra de menu, ligada ao Calendário e aos Lembretes do Mac, sem conta",
+   "mvp_days": 12,
+   "score": 69,
+   "parts": {
+    "demanda": 21,
+    "dinheiro": 18,
+    "novato": 15,
+    "construcao": 9,
+    "risco": 6
+   },
+   "gate": "1 ✓ (pop do iPhone) · 2 ✓ · 3 ✓ · 4 ✓",
+   "mvp": [
+    "linha do tempo do dia com tarefas e eventos (EventKit)",
+    "arrastar tarefa pra um horário",
+    "barra de menu com a próxima tarefa",
+    "atalhos de teclado e Atalhos (AppIntents)"
+   ],
+   "apis": "SwiftUI macOS, EventKit, MenuBarExtra, AppIntents, WidgetKit",
+   "monet": "líderes: assinatura anual + vitalício; lab: grátis com limite, recorrência e widgets no pago",
+   "risk": "o dinheiro do Structured vem sobretudo do iPhone; Fantastical e Calendars dominam o topo",
+   "others": [
+    {
+     "id": "608834326",
+     "name": "Calendars: Schedule Planner",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2013-03-05",
+     "ratings": 4843,
+     "url": "https://app.sensortower.com/overview/608834326?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "name_pt": "Editor de PDF",
+   "niche": "pdf editor",
+   "head_terms": [
+    {
+     "term": "pdf editor",
+     "pop": 61,
+     "diff": 43,
+     "market": "us"
+    },
+    {
+     "term": "pdf converter",
+     "pop": 64,
+     "diff": 41,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "PDF Editor ®",
+    "band": "$500k-$1m",
+    "id": "1532638515",
+    "released": "2020-12-17",
+    "ratings": 60,
+    "downloads": "100k-500k",
+    "url": "https://app.sensortower.com/overview/1532638515?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6756703745",
+     "name": "PDF Form Filler - Edit & Sign",
+     "band": "< $5k",
+     "downloads": "< 5k",
+     "released": "2026-01-29",
+     "ratings": 98,
+     "url": "https://app.sensortower.com/overview/6756703745?country=US"
+    }
+   ],
+   "wedge": "assinar, preencher, juntar e comprimir sem marca d'água e com preço visível",
+   "mvp_days": 10,
+   "score": 60,
+   "parts": {
+    "demanda": 20,
+    "dinheiro": 21,
+    "novato": 3,
+    "construcao": 11,
+    "risco": 5
+   },
+   "gate": "1 ✓ (pop do iPhone) · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "anotar, destacar e assinar (PDFKit)",
+    "preencher formulário",
+    "juntar, dividir, girar e comprimir",
+    "converter imagem ↔ PDF"
+   ],
+   "apis": "SwiftUI macOS, PDFKit, Vision OCR, Quartz filters",
+   "monet": "líderes: assinatura anual ou vitalício (PDF Expert US$ 139,99 pago na loja); lab: leitura grátis, edição no pago",
+   "risk": "PDFgear é grátis e tem 37.858 avaliações no Mac; o Pré-Visualização do Mac já assina e junta",
+   "others": [
+    {
+     "id": "1207332399",
+     "name": "iLovePDF - PDF Editor & Scan",
+     "band": "$100k-$500k",
+     "downloads": "100k-500k",
+     "released": "2017-09-20",
+     "ratings": 53110,
+     "url": "https://app.sensortower.com/overview/1207332399?country=US"
+    },
+    {
+     "id": "6469021132",
+     "name": "PDFgear: PDF Editor & Reader",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2023-10-16",
+     "ratings": 37858,
+     "url": "https://app.sensortower.com/overview/6469021132?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "name_pt": "Gravador de tela",
+   "niche": "screen recorder",
+   "head_terms": [
+    {
+     "term": "screen recorder",
+     "pop": 65,
+     "diff": 23,
+     "market": "us"
+    },
+    {
+     "term": "screenshot",
+     "pop": 44,
+     "diff": 23,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "Screen Recorder，Video Recorder",
+    "band": "$100k-$500k",
+    "id": "1489145709",
+    "released": "2019-12-24",
+    "ratings": 3,
+    "downloads": "100k-500k",
+    "url": "https://app.sensortower.com/overview/1489145709?country=US"
+   },
+   "newcomers": [],
+   "wedge": "gravar tela + câmera + áudio do sistema em 1 clique, cortar e exportar sem marca d'água",
+   "mvp_days": 10,
+   "score": 60,
+   "parts": {
+    "demanda": 22,
+    "dinheiro": 18,
+    "novato": 3,
+    "construcao": 11,
+    "risco": 6
+   },
+   "gate": "1 ✓ (pop do iPhone) · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "gravação de tela, janela ou área (ScreenCaptureKit) com áudio do sistema e microfone",
+    "bolha da câmera",
+    "corte rápido e exportar MP4/GIF",
+    "atalho global e barra de menu"
+   ],
+   "apis": "ScreenCaptureKit, AVFoundation, AVAssetWriter, MenuBarExtra",
+   "monet": "líderes: assinatura com marca d'água no grátis; lab: grátis até N min, 4K e câmera no pago",
+   "risk": "o Mac já grava com Cmd+Shift+5; a faixa do VIDEOSHOW é do conjunto iPhone+Mac (3 avaliações no Mac)",
+   "others": [
+    {
+     "id": "1624223891",
+     "name": "TapRecord: Screen Recorder",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2022-06-27",
+     "ratings": 17415,
+     "url": "https://app.sensortower.com/overview/1624223891?country=US"
+    },
+    {
+     "id": "1592987853",
+     "name": "Screen Recorder by Omi",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2021-11-27",
+     "ratings": 3845,
+     "url": "https://app.sensortower.com/overview/1592987853?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "name_pt": "Hábitos",
+   "niche": "habit tracker",
+   "head_terms": [
+    {
+     "term": "habit tracker",
+     "pop": 60,
+     "diff": 15,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "Structured: Daily Planner Todo",
+    "band": "$100k-$500k",
+    "id": "1499198946",
+    "released": "2020-04-09",
+    "ratings": 37651,
+    "downloads": "100k-500k",
+    "url": "https://app.sensortower.com/overview/1499198946?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6802960828",
+     "name": "Habit Tracker - HabitLoom",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2026-10-13",
+     "ratings": 0,
+     "url": "https://app.sensortower.com/overview/6802960828?country=US"
+    }
+   ],
+   "wedge": "grade de hábitos na barra de menu, sem streak punitivo",
+   "mvp_days": 7,
+   "score": 59,
+   "parts": {
+    "demanda": 19,
+    "dinheiro": 18,
+    "novato": 3,
+    "construcao": 13,
+    "risco": 6
+   },
+   "gate": "1 ✓ (pop do iPhone) · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "hábitos diários e semanais",
+    "marcar na barra de menu",
+    "grade do ano",
+    "sincroniza com o iPhone"
+   ],
+   "apis": "MenuBarExtra, SwiftData + CloudKit, WidgetKit",
+   "monet": "anual; lab: 3 hábitos grátis",
+   "risk": "dificuldade 15 no Mac, mas o topo tem poucos apps que faturam",
+   "others": [
+    {
+     "id": "1394150432",
+     "name": "everyday - Habit Tracker",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2018-08-09",
+     "ratings": 1387,
+     "url": "https://app.sensortower.com/overview/1394150432?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "name_pt": "Diário pessoal",
+   "niche": "journal",
+   "head_terms": [
+    {
+     "term": "journal",
+     "pop": 64,
+     "diff": 42,
+     "market": "us"
+    },
+    {
+     "term": "diary",
+     "pop": 51,
+     "diff": 62,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "Day One (id do iPhone)",
+    "band": "$100k-$500k",
+    "id": "1044867788",
+    "released": "2016-02-04",
+    "ratings": 119413,
+    "downloads": "5k-50k",
+    "url": "https://app.sensortower.com/overview/1044867788?country=US"
+   },
+   "newcomers": [],
+   "wedge": "diário com cadeado e Markdown, dados só no iCloud do usuário",
+   "mvp_days": 10,
+   "score": 58,
+   "parts": {
+    "demanda": 21,
+    "dinheiro": 18,
+    "novato": 3,
+    "construcao": 11,
+    "risco": 5
+   },
+   "gate": "1 ✓ (pop do iPhone) · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "editor com Markdown e foto",
+    "cadeado com Touch ID",
+    "calendário e busca",
+    "sincroniza com o iPhone por CloudKit"
+   ],
+   "apis": "SwiftUI macOS, SwiftData + CloudKit, LocalAuthentication",
+   "monet": "Day One: assinatura anual; lab: grátis com limite de fotos, cadeado e exportar no pago",
+   "risk": "Day One tem 47.738 avaliações no Mac; a faixa do Day One é medida pelo id do iPhone",
+   "others": [
+    {
+     "id": "1055511498",
+     "name": "Day One",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2016-02-04",
+     "ratings": 47738,
+     "url": "https://app.sensortower.com/overview/1055511498?country=US"
+    },
+    {
+     "id": "1387167765",
+     "name": "Diarly: Diary, Private Journal",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2018-06-18",
+     "ratings": 6136,
+     "url": "https://app.sensortower.com/overview/1387167765?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "name_pt": "Área de transferência",
+   "niche": "clipboard manager",
+   "head_terms": [
+    {
+     "term": "clipboard",
+     "pop": 62,
+     "diff": 15,
+     "market": "us"
+    },
+    {
+     "term": "clipboard manager",
+     "pop": 27,
+     "diff": 17,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "Paste – Limitless Clipboard",
+    "band": "$5k-$50k",
+    "id": "967805235",
+    "released": "2015-03-21",
+    "ratings": 5390,
+    "downloads": "< 5k",
+    "url": "https://app.sensortower.com/overview/967805235?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6787150165",
+     "name": "Clipber Clipboard",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2026-07-12",
+     "ratings": 0,
+     "url": "https://app.sensortower.com/overview/6787150165?country=US"
+    }
+   ],
+   "wedge": "histórico do que copiou com busca e atalho, sem assinatura cara",
+   "mvp_days": 5,
+   "score": 55,
+   "parts": {
+    "demanda": 20,
+    "dinheiro": 10,
+    "novato": 3,
+    "construcao": 15,
+    "risco": 7
+   },
+   "gate": "1 ✓ (pop do iPhone) · 2 ✓ · 3 ✗ · 4 ✓",
+   "mvp": [
+    "histórico de texto, imagem e link (NSPasteboard)",
+    "busca e atalho global",
+    "fixar itens",
+    "ignorar apps de senha"
+   ],
+   "apis": "AppKit NSPasteboard, SwiftUI, KeyboardShortcuts, SwiftData",
+   "monet": "Paste: assinatura anual US$ 30; lab: grátis com 50 itens, ilimitado no pago",
+   "risk": "Paste e CopyClip dominam; teto do nicho é US$ 5k-50k no que foi medido",
+   "others": [
+    {
+     "id": "595191960",
+     "name": "CopyClip - Clipboard History",
+     "band": "< $5k",
+     "downloads": "< 5k",
+     "released": "2013-03-04",
+     "ratings": 4164,
+     "url": "https://app.sensortower.com/overview/595191960?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "name_pt": "Contagem regressiva na barra de menu",
+   "niche": "countdown",
+   "head_terms": [
+    {
+     "term": "countdown",
+     "pop": 69,
+     "diff": 38,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "Countdowns: Widgets & Timer",
+    "band": "< $5k",
+    "id": "917514700",
+    "released": "2014-09-17",
+    "ratings": 1443,
+    "downloads": "5k-50k",
+    "url": "https://app.sensortower.com/overview/917514700?country=US"
+   },
+   "newcomers": [
+    {
+     "id": "6755376859",
+     "name": "Countdown Pro - Widget & Timer",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2025-11-18",
+     "ratings": 5,
+     "url": "https://app.sensortower.com/overview/6755376859?country=US"
+    }
+   ],
+   "wedge": "dias até a data na barra de menu e no widget da mesa, sem anúncio",
+   "mvp_days": 5,
+   "score": 48,
+   "parts": {
+    "demanda": 23,
+    "dinheiro": 0,
+    "novato": 3,
+    "construcao": 15,
+    "risco": 7
+   },
+   "gate": "1 ✓ (pop do iPhone) · 2 não medido · 3 ✗ · 4 ✓",
+   "mvp": [
+    "eventos com data e emoji",
+    "contagem na barra de menu",
+    "widgets de mesa",
+    "sincroniza com o iPhone"
+   ],
+   "apis": "MenuBarExtra, WidgetKit, SwiftData + CloudKit",
+   "monet": "vitalício barato ou anual; widgets extras no pago",
+   "risk": "teto baixo (Countdowns fatura < US$ 5k); Countdown Pro tem 13 meses (fora da janela de novato)",
+   "others": [
+    {
+     "id": "1150771803",
+     "name": "Countdown Timer Plus",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2016-09-27",
+     "ratings": 7185,
+     "url": "https://app.sensortower.com/overview/1150771803?country=US"
+    },
+    {
+     "id": "6474534456",
+     "name": "DownCount: Menu Bar CountDown",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2023-12-23",
+     "ratings": 93,
+     "url": "https://app.sensortower.com/overview/6474534456?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "name_pt": "Timer de foco (pomodoro)",
+   "niche": "focus timer",
+   "head_terms": [
+    {
+     "term": "timer",
+     "pop": 63,
+     "diff": 45,
+     "market": "us"
+    },
+    {
+     "term": "pomodoro",
+     "pop": 33,
+     "diff": 43,
+     "market": "us"
+    },
+    {
+     "term": "focus timer",
+     "pop": 40,
+     "diff": 55,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "Be Focused - Pomodoro Timer",
+    "band": "não medido",
+    "id": "973134470",
+    "released": "2015-04-03",
+    "ratings": 13474,
+    "downloads": "não medido",
+    "url": "https://app.sensortower.com/overview/973134470?country=US"
+   },
+   "newcomers": [],
+   "wedge": "pomodoro na barra de menu que liga o Foco do Mac e bloqueia nada",
+   "mvp_days": 5,
+   "score": 45,
+   "parts": {
+    "demanda": 21,
+    "dinheiro": 0,
+    "novato": 3,
+    "construcao": 15,
+    "risco": 6
+   },
+   "gate": "1 ✓ (pop do iPhone) · 2 não medido · 3 ✗ · 4 ✓",
+   "mvp": [
+    "ciclos foco/pausa na barra de menu",
+    "liga o modo Foco do macOS (Atalhos)",
+    "relatório do dia",
+    "som de fundo opcional"
+   ],
+   "apis": "MenuBarExtra, AppIntents, Swift Charts, UserNotifications",
+   "monet": "Be Focused: Pro anual; lab: timer grátis, relatórios no pago",
+   "risk": "termo 'timer' é genérico (inclui alarme e cronômetro)",
+   "others": [
+    {
+     "id": "1239133490",
+     "name": "Focus Timer - Time Keeper",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2017-05-23",
+     "ratings": 2232,
+     "url": "https://app.sensortower.com/overview/1239133490?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "name_pt": "Ruído branco e sons de foco",
+   "niche": "white noise",
+   "head_terms": [
+    {
+     "term": "white noise",
+     "pop": 65,
+     "diff": 11,
+     "market": "us"
+    },
+    {
+     "term": "brown noise",
+     "pop": 44,
+     "diff": 53,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "Dark Noise: Ambient Sounds",
+    "band": "< $5k",
+    "id": "1465439395",
+    "released": "2019-09-02",
+    "ratings": 3747,
+    "downloads": "< 5k",
+    "url": "https://app.sensortower.com/overview/1465439395?country=US"
+   },
+   "newcomers": [],
+   "wedge": "sons gerados no Mac pra foco, na barra de menu, sem download",
+   "mvp_days": 5,
+   "score": 45,
+   "parts": {
+    "demanda": 22,
+    "dinheiro": 0,
+    "novato": 3,
+    "construcao": 15,
+    "risco": 5
+   },
+   "gate": "1 ✓ (pop do iPhone) · 2 não medido · 3 ✗ · 4 ✓",
+   "mvp": [
+    "ruído branco, rosa e marrom gerados",
+    "chuva, café e ventilador em loop",
+    "mixer na barra de menu",
+    "timer"
+   ],
+   "apis": "AVAudioEngine, MenuBarExtra",
+   "monet": "anual ou vitalício; sons extras no pago",
+   "risk": "Dark Noise (só sons) fatura < US$ 5k; vizinho do Slumber",
+   "others": [
+    {
+     "id": "1459538265",
+     "name": "White Noise: Sound Machine",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2019-04-22",
+     "ratings": 520,
+     "url": "https://app.sensortower.com/overview/1459538265?country=US"
+    },
+    {
+     "id": "467103113",
+     "name": "Relax Melodies: Sleep Sounds",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2011-10-13",
+     "ratings": 2413,
+     "url": "https://app.sensortower.com/overview/467103113?country=US"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "name_pt": "Papel de parede animado",
+   "niche": "live wallpaper",
+   "head_terms": [
+    {
+     "term": "live wallpaper",
+     "pop": 64,
+     "diff": 44,
+     "market": "us"
+    },
+    {
+     "term": "wallpaper",
+     "pop": 61,
+     "diff": 49,
+     "market": "us"
+    }
+   ],
+   "leader": {
+    "name": "iWallpaper - Live Wallpaper",
+    "band": "não medido",
+    "id": "1552826194",
+    "released": "2021-03-07",
+    "ratings": 16187,
+    "downloads": "não medido",
+    "url": "https://app.sensortower.com/overview/1552826194?country=US"
+   },
+   "newcomers": [],
+   "wedge": "vídeo próprio ou cena gerada como fundo, pausa na bateria e em tela cheia",
+   "mvp_days": 12,
+   "score": 38,
+   "parts": {
+    "demanda": 21,
+    "dinheiro": 0,
+    "novato": 3,
+    "construcao": 9,
+    "risco": 5
+   },
+   "gate": "1 ✓ (pop do iPhone) · 2 não medido · 3 ✗ · 4 ✓",
+   "mvp": [
+    "vídeo do usuário como fundo da mesa (janela no nível da mesa)",
+    "cenas geradas por código (gradiente, partículas)",
+    "pausa na bateria e com app em tela cheia",
+    "um fundo por monitor"
+   ],
+   "apis": "AppKit NSWindow desktop level, AVPlayerLayer, Metal/SpriteKit",
+   "monet": "líderes: assinatura com biblioteca 4K em servidor; lab: sem catálogo, vídeo próprio grátis e cenas no pago",
+   "risk": "a biblioteca de vídeos dos líderes é conteúdo em servidor (fora do MVP)",
+   "others": [
+    {
+     "id": "1488071784",
+     "name": "Wallpaper X: Live Wallpaper HD",
+     "band": "não medido",
+     "downloads": "não medido",
+     "released": "2019-11-16",
+     "ratings": 7673,
+     "url": "https://app.sensortower.com/overview/1488071784?country=US"
+    }
+   ]
+  }
+ ]
+}
