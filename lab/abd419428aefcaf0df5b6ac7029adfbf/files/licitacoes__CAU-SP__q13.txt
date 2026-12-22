@@ -1,6 +1,6 @@
 A solução reúne, num só lugar, o caminho que hoje o fiscal faz à mão entre o e-mail, o PDF, a planilha e o SICCAU. Cada documento recebido vira um caso, e cada caso passa por seis etapas:
 
-1. Entrada única: o fiscal sobe o PDF, a foto ou o link e vira caso, com origem e data registradas. Links de portais públicos (como o PNCP) também podem ser consultados uma vez ao dia, como uma das fontes.
+1. Entrada única: PDF, imagem, link e e-mail encaminhado para uma caixa do sistema entram como caso, com origem e data registradas. Links de portais públicos (como o PNCP) também podem ser consultados uma vez ao dia, como uma das fontes.
 
 2. Extração: o texto sai por script quando o arquivo já tem texto; a leitura por IA entra só quando é imagem, documento escaneado ou trecho sem estrutura. Cada dado extraído guarda a página e o trecho de onde saiu.
 
@@ -23,7 +23,7 @@ Princípios:
 - Sem amarra: regras editáveis pelo CAU/SP, dados exportáveis e integração por API.
 
 Prova de conceito em 90 dias:
-- Dias 1 a 15, alinhamento: com a fiscalização, escolha dos tipos de documento e das regras da PoC e acesso às bases do CAU/SP.
+- Dias 1 a 15, alinhamento: com a fiscalização, escolha dos tipos de documento e das regras da PoC, acesso às bases do CAU/SP e caixa de e-mail de entrada.
 - Dias 16 a 45, primeira versão: entrada, extração, checklist, validação nas bases, relatório e fila de casos funcionando. Entrega parcial com os primeiros casos analisados.
 - Dias 46 a 80, uso na rotina: os fiscais analisam pelo sistema os documentos dos casos em andamento, e as regras são ajustadas toda semana com o que eles apontarem.
 - Dias 81 a 90, avaliação: relatório final com os resultados medidos e o plano para uso contínuo.

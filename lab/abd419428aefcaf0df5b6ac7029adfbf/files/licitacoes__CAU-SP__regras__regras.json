@@ -1,12 +1,11 @@
 {
  "versao": 1,
  "escopo": "Edital CAU/SP InovaCAU #475. D1 = TR 4.3.1 I-X (atuação irregular em ambientes digitais). D2 = TR 4.4.1 I-IX (análise e validação de documentos de fiscalização).",
- "aviso": "Cada regra disparada gera um indício (TR 4.3.2).",
+ "aviso": "Resultados são apoio à fiscalização e não comprovam infração (TR 4.3.2). Toda regra produz indício, nunca conclusão.",
  "estados_de_consulta": {
   "ok": "achou",
   "not_found": "a fonte respondeu e não achou",
-  "not_verified": "sem resposta da fonte",
-  "to_confirm": "a busca pública não achou; a confirmar na base do CAU"
+  "not_verified": "não deu para ler; nunca conta como não encontrado"
  },
  "pesos": "Soma dos pesos das regras disparadas. >= 70 alta, 45-69 média, < 45 baixa. Pesos editáveis pelo CAU/SP (TR 4.3.1 V).",
  "bases_legais": {
@@ -289,14 +288,6 @@
    "status": "verificado em parte",
    "trecho": "Res. CAU/BR 51/2013 está formalmente VIGENTE no portal oficial, mas com a redação da Res. CAU/BR 210, de 24/9/2021, que tirou a palavra 'privativas' do art. 2º: as áreas passaram a ser 'da competência e habilidade do arquiteto e urbanista, adquiridas na formação'. Também revogou várias alíneas, e o art. 3º diz que as 'demais áreas' são compartilhadas. A Res. 180/2019, que revogava a 51, foi derrubada pela DPOBR 0094-01/2019, que restabeleceu a 51 e suspendeu itens; o art. 3º da Res. 210 encerrou essas suspensões. Nos tribunais, decisões vistas em fonte oficial: TRF1 2014 a favor da 51 (agravo contra a liminar da ABENC) e STJ 2021 mantendo acórdão do TRF5 pela regra do art. 3º §5º: em sobreposição CAU x CONFEA, todos podem exercer e um conselho não autua o profissional do outro.",
    "nota": "Decisões: TRF1 - 8ª Turma AI 0076437-63.2013.4.01.0000/DF (origem 0047996-57.2013.4.01.3400, ABENC x CAU/BR) (2014-11-28); STJ - 2ª Turma AgInt no REsp 1.872.400/PE (2020/0101584-6), CAU/AL x Município de Maceió e CREA/AL (2021-02-24); Conselho da Justiça Federal nao_verificado (notícia CAU/BR de 2018-10-05); TRF4 / JF-SC (ACP do CREA-SC) nao_verificado (nao_verificado); JF-PI, 2ª Vara Federal Cível (ACP CREA-PI, CONFEA como amicus curiae) nao_verificado (notícia CONFEA de 2023-05-12); STF nao_verificado (2018-05 (pedido de amicus do CONFEA)). Consequência na matriz: nenhuma regra trata projeto de engenheiro com CREA como indício; regras de edital tratam de restrição à competição, não de área privativa."
-  },
-  "lei12378_art55": {
-   "norma": "Lei 12.378/2010",
-   "artigo": "art. 55",
-   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12378.htm",
-   "status": "verificado",
-   "trecho": "Os profissionais com título de arquitetos e urbanistas, arquitetos e engenheiro arquiteto, com registro nos atuais Conselhos Regionais de Engenharia, Arquitetura e Agronomia - CREAs terão, automaticamente, registro nos CAUs com o título único de arquiteto e urbanista.",
-   "nota": "Conferido no texto do Planalto em 18/12/2026. Desde a instalação do CAU, o registro do arquiteto e urbanista é feito no CAU."
   }
  },
  "regras": [
@@ -324,12 +315,12 @@
    "secao": "funciona_hoje",
    "base_cau_necessaria": null,
    "consultas_publicas": [],
-   "leitura": "script+ia",
-   "por_que_leitura": "Hoje o script da coleta dispara a regra por termos do texto e do nome do anunciante; a leitura por IA refina o contexto nos pedidos de análise.",
-   "peso": 30,
+   "leitura": "ia",
+   "por_que_leitura": "Saber se o texto se apresenta como profissional (e não só cita arquitetura) pede leitura de contexto.",
+   "peso": 25,
    "gravidade": "alta",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o anúncio usa o título profissional sem identificar quem responde por ele.",
-   "proximo_passo_fiscal": "Identificar o titular do perfil (D1-08/D1-13) e conferir o registro."
+   "proximo_passo_fiscal": "Identificar o titular do perfil (D1-08/D1-13) e conferir o registro antes de qualquer contato."
   },
   {
    "id": "D1-02",
@@ -340,7 +331,7 @@
     "4.3.1 VIII"
    ],
    "tipo": "indicio",
-   "gatilho": "Nome próprio (não genérico) apresentado como arquiteto(a) e a busca pública do CAU por esse nome volta 'não encontrado' (estado not_found).",
+   "gatilho": "Nome próprio (não genérico) apresentado como arquiteto(a) e a busca pública do CAU por esse nome volta 'não encontrado' (estado not_found; falha de leitura nunca conta).",
    "base_legal": [
     "lei12378_art5",
     "lei12378_art7",
@@ -356,7 +347,7 @@
    ],
    "leitura": "script",
    "por_que_leitura": "Consulta determinística à busca pública do CAU, com casamento por prefixo de cada palavra do nome.",
-   "peso": 30,
+   "peso": 20,
    "gravidade": "alta",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o nome apresentado como arquiteto não aparece na busca pública do CAU.",
    "proximo_passo_fiscal": "Conferir grafia e nome social com o anunciante; se persistir, abrir verificação de exercício sem registro."
@@ -469,8 +460,8 @@
    "secao": "funciona_hoje",
    "base_cau_necessaria": null,
    "consultas_publicas": [],
-   "leitura": "script+ia",
-   "por_que_leitura": "Hoje o script da coleta dispara a regra por termos do texto e do nome do anunciante; a leitura por IA refina o contexto nos pedidos de análise.",
+   "leitura": "ia",
+   "por_que_leitura": "A Res. 286/2026 aceita os dados na bio ou no post fixado: é preciso olhar o perfil, não só o post.",
    "peso": 10,
    "gravidade": "baixa",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o anúncio afirma registro no CAU mas não mostra o número.",
@@ -486,7 +477,7 @@
     "4.3.1 IX"
    ],
    "tipo": "indicio",
-   "gatilho": "Razão social, nome fantasia ou CNPJ com 'arquitetura'/'urbanismo' (nome não genérico) e a base de PJ do CAU/SP não traz registro. Na busca pública, 'não encontrado' vale 0 ponto e fica 'A confirmar na base do CAU'; registro ativo encontrado tira o indício. Nome genérico ('Arquitetura e Interiores') não dispara.",
+   "gatilho": "Razão social, nome fantasia ou CNPJ com 'arquitetura'/'urbanismo' (nome não genérico) e a busca pública de PJ volta 'não encontrado'. Nome genérico ('Arquitetura e Interiores') não dispara: vira consulta pendente.",
    "base_legal": [
     "lei12378_art10",
     "lei12378_art11",
@@ -498,18 +489,18 @@
    "dados_necessarios": [
     "razão social ou CNPJ"
    ],
-   "secao": "com_bases_cau",
-   "base_cau_necessaria": "Cadastro de PJ do CAU/SP (CNPJ, razão social e nome fantasia)",
+   "secao": "funciona_hoje",
+   "base_cau_necessaria": null,
    "consultas_publicas": [
     "cau_by_name",
     "cau_by_cnpj"
    ],
    "leitura": "script",
-   "por_que_leitura": "A busca pública do CAU não traz todas as PJ registradas (Aflalo & Gasperini Arquitetos, ativa desde 1966, volta 'não encontrado'); só a base de PJ do CAU/SP confirma a ausência de registro.",
+   "por_que_leitura": "A busca pública aceita razão social e CNPJ e devolve perfilTipo PJ.",
    "peso": 20,
    "gravidade": "alta",
-   "texto_para_fiscal": "Indício a verificar pela fiscalização: a empresa usa termo de arquitetura no nome e não consta na base de PJ do CAU/SP.",
-   "proximo_passo_fiscal": "Consultar a base de PJ do CAU/SP pelo CNPJ e pelo nome fantasia antes de notificar."
+   "texto_para_fiscal": "Indício a verificar pela fiscalização: a empresa usa termo de arquitetura no nome e não aparece como pessoa jurídica na busca pública do CAU.",
+   "proximo_passo_fiscal": "Obter o CNPJ (D1-08) e consultar a base de PJ do CAU/SP antes de notificar."
   },
   {
    "id": "D1-08",
@@ -520,7 +511,7 @@
     "4.3.1 IX"
    ],
    "tipo": "indicio",
-   "gatilho": "CNPJ achado no anúncio, site ou RDAP com CNAE 7111-1/00 (principal ou secundário) e a base de PJ do CAU/SP não traz o CNPJ. Na busca pública, 'não encontrado' vale 0 ponto e fica 'A confirmar na base do CAU'; registro ativo encontrado tira o indício.",
+   "gatilho": "CNPJ achado no anúncio, site ou RDAP com CNAE 7111-1/00 (principal ou secundário) e a busca pública por CNPJ volta 'não encontrado'.",
    "base_legal": [
     "lei12378_art10",
     "res28_art1",
@@ -529,18 +520,18 @@
    "dados_necessarios": [
     "CNPJ"
    ],
-   "secao": "com_bases_cau",
-   "base_cau_necessaria": "Cadastro de PJ do CAU/SP (CNPJ, razão social e nome fantasia)",
+   "secao": "funciona_hoje",
+   "base_cau_necessaria": null,
    "consultas_publicas": [
     "cnpj_receita",
     "cau_by_cnpj",
     "cau_by_name"
    ],
    "leitura": "script",
-   "por_que_leitura": "Receita (BrasilAPI) traz CNAE e sócios; a busca pública do CAU não traz todas as PJ registradas, e só a base de PJ do CAU/SP confirma a ausência.",
+   "por_que_leitura": "Receita (BrasilAPI) traz CNAE e sócios; CAU aceita CNPJ como termo.",
    "peso": 20,
    "gravidade": "alta",
-   "texto_para_fiscal": "Indício a verificar pela fiscalização: a empresa declara atividade de arquitetura na Receita e não consta na base de PJ do CAU/SP.",
+   "texto_para_fiscal": "Indício a verificar pela fiscalização: a empresa declara atividade de arquitetura na Receita e não aparece registrada no CAU.",
    "proximo_passo_fiscal": "Conferir se algum sócio tem registro ativo (QSA) e se a PJ é registrada em outra UF."
   },
   {
@@ -565,9 +556,9 @@
    "secao": "funciona_hoje",
    "base_cau_necessaria": null,
    "consultas_publicas": [],
-   "leitura": "script+ia",
-   "por_que_leitura": "Hoje o script da coleta dispara a regra por termos do texto e do nome do anunciante; a leitura por IA refina o contexto nos pedidos de análise.",
-   "peso": 40,
+   "leitura": "ia",
+   "por_que_leitura": "Separar serviço de arquitetura de engenharia, móveis ou decoração exige leitura do texto.",
+   "peso": 30,
    "gravidade": "alta",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o anúncio oferece serviço de arquitetura sem indicar o profissional responsável.",
    "proximo_passo_fiscal": "Identificar o anunciante e pedir o nome e o registro do responsável técnico."
@@ -593,8 +584,8 @@
    "secao": "funciona_hoje",
    "base_cau_necessaria": null,
    "consultas_publicas": [],
-   "leitura": "script+ia",
-   "por_que_leitura": "Hoje o script da coleta dispara a regra por termos do texto e do nome do anunciante; a leitura por IA refina o contexto nos pedidos de análise.",
+   "leitura": "ia",
+   "por_que_leitura": "O pacote projeto+obra aparece em texto livre.",
    "peso": 10,
    "gravidade": "media",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: a empresa oferece projeto junto com a obra e não indica responsável técnico pelo projeto.",
@@ -620,8 +611,8 @@
    "secao": "funciona_hoje",
    "base_cau_necessaria": null,
    "consultas_publicas": [],
-   "leitura": "script+ia",
-   "por_que_leitura": "Hoje o script da coleta dispara a regra por termos do texto e do nome do anunciante; a leitura por IA refina o contexto nos pedidos de análise.",
+   "leitura": "ia",
+   "por_que_leitura": "Produto digital em marketplace: o vínculo com autoria só aparece lendo a página.",
    "peso": 15,
    "gravidade": "media",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o projeto vendido não indica autor nem registro de responsabilidade técnica.",
@@ -647,8 +638,8 @@
    "secao": "funciona_hoje",
    "base_cau_necessaria": null,
    "consultas_publicas": [],
-   "leitura": "script+ia",
-   "por_que_leitura": "Hoje o script da coleta dispara a regra por termos do texto e do nome do anunciante; a leitura por IA refina o contexto nos pedidos de análise.",
+   "leitura": "ia",
+   "por_que_leitura": "Decoração e layout são do designer (Lei 13.369); só a parte estrutural ou de obra é indício.",
    "peso": 15,
    "gravidade": "media",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o designer oferece serviço de obra ou estrutura, que a Lei 13.369 reserva a profissional habilitado.",
@@ -727,7 +718,7 @@
    "consultas_publicas": [],
    "leitura": "script",
    "por_que_leitura": "Lista de municípios de SP.",
-   "peso": 15,
+   "peso": 5,
    "gravidade": "baixa",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o anúncio indica atuação no estado de São Paulo.",
    "proximo_passo_fiscal": "Fora de SP, encaminhar ao CAU/UF competente."
@@ -778,8 +769,8 @@
    "secao": "funciona_hoje",
    "base_cau_necessaria": null,
    "consultas_publicas": [],
-   "leitura": "script+ia",
-   "por_que_leitura": "Hoje o script da coleta descarta o item antes da pontuação quando o escopo é de outro conselho ou não é serviço de arquitetura (móveis planejados, anúncio imobiliário, serviço jurídico, curso, órgão público, engenharia com CREA) e o motivo aparece em Descartados; a leitura por IA confirma os casos de fronteira.",
+   "leitura": "ia",
+   "por_que_leitura": "Em área compartilhada, engenheiro com CREA não é indício (art. 3º §5º e STJ 2021).",
    "peso": -30,
    "gravidade": "baixa",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o serviço anunciado está fora do campo de fiscalização do CAU.",
@@ -1147,7 +1138,7 @@
     "4.4.1 VII"
    ],
    "tipo": "indicio",
-   "gatilho": "Número + código de autenticidade do RRT consultados no CAU e a resposta é 'inválido' (estado not_found). Sem código = não verificado.",
+   "gatilho": "Número + código de autenticidade do RRT consultados no CAU e a resposta é 'inválido' (estado not_found). Sem código = não verificado, nunca 'inválido'.",
    "base_legal": [
     "lei12378_art47_48",
     "res91_art1"
@@ -1396,61 +1387,6 @@
    "gravidade": "baixa",
    "texto_para_fiscal": "Indício a verificar pela fiscalização: o RRT foi registrado depois do início informado da atividade.",
    "proximo_passo_fiscal": "Conferir se é RRT extemporâneo regular."
-  },
-  {
-   "id": "D2-19",
-   "nome": "Cargo público de arquiteto com registro exigido só no CREA",
-   "desafio": "D2",
-   "itens_tr": [
-    "4.4.1 III",
-    "4.4.1 V"
-   ],
-   "tipo": "indicio",
-   "gatilho": "Lei, edital de concurso, convocação ou descrição de cargo, emprego ou função de arquiteto (ou arquiteto e urbanista) exige registro no CREA e não aceita o CAU.",
-   "base_legal": [
-    "lei12378_art5",
-    "lei12378_art7",
-    "lei12378_art55",
-    "res51_status"
-   ],
-   "dados_necessarios": [
-    "texto do ato (diário oficial, edital ou lei)"
-   ],
-   "secao": "funciona_hoje",
-   "base_cau_necessaria": null,
-   "consultas_publicas": [
-    "cau_by_name"
-   ],
-   "leitura": "script+ia",
-   "por_que_leitura": "A busca por texto acha 'Arquiteto' perto de 'CREA' sem 'CAU' no meio; a leitura confere que o requisito é do cargo de arquiteto. As pessoas chamadas para o cargo são conferidas na busca pública do CAU.",
-   "peso": 45,
-   "gravidade": "alta",
-   "texto_para_fiscal": "Indício a verificar pela fiscalização: o requisito do cargo de arquiteto aponta o CREA, e o registro do arquiteto e urbanista é feito no CAU (Lei 12.378/2010, arts. 5º e 55).",
-   "proximo_passo_fiscal": "Ofício ao órgão pedindo que o requisito do cargo passe a ser o registro no CAU; conferir o edital do concurso e as próximas convocações."
-  },
-  {
-   "id": "D2-20",
-   "nome": "Requisito em vigor",
-   "desafio": "D2",
-   "itens_tr": [
-    "4.4.1 V",
-    "4.4.1 IX"
-   ],
-   "tipo": "prioridade",
-   "gatilho": "O requisito da D2-19 está em lei em vigor ou em concurso com convocação publicada nos últimos 12 meses.",
-   "base_legal": [],
-   "dados_necessarios": [
-    "datas dos atos no diário oficial"
-   ],
-   "secao": "funciona_hoje",
-   "base_cau_necessaria": null,
-   "consultas_publicas": [],
-   "leitura": "script",
-   "por_que_leitura": "As datas dos atos vêm do diário oficial.",
-   "peso": 25,
-   "gravidade": "media",
-   "texto_para_fiscal": "Indício a verificar pela fiscalização: o requisito continua a ser aplicado nas nomeações do concurso em vigor.",
-   "proximo_passo_fiscal": "Enviar o ofício antes da próxima convocação do concurso."
   }
  ]
 }
