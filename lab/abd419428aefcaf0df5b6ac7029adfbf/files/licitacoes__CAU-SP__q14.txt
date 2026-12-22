@@ -2,7 +2,6 @@ Do CAU/SP:
 - Acesso de leitura ao cadastro de profissionais, ao cadastro de empresas e às RRTs, por API, exportação periódica ou cópia de leitura, no formato que a TI do CAU/SP definir no Plano de Trabalho.
 - Os tipos de documento da PoC e os requisitos obrigatórios de cada um (base dos checklists e das regras).
 - Uma amostra de documentos já fiscalizados, com o resultado que a fiscalização chegou, para calibrar as regras.
-- Uma caixa de e-mail (ou encaminhamento) autorizada como fonte de entrada.
 - Um ponto focal da fiscalização e a participação de fiscais no uso na rotina (dias 46 a 80).
 
 Para os fiscais: apenas navegador e internet. Não é preciso instalar nada nos computadores do CAU/SP.
