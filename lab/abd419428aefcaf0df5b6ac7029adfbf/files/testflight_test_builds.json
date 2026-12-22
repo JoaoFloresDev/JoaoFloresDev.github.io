@@ -786,6 +786,19 @@
       "channel": "testflight-internal-only",
       "mirrors_version": "1.0.0",
       "build_id": "32ae9a4d-741f-4b66-a9bd-6fcc5a8aadf6"
+    },
+    {
+      "registered_at": "2026-12-22T00:46:50Z",
+      "app_id": "6847709432",
+      "app": "Heyda",
+      "bundle_id": "com.gambitstudio.carwidgets",
+      "build": "2",
+      "version": "1.0.0",
+      "commit": "e4567ac50186a001df7bce5b7f5b769043a73cf6",
+      "card": "591",
+      "state": "uploading",
+      "channel": "testflight-internal-only",
+      "mirrors_version": "1.0.0"
     }
   ]
 }
