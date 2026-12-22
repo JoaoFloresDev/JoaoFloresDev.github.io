@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T22:10:59.169253+00:00",
+  "generated": "2026-12-22T11:27:56.508445+00:00",
   "territories": [
     "USA",
     "BRA",
@@ -92,7 +92,7 @@
             },
             "TUR": {
               "customer_price": "99.99",
-              "proceeds": "67.28",
+              "proceeds": "69.06",
               "start_date": "2026-10-05",
               "preserved": false
             },
@@ -184,7 +184,7 @@
             },
             "TUR": {
               "customer_price": "99.99",
-              "proceeds": "67.28",
+              "proceeds": "69.06",
               "start_date": "",
               "preserved": false
             },
@@ -276,7 +276,7 @@
             },
             "TUR": {
               "customer_price": "699.99",
-              "proceeds": "471.03",
+              "proceeds": "483.43",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -370,7 +370,7 @@
             },
             "TUR": {
               "customer_price": "199.99",
-              "proceeds": "134.58",
+              "proceeds": "138.12",
               "start_date": "",
               "preserved": false
             },
@@ -442,7 +442,7 @@
             },
             "TUR": {
               "customer_price": "399.99",
-              "proceeds": "269.16",
+              "proceeds": "276.24",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -1740,7 +1740,7 @@
             },
             "TUR": {
               "customer_price": "999.99",
-              "proceeds": "672.91",
+              "proceeds": "690.62",
               "start_date": "",
               "preserved": false
             },
@@ -1815,7 +1815,7 @@
             },
             "TUR": {
               "customer_price": "399.99",
-              "proceeds": "269.16"
+              "proceeds": "276.24"
             },
             "USA": {
               "customer_price": "7.0",
@@ -1873,7 +1873,7 @@
             },
             "TUR": {
               "customer_price": "499.99",
-              "proceeds": "336.45"
+              "proceeds": "345.31"
             },
             "USA": {
               "customer_price": "7.99",
@@ -1948,7 +1948,7 @@
             },
             "TUR": {
               "customer_price": "99.99",
-              "proceeds": "67.28",
+              "proceeds": "69.06",
               "start_date": "",
               "preserved": false
             },
@@ -2020,7 +2020,7 @@
             },
             "TUR": {
               "customer_price": "699.99",
-              "proceeds": "471.03",
+              "proceeds": "483.43",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -2101,7 +2101,7 @@
             },
             "TUR": {
               "customer_price": "299.99",
-              "proceeds": "201.87",
+              "proceeds": "207.18",
               "start_date": "",
               "preserved": false
             },
@@ -2173,7 +2173,7 @@
             },
             "TUR": {
               "customer_price": "249.99",
-              "proceeds": "168.22",
+              "proceeds": "172.65",
               "start_date": "",
               "preserved": false
             },
@@ -2245,7 +2245,7 @@
             },
             "TUR": {
               "customer_price": "1499.99",
-              "proceeds": "1009.37",
+              "proceeds": "1035.93",
               "start_date": "",
               "preserved": false
             },
@@ -2341,7 +2341,7 @@
             },
             "TUR": {
               "customer_price": "99.99",
-              "proceeds": "67.28",
+              "proceeds": "69.06",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -2433,7 +2433,7 @@
             },
             "TUR": {
               "customer_price": "699.99",
-              "proceeds": "471.03",
+              "proceeds": "483.43",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -2465,7 +2465,7 @@
           "group": "Heyda Pro",
           "name": "Heyda Pro Monthly",
           "product_id": "com.gambitstudio.carwidgets.pro.monthly",
-          "state": "READY_TO_SUBMIT",
+          "state": "WAITING_FOR_REVIEW",
           "period": "ONE_MONTH",
           "group_level": 2,
           "prices": {
@@ -2519,7 +2519,7 @@
             },
             "TUR": {
               "customer_price": "299.99",
-              "proceeds": "201.87",
+              "proceeds": "207.18",
               "start_date": "",
               "preserved": false
             },
@@ -2537,7 +2537,7 @@
           "group": "Heyda Pro",
           "name": "Heyda Pro Yearly",
           "product_id": "com.gambitstudio.carwidgets.pro.yearly",
-          "state": "READY_TO_SUBMIT",
+          "state": "WAITING_FOR_REVIEW",
           "period": "ONE_YEAR",
           "group_level": 1,
           "prices": {
@@ -2591,7 +2591,7 @@
             },
             "TUR": {
               "customer_price": "1999.99",
-              "proceeds": "1345.83",
+              "proceeds": "1381.24",
               "start_date": "",
               "preserved": false
             },
@@ -2618,7 +2618,7 @@
           "group": "Hiddo Premium",
           "name": "Hiddo Pro Monthly",
           "product_id": "com.gambitstudio.tuck.pro.monthly",
-          "state": "READY_TO_SUBMIT",
+          "state": "WAITING_FOR_REVIEW",
           "period": "ONE_MONTH",
           "group_level": 2,
           "prices": {
@@ -2672,7 +2672,7 @@
             },
             "TUR": {
               "customer_price": "299.99",
-              "proceeds": "201.87",
+              "proceeds": "207.18",
               "start_date": "",
               "preserved": false
             },
@@ -2690,7 +2690,7 @@
           "group": "Hiddo Premium",
           "name": "Hiddo Pro Yearly",
           "product_id": "com.gambitstudio.tuck.pro.yearly",
-          "state": "READY_TO_SUBMIT",
+          "state": "WAITING_FOR_REVIEW",
           "period": "ONE_YEAR",
           "group_level": 1,
           "prices": {
@@ -2744,7 +2744,7 @@
             },
             "TUR": {
               "customer_price": "1999.99",
-              "proceeds": "1345.83",
+              "proceeds": "1381.24",
               "start_date": "",
               "preserved": false
             },
@@ -2825,7 +2825,7 @@
             },
             "TUR": {
               "customer_price": "249.9",
-              "proceeds": "168.16",
+              "proceeds": "172.59",
               "start_date": "",
               "preserved": false
             },
@@ -2897,7 +2897,7 @@
             },
             "TUR": {
               "customer_price": "249.99",
-              "proceeds": "168.22",
+              "proceeds": "172.65",
               "start_date": "",
               "preserved": false
             },
@@ -2969,7 +2969,7 @@
             },
             "TUR": {
               "customer_price": "1499.99",
-              "proceeds": "1009.37",
+              "proceeds": "1035.93",
               "start_date": "",
               "preserved": false
             },
@@ -3025,7 +3025,7 @@
             },
             "TUR": {
               "customer_price": "3999.99",
-              "proceeds": "2691.66"
+              "proceeds": "2762.49"
             },
             "USA": {
               "customer_price": "59.99",
@@ -3115,7 +3115,7 @@
             },
             "TUR": {
               "customer_price": "99.99",
-              "proceeds": "67.28",
+              "proceeds": "69.06",
               "start_date": "2025-06-18",
               "preserved": false
             },
@@ -3207,7 +3207,7 @@
             },
             "TUR": {
               "customer_price": "699.99",
-              "proceeds": "471.03",
+              "proceeds": "483.43",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -3301,7 +3301,7 @@
             },
             "TUR": {
               "customer_price": "99.99",
-              "proceeds": "67.28",
+              "proceeds": "69.06",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -3373,7 +3373,7 @@
             },
             "TUR": {
               "customer_price": "699.99",
-              "proceeds": "471.03",
+              "proceeds": "483.43",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -3429,7 +3429,7 @@
             },
             "TUR": {
               "customer_price": "499.99",
-              "proceeds": "336.45"
+              "proceeds": "345.31"
             },
             "USA": {
               "customer_price": "7.99",
@@ -3512,7 +3512,7 @@
             },
             "TUR": {
               "customer_price": "499.99",
-              "proceeds": "336.45",
+              "proceeds": "345.31",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -3584,7 +3584,7 @@
             },
             "TUR": {
               "customer_price": "1299.99",
-              "proceeds": "874.78",
+              "proceeds": "897.81",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -3640,7 +3640,7 @@
             },
             "TUR": {
               "customer_price": "1299.99",
-              "proceeds": "874.78"
+              "proceeds": "897.81"
             },
             "USA": {
               "customer_price": "19.99",
@@ -3715,7 +3715,7 @@
             },
             "TUR": {
               "customer_price": "199.9",
-              "proceeds": "134.52",
+              "proceeds": "138.06",
               "start_date": "",
               "preserved": false
             },
@@ -3787,7 +3787,7 @@
             },
             "TUR": {
               "customer_price": "249.99",
-              "proceeds": "168.22",
+              "proceeds": "172.65",
               "start_date": "",
               "preserved": false
             },
@@ -3859,7 +3859,7 @@
             },
             "TUR": {
               "customer_price": "1499.99",
-              "proceeds": "1009.37",
+              "proceeds": "1035.93",
               "start_date": "",
               "preserved": false
             },
@@ -3940,7 +3940,7 @@
             },
             "TUR": {
               "customer_price": "179.99",
-              "proceeds": "121.12",
+              "proceeds": "124.31",
               "start_date": "",
               "preserved": false
             },
@@ -3996,7 +3996,7 @@
             },
             "TUR": {
               "customer_price": "499.99",
-              "proceeds": "336.45"
+              "proceeds": "345.31"
             },
             "USA": {
               "customer_price": "7.99",
@@ -4086,7 +4086,7 @@
             },
             "TUR": {
               "customer_price": "99.99",
-              "proceeds": "67.28",
+              "proceeds": "69.06",
               "start_date": "",
               "preserved": false
             },
@@ -4178,7 +4178,7 @@
             },
             "TUR": {
               "customer_price": "699.99",
-              "proceeds": "471.03",
+              "proceeds": "483.43",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -4247,7 +4247,7 @@
             },
             "TUR": {
               "customer_price": "499.99",
-              "proceeds": "336.45"
+              "proceeds": "345.31"
             },
             "USA": {
               "customer_price": "7.99",
@@ -4322,7 +4322,7 @@
             },
             "TUR": {
               "customer_price": "299.99",
-              "proceeds": "201.87",
+              "proceeds": "207.18",
               "start_date": "",
               "preserved": false
             },
@@ -4394,7 +4394,7 @@
             },
             "TUR": {
               "customer_price": "1999.99",
-              "proceeds": "1345.83",
+              "proceeds": "1381.24",
               "start_date": "",
               "preserved": false
             },
@@ -4475,7 +4475,7 @@
             },
             "TUR": {
               "customer_price": "499.99",
-              "proceeds": "336.45",
+              "proceeds": "345.31",
               "start_date": "",
               "preserved": false
             },
@@ -4547,7 +4547,7 @@
             },
             "TUR": {
               "customer_price": "2499.99",
-              "proceeds": "1682.28",
+              "proceeds": "1726.56",
               "start_date": "",
               "preserved": false
             },
@@ -4643,7 +4643,7 @@
             },
             "TUR": {
               "customer_price": "99.99",
-              "proceeds": "67.28",
+              "proceeds": "69.06",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -4735,7 +4735,7 @@
             },
             "TUR": {
               "customer_price": "699.99",
-              "proceeds": "471.03",
+              "proceeds": "483.43",
               "start_date": "2026-10-16",
               "preserved": false
             },
@@ -4821,7 +4821,7 @@
             },
             "TUR": {
               "customer_price": "299.99",
-              "proceeds": "201.87",
+              "proceeds": "207.18",
               "start_date": "",
               "preserved": false
             },
@@ -4893,7 +4893,7 @@
             },
             "TUR": {
               "customer_price": "1999.99",
-              "proceeds": "1345.83",
+              "proceeds": "1381.24",
               "start_date": "",
               "preserved": false
             },
@@ -4974,7 +4974,7 @@
             },
             "TUR": {
               "customer_price": "249.99",
-              "proceeds": "168.22",
+              "proceeds": "172.65",
               "start_date": "",
               "preserved": false
             },
@@ -5046,7 +5046,7 @@
             },
             "TUR": {
               "customer_price": "249.99",
-              "proceeds": "168.22",
+              "proceeds": "172.65",
               "start_date": "",
               "preserved": false
             },
@@ -5118,7 +5118,7 @@
             },
             "TUR": {
               "customer_price": "1499.99",
-              "proceeds": "1009.37",
+              "proceeds": "1035.93",
               "start_date": "",
               "preserved": false
             },
@@ -5214,7 +5214,7 @@
             },
             "TUR": {
               "customer_price": "699.99",
-              "proceeds": "471.03",
+              "proceeds": "483.43",
               "start_date": "2026-09-29",
               "preserved": false
             },
@@ -5291,7 +5291,7 @@
             },
             "TUR": {
               "customer_price": "99.99",
-              "proceeds": "67.28",
+              "proceeds": "69.06",
               "start_date": "",
               "preserved": false
             },
@@ -5378,7 +5378,7 @@
             },
             "TUR": {
               "customer_price": "99.99",
-              "proceeds": "67.28",
+              "proceeds": "69.06",
               "start_date": "",
               "preserved": false
             },
@@ -5439,7 +5439,7 @@
             },
             "TUR": {
               "customer_price": "499.99",
-              "proceeds": "336.45"
+              "proceeds": "345.31"
             },
             "USA": {
               "customer_price": "7.99",
