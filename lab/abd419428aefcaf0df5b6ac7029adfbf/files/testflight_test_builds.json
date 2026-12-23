@@ -864,6 +864,19 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "a20adf1d-8782-4dc9-afd8-50e735c3e9db"
+    },
+    {
+      "registered_at": "2026-12-23T17:53:25Z",
+      "app_id": "6851043859",
+      "app": "Caramelo",
+      "bundle_id": "com.gambitstudio.petpuzzle",
+      "build": "4",
+      "version": "1.0.0",
+      "commit": "ed67d875cdbdb592e40b25a9b5fcd39f1da55d9e",
+      "state": "VALID",
+      "channel": "testflight-external",
+      "build_id": "a8f20443-236b-4cb1-bc28-ee57c8f99d98",
+      "group": "766d8157-0806-482a-b93e-878a960d8f90"
     }
   ]
 }
