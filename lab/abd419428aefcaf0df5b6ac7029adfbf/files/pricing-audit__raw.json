@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T11:27:56.508445+00:00",
+  "generated": "2026-12-23T11:31:28.990840+00:00",
   "territories": [
     "USA",
     "BRA",
@@ -303,6 +303,159 @@
       "name": "Bible Pills: Verses & Prayer",
       "bundle_id": "com.gambitstudio.biblePills",
       "subscriptions": [],
+      "iaps": [],
+      "errors": []
+    },
+    {
+      "app_id": "6851043859",
+      "name": "Caramelo: Campo Minado",
+      "bundle_id": "com.gambitstudio.petpuzzle",
+      "subscriptions": [
+        {
+          "id": "6851044185",
+          "group": "Caramelo Premium",
+          "name": "Premium Monthly",
+          "product_id": "com.gambitstudio.petpuzzle.pro.monthly",
+          "state": "READY_TO_SUBMIT",
+          "period": "ONE_MONTH",
+          "group_level": 2,
+          "prices": {
+            "BRA": {
+              "customer_price": "9.9",
+              "proceeds": "8.12",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "9900.0",
+              "proceeds": "7071.43",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "2.99",
+              "proceeds": "2.14",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "2.99",
+              "proceeds": "2.1",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "2.99",
+              "proceeds": "2.11",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "60.0",
+              "proceeds": "43.22",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "34.0",
+              "proceeds": "24.91",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "4900.0",
+              "proceeds": "3874.42",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "199.99",
+              "proceeds": "138.12",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "2.99",
+              "proceeds": "2.54",
+              "start_date": "",
+              "preserved": false
+            }
+          },
+          "intro_offers": []
+        },
+        {
+          "id": "6851044292",
+          "group": "Caramelo Premium",
+          "name": "Premium Yearly",
+          "product_id": "com.gambitstudio.petpuzzle.pro.yearly",
+          "state": "READY_TO_SUBMIT",
+          "period": "ONE_YEAR",
+          "group_level": 1,
+          "prices": {
+            "BRA": {
+              "customer_price": "49.9",
+              "proceeds": "40.93",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "59900.0",
+              "proceeds": "42785.71",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "17.99",
+              "proceeds": "12.85",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "17.99",
+              "proceeds": "12.61",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "14.99",
+              "proceeds": "10.59",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "300.0",
+              "proceeds": "216.1",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "149.0",
+              "proceeds": "109.18",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "24900.0",
+              "proceeds": "19688.37",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "999.99",
+              "proceeds": "690.62",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "14.99",
+              "proceeds": "12.74",
+              "start_date": "",
+              "preserved": false
+            }
+          },
+          "intro_offers": []
+        }
+      ],
       "iaps": [],
       "errors": []
     },
@@ -2465,7 +2618,7 @@
           "group": "Heyda Pro",
           "name": "Heyda Pro Monthly",
           "product_id": "com.gambitstudio.carwidgets.pro.monthly",
-          "state": "WAITING_FOR_REVIEW",
+          "state": "APPROVED",
           "period": "ONE_MONTH",
           "group_level": 2,
           "prices": {
@@ -2537,7 +2690,7 @@
           "group": "Heyda Pro",
           "name": "Heyda Pro Yearly",
           "product_id": "com.gambitstudio.carwidgets.pro.yearly",
-          "state": "WAITING_FOR_REVIEW",
+          "state": "APPROVED",
           "period": "ONE_YEAR",
           "group_level": 1,
           "prices": {
@@ -4201,6 +4354,159 @@
       "errors": []
     },
     {
+      "app_id": "6851101296",
+      "name": "TV Remote Pro: Smart Control",
+      "bundle_id": "com.gambitstudio.tvremote",
+      "subscriptions": [
+        {
+          "id": "6851102702",
+          "group": "TV Remote Pro",
+          "name": "Pro Monthly",
+          "product_id": "com.gambitstudio.tvremote.pro.monthly",
+          "state": "READY_TO_SUBMIT",
+          "period": "ONE_MONTH",
+          "group_level": 1,
+          "prices": {
+            "BRA": {
+              "customer_price": "14.0",
+              "proceeds": "11.48",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "19900.0",
+              "proceeds": "14214.29",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "5.99",
+              "proceeds": "4.28",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "5.99",
+              "proceeds": "4.2",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "4.99",
+              "proceeds": "3.52",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "95.0",
+              "proceeds": "68.43",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "50.0",
+              "proceeds": "36.64",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "7900.0",
+              "proceeds": "6246.51",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "299.99",
+              "proceeds": "207.18",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "4.99",
+              "proceeds": "4.24",
+              "start_date": "",
+              "preserved": false
+            }
+          },
+          "intro_offers": []
+        },
+        {
+          "id": "6851102763",
+          "group": "TV Remote Pro",
+          "name": "Pro Yearly",
+          "product_id": "com.gambitstudio.tvremote.pro.yearly",
+          "state": "READY_TO_SUBMIT",
+          "period": "ONE_YEAR",
+          "group_level": 2,
+          "prices": {
+            "BRA": {
+              "customer_price": "85.0",
+              "proceeds": "69.72",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "99900.0",
+              "proceeds": "71357.14",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "34.99",
+              "proceeds": "24.99",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "34.99",
+              "proceeds": "24.52",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "29.99",
+              "proceeds": "21.18",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "559.0",
+              "proceeds": "402.67",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "300.0",
+              "proceeds": "219.83",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "49900.0",
+              "proceeds": "39455.81",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "1999.99",
+              "proceeds": "1381.24",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "29.99",
+              "proceeds": "25.49",
+              "start_date": "",
+              "preserved": false
+            }
+          },
+          "intro_offers": []
+        }
+      ],
+      "iaps": [],
+      "errors": []
+    },
+    {
       "app_id": "1486427751",
       "name": "Truco Marcador • Conta Tento",
       "bundle_id": "joaoFlores.TrucoContador",
@@ -4268,7 +4574,7 @@
           "group": "Safe Doc Pro",
           "name": "Safe Doc Pro Monthly",
           "product_id": "calcdocs.pro.monthly",
-          "state": "WAITING_FOR_REVIEW",
+          "state": "APPROVED",
           "period": "ONE_MONTH",
           "group_level": 2,
           "prices": {
@@ -4340,7 +4646,7 @@
           "group": "Safe Doc Pro",
           "name": "Safe Doc Pro Yearly",
           "product_id": "calcdocs.pro.yearly",
-          "state": "WAITING_FOR_REVIEW",
+          "state": "APPROVED",
           "period": "ONE_YEAR",
           "group_level": 1,
           "prices": {
