@@ -825,6 +825,18 @@
       "card": "new",
       "state": "uploading",
       "channel": "testflight-internal-only"
+    },
+    {
+      "registered_at": "2026-12-23T13:02:34Z",
+      "app_id": "6851101296",
+      "app": "TV Remote",
+      "bundle_id": "com.gambitstudio.tvremote",
+      "build": "3",
+      "version": "1.0.0",
+      "commit": "8f72333b072e5c09f246d5a7ba8cf73f7e2bd3a5",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
