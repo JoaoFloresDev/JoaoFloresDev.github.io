@@ -1,0 +1,58 @@
+{
+  "agent": "ux-critic",
+  "round": "r3",
+  "date": "2026-12-23",
+  "device": "iPhone 17 Pro (402x874 pt); SE and Pro Max not judged from screenshots",
+  "items": {
+    "1_mistake_paw": {
+      "verdict": "PASS",
+      "job": "distingue em 1 s pata marcada certa x pata revelada por erro",
+      "evidence": [
+        "r3/paw_V4_8x8_cat.png: correct paws are solid dark brown on green/blue cells; mistake paws are light grey and sunken on purple/yellow cells. Clearly different in under 1 s at real size.",
+        "r3/paw_V4_hard1_dog.png does NOT show the state: it is byte-identical (md5 81ac07ad...) to r3/chips_hard1.png, a fresh board with no paws. The orange-cell case was judged from paw/V4_hard1_dog.png (V4, same treatment): dark paw vs grey sunken paw on the same orange cell reads apart immediately."
+      ],
+      "issues": [
+        {"sev": "P2", "issue": "The r3 hard1 dog capture is the wrong file (a copy of chips_hard1, no paws), so this round has no r3 proof of the orange-cell case.", "fix": "Recapture paw_V4_hard1_dog with 1 correct mark + 1 mistake on the orange board before the baseline is approved."},
+        {"sev": "P2", "issue": "On the yellow region cell the grey paw has the lowest contrast of all cases. It still reads, but it is the weakest.", "fix": "Optional: darken the grey 1 step (or add a 1 pt inner shadow) only when the cell fill is light/yellow."}
+      ]
+    },
+    "2_rule_cards": {
+      "verdict": "PASS",
+      "owner": "Diminui o texto das regras, mto extenso",
+      "checks": {
+        "max_2_lines_one_line_per_rule": "PASS - every card is 1-2 lines (pt and de); before_b5 cards had 3-4 lines",
+        "mini_illustration_kept": "PASS",
+        "no_truncation": "PASS - no ellipsis in pt or de ('Rand: Pfoten der Zeile oder Spalte' fits on 2 lines)",
+        "glanceable": "PASS"
+      },
+      "issues": [
+        {"sev": "P2", "issue": "The 'novo' pill is clipped: its right side is cut flat at the card's bounds, while its left side is rounded (chips_border, chips_golden).", "fix": "Draw the badge as an overlay outside the card clip (no .clipShape on the container), or inset it 8 pt from the right edge so both ends are rounded."},
+        {"sev": "P2", "issue": "'Dourada já está certa' has no noun, so the first read is 'golden what?'. The only clue is a ~10 pt golden paw.", "fix": "'Pata dourada já está certa' (still 1 line) / de 'Goldene Pfote ist schon richtig'."},
+        {"sev": "P2", "issue": "The border illustration is a single row of tiny squares, much smaller than the 3x3 illustration next to it.", "fix": "Optional: scale the row to the same height as the 3x3 icon (e.g. 2 rows with the clue cell larger)."}
+      ]
+    },
+    "3_hint_card": {
+      "verdict": "FAIL",
+      "owner": "Esse indicador de que a dica tem texto com partes ficou bem ruim ... pareceu que era incompleto",
+      "job": "entende em 1 s o que fazer e como ver o porque",
+      "checks": {
+        "a_single_sentence_complete_no_pill": "PASS - hint_first / hint_l1 / hint_steps3: bold action + one reason line, no pill, reads complete",
+        "b_closed_chain_action_plus_labeled_pill": "PASS - 'Abra esta casa.' + 'Por quê? v'. Reads finished, with no counter and no lone chevron. Also fine in de 'Warum?' and fr 'Pourquoi ?'",
+        "c_open_chain_full_list_pill_entendi": "PASS - 4 bullets at once, the pill becomes 'Entendi' / 'Verstanden'",
+        "d_board_never_moves": "PASS - pixel diff closed vs open: the row-label column is identical down to the board's bottom edge (pt and de)",
+        "e_no_truncation_de_fr": "PASS - no ellipsis. In de, 'Verstanden' still fits on the action row (it did not drop below)",
+        "f_compact": "PASS - the closed card is one row"
+      },
+      "first_tap": "The red-outlined cell, with Abrir already selected. That is correct, and the pill stays secondary.",
+      "covering_bar_verdict": "Acceptable in principle. 'Entendi' closes the card, Abrir is already the selected mode, and the target cell on the board stays visible and tappable, so the player can act without closing. The way it covers is the problem: the card covers only the top ~1/4 of the bar, so the undo/Abrir/Marcar/hint buttons peek out cut off, and that reads as a layout bug rather than an intentional overlay (P2 below).",
+      "issues": [
+        {"sev": "P1", "issue": "Open chain is confusing: three cells carry the same red dashed outline and the bullets call them 'este 2', 'o outro 2', 'o outro 2' (de: 'diese 2', 'die andere 2', 'die andere 2'). The player cannot map bullets 2-4 to the cells, so the 'why' is not understood even though it is shown.", "fix": "Number the steps. Bullets become small orange circled 1-4 instead of dots, and each dashed cell (plus the blue dashed column clue) gets a matching tiny step-number badge in its corner (orange circle, ~12 pt, outside the clue digit so it is not read as a clue). Cheaper alternative if badges are not possible: name each 2 by position in the copy ('o 2 logo à direita', 'o 2 de baixo')."},
+        {"sev": "P2", "issue": "The open card overlaps only the top edge of the action bar, so all four buttons appear clipped behind it.", "fix": "Pick one: (a) while the card is open, fade the bar out (opacity 0, hit-testing off) and let the card own that area; or (b) let the card fully cover the bar with a clean bottom edge. Never leave a partially hidden bar."},
+        {"sev": "P2", "issue": "Not judged on SE: there the board is width-limited and very little height is left below it, so a 4-bullet de chain may run past the screen bottom.", "fix": "Add the open state (longest locale, longest chain) to the SE layout test: the card must end above the home indicator or scroll inside itself, and never be cut."}
+      ]
+    }
+  },
+  "p1_list": [
+    "3: open chain refers to three identical dashed '2' cells as 'este 2 / o outro 2 / o outro 2' -> number bullets 1-4 and badge each dashed cell with its step number"
+  ]
+}
