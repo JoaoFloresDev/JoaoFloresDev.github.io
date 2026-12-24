@@ -1,0 +1,37 @@
+{
+  "agent": "ux-critic",
+  "round": "r4",
+  "date": "2026-12-23",
+  "mode": "recheck of the r3 P1 (hint chain mapping) + r3 P2 (bar partly covered) + paw retake",
+  "device": "iPhone 17 Pro (1206x2622). SE not judged from these prints.",
+  "items": {
+    "3_hint_card": {
+      "verdict": "PASS",
+      "job": "entende em 1 s o que fazer e como ver o porque",
+      "r3_p1_status": "CLOSED - each sentence now starts with a badge 1-4 and every clue it names carries the same badge. 1 = the column border total 2 (blue dashed, above the board); 2 = the 2 at row 3 col 5; 3 = the 2 at row 5 col 5; 4 = the 2 at row 7 col 4. 'o outro 2' is no longer ambiguous because the badge does the pointing.",
+      "checks": {
+        "each_sentence_maps_to_exactly_one_lit_clue": "PASS - 4 sentences, 4 badged clues, no clue lit without a badge, no badge repeated (pt, de, fr identical on the board)",
+        "badges_readable_and_do_not_hide_clue_number": "PASS - dark-red circle with a white digit, top-left corner. It touches the dashed outline but never overlaps the clue digit. Badge 1 sits closest to its '2' on the border strip, and the 2 is still whole.",
+        "no_truncation_de_fr": "PASS - no ellipsis. 'Verstanden' and 'Compris' fit on the action row.",
+        "hidden_bar_reads_intentional": "PASS - in the open state the bar is fully gone (r3 had it half covered). The card is the only bottom element, and Entendi/Verstanden/Compris is the obvious way out. In the closed state the bar is back, and the board is at the same position in closed and open.",
+        "single_sentence_has_no_numbers": "PASS - hint_steps3: bold action + one reason line, no badge on the dashed cell, no pill. Reads complete.",
+        "closed_state": "PASS - 'Abra esta casa.' + 'Por quê? v'. Bar visible. Abrir is already selected and matches the action, so the first tap is the red-outlined cell, which is correct."
+      },
+      "first_tap": "Closed: the red-outlined cell (Abrir is already selected). Open: read the list, then Entendi. Both correct.",
+      "issues": [
+        {"sev": "P2", "issue": "Odd early line breaks. fr step 3 'toutes / ses pattes' and de step 4 'nicht / genug Felder' wrap with about a third of the line still free, which looks like a non-breaking space or a trailing width reserve.", "fix": "Check the strings for U+00A0/U+202F in fr 3 and de 4, or check for a trailing frame/padding on the step row. Let the text wrap at the real width."},
+        {"sev": "P2", "issue": "The copy still says 'o outro 2' twice. The badges make this clear, but the text alone repeats itself.", "fix": "Optional: refer to the badge in the copy ('Então o 2 (3) já teria...') or drop 'outro' ('Então esse 2 já teria...'). Cheap only. It does not block."},
+        {"sev": "P2", "issue": "The open state leaves an empty cream band (~250 px) below the card where the bar was.", "fix": "Optional: none needed. If the card is ever restyled, it can sit in that band. Do not move the board."}
+      ]
+    },
+    "1_mistake_paw_retake": {
+      "verdict": "PASS",
+      "job": "distingue em 1 s pata marcada certa x pata revelada por erro",
+      "evidence": "r4/paw_V4_hard1_dog.png is now a real state, not a duplicate: dark brown paws at r1c3 and r1c8 (marked correctly), light grey sunken paws at r2c2 and r3c2 (revealed by mistakes), on the same orange cell fill. 2 of 3 bones are lost, which matches the 2 mistakes. Dark vs grey reads apart at a glance.",
+      "issues": [
+        {"sev": "P2", "issue": "On orange the grey paw is lower contrast than the dark one. That is intended ('faded'), but it can read as 'ghost/hint' rather than 'mistake' on first sight.", "fix": "Optional: keep it as is. If it is ever tested, a 1 pt inner shadow on the sunken paw would help."}
+      ]
+    }
+  },
+  "p1_list": []
+}
