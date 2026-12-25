@@ -938,10 +938,11 @@
       "bundle_id": "com.gambitstudio.petpuzzle",
       "build": "8",
       "version": "1.0.0",
-      "commit": "6fc1864c38d9adefdd17fd818254cba0a7ae55a4",
+      "commit": "6fc1864",
       "card": "new",
-      "state": "uploading",
-      "channel": "testflight-internal-only"
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "062f39ff-141d-42df-a47e-cf0fee69a423"
     }
   ]
 }
