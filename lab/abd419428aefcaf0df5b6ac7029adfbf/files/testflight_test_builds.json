@@ -916,6 +916,20 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "c0e907ef-310a-418f-bd86-d76cc4f45478"
+    },
+    {
+      "registered_at": "2026-12-25T04:28:48Z",
+      "app_id": "1517929511",
+      "app": "iPhotos Mac",
+      "bundle_id": "joaoflores.IPhotosEditor",
+      "build": "44",
+      "version": "1.0",
+      "commit": "809dc45252b61dc3a9d73d4b2263aa75a07d054e",
+      "card": "new",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "platform": "MAC_OS",
+      "build_id": "4b2e569b-59c5-4e3a-b814-2b8c0f2a5a84"
     }
   ]
 }
