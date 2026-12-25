@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T11:29:43.047912+00:00",
+  "generated": "2026-12-25T11:26:32.151450+00:00",
   "territories": [
     "USA",
     "BRA",
@@ -308,7 +308,7 @@
     },
     {
       "app_id": "6851043859",
-      "name": "Caramelo: Campo Minado",
+      "name": "Campo Minado: Patita",
       "bundle_id": "com.gambitstudio.petpuzzle",
       "subscriptions": [
         {
