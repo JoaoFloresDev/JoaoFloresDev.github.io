@@ -956,6 +956,20 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "38abecf4-0b4b-4256-bab6-7db6cccc459b"
+    },
+    {
+      "registered_at": "2026-12-26T22:15:33Z",
+      "app_id": "6852515589",
+      "app": "PsyDAW",
+      "bundle_id": "com.gambitstudio.psydaw",
+      "build": "2",
+      "version": "1.0",
+      "commit": "23efa686a30686cd2e2723b0ac911e71555b0a19",
+      "card": "new",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "platform": "MAC_OS",
+      "build_id": "76a5958a-a9e2-4d86-a547-d5618f11f6ea"
     }
   ]
 }
