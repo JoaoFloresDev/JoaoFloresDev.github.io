@@ -1,5 +1,17 @@
 [
  {
+  "label": "v3",
+  "m4a": "demo-v3.m4a",
+  "waveform": "waveform-v3.png",
+  "duration": "4:19",
+  "lufs": "-8,4",
+  "tp": "-1,2",
+  "bpm": 140,
+  "key": "Sol# menor",
+  "wav_lufs": "-7,7",
+  "wav_tp": "-1,1"
+ },
+ {
   "label": "v2",
   "m4a": "demo-v2.m4a",
   "waveform": "waveform-v2.png",
