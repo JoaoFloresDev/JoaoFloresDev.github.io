@@ -1,1 +1,20 @@
-[{"label": "v1", "m4a": "demo-v1.m4a", "waveform": "waveform-v1.png", "duration": "6:59", "lufs": "-8,6", "tp": "-1,1"}]
+[
+ {
+  "label": "v2",
+  "m4a": "demo-v2.m4a",
+  "waveform": "waveform-v2.png",
+  "duration": "7:21",
+  "lufs": "-8,8",
+  "tp": "-1,7",
+  "bpm": 140,
+  "key": "Sol# menor"
+ },
+ {
+  "label": "v1",
+  "m4a": "demo-v1.m4a",
+  "waveform": "waveform-v1.png",
+  "duration": "6:59",
+  "lufs": "-8,6",
+  "tp": "-1,1"
+ }
+]
