@@ -984,6 +984,18 @@
       "channel": "testflight-internal-only",
       "platform": "MAC_OS",
       "build_id": "99edbcd0-bb40-44f7-91c2-9b092e9bf9de"
+    },
+    {
+      "registered_at": "2026-12-27T01:55:22Z",
+      "app_id": "6851043859",
+      "app": "Caramelo",
+      "bundle_id": "com.gambitstudio.petpuzzle",
+      "build": "10",
+      "version": "1.0.0",
+      "commit": "08b6a6728a9339a99e5d9e779e4c67084b649cf4",
+      "card": "new",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
