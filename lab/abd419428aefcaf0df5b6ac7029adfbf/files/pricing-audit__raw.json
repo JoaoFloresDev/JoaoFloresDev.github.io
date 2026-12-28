@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T11:22:45.331826+00:00",
+  "generated": "2026-12-28T04:08:36.564423+00:00",
   "territories": [
     "USA",
     "BRA",
@@ -2035,6 +2035,159 @@
           }
         }
       ],
+      "errors": []
+    },
+    {
+      "app_id": "6852515589",
+      "name": "DAW: PsyDAW",
+      "bundle_id": "com.gambitstudio.psydaw",
+      "subscriptions": [
+        {
+          "id": "6852522607",
+          "group": "PsyDAW Pro",
+          "name": "PsyDAW Pro Monthly",
+          "product_id": "com.gambitstudio.psydaw.pro.monthly",
+          "state": "READY_TO_SUBMIT",
+          "period": "ONE_MONTH",
+          "group_level": 2,
+          "prices": {
+            "BRA": {
+              "customer_price": "12.99",
+              "proceeds": "10.66",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "19900.0",
+              "proceeds": "14214.29",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "5.99",
+              "proceeds": "4.28",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "5.99",
+              "proceeds": "4.2",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "4.99",
+              "proceeds": "3.52",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "95.0",
+              "proceeds": "68.43",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "45.0",
+              "proceeds": "32.97",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "7900.0",
+              "proceeds": "6246.51",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "299.99",
+              "proceeds": "207.18",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "4.99",
+              "proceeds": "4.24",
+              "start_date": "",
+              "preserved": false
+            }
+          },
+          "intro_offers": []
+        },
+        {
+          "id": "6852522505",
+          "group": "PsyDAW Pro",
+          "name": "PsyDAW Pro Yearly",
+          "product_id": "com.gambitstudio.psydaw.pro.yearly",
+          "state": "READY_TO_SUBMIT",
+          "period": "ONE_YEAR",
+          "group_level": 1,
+          "prices": {
+            "BRA": {
+              "customer_price": "77.9",
+              "proceeds": "63.9",
+              "start_date": "",
+              "preserved": false
+            },
+            "COL": {
+              "customer_price": "99900.0",
+              "proceeds": "71357.14",
+              "start_date": "",
+              "preserved": false
+            },
+            "DEU": {
+              "customer_price": "34.99",
+              "proceeds": "24.99",
+              "start_date": "",
+              "preserved": false
+            },
+            "ESP": {
+              "customer_price": "34.99",
+              "proceeds": "24.52",
+              "start_date": "",
+              "preserved": false
+            },
+            "GBR": {
+              "customer_price": "29.99",
+              "proceeds": "21.18",
+              "start_date": "",
+              "preserved": false
+            },
+            "IND": {
+              "customer_price": "579.0",
+              "proceeds": "417.08",
+              "start_date": "",
+              "preserved": false
+            },
+            "MEX": {
+              "customer_price": "270.0",
+              "proceeds": "197.84",
+              "start_date": "",
+              "preserved": false
+            },
+            "NGA": {
+              "customer_price": "49900.0",
+              "proceeds": "39455.81",
+              "start_date": "",
+              "preserved": false
+            },
+            "TUR": {
+              "customer_price": "1999.99",
+              "proceeds": "1381.24",
+              "start_date": "",
+              "preserved": false
+            },
+            "USA": {
+              "customer_price": "29.99",
+              "proceeds": "25.49",
+              "start_date": "",
+              "preserved": false
+            }
+          },
+          "intro_offers": []
+        }
+      ],
+      "iaps": [],
       "errors": []
     },
     {
