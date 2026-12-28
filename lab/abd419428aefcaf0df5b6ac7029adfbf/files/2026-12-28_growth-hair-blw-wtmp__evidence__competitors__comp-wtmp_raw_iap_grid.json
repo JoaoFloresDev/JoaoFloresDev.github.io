@@ -1,0 +1,1000 @@
+{
+ "1026601065": {
+  "br": {
+   "iap": [
+    [
+     "Full Version",
+     "R$ 12,90"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "in": {
+   "iap": [
+    [
+     "Full Version",
+     "₹ 199"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "ru": {
+   "iap": [
+    [
+     "Full Version",
+     "199,00 ₽"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "sa": {
+   "iap": [
+    [
+     "Full Version",
+     "SAR 9.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "us": {
+   "iap": [
+    [
+     "Full Version",
+     "$1.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  }
+ },
+ "1282949977": {
+  "br": {
+   "iap": [
+    [
+     "Monthly Subscription",
+     "R$ 38,90"
+    ],
+    [
+     "Weekly Subscription",
+     "R$ 15,90"
+    ],
+    [
+     "New Weekly Subscription",
+     "R$ 39,90"
+    ],
+    [
+     "Pro Yearly",
+     "R$ 299,90"
+    ],
+    [
+     "Yearly Subscription",
+     "R$ 124,90"
+    ],
+    [
+     "Pro Monthly",
+     "R$ 59,90"
+    ],
+    [
+     "Weekly Pro",
+     "R$ 39,90"
+    ],
+    [
+     "Pro Yearly",
+     "R$ 999,90"
+    ],
+    [
+     "Yearly",
+     "R$ 599,90"
+    ],
+    [
+     "Pro Monthly",
+     "R$ 149,90"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "in": {
+   "iap": [
+    [
+     "Yearly Subscription",
+     "₹ 1,389"
+    ],
+    [
+     "Pro Monthly",
+     "₹ 999"
+    ],
+    [
+     "Pro Yearly",
+     "₹ 4,999"
+    ],
+    [
+     "Monthly Subscription",
+     "₹ 819"
+    ],
+    [
+     "Weekly Subscription",
+     "₹ 269"
+    ],
+    [
+     "New Weekly Subscription",
+     "₹ 699"
+    ],
+    [
+     "Yearly",
+     "₹ 9,900"
+    ],
+    [
+     "Pro Yearly",
+     "₹ 19,900"
+    ],
+    [
+     "Weekly Pro",
+     "₹ 699"
+    ],
+    [
+     "Pro Monthly",
+     "₹ 2,999"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "ru": {
+   "iap": [
+    [
+     "Pro Yearly",
+     "4 490,00 ₽"
+    ],
+    [
+     "Pro Monthly",
+     "899,00 ₽"
+    ],
+    [
+     "Yearly Subscription",
+     "3 790,00 ₽"
+    ],
+    [
+     "Weekly Subscription",
+     "269,00 ₽"
+    ],
+    [
+     "Monthly Subscription",
+     "749,00 ₽"
+    ],
+    [
+     "New Weekly Subscription",
+     "599,00 ₽"
+    ],
+    [
+     "Pro Yearly",
+     "17 990,00 ₽"
+    ],
+    [
+     "Weekly Pro",
+     "599,00 ₽"
+    ],
+    [
+     "Pro Monthly",
+     "2 490,00 ₽"
+    ],
+    [
+     "Yearly",
+     "8 990,00 ₽"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "sa": {
+   "iap": [
+    [
+     "Weekly Subscription",
+     "SAR 12.99"
+    ],
+    [
+     "Monthly Subscription",
+     "SAR 39.99"
+    ],
+    [
+     "New Weekly Subscription",
+     "SAR 29.99"
+    ],
+    [
+     "Yearly Subscription",
+     "SAR 135.99"
+    ],
+    [
+     "Pro Yearly",
+     "SAR 199.99"
+    ],
+    [
+     "Weekly Pro",
+     "SAR 29.99"
+    ],
+    [
+     "Pro Monthly",
+     "SAR 39.99"
+    ],
+    [
+     "Pro Yearly",
+     "SAR 899.99"
+    ],
+    [
+     "Yearly",
+     "SAR 399.99"
+    ],
+    [
+     "Pro Monthly",
+     "SAR 129.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "us": {
+   "iap": [
+    [
+     "Weekly Subscription",
+     "$2.99"
+    ],
+    [
+     "New Weekly Subscription",
+     "$6.99"
+    ],
+    [
+     "Monthly Subscription",
+     "$9.99"
+    ],
+    [
+     "Yearly Subscription",
+     "$49.99"
+    ],
+    [
+     "Pro Yearly",
+     "$49.99"
+    ],
+    [
+     "Pro Monthly",
+     "$9.99"
+    ],
+    [
+     "Weekly Pro",
+     "$6.99"
+    ],
+    [
+     "Pro Yearly",
+     "$199.99"
+    ],
+    [
+     "Yearly",
+     "$99.99"
+    ],
+    [
+     "Pro Monthly",
+     "$29.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  }
+ },
+ "1608895705": {
+  "br": {
+   "iap": [
+    [
+     "Quem tocou no meu telefone Pro",
+     "R$ 39,90"
+    ],
+    [
+     "Quem tocou no meu telefone Pro",
+     "R$ 24,90"
+    ],
+    [
+     "WTMP Premium",
+     "R$ 299,90"
+    ],
+    [
+     "WTMP Premium",
+     "R$ 39,90"
+    ],
+    [
+     "WTMP Premium",
+     "R$ 299,90"
+    ],
+    [
+     "WTMP Premium",
+     "R$ 24,90"
+    ],
+    [
+     "WTMP Premium",
+     "R$ 99,90"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "in": {
+   "iap": [
+    [
+     "Who Touched My Phone Premium",
+     "₹ 599"
+    ],
+    [
+     "WTMP Premium",
+     "₹ 599"
+    ],
+    [
+     "WTMP Premium",
+     "₹ 4,999"
+    ],
+    [
+     "Who Touched My Phone Premium",
+     "₹ 469"
+    ],
+    [
+     "WTMP Premium",
+     "₹ 4,999"
+    ],
+    [
+     "WTMP Premium",
+     "₹ 1,499"
+    ],
+    [
+     "WTMP Premium",
+     "₹ 469"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "ru": {
+   "iap": [
+    [
+     "Кто трогал мой телефон премиум",
+     "499,00 ₽"
+    ],
+    [
+     "Кто трогал мой телефон премиум",
+     "449,00 ₽"
+    ],
+    [
+     "WTMP Premium",
+     "4 490,00 ₽"
+    ],
+    [
+     "WTMP Premium",
+     "499,00 ₽"
+    ],
+    [
+     "WTMP Premium",
+     "4 490,00 ₽"
+    ],
+    [
+     "WTMP Premium",
+     "449,00 ₽"
+    ],
+    [
+     "WTMP Premium",
+     "1 290,00 ₽"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "sa": {
+   "iap": [
+    [
+     "Who Touched My Phone Premium",
+     "SAR 24.99"
+    ],
+    [
+     "Who Touched My Phone Premium",
+     "SAR 20.99"
+    ],
+    [
+     "WTMP Premium",
+     "SAR 24.99"
+    ],
+    [
+     "WTMP Premium",
+     "SAR 199.99"
+    ],
+    [
+     "WTMP Premium",
+     "SAR 20.99"
+    ],
+    [
+     "WTMP Premium",
+     "SAR 199.99"
+    ],
+    [
+     "WTMP Premium",
+     "SAR 59.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "us": {
+   "iap": [
+    [
+     "Who Touched My Phone Premium",
+     "$5.99"
+    ],
+    [
+     "Who Touched My Phone Premium",
+     "$4.99"
+    ],
+    [
+     "WTMP Premium",
+     "$5.99"
+    ],
+    [
+     "WTMP Premium",
+     "$49.99"
+    ],
+    [
+     "WTMP Premium",
+     "$49.99"
+    ],
+    [
+     "WTMP Premium",
+     "$4.99"
+    ],
+    [
+     "WTMP Premium",
+     "$14.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  }
+ },
+ "1634363648": {
+  "br": {
+   "iap": [
+    [
+     "WTMP for one week",
+     "R$ 14,90"
+    ],
+    [
+     "WTMP for one month",
+     "R$ 29,90"
+    ],
+    [
+     "WTMP for quarter",
+     "R$ 49,90"
+    ],
+    [
+     "WTMP for one year",
+     "R$ 99,90"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "in": {
+   "iap": [
+    [
+     "WTMP for one week",
+     "₹ 299"
+    ],
+    [
+     "WTMP for one month",
+     "₹ 499"
+    ],
+    [
+     "WTMP for quarter",
+     "₹ 999"
+    ],
+    [
+     "WTMP for one year",
+     "₹ 1,799"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "ru": {
+   "iap": [
+    [
+     "WTMP for one week",
+     "199,00 ₽"
+    ],
+    [
+     "WTMP for one month",
+     "349,00 ₽"
+    ],
+    [
+     "WTMP for quarter",
+     "699,00 ₽"
+    ],
+    [
+     "WTMP for one year",
+     "1 290,00 ₽"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "sa": {
+   "iap": [
+    [
+     "WTMP for one week",
+     "SAR 12.99"
+    ],
+    [
+     "WTMP for one month",
+     "SAR 19.99"
+    ],
+    [
+     "WTMP for quarter",
+     "SAR 39.99"
+    ],
+    [
+     "WTMP for one year",
+     "SAR 79.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "us": {
+   "iap": [
+    [
+     "WTMP for one week",
+     "$2.99"
+    ],
+    [
+     "WTMP for one month",
+     "$4.99"
+    ],
+    [
+     "WTMP for quarter",
+     "$9.99"
+    ],
+    [
+     "WTMP for one year",
+     "$17.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  }
+ },
+ "352009902": {
+  "br": {
+   "iap": [],
+   "contains_ads_flag": false
+  },
+  "in": {
+   "iap": [],
+   "contains_ads_flag": false
+  },
+  "ru": {
+   "iap": [],
+   "contains_ads_flag": false
+  },
+  "sa": {
+   "iap": [],
+   "contains_ads_flag": false
+  },
+  "us": {
+   "iap": [],
+   "contains_ads_flag": false
+  }
+ },
+ "6479210655": {
+  "br": {
+   "iap": [
+    [
+     "Weekly Pro",
+     "R$ 49,90"
+    ],
+    [
+     "Weekly Premium",
+     "R$ 39,90"
+    ],
+    [
+     "Weekly Plus",
+     "R$ 49,90"
+    ],
+    [
+     "Weekly Pro Max",
+     "R$ 59,90"
+    ],
+    [
+     "Yearly Pro",
+     "R$ 249,90"
+    ],
+    [
+     "Yearly Premium",
+     "R$ 129,90"
+    ],
+    [
+     "Monthly Pro",
+     "R$ 99,90"
+    ],
+    [
+     "Monthly Premium",
+     "R$ 59,90"
+    ],
+    [
+     "Find My Phone Premium",
+     "R$ 59,90"
+    ]
+   ],
+   "contains_ads_flag": true
+  },
+  "in": {
+   "iap": [
+    [
+     "Weekly Premium",
+     "₹ 699"
+    ],
+    [
+     "Find My Phone Premium",
+     "₹ 999"
+    ],
+    [
+     "Weekly Plus",
+     "₹ 799"
+    ],
+    [
+     "Weekly Pro Max",
+     "₹ 999"
+    ],
+    [
+     "Yearly Pro",
+     "₹ 3,999"
+    ],
+    [
+     "Yearly Premium",
+     "₹ 1,999"
+    ],
+    [
+     "Monthly Pro",
+     "₹ 1,499"
+    ],
+    [
+     "Monthly Premium",
+     "₹ 999"
+    ],
+    [
+     "Weekly Pro",
+     "₹ 799"
+    ]
+   ],
+   "contains_ads_flag": true
+  },
+  "ru": {
+   "iap": [
+    [
+     "Weekly Pro",
+     "699,00 ₽"
+    ],
+    [
+     "Weekly Premium",
+     "599,00 ₽"
+    ],
+    [
+     "Weekly Plus",
+     "699,00 ₽"
+    ],
+    [
+     "Weekly Pro Max",
+     "799,00 ₽"
+    ],
+    [
+     "Yearly Pro",
+     "3 490,00 ₽"
+    ],
+    [
+     "Yearly Premium",
+     "1 790,00 ₽"
+    ],
+    [
+     "Monthly Pro",
+     "1 290,00 ₽"
+    ],
+    [
+     "Monthly Premium",
+     "899,00 ₽"
+    ],
+    [
+     "Find My Phone Premium",
+     "899,00 ₽"
+    ]
+   ],
+   "contains_ads_flag": true
+  },
+  "sa": {
+   "iap": [
+    [
+     "Weekly Premium",
+     "SAR 29.99"
+    ],
+    [
+     "Weekly Pro",
+     "SAR 34.99"
+    ],
+    [
+     "Find My Phone Premium",
+     "SAR 39.99"
+    ],
+    [
+     "Weekly Plus",
+     "SAR 34.99"
+    ],
+    [
+     "Weekly Pro Max",
+     "SAR 39.99"
+    ],
+    [
+     "Yearly Pro",
+     "SAR 179.99"
+    ],
+    [
+     "Yearly Premium",
+     "SAR 89.99"
+    ],
+    [
+     "Monthly Pro",
+     "SAR 59.99"
+    ],
+    [
+     "Monthly Premium",
+     "SAR 39.99"
+    ]
+   ],
+   "contains_ads_flag": true
+  },
+  "us": {
+   "iap": [
+    [
+     "Weekly Premium",
+     "$6.99"
+    ],
+    [
+     "Weekly Pro",
+     "$7.99"
+    ],
+    [
+     "Find My Phone Premium",
+     "$9.99"
+    ],
+    [
+     "Weekly Plus",
+     "$7.99"
+    ],
+    [
+     "Weekly Pro Max",
+     "$8.99"
+    ],
+    [
+     "Yearly Pro",
+     "$39.99"
+    ],
+    [
+     "Yearly Premium",
+     "$19.99"
+    ],
+    [
+     "Monthly Pro",
+     "$14.99"
+    ],
+    [
+     "Monthly Premium",
+     "$9.99"
+    ]
+   ],
+   "contains_ads_flag": true
+  }
+ },
+ "6502557653": {
+  "br": {
+   "iap": [
+    [
+     "Weekly (3 days trial)",
+     "R$ 19,90"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "in": {
+   "iap": [
+    [
+     "Weekly (3 days trial)",
+     "₹ 299"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "ru": {
+   "iap": [
+    [
+     "Weekly (3 days trial)",
+     "899,00 ₽"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "sa": {
+   "iap": [
+    [
+     "Weekly (3 days trial)",
+     "SAR 39.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "us": {
+   "iap": [
+    [
+     "Weekly (3 days trial)",
+     "$9.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  }
+ },
+ "6566179234": {
+  "br": {
+   "iap": [
+    [
+     "Weekly VIP",
+     "R$ 49,90"
+    ],
+    [
+     "Week Pro",
+     "R$ 49,90"
+    ],
+    [
+     "Monthly VIP",
+     "R$ 39,90"
+    ],
+    [
+     "Yearly VIP",
+     "R$ 199,90"
+    ]
+   ],
+   "contains_ads_flag": true
+  },
+  "in": {
+   "iap": [
+    [
+     "Weekly VIP",
+     "₹ 999"
+    ],
+    [
+     "Week Pro",
+     "₹ 699"
+    ],
+    [
+     "Monthly VIP",
+     "₹ 799"
+    ],
+    [
+     "Yearly VIP",
+     "₹ 2,999"
+    ]
+   ],
+   "contains_ads_flag": true
+  },
+  "ru": {
+   "iap": [
+    [
+     "Weekly VIP",
+     "899,00 ₽"
+    ],
+    [
+     "Week Pro",
+     "599,00 ₽"
+    ],
+    [
+     "Monthly VIP",
+     "699,00 ₽"
+    ],
+    [
+     "Yearly VIP",
+     "2 490,00 ₽"
+    ]
+   ],
+   "contains_ads_flag": true
+  },
+  "sa": {
+   "iap": [
+    [
+     "Weekly VIP",
+     "SAR 39.99"
+    ],
+    [
+     "Week Pro",
+     "SAR 29.99"
+    ],
+    [
+     "Monthly VIP",
+     "SAR 34.99"
+    ],
+    [
+     "Yearly VIP",
+     "SAR 129.99"
+    ]
+   ],
+   "contains_ads_flag": true
+  },
+  "us": {
+   "iap": [
+    [
+     "Weekly VIP",
+     "$9.99"
+    ],
+    [
+     "Monthly VIP",
+     "$7.99"
+    ],
+    [
+     "Yearly VIP",
+     "$29.99"
+    ],
+    [
+     "Week Pro",
+     "$6.99"
+    ]
+   ],
+   "contains_ads_flag": true
+  }
+ },
+ "6793906680": {
+  "br": {
+   "iap": [
+    [
+     "Premium Mensal",
+     "R$ 14,99"
+    ],
+    [
+     "Premium Anual",
+     "R$ 99,99"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "in": {
+   "iap": [
+    [
+     "Premium Monthly",
+     "₹ 100"
+    ],
+    [
+     "Premium Yearly",
+     "₹ 600"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "ru": {
+   "iap": [
+    [
+     "Premium на месяц",
+     "449,00 ₽"
+    ],
+    [
+     "Premium на год",
+     "2 490,00 ₽"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "sa": {
+   "iap": [
+    [
+     "Premium Monthly",
+     "SAR 19.99"
+    ],
+    [
+     "Premium Yearly",
+     "SAR 129.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  },
+  "us": {
+   "iap": [
+    [
+     "Premium Monthly",
+     "$4.99"
+    ],
+    [
+     "Premium Yearly",
+     "$29.99"
+    ]
+   ],
+   "contains_ads_flag": false
+  }
+ }
+}

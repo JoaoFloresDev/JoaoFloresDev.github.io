@@ -1,0 +1,796 @@
+{
+ "Hair": {
+  "ev_30_real": {
+   "feature_used": [
+    9420,
+    580
+   ],
+   "tab_viewed": [
+    4786,
+    413
+   ],
+   "session_start": [
+    2904,
+    664
+   ],
+   "paywall_shown": [
+    1204,
+    457
+   ],
+   "onboarding_step_viewed": [
+    995,
+    488
+   ],
+   "paywall_dismissed": [
+    857,
+    409
+   ],
+   "core_action": [
+    545,
+    170
+   ],
+   "first_open": [
+    500,
+    499
+   ],
+   "premium_gate_hit": [
+    493,
+    94
+   ],
+   "onboarding_completed": [
+    480,
+    478
+   ],
+   "quiz_completed": [
+    328,
+    271
+   ],
+   "review_prompt_requested": [
+    92,
+    91
+   ],
+   "purchase_started": [
+    91,
+    75
+   ],
+   "purchase_abandoned": [
+    80,
+    68
+   ],
+   "paywall_products_failed": [
+    69,
+    22
+   ],
+   "purchase_success": [
+    8,
+    7
+   ]
+  },
+  "ev_30_all": {
+   "feature_used": [
+    9531,
+    628
+   ],
+   "tab_viewed": [
+    4839,
+    452
+   ],
+   "session_start": [
+    3086,
+    840
+   ],
+   "paywall_shown": [
+    1355,
+    600
+   ],
+   "onboarding_step_viewed": [
+    1067,
+    525
+   ],
+   "paywall_dismissed": [
+    908,
+    459
+   ],
+   "first_open": [
+    675,
+    674
+   ],
+   "core_action": [
+    545,
+    170
+   ],
+   "onboarding_completed": [
+    513,
+    511
+   ],
+   "premium_gate_hit": [
+    494,
+    95
+   ],
+   "quiz_completed": [
+    350,
+    293
+   ],
+   "purchase_started": [
+    113,
+    86
+   ],
+   "purchase_abandoned": [
+    102,
+    79
+   ],
+   "review_prompt_requested": [
+    92,
+    91
+   ],
+   "paywall_products_failed": [
+    69,
+    22
+   ],
+   "purchase_success": [
+    8,
+    7
+   ]
+  },
+  "act_30": [
+   [
+    [],
+    [
+     666,
+     500,
+     2883
+    ]
+   ]
+  ],
+  "ev_90_real": {
+   "feature_used": [
+    26245,
+    1509
+   ],
+   "tab_viewed": [
+    13332,
+    1018
+   ],
+   "session_start": [
+    8179,
+    1633
+   ],
+   "onboarding_step_viewed": [
+    3071,
+    1472
+   ],
+   "paywall_shown": [
+    3026,
+    1389
+   ],
+   "paywall_dismissed": [
+    2365,
+    1213
+   ],
+   "core_action": [
+    1796,
+    429
+   ],
+   "first_open": [
+    1499,
+    1498
+   ],
+   "onboarding_completed": [
+    1459,
+    1455
+   ],
+   "premium_gate_hit": [
+    1306,
+    247
+   ],
+   "purchase_started": [
+    353,
+    290
+   ],
+   "quiz_completed": [
+    328,
+    271
+   ],
+   "purchase_abandoned": [
+    306,
+    254
+   ],
+   "review_prompt_requested": [
+    295,
+    292
+   ],
+   "paywall_products_failed": [
+    69,
+    22
+   ],
+   "purchase_success": [
+    36,
+    34
+   ]
+  },
+  "ev_90_all": {
+   "feature_used": [
+    26401,
+    1559
+   ],
+   "tab_viewed": [
+    13433,
+    1059
+   ],
+   "session_start": [
+    8369,
+    1813
+   ],
+   "paywall_shown": [
+    3180,
+    1534
+   ],
+   "onboarding_step_viewed": [
+    3147,
+    1511
+   ],
+   "paywall_dismissed": [
+    2418,
+    1265
+   ],
+   "core_action": [
+    1797,
+    430
+   ],
+   "first_open": [
+    1676,
+    1675
+   ],
+   "onboarding_completed": [
+    1493,
+    1489
+   ],
+   "premium_gate_hit": [
+    1309,
+    249
+   ],
+   "purchase_started": [
+    375,
+    301
+   ],
+   "quiz_completed": [
+    350,
+    293
+   ],
+   "purchase_abandoned": [
+    328,
+    265
+   ],
+   "review_prompt_requested": [
+    296,
+    293
+   ],
+   "paywall_products_failed": [
+    69,
+    22
+   ],
+   "purchase_success": [
+    36,
+    34
+   ]
+  },
+  "act_90": [
+   [
+    [],
+    [
+     1637,
+     1499,
+     8116
+    ]
+   ]
+  ]
+ },
+ "BLW": {
+  "ev_30_real": {
+   "core_action": [
+    1166,
+    118
+   ],
+   "tab_viewed": [
+    1133,
+    244
+   ],
+   "onboarding_step_viewed": [
+    1086,
+    332
+   ],
+   "session_start": [
+    897,
+    426
+   ],
+   "paywall_shown": [
+    408,
+    330
+   ],
+   "feature_used": [
+    340,
+    115
+   ],
+   "first_open": [
+    332,
+    331
+   ],
+   "paywall_dismissed": [
+    313,
+    244
+   ],
+   "onboarding_completed": [
+    248,
+    245
+   ],
+   "purchase_started": [
+    61,
+    49
+   ],
+   "purchase_abandoned": [
+    48,
+    40
+   ],
+   "review_prompt_requested": [
+    31,
+    31
+   ],
+   "purchase_success": [
+    14,
+    13
+   ],
+   "paywall_products_failed": [
+    2,
+    2
+   ]
+  },
+  "ev_30_all": {
+   "core_action": [
+    1166,
+    118
+   ],
+   "tab_viewed": [
+    1133,
+    244
+   ],
+   "onboarding_step_viewed": [
+    1087,
+    333
+   ],
+   "session_start": [
+    911,
+    438
+   ],
+   "paywall_shown": [
+    408,
+    330
+   ],
+   "first_open": [
+    344,
+    343
+   ],
+   "feature_used": [
+    340,
+    115
+   ],
+   "paywall_dismissed": [
+    313,
+    244
+   ],
+   "onboarding_completed": [
+    248,
+    245
+   ],
+   "purchase_started": [
+    61,
+    49
+   ],
+   "purchase_abandoned": [
+    48,
+    40
+   ],
+   "review_prompt_requested": [
+    31,
+    31
+   ],
+   "purchase_success": [
+    14,
+    13
+   ],
+   "paywall_products_failed": [
+    2,
+    2
+   ]
+  },
+  "act_30": [
+   [
+    [],
+    [
+     427,
+     332,
+     894
+    ]
+   ]
+  ],
+  "ev_90_real": {
+   "core_action": [
+    4268,
+    291
+   ],
+   "tab_viewed": [
+    3315,
+    636
+   ],
+   "onboarding_step_viewed": [
+    3054,
+    961
+   ],
+   "session_start": [
+    2912,
+    1103
+   ],
+   "paywall_shown": [
+    1185,
+    959
+   ],
+   "first_open": [
+    974,
+    972
+   ],
+   "paywall_dismissed": [
+    864,
+    676
+   ],
+   "onboarding_completed": [
+    723,
+    716
+   ],
+   "feature_used": [
+    340,
+    115
+   ],
+   "purchase_started": [
+    245,
+    218
+   ],
+   "purchase_abandoned": [
+    167,
+    152
+   ],
+   "purchase_success": [
+    62,
+    61
+   ],
+   "review_prompt_requested": [
+    31,
+    31
+   ],
+   "paywall_products_failed": [
+    2,
+    2
+   ]
+  },
+  "ev_90_all": {
+   "core_action": [
+    4268,
+    291
+   ],
+   "tab_viewed": [
+    3315,
+    636
+   ],
+   "onboarding_step_viewed": [
+    3055,
+    962
+   ],
+   "session_start": [
+    2928,
+    1117
+   ],
+   "paywall_shown": [
+    1185,
+    959
+   ],
+   "first_open": [
+    988,
+    986
+   ],
+   "paywall_dismissed": [
+    864,
+    676
+   ],
+   "onboarding_completed": [
+    723,
+    716
+   ],
+   "feature_used": [
+    340,
+    115
+   ],
+   "purchase_started": [
+    245,
+    218
+   ],
+   "purchase_abandoned": [
+    167,
+    152
+   ],
+   "purchase_success": [
+    62,
+    61
+   ],
+   "review_prompt_requested": [
+    31,
+    31
+   ],
+   "paywall_products_failed": [
+    2,
+    2
+   ]
+  },
+  "act_90": [
+   [
+    [],
+    [
+     1105,
+     974,
+     2924
+    ]
+   ]
+  ]
+ },
+ "WTMP": {
+  "ev_30_real": {
+   "feature_used": [
+    3204,
+    205
+   ],
+   "core_action": [
+    1953,
+    244
+   ],
+   "onboarding_step_viewed": [
+    867,
+    275
+   ],
+   "session_start": [
+    752,
+    316
+   ],
+   "paywall_shown": [
+    354,
+    163
+   ],
+   "paywall_dismissed": [
+    313,
+    148
+   ],
+   "first_open": [
+    275,
+    275
+   ],
+   "onboarding_completed": [
+    271,
+    268
+   ],
+   "premium_gate_hit": [
+    199,
+    88
+   ],
+   "paywall_products_failed": [
+    92,
+    18
+   ],
+   "purchase_started": [
+    63,
+    41
+   ],
+   "purchase_abandoned": [
+    59,
+    37
+   ],
+   "purchase_success": [
+    3,
+    3
+   ],
+   "review_prompt_requested": [
+    2,
+    2
+   ]
+  },
+  "ev_30_all": {
+   "feature_used": [
+    3206,
+    206
+   ],
+   "core_action": [
+    1954,
+    245
+   ],
+   "onboarding_step_viewed": [
+    1105,
+    353
+   ],
+   "session_start": [
+    833,
+    395
+   ],
+   "paywall_shown": [
+    412,
+    220
+   ],
+   "first_open": [
+    367,
+    367
+   ],
+   "onboarding_completed": [
+    328,
+    325
+   ],
+   "paywall_dismissed": [
+    316,
+    151
+   ],
+   "premium_gate_hit": [
+    201,
+    90
+   ],
+   "paywall_products_failed": [
+    95,
+    19
+   ],
+   "purchase_started": [
+    74,
+    47
+   ],
+   "purchase_abandoned": [
+    68,
+    42
+   ],
+   "purchase_success": [
+    4,
+    4
+   ],
+   "review_prompt_requested": [
+    2,
+    2
+   ]
+  },
+  "act_30": [
+   [
+    [],
+    [
+     320,
+     275,
+     756
+    ]
+   ]
+  ],
+  "ev_90_real": {
+   "core_action": [
+    4391,
+    544
+   ],
+   "feature_used": [
+    3531,
+    309
+   ],
+   "onboarding_step_viewed": [
+    1917,
+    626
+   ],
+   "session_start": [
+    1673,
+    647
+   ],
+   "onboarding_completed": [
+    709,
+    612
+   ],
+   "first_open": [
+    628,
+    627
+   ],
+   "paywall_shown": [
+    354,
+    163
+   ],
+   "paywall_dismissed": [
+    313,
+    148
+   ],
+   "premium_gate_hit": [
+    199,
+    88
+   ],
+   "paywall_products_failed": [
+    92,
+    18
+   ],
+   "purchase_started": [
+    63,
+    41
+   ],
+   "purchase_abandoned": [
+    59,
+    37
+   ],
+   "purchase_success": [
+    3,
+    3
+   ],
+   "review_prompt_requested": [
+    2,
+    2
+   ]
+  },
+  "ev_90_all": {
+   "core_action": [
+    4392,
+    545
+   ],
+   "feature_used": [
+    3533,
+    310
+   ],
+   "onboarding_step_viewed": [
+    2155,
+    704
+   ],
+   "session_start": [
+    1754,
+    726
+   ],
+   "onboarding_completed": [
+    766,
+    669
+   ],
+   "first_open": [
+    720,
+    719
+   ],
+   "paywall_shown": [
+    412,
+    220
+   ],
+   "paywall_dismissed": [
+    316,
+    151
+   ],
+   "premium_gate_hit": [
+    201,
+    90
+   ],
+   "paywall_products_failed": [
+    95,
+    19
+   ],
+   "purchase_started": [
+    74,
+    47
+   ],
+   "purchase_abandoned": [
+    68,
+    42
+   ],
+   "purchase_success": [
+    4,
+    4
+   ],
+   "review_prompt_requested": [
+    2,
+    2
+   ]
+  },
+  "act_90": [
+   [
+    [],
+    [
+     655,
+     628,
+     1679
+    ]
+   ]
+  ]
+ }
+}

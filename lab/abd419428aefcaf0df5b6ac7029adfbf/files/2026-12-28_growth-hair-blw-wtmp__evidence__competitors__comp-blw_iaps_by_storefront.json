@@ -1,0 +1,838 @@
+{
+ "1564189151_us": {
+  "status": 200,
+  "title": "‎Solid Starts: Baby First Foods App - App Store",
+  "iaps": [
+   [
+    "Tracker",
+    "$19.99"
+   ],
+   [
+    "Yearly Subscription",
+    "$99.99"
+   ],
+   [
+    "Compass Yearly",
+    "$99.99"
+   ],
+   [
+    "Compass",
+    "$19.99"
+   ],
+   [
+    "Unlimited Monthly",
+    "$19.99"
+   ],
+   [
+    "Unlimited Yearly",
+    "$99.99"
+   ],
+   [
+    "Unlimited Yearly",
+    "$99.99"
+   ],
+   [
+    "Unlimited Monthly",
+    "$19.99"
+   ],
+   [
+    "Seasonal Premium Yearly",
+    "$99.99"
+   ],
+   [
+    " Unlimited Monthly",
+    "$19.99"
+   ]
+  ]
+ },
+ "1564189151_br": {
+  "status": 200,
+  "title": "‎App Solid Starts: Baby First Foods – App Store",
+  "iaps": [
+   [
+    "Compass Yearly",
+    "R$ 499,90"
+   ],
+   [
+    "Tracker",
+    "R$ 99,90"
+   ],
+   [
+    "Compass",
+    "R$ 99,90"
+   ],
+   [
+    "Yearly Subscription",
+    "R$ 499,90"
+   ],
+   [
+    "Unlimited Yearly",
+    "R$ 599,90"
+   ],
+   [
+    "Unlimited Monthly",
+    "R$ 129,90"
+   ],
+   [
+    "Unlimited Yearly",
+    "R$ 599,90"
+   ],
+   [
+    "Unlimited Monthly",
+    "R$ 129,90"
+   ],
+   [
+    "Anniversary Compass Yearly",
+    "R$ 599,90"
+   ],
+   [
+    "Premium Plans",
+    "R$ 499,90"
+   ]
+  ]
+ },
+ "1564189151_es": {
+  "status": 200,
+  "title": "‎App Solid Starts: Baby First Foods - App Store",
+  "iaps": [
+   [
+    "Tracker",
+    "22,99 €"
+   ],
+   [
+    "Compass Yearly",
+    "99,99 €"
+   ],
+   [
+    "Yearly Subscription",
+    "99,99 €"
+   ],
+   [
+    "Compass",
+    "22,99 €"
+   ],
+   [
+    "Unlimited Yearly",
+    "99,99 €"
+   ],
+   [
+    "Unlimited Monthly",
+    "22,99 €"
+   ],
+   [
+    "Unlimited Yearly",
+    "99,99 €"
+   ],
+   [
+    "Unlimited Monthly",
+    "22,99 €"
+   ],
+   [
+    "Anniversary Compass Yearly",
+    "99,99 €"
+   ],
+   [
+    "Premium Plans",
+    "99,99 €"
+   ]
+  ]
+ },
+ "1564189151_mx": {
+  "status": 200,
+  "title": "‎App Solid Starts: Primeras comidas - App Store",
+  "iaps": [
+   [
+    "Tracker",
+    "$399.00"
+   ],
+   [
+    "Compass",
+    "$399.00"
+   ],
+   [
+    "Compass Yearly",
+    "$879.00"
+   ],
+   [
+    "Yearly Subscription",
+    "$879.00"
+   ],
+   [
+    "Unlimited Yearly",
+    "$879.00"
+   ],
+   [
+    "Unlimited Monthly",
+    "$399.00"
+   ],
+   [
+    "Unlimited Yearly",
+    "$879.00"
+   ],
+   [
+    "Unlimited Monthly",
+    "$399.00"
+   ],
+   [
+    "Unlimited Yearly",
+    "$999.00"
+   ],
+   [
+    "Unlimited Yearly",
+    "$879.00"
+   ]
+  ]
+ },
+ "1478347645_br": {
+  "status": 200,
+  "title": "‎App BLW Brasil - Alimentação bebês – App Store",
+  "iaps": [
+   [
+    "Mensal - antigo",
+    "R$ 9,90"
+   ],
+   [
+    "Plano mensal",
+    "R$ 10,90"
+   ],
+   [
+    "Anual - antigo",
+    "R$ 69,90"
+   ],
+   [
+    "Plano anual",
+    "R$ 79,90"
+   ],
+   [
+    "Plano Semestral",
+    "R$ 65,00"
+   ],
+   [
+    "Plano anual Promo - antigo",
+    "R$ 41,90"
+   ],
+   [
+    "Plano anual promo",
+    "R$ 49,90"
+   ],
+   [
+    "Chat Nutri",
+    "R$ 129,90"
+   ]
+  ]
+ },
+ "1478347645_us": {
+  "status": 200,
+  "title": "‎BLW Brasil Alimentação Bebês App - App Store",
+  "iaps": [
+   [
+    "Mensal - antigo",
+    "$2.99"
+   ],
+   [
+    "Anual - antigo",
+    "$16.99"
+   ],
+   [
+    "Plano mensal",
+    "$1.99"
+   ],
+   [
+    "Plano anual",
+    "$12.99"
+   ],
+   [
+    "Plano Semestral",
+    "$9.99"
+   ],
+   [
+    "Plano anual Promo - antigo",
+    "$7.99"
+   ],
+   [
+    "Chat Nutri",
+    "$24.99"
+   ],
+   [
+    "Plano anual promo",
+    "$7.99"
+   ]
+  ]
+ },
+ "1478347645_mx": {
+  "status": 200,
+  "title": "‎App BLW Brasil - Alimentação bebês - App Store",
+  "iaps": [
+   [
+    "Mensal - antigo",
+    "$49.00"
+   ],
+   [
+    "Anual - antigo",
+    "$339.00"
+   ],
+   [
+    "Plano mensal",
+    "$39.00"
+   ],
+   [
+    "Plano anual",
+    "$299.00"
+   ],
+   [
+    "Plano anual Promo - antigo",
+    "$185.00"
+   ],
+   [
+    "Plano Semestral",
+    "$199.00"
+   ],
+   [
+    "Plano anual promo",
+    "$179.00"
+   ],
+   [
+    "Chat Nutri",
+    "$499.00"
+   ]
+  ]
+ },
+ "1540196240_us": {
+  "status": 200,
+  "title": "‎BLW Meals: Starting Solids App - App Store",
+  "iaps": [
+   [
+    "Monthly plan",
+    "$4.99"
+   ],
+   [
+    "Annual plan",
+    "$34.99"
+   ],
+   [
+    "6-month plan",
+    "$29.00"
+   ],
+   [
+    "Annual subscription 40% OFF",
+    "$20.99"
+   ],
+   [
+    "Monthly plan",
+    "$9.99"
+   ],
+   [
+    "Annual Plan",
+    "$49.99"
+   ]
+  ]
+ },
+ "1540196240_br": {
+  "status": 200,
+  "title": "‎App BLW Meals: Starting Solids – App Store",
+  "iaps": [
+   [
+    "Monthly plan",
+    "R$ 9,90"
+   ],
+   [
+    "Annual plan",
+    "R$ 69,90"
+   ],
+   [
+    "6-month plan",
+    "R$ 199,90"
+   ],
+   [
+    "Annual subscription 40% OFF",
+    "R$ 41,90"
+   ],
+   [
+    "Monthly plan",
+    "R$ 59,90"
+   ],
+   [
+    "Annual Plan",
+    "R$ 299,90"
+   ]
+  ]
+ },
+ "1497047085_es": {
+  "status": 200,
+  "title": "‎App BLW Ideas - Recetas para bebé - App Store",
+  "iaps": [
+   [
+    "Plan Mensual",
+    "3,99 €"
+   ],
+   [
+    "Plan Anual",
+    "29,99 €"
+   ],
+   [
+    "Promo",
+    "17,99 €"
+   ],
+   [
+    "6 meses app completo",
+    "23,00 €"
+   ]
+  ]
+ },
+ "1497047085_mx": {
+  "status": 200,
+  "title": "‎App BLW Ideas - Recetas para bebé - App Store",
+  "iaps": [
+   [
+    "Plan Mensual",
+    "$29.00"
+   ],
+   [
+    "Plan Anual",
+    "$209.00"
+   ],
+   [
+    "Promo",
+    "$125.00"
+   ],
+   [
+    "6 meses app completo",
+    "$200.00"
+   ]
+  ]
+ },
+ "1497047085_us": {
+  "status": 200,
+  "title": "‎BLW Ideas - Recetas para bebé App - App Store",
+  "iaps": [
+   [
+    "Plan Mensual",
+    "$3.99"
+   ],
+   [
+    "Plan Anual",
+    "$27.99"
+   ],
+   [
+    "Promo",
+    "$17.49"
+   ],
+   [
+    "6 meses app completo",
+    "$19.00"
+   ]
+  ]
+ },
+ "1669762026_us": {
+  "status": 200,
+  "title": "‎Baby Led Weaning App - BLW App - App Store",
+  "iaps": [
+   [
+    "Premium One-Time Purchase",
+    "$39.99"
+   ],
+   [
+    "BLW Premium - Monthly Offer",
+    "$12.99"
+   ],
+   [
+    "BLW Premium - Weekly Offer",
+    "$4.99"
+   ],
+   [
+    "Premium One-Time Purchase",
+    "$29.99"
+   ],
+   [
+    "BLW Premium - Yearly Offer",
+    "$34.99"
+   ],
+   [
+    "BLW Premium Plus (Year)",
+    "$24.99"
+   ],
+   [
+    "BLW Premium - Quarterly Offer",
+    "$19.99"
+   ],
+   [
+    "BLW Premium Plus (Week)",
+    "$5.99"
+   ],
+   [
+    "BLW Premium Plus (Year)",
+    "$34.99"
+   ],
+   [
+    "BLW Premium Plus (Quarter)",
+    "$19.99"
+   ]
+  ]
+ },
+ "1669762026_es": {
+  "status": 200,
+  "title": "‎App BLW recetas y ideas para bebes - App Store",
+  "iaps": [
+   [
+    "BLW Premium: oferta mensual",
+    "7,99 €"
+   ],
+   [
+    "BLW Premium: oferta trimestral",
+    "9,99 €"
+   ],
+   [
+    "Premium One-Time Purchase",
+    "44,99 €"
+   ],
+   [
+    "BLW Premium Plus (año)",
+    "29,99 €"
+   ],
+   [
+    "Premium One-Time Purchase",
+    "14,99 €"
+   ],
+   [
+    "BLW Premium Plus (trimestre)",
+    "9,99 €"
+   ],
+   [
+    "BLW Premium Plus (semana)",
+    "2,99 €"
+   ],
+   [
+    "BLW Premium Plus (año)",
+    "22,99 €"
+   ],
+   [
+    "BLW Premium: oferta anual",
+    "22,99 €"
+   ],
+   [
+    "BLW Premium: oferta de 6 meses",
+    "22,99 €"
+   ]
+  ]
+ },
+ "1669762026_br": {
+  "status": 200,
+  "title": "‎App BLW Introdução Alimentar Bebê – App Store",
+  "iaps": [
+   [
+    "Premium One-Time Purchase",
+    "R$ 249,90"
+   ],
+   [
+    "Premium – Oferta especial",
+    "R$ 70,90"
+   ],
+   [
+    "BLW Premium Plus (Ano)",
+    "R$ 129,90"
+   ],
+   [
+    "BLW Premium Plus (Trimestre)",
+    "R$ 49,90"
+   ],
+   [
+    "BLW Premium Plus (Ano)",
+    "R$ 99,90"
+   ],
+   [
+    "BLW Premium Plus (Semana)",
+    "R$ 14,90"
+   ],
+   [
+    "BLW Premium - Oferta 6 Meses",
+    "R$ 99,90"
+   ],
+   [
+    "BLW Premium - Oferta Bimestral",
+    "R$ 79,90"
+   ],
+   [
+    "Premium One-Time Purchase",
+    "R$ 99,90"
+   ],
+   [
+    "BLW Premium - Trimestral",
+    "R$ 49,90"
+   ]
+  ]
+ },
+ "6482291314_us": {
+  "status": 200,
+  "title": "‎Starting Solids: BLW & Purees App - App Store",
+  "iaps": [
+   [
+    "Annual Subscription",
+    "$29.99"
+   ],
+   [
+    "Starting Solids Premium",
+    "$39.99"
+   ],
+   [
+    "Monthly Subscription",
+    "$7.99"
+   ],
+   [
+    "Welcome Offer",
+    "$49.99"
+   ],
+   [
+    "Annual Subscription",
+    "$59.99"
+   ],
+   [
+    "Monthly Subscription",
+    "$9.99"
+   ]
+  ]
+ },
+ "6482291314_br": {
+  "status": 200,
+  "title": "‎App Introdução Alimentar: BLW Bebê – App Store",
+  "iaps": [
+   [
+    "Monthly Subscription",
+    "R$ 39,90"
+   ],
+   [
+    "Annual Subscription",
+    "R$ 149,90"
+   ],
+   [
+    "Welcome Offer",
+    "R$ 299,90"
+   ],
+   [
+    "Starting Solids Premium",
+    "R$ 199,90"
+   ],
+   [
+    "Monthly Subscription",
+    "R$ 49,90"
+   ],
+   [
+    "Annual Subscription",
+    "R$ 299,90"
+   ]
+  ]
+ },
+ "6482291314_es": {
+  "status": 200,
+  "title": "‎App Alimentación bebé: BLW y purés - App Store",
+  "iaps": [
+   [
+    "Annual Subscription",
+    "34,99 €"
+   ],
+   [
+    "Monthly Subscription",
+    "8,99 €"
+   ],
+   [
+    "Starting Solids Premium",
+    "44,99 €"
+   ],
+   [
+    "Welcome Offer",
+    "59,99 €"
+   ],
+   [
+    "Monthly Subscription",
+    "9,99 €"
+   ],
+   [
+    "Annual Subscription",
+    "69,99 €"
+   ]
+  ]
+ },
+ "6477230784_us": {
+  "status": 200,
+  "title": "‎101 before one App - App Store",
+  "iaps": [
+   [
+    "One Time Purchase Plan",
+    "$89.99"
+   ],
+   [
+    "Annual Plan",
+    "$59.99"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$79.99"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$49.99"
+   ],
+   [
+    "Annual Plan",
+    "$49.99"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$99.99"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$79.99"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$59.99"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$40.99"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$89.99"
+   ]
+  ]
+ },
+ "6477230784_mx": {
+  "status": 200,
+  "title": "‎App 101 before one - App Store",
+  "iaps": [
+   [
+    "One Time Purchase Plan",
+    "$1,999.00"
+   ],
+   [
+    "Annual Plan",
+    "$1,299.00"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$1,999.00"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$999.00"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$19.00"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$1,999.00"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$2,999.00"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$999.00"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$4,999.00"
+   ],
+   [
+    "One Time Purchase Plan",
+    "$1,799.00"
+   ]
+  ]
+ },
+ "1169136078_us": {
+  "status": 200,
+  "title": "‎Huckleberry: Baby Tracker App - App Store",
+  "iaps": [
+   [
+    "Huckleberry Premium",
+    "$14.99"
+   ],
+   [
+    "Huckleberry Plus",
+    "$11.99"
+   ],
+   [
+    "Huckleberry Plus",
+    "$68.99"
+   ],
+   [
+    "Huckleberry Premium",
+    "$119.99"
+   ],
+   [
+    "Huckleberry Premium",
+    "$119.99"
+   ],
+   [
+    "Huckleberry Plus",
+    "$68.99"
+   ],
+   [
+    "Huckleberry Plus",
+    "$11.99"
+   ],
+   [
+    "Expedited Service",
+    "$19.99"
+   ],
+   [
+    "Sleep Improvement Plan",
+    "$49.99"
+   ],
+   [
+    "Huckleberry Premium",
+    "$14.99"
+   ]
+  ]
+ },
+ "1169136078_br": {
+  "status": 200,
+  "title": "‎App Huckleberry: Sono do Bebê – App Store",
+  "iaps": [
+   [
+    "Huckleberry Premium",
+    "R$ 99,90"
+   ],
+   [
+    "Huckleberry Premium",
+    "R$ 799,90"
+   ],
+   [
+    "Huckleberry Plus",
+    "R$ 46,90"
+   ],
+   [
+    "Huckleberry Plus",
+    "R$ 269,90"
+   ],
+   [
+    "Huckleberry Premium",
+    "R$ 799,90"
+   ],
+   [
+    "Huckleberry Plus",
+    "R$ 269,90"
+   ],
+   [
+    "Huckleberry Plus",
+    "R$ 299,90"
+   ],
+   [
+    "Huckleberry Plus",
+    "R$ 59,90"
+   ],
+   [
+    "Huckleberry Premium",
+    "R$ 599,90"
+   ],
+   [
+    "Huckleberry Premium",
+    "R$ 79,90"
+   ]
+  ]
+ }
+}

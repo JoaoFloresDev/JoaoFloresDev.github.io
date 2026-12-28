@@ -1,0 +1,183 @@
+{
+ "6566179234": {
+  "name": "DontTouch:Antitheft",
+  "stores": [
+   "us"
+  ],
+  "n": 100,
+  "neg_n": 34,
+  "pos_n": 66,
+  "neg": {
+   "ads": 8,
+   "pay/price/paywall": 1,
+   "does not work/fake/scam": 14,
+   "photo missing/broken": 0,
+   "must stay open/bypass/exit": 5,
+   "false trigger/too loud/quiet": 3,
+   "passcode/pin trouble": 6,
+   "cancel/support/refund": 0
+  },
+  "pos": {
+   "keeps family/friends off": 12,
+   "it works/alarm fires": 8,
+   "loud alarm/sound": 5,
+   "fun/prank/game": 12,
+   "protect/safe/theft": 8,
+   "photo of intruder": 0,
+   "finds phone (clap)": 1,
+   "easy": 0
+  }
+ },
+ "1282949977": {
+  "name": "MobileSecurity",
+  "stores": [
+   "us"
+  ],
+  "n": 100,
+  "neg_n": 28,
+  "pos_n": 72,
+  "neg": {
+   "ads": 1,
+   "pay/price/paywall": 11,
+   "does not work/fake/scam": 5,
+   "photo missing/broken": 0,
+   "must stay open/bypass/exit": 1,
+   "false trigger/too loud/quiet": 0,
+   "passcode/pin trouble": 0,
+   "cancel/support/refund": 6
+  },
+  "pos": {
+   "keeps family/friends off": 1,
+   "it works/alarm fires": 1,
+   "loud alarm/sound": 0,
+   "fun/prank/game": 4,
+   "protect/safe/theft": 14,
+   "photo of intruder": 0,
+   "finds phone (clap)": 0,
+   "easy": 5
+  }
+ },
+ "1634363648": {
+  "name": "WTMP-WhoUnlocked",
+  "stores": [
+   "us",
+   "sa",
+   "in",
+   "br",
+   "ru"
+  ],
+  "n": 68,
+  "neg_n": 46,
+  "pos_n": 22,
+  "neg": {
+   "ads": 6,
+   "pay/price/paywall": 22,
+   "does not work/fake/scam": 14,
+   "photo missing/broken": 8,
+   "must stay open/bypass/exit": 2,
+   "false trigger/too loud/quiet": 2,
+   "passcode/pin trouble": 3,
+   "cancel/support/refund": 0
+  },
+  "pos": {
+   "keeps family/friends off": 0,
+   "it works/alarm fires": 0,
+   "loud alarm/sound": 0,
+   "fun/prank/game": 0,
+   "protect/safe/theft": 1,
+   "photo of intruder": 1,
+   "finds phone (clap)": 2,
+   "easy": 0
+  }
+ },
+ "6502557653": {
+  "name": "DontTouch:Alarm DANA",
+  "stores": [
+   "us"
+  ],
+  "n": 22,
+  "neg_n": 14,
+  "pos_n": 8,
+  "neg": {
+   "ads": 0,
+   "pay/price/paywall": 7,
+   "does not work/fake/scam": 5,
+   "photo missing/broken": 1,
+   "must stay open/bypass/exit": 0,
+   "false trigger/too loud/quiet": 4,
+   "passcode/pin trouble": 0,
+   "cancel/support/refund": 0
+  },
+  "pos": {
+   "keeps family/friends off": 0,
+   "it works/alarm fires": 1,
+   "loud alarm/sound": 0,
+   "fun/prank/game": 0,
+   "protect/safe/theft": 0,
+   "photo of intruder": 0,
+   "finds phone (clap)": 0,
+   "easy": 0
+  }
+ },
+ "1608895705": {
+  "name": "WTMP+ DreamTeam",
+  "stores": [
+   "us",
+   "br",
+   "ru",
+   "sa"
+  ],
+  "n": 69,
+  "neg_n": 48,
+  "pos_n": 21,
+  "neg": {
+   "ads": 1,
+   "pay/price/paywall": 15,
+   "does not work/fake/scam": 21,
+   "photo missing/broken": 10,
+   "must stay open/bypass/exit": 12,
+   "false trigger/too loud/quiet": 2,
+   "passcode/pin trouble": 4,
+   "cancel/support/refund": 8
+  },
+  "pos": {
+   "keeps family/friends off": 0,
+   "it works/alarm fires": 3,
+   "loud alarm/sound": 1,
+   "fun/prank/game": 1,
+   "protect/safe/theft": 0,
+   "photo of intruder": 3,
+   "finds phone (clap)": 1,
+   "easy": 0
+  }
+ },
+ "6479210655": {
+  "name": "ClapRing",
+  "stores": [
+   "us"
+  ],
+  "n": 100,
+  "neg_n": 40,
+  "pos_n": 60,
+  "neg": {
+   "ads": 11,
+   "pay/price/paywall": 8,
+   "does not work/fake/scam": 17,
+   "photo missing/broken": 0,
+   "must stay open/bypass/exit": 1,
+   "false trigger/too loud/quiet": 1,
+   "passcode/pin trouble": 0,
+   "cancel/support/refund": 0
+  },
+  "pos": {
+   "keeps family/friends off": 2,
+   "it works/alarm fires": 9,
+   "loud alarm/sound": 3,
+   "fun/prank/game": 7,
+   "protect/safe/theft": 2,
+   "photo of intruder": 0,
+   "finds phone (clap)": 10,
+   "easy": 1
+  }
+ }
+}

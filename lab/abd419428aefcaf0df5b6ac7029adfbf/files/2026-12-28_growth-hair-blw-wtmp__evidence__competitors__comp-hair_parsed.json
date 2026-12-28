@@ -1,0 +1,4531 @@
+{
+ "1208584232_br": {
+  "name": "Meu Cronograma Capilar",
+  "n": 77556,
+  "avg": 4.84,
+  "price": "Grátis",
+  "ver": "20.2612.1913",
+  "released": "2017-03-01",
+  "updated": "2026-12-20",
+  "genre": "Lifestyle",
+  "desc": "O Meu Cronograma Capilar cria e gerencia um cronograma capilar especialmente feito para o seu cabelo, baseado em um quiz com perguntas e testes para verificar o estado atual de seu cabelo.\n\nBaseado em suas respostas, um cronograma com etapas de hidratação, nutrição e recuperação será criado para que você possa deixar seu cabelo perfeito.\n\nO programa Premium é uma assinatura mensal auto-renovável e cancelável a qualquer momento que remove as propagandas do aplicativo.\n\nTermos de uso: http://meucronogramacapilar.code.art.br/Terms.html",
+  "iaps": [
+   [
+    "Remove propagandas",
+    "R$ 2,90"
+   ],
+   [
+    "Mensalidade",
+    "R$ 0,90"
+   ]
+  ],
+  "page_bytes": 633952,
+  "subtitle": "A app para cuidados capilares",
+  "reviews": [
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Ajuda demais",
+    "d": "2026-12-25",
+    "v": "20.2612.1913"
+   },
+   {
+    "r": 1,
+    "t": "Péssimooooo",
+    "c": "Me bloquearam só pq falei a verdade! Aplicativo lixo, não vale nem a memória do celular",
+    "d": "2026-12-23",
+    "v": "20.2612.1913"
+   },
+   {
+    "r": 5,
+    "t": "O app é bom, mas a gente perde ponto mto rápido!",
+    "c": "Com relação ao horário, eu não lavo meu cabelo no mesmo horário sempre, aí se eu atrasar, perco ponto, que ódio",
+    "d": "2026-12-13",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 3,
+    "t": "anúncios demais",
+    "c": "muitos anúncios quase impossível de mexer",
+    "d": "2026-12-03",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 3,
+    "t": "Minha opinião",
+    "c": "Eu gostei muito desse app mais eu dei 3✨ porque eu n ão consigo girar a roleta vcs pessoas pode me dizer o porque?por gentileza?",
+    "d": "2026-11-20",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 5,
+    "t": "✅",
+    "c": "gostei, muito bom. meu cabelo melhorou bastante",
+    "d": "2026-11-16",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 4,
+    "t": "MUITO LEGAL",
+    "c": "Eu achei muito top ! Recomendo,mas nunca consegui rodar a roleta para ganhar um prêmio e eu quero muito ganhar um prêmio vcs,pessoas que trabalham no “Meu cronograma capilar “\nMe ajudem por favor eu queria rolar a roleta eu quero que me respondam por obséquio.E é só isso que me incomoda quero que vocês,pessoas me respondam",
+    "d": "2026-11-15",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom!!",
+    "c": "Me ajuda a ter controle do meu cronograma e a me programar melhor",
+    "d": "2026-11-15",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 5,
+    "t": ".",
+    "c": "Gosto muito desse app, ele me ajuda a lembrar certinho meus dias de lavagem e cuidados, muito bom!",
+    "d": "2026-11-13",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 5,
+    "t": "Perfeito",
+    "c": "Muito bom. Uso a anos e sempre indico pra todo mundo. Bem legal e fácil. E ainda tem várias dicas maravilhosas.",
+    "d": "2026-11-12",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 2,
+    "t": "nao gostei",
+    "c": "é bem interessante, mas tem muito anuncio. e eu queria um app que eu pudesse apenas organizar minha rotina. ele tem mais funcoes e  achei bem poluido. sem falar na quantidade de anuncios. desinstalei",
+    "d": "2026-11-06",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 5,
+    "t": "bom",
+    "c": "Eu acho que se você não consegue fazer o cronograma em um dia, pode ter a opção de cancelar e daí você tem que fazer alguma coisa em dobro pra retribuir o que você não fez, porque eu acho que assim vai ajudar bastante o cronograma né",
+    "d": "2026-11-02",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 5,
+    "t": "Gosto!",
+    "c": "Uso sempre que meu cabelo precisa de uma atenção. Para não se perder e ofertar um cuidado melhor para o cabelo esse aplicativo é ideal!",
+    "d": "2026-10-20",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "App perfeito ✅❤️",
+    "d": "2026-10-13",
+    "v": "20.2609.3009"
+   },
+   {
+    "r": 5,
+    "t": "Eu amo",
+    "c": "Me ajuda mt!",
+    "d": "2026-09-29",
+    "v": "20.2608.3021"
+   },
+   {
+    "r": 5,
+    "t": "Ameiiii",
+    "c": "1000",
+    "d": "2026-09-21",
+    "v": "20.2608.3021"
+   },
+   {
+    "r": 5,
+    "t": "Maravilhoso",
+    "c": "Perfeito",
+    "d": "2026-08-30",
+    "v": "20.2607.2720"
+   },
+   {
+    "r": 4,
+    "t": "Dica de melhoria",
+    "c": "A cada cronograma terminado, na hr de fazer outro cronograma, deveria ter umas opções de “oque vc viu que mudou no seu cabelo” por exemplo “fios mais macios”, “menos queda”, “mais alinhado” e coisas do tipo, para ter total ciência de como o cabelo está, não só as partes ruins. Mas o aplicativo é muito bom, recomendo mt.",
+    "d": "2026-08-29",
+    "v": "20.2607.2720"
+   },
+   {
+    "r": 1,
+    "t": "Muitos problemas",
+    "c": "Não consigo nem entrar na minha conta, fica autenticando eternamente",
+    "d": "2026-08-22",
+    "v": "20.2607.2720"
+   },
+   {
+    "r": 5,
+    "t": "Cronograma",
+    "c": "Ótima",
+    "d": "2026-08-22",
+    "v": "20.2607.2720"
+   },
+   {
+    "r": 4,
+    "t": "Mais ou menos.",
+    "c": "é muito bom o cronograma em si, mais. Pedem músicas coisas que as pessoas as vezes não tem em casa \" mais é só comprar\" mais é caro essas coisas! Acho que deviam avaliar melhor os. Produtos que pedem",
+    "d": "2026-08-12",
+    "v": "20.2607.2720"
+   },
+   {
+    "r": 5,
+    "t": "Ensinando a eleva a auto estima",
+    "c": "Amo a mas d anos q uso",
+    "d": "2026-08-09",
+    "v": "20.2607.2720"
+   },
+   {
+    "r": 1,
+    "t": "Circo",
+    "c": "O aplicativo era perfeito, não tinha esse horror de anúncios e quando a gente ia procurar as receitas para fazer os passos do cronograma era bem simples e explicativo. Agora parece que é um adolescente de 15 anos fazendo live no TikTok. Eu sempre recomendei o app para amigos e familiares mas agora virou um circo.",
+    "d": "2026-08-06",
+    "v": "20.2607.2720"
+   },
+   {
+    "r": 3,
+    "t": "Ultrapassado",
+    "c": "Utilizo a anos, já paguei premium e não me arrependo! Mas atualmente o visual e os cronogramas estão sempre os mesmos, está com um design ultrapassado que me dá um certo desânimo. Acredito que possa melhorar.",
+    "d": "2026-08-03",
+    "v": "20.2607.2720"
+   },
+   {
+    "r": 2,
+    "t": "Muuuuitos anúncios. Não dá pra usar o app às vezes de tantos anúncios que tem. Péssimo.",
+    "c": "Péssimo",
+    "d": "2026-08-03",
+    "v": "20.2607.2720"
+   },
+   {
+    "r": 5,
+    "t": "Muito útil e bom",
+    "c": "Me ajuda muito a cuidar do meu cabelo, meu cabelo melhorou muito com isso",
+    "d": "2026-07-26",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 2,
+    "t": "Reclamação",
+    "c": "N consigo nem logar no app, eu usava antigamente e gostava. Tentei logar hoje e por algum motivo deu erro",
+    "d": "2026-07-26",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Amei esse aplicativo comecei hoje mas eu tenho certeza que esse App ê muito bom",
+    "c": "Resumindo o aplicativo é muito bom e maravilhoso e legal ❤️🎀🤩",
+    "d": "2026-07-21",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "perfeito!!",
+    "c": "essa aplicativo de cronograma é maravilhoso, não me canso de usar ele, uso ele há anos🫶🏻",
+    "d": "2026-07-19",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Queria tempo fazer um cronograma pra cuidar melhor do meu cabelo. Esse é o app perfeito foi só responder as perguntinhas e já montei o cronograma em menos de cinco minutos",
+    "d": "2026-07-16",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Minha opinião!",
+    "c": "E muito bom tem várias dicas de tudo ,é babado!",
+    "d": "2026-07-14",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Sla",
+    "c": "A força do meu cabelo melhorou muita ainda mais agora que eu fiz química nele",
+    "d": "2026-07-09",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 3,
+    "t": "Diamantes",
+    "c": "Eu juro esse app e MT bom, só q precisa de diamantes para marcar que já fez o tratamento, arrumem isso, fazem que nn tenha diamantes no jogo. Obrigada",
+    "d": "2026-07-05",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Maravilhoso app",
+    "d": "2026-06-24",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Amooo",
+    "c": "Toooop app mara maara",
+    "d": "2026-06-23",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 1,
+    "t": "Está bugado",
+    "c": "Quando se clica em “criar cronograma” e informa pra assistir o anúncio, diz que não tem anúncio disponível induzindo a ter que assinar o premium… \nDesinstalando imediatamente.",
+    "d": "2026-06-17",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Excelente",
+    "c": "Maravilhoso",
+    "d": "2026-06-10",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 1,
+    "t": "Ruim",
+    "c": "As introdução é sempre a mesma coisa",
+    "d": "2026-06-09",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Me ajuda muito na rotina do cronograma capilar e a cumprir certinho. Já tentei fazer cronograma antes, porém sempre me perdia ou deixava de cumprir. Já estou usando há dois meses e o meu cabelo melhorou muito. Tenho moreno iluminado e já estava sem esperança com a porosidade do cabelo, mas seguir certinho o cronograma mudou o meu fio.",
+    "d": "2026-06-08",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Meu cronograma capsular",
+    "c": "App maravilhoso",
+    "d": "2026-06-04",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Salvo meu cabelo , muito bom",
+    "d": "2026-05-22",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Bom app",
+    "c": "Muito bom o app",
+    "d": "2026-05-20",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 3,
+    "t": "bom mas infestado de anúncio",
+    "c": "é um app até bem informativo (e grátis), porém a cada poucos segundos colocam um anúncio em vídeo que não tem como pular. além da dinâmica dos diamantes (que você ganha quando assiste um anúncio) que empacam com marcar etapas do cronograma como feitas. resumo: frustrante mas o mais completo de graça que achei.",
+    "d": "2026-05-12",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "App maravilhoso",
+    "c": "Gosto muito desse app,muda completamente o meu cabelo para melhor.",
+    "d": "2026-05-11",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 1,
+    "t": "Não consigo mudar",
+    "c": "Não consigo colocar como feito sem pagar diamantes sendo que eu já fiz aquela etapa então fica atrasado e eu tenho que gastar meus diamantes",
+    "d": "2026-05-02",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Ameiii",
+    "c": "App perfeito para quem quer criar um cronograma capilar e cuidar do cabelo!\nSimplesmente se vc não conseguir criar um sozinho pois não conhece sei tipo de cabelo é só instalar esse app e responder umas perguntas sobre seu cabelo \nÉ simplesmente P-E-R-F-E-I-T-O!\nAmei de verdade!🫶🏼🫶🏼🫶🏼",
+    "d": "2026-04-24",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 1,
+    "t": "MUITA propaganda",
+    "c": "Baixei o aplicativo, obviamente sem versão paga, em 5 minutos de experiência já me empurraram umas 6 propagandas, e ainda demoradas. Foi o aplicativo que desinstalei mais rápido na minha vida.",
+    "d": "2026-04-12",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 5,
+    "t": "Cabelo",
+    "c": "Muito bom recomendo",
+    "d": "2026-04-11",
+    "v": "20.2604.0822"
+   },
+   {
+    "r": 4,
+    "t": "Gostei",
+    "c": "Amei pois a cada dia tem tipo uma coisa para fazer um dia lá outro dia hidrato outro dia faz nutrição outro dia reconstrói e é muito legal isso porque tem vários receitas caseiras também só acho que eu podia melhorar na inteligência artificial ela responde muito devagar",
+    "d": "2026-04-04",
+    "v": "20.2603.2813"
+   },
+   {
+    "r": 5,
+    "t": "Super indicado!",
+    "c": "A rotina acaba fazendo com que a gnt se perca um pouco com os cuidados com o cabelo e este app realmente tem feito toda a diferença",
+    "d": "2026-04-02",
+    "v": "20.2603.2813"
+   },
+   {
+    "r": 5,
+    "t": "Amo!!!",
+    "c": "Estou muito satisfeita com o app, varias receitinhas para o seu cronograma capilar, além de sempre me lembrar no dia qual passo que vou fazer, adoro",
+    "d": "2026-03-30",
+    "v": "20.2603.2813"
+   },
+   {
+    "r": 5,
+    "t": "Salvou meu cabelo!!!",
+    "c": "Muito bom se vc seguir certinho vc já vê resultado em uma semana",
+    "d": "2026-03-25",
+    "v": "20.2603.2513"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Estou amando",
+    "d": "2026-03-25",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 4,
+    "t": "Arraso!!!",
+    "c": "Muito boom!!! Ajudou meu cabelo fica lindo",
+    "d": "2026-03-24",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Bom",
+    "c": "Ótima",
+    "d": "2026-03-23",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom e ótimos resultados!",
+    "c": "Já faço o uso do App a alguns anos e nunca tive problemas, resultados ótimos e agradáveis.",
+    "d": "2026-03-20",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Abaixem",
+    "c": "Achei muito bom meu cabelo melhorou muito dps que abaixei",
+    "d": "2026-03-20",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Esse app fez com oque meu cabelo ficasse bem mais hidratado e nutrido, recomendo muito",
+    "d": "2026-03-18",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Amo esse app super completo, uso faz tempos",
+    "d": "2026-03-18",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "ameiii",
+    "c": "é otimo pra quem tem a rotina corrida e mesmo assim quer cuidar do cabelo",
+    "d": "2026-03-11",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "O melhor!",
+    "c": "Faz 6 anos desde que conheci o app, depois disso nunca mais usei outro, esse sempre me ajudou com meus objetivos, o meu último projeto rapunzel teve resultados surpreendentes seguindo o cronograma!",
+    "d": "2026-03-02",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Melhor aplicativo de cronograma capilar que existe",
+    "c": "Super indico, é perfeito demais (ele ensina tudo certinho, dar receitas caseiras para o cabelo, etcccc) meu cabelo melhorou muito depois que comecei a usar",
+    "d": "2026-02-27",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Déia",
+    "c": "Goste",
+    "d": "2026-02-25",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Cronograma capilar muito bom",
+    "c": "Amei deixou meu dia outro",
+    "d": "2026-02-22",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Estou seguindo o cronograma, o aplicativo é meio confuso de primeiro, mas com o tempo vc se acostuma",
+    "d": "2026-02-20",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Excelente aplicativo",
+    "c": "Muito bom, super recomendo para poder organizar o cronograma",
+    "d": "2026-02-20",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Ameii",
+    "c": "Bom mas podia dar doa a de marcas pra comprar as mascaras mas tirando isso é bem bom, gosto de fala as datas de cada coisa e tbm faz uns testes tipo: coloca um fio na água por 3 min, dps veja se tá no fundo no meio e em cima, …\nÉ BEM bom, é 100% de graça!",
+    "d": "2026-02-15",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 3,
+    "t": "app bom",
+    "c": "mas tem muita propaganda, e parece q tá do msm jeito a anos",
+    "d": "2026-02-07",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Amooooo",
+    "c": "Uso anos e é o melhor app",
+    "d": "2026-02-06",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Maravilhoso!",
+    "c": "Depois do cronograma personalizado pra mim, não paro de receber elogios sobre meu cabelo e o quanto cresce saudável! Impossível algum melhor! 🥰",
+    "d": "2026-02-03",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Avaliação",
+    "c": "Eu amei esse app pq está super me ajudando a cuidar do meu cabelo e eu super recomendo 🫶🏼☝🏼😍",
+    "d": "2026-02-03",
+    "v": "20.2602.0221"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Ameii vai ser muito bom pro meu cabelo, além de fazer um ótimo programa capilar",
+    "d": "2026-02-02",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Agora consigo lavar o meu cabelo nos dias certos , tem receitas e tudo mais , Amei!!",
+    "d": "2026-01-26",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "MELHOR APP DE CRONOGRAMA CAPITAL",
+    "c": "gente recomendo demais",
+    "d": "2026-01-17",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "Uso e Recomendo 😘",
+    "c": "Meu cabelo ficou bem mais bonito quando comecei a usar esse app é faço as receitas caseiras. 🩷🙌🏼",
+    "d": "2026-01-17",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "Meu cabelo está renovado",
+    "c": "Ajudou muito com o meu cabelo danificado e trouxe um brilho novo ao meu cabelo ajudou muito no processo de transição capilar recomendo pra todas minhas amigas .",
+    "d": "2026-01-16",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "AMEI",
+    "c": "o app é muuuito bom, recomendo, ele até dá dicas e instruções",
+    "d": "2026-01-15",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "Era tudo o que meu cabelo precisava",
+    "c": "Com esse aplicativo é incrível! meu cabelo tá caindo aos pedaços e eu não conseguia fazer cronograma capilar mas com esse app eu estou conseguindo seguir tudo certinho",
+    "d": "2026-01-07",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "Melhor app",
+    "c": "Muito bom",
+    "d": "2026-01-07",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 3,
+    "t": "Muitos anúncios",
+    "c": "O aplicativo é muito bom, te da todas as informações, mas a quantidade de anúncios é extrema, o que deixa ele chato. Tem MUITO ANÚNCIO QUE FICA CHATO USAR. A CADA CLIQUE QUE VC DÁ NA TELA É UM ANÚNCIO!!!!!!",
+    "d": "2026-01-07",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "Ameiii",
+    "c": "Otimoooo",
+    "d": "2026-01-06",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom 🥰",
+    "c": "10/10",
+    "d": "2026-01-05",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 1,
+    "t": "QUASE perfeito.",
+    "c": "Os métodos para avaliar qual cronograma seu cabelo precisa são excelentes, acho intuitivo e prático. O problema é que,\nComo vários outros\nApps, enfiaram função inútil de IA. não queremos coisa de ia poluindo o aplicativo. Se mantenham no simples que vocês ganham mais.",
+    "d": "2026-01-03",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 1,
+    "t": "Detonou meu cabelo",
+    "c": "Eu usava o outro app, e ele deixou meu cabelo perfeito. Esse deixou meu cabelo poroso etc não recomendo",
+    "d": "2025-12-29",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom!",
+    "c": "Olá! Não estou conseguindo mudar a foto do perfil, como faço?",
+    "d": "2025-12-29",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 1,
+    "t": "Nao abre",
+    "c": "O app nao abreeeeeeeeeeeee todo mundo tem menos euuuuu :( so acontece cmg???? :(",
+    "d": "2025-12-28",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 5,
+    "t": "….",
+    "c": "Gostei muito desse aplicativo porque, depois que eu abaixei o aplicativo e segui meu cronograma capilar meu cabelo ficou saudável e eu nunca mais me esqueci de fazer meu cronograma.",
+    "d": "2025-12-24",
+    "v": "20.2512.2319"
+   },
+   {
+    "r": 1,
+    "t": "Péssimo",
+    "c": "Deus me livre ficar vendo 30 propagandas só para um cronograma capilar",
+    "d": "2025-12-22",
+    "v": "20.2512.0501"
+   },
+   {
+    "r": 5,
+    "t": "Cabelos perfeitos app perfeito",
+    "c": "Eu amei demais esse app me ajudou em tudoooooo",
+    "d": "2025-12-16",
+    "v": "20.2512.0501"
+   },
+   {
+    "r": 5,
+    "t": "Sobre o app",
+    "c": "Estou amando o app, inclusive estou usando as receitas naturais no cabelo do meu bebê de 10 meses pois estava muito ressecado a parte de trás do cabelinho dele, algumas que precisa de máscara uso o condicionador dele no lugar da máscara, estou amando o app e o resultado que estamos tendo",
+    "d": "2025-12-12",
+    "v": "20.2512.0501"
+   },
+   {
+    "r": 5,
+    "t": "Cronograma Priscila",
+    "c": "Nota 10",
+    "d": "2025-12-09",
+    "v": "20.2512.0501"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "10/10",
+    "d": "2025-12-07",
+    "v": "20.2512.0501"
+   },
+   {
+    "r": 1,
+    "t": "não baixem",
+    "c": "não presta, muito anúncio!",
+    "d": "2025-12-02",
+    "v": "20.2512.0215"
+   },
+   {
+    "r": 5,
+    "t": "Muito útil",
+    "c": "Ajuda a manter a rotina capilar",
+    "d": "2025-11-26",
+    "v": "20.2511.0216"
+   },
+   {
+    "r": 5,
+    "t": "Eu gosto muito, sempre que preciso cuidar do meu cabelo sem ter perigo de esquecer, baixo esse app",
+    "c": "Nota mil",
+    "d": "2025-11-23",
+    "v": "20.2511.0216"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Usa meu código 3ZKQYW",
+    "d": "2025-11-17",
+    "v": "20.2511.0216"
+   },
+   {
+    "r": 2,
+    "t": "Ruim",
+    "c": "desinstalando pq a proposta do aplicativo é ótima, mas a partir do momento que eu precisei assistir vários anúncios só pra conseguir marcar como feito a etapa eu desanimei. ridículo!",
+    "d": "2025-11-17",
+    "v": "20.2511.0216"
+   },
+   {
+    "r": 5,
+    "t": "Instalem ,apenas instalem resultado em 30 dias.",
+    "c": "Muito bom bom cabelo ficou maravilhoso sem oleosidade,frizz quebradiço e raiz seca e despontada meu cabelo está muito lindo e brilhoso e sem pontas duplas como antes,apenas instalem.",
+    "d": "2025-11-16",
+    "v": "20.2511.0216"
+   },
+   {
+    "r": 4,
+    "t": "cronograma capilar",
+    "c": "amooo amo",
+    "d": "2025-11-06",
+    "v": "20.2511.0216"
+   },
+   {
+    "r": 5,
+    "t": "Ameiii",
+    "c": "Mt bom",
+    "d": "2025-11-04",
+    "v": "20.2511.0216"
+   }
+  ]
+ },
+ "1208584232_us": {
+  "name": "Meu Cronograma Capilar",
+  "n": 1075,
+  "avg": 4.85,
+  "price": "Free",
+  "ver": "20.2612.1913",
+  "released": "2017-03-01",
+  "updated": "2026-12-20",
+  "genre": "Lifestyle",
+  "desc": "O Meu Cronograma Capilar cria e gerencia um cronograma capilar especialmente feito para o seu cabelo, baseado em um quiz com perguntas e testes para verificar o estado atual de seu cabelo.\n\nBaseado em suas respostas, um cronograma com etapas de hidratação, nutrição e recuperação será criado para que você possa deixar seu cabelo perfeito.\n\nO programa Premium é uma assinatura mensal auto-renovável e cancelável a qualquer momento que remove as propagandas do aplicativo.\n\nTermos de uso: http://meucronogramacapilar.code.art.br/Terms.html",
+  "iaps": [
+   [
+    "Remove propagandas",
+    "$0.99"
+   ],
+   [
+    "Mensalidade",
+    "$0.49"
+   ]
+  ],
+  "page_bytes": 625412,
+  "subtitle": "Lifestyle",
+  "reviews": [
+   {
+    "r": 3,
+    "t": "Sugestão de atualização",
+    "c": "Adoro o app, uso ha tempos e sempre fez diferença no meu cabelo! A unica coisa que acho que poderia mudar é nos dar a opcao de também programar tratamentos como acidificação, detox de metais e reposição de massa.",
+    "d": "2025-12-04",
+    "v": "20.2512.0317"
+   },
+   {
+    "r": 5,
+    "t": "Cronograma capilar",
+    "c": "Siento mi cabello mas suave en solo una semana gracias a esos consejos",
+    "d": "2025-02-11",
+    "v": "20.2412.2817"
+   },
+   {
+    "r": 5,
+    "t": "Lo mejor",
+    "c": "Me ayudo mucho a organizarme",
+    "d": "2024-11-23",
+    "v": "20.2410.0821"
+   },
+   {
+    "r": 4,
+    "t": "Bueno",
+    "c": "Buena aplicación me ha mejorado bastante el cabello",
+    "d": "2024-10-27",
+    "v": "20.2410.0821"
+   },
+   {
+    "r": 5,
+    "t": "Uso sempre",
+    "c": "Demora a fazer resultado mas a culpa pode ser a qualidade do meu cabelo",
+    "d": "2024-08-31",
+    "v": "20.2408.0520"
+   },
+   {
+    "r": 5,
+    "t": "Perfeito",
+    "c": "Indico pra todas as minhas amigas! Simples e maravilhoso!",
+    "d": "2024-06-15",
+    "v": "20.2406.0423"
+   },
+   {
+    "r": 5,
+    "t": "O melhor aplicativo!!",
+    "c": "Eu sempre ficava perdida na hora de fazer o cronograma capilar e com esse aplicativo ficou muito mais prático, eu não me perco, e ele te lembra quando é qual etapa seria!! Amei demais!!! 💖",
+    "d": "2024-04-21",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "incrível",
+    "c": "faz o cronograma certo para o que vc precisa",
+    "d": "2024-04-15",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "Excelente!",
+    "c": "Faço meu cronograma neste app há anos. Gosto muito. Não há muita diferença de um cronograma para o outro, mas ajuda bastante.",
+    "d": "2024-04-05",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "Ex",
+    "c": "Perfeito",
+    "d": "2024-03-28",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "Muy buena app para empezar a cuidar su cabello 😍",
+    "c": "Excelente",
+    "d": "2024-03-14",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Tem ajudado meu cabelo",
+    "d": "2024-03-02",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "Great app!",
+    "c": "So good😻",
+    "d": "2024-02-08",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "I love it",
+    "c": "Really help me with my hair!! Just follow the instructions, check the days and see the sponsored videos for stay free in app! Really good",
+    "d": "2024-02-05",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "Me encanta",
+    "c": "Si tienes el pelo rizado es la mejor que puedes tener , sabes que aveces se te reseca el pelo o aveces tienen cambio de porosidad y la app te ayuda mucho .\nTambién si tienes problemas como yo es que no tienes días específicos para lavarte el cabello y saber que necesita esta app te ayuda..",
+    "d": "2023-12-27",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "Cronograma",
+    "c": "Me ajuda muito no meu tratamento capilar",
+    "d": "2023-12-02",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "I never forget take care by myself ❤️",
+    "c": "This app is very good because reminder to me when I have to take care of my hair",
+    "d": "2023-09-02",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "O app e muito didático e da várias dicas.",
+    "d": "2023-08-25",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "Perfeito",
+    "c": "Melhor App da vida meu cabelo tá ficando lindooo 😍",
+    "d": "2023-05-30",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 4,
+    "t": "Es buena aplicación",
+    "c": "Es buena aplicación lo unico que esta en portugués",
+    "d": "2023-04-27",
+    "v": "20.2303.2214"
+   },
+   {
+    "r": 5,
+    "t": "Super indico",
+    "c": "Esse aplicativo é muito bom . Estou amando 😍❤️🥰maravilhoso",
+    "d": "2023-02-03",
+    "v": "20.2209.1518"
+   },
+   {
+    "r": 5,
+    "t": "Muito boom",
+    "c": "Supper organizado e fora as várias ideias de receitas caseiras e os comentários sobre os produtos",
+    "d": "2023-01-26",
+    "v": "20.2209.1518"
+   },
+   {
+    "r": 5,
+    "t": "Easy to navigate",
+    "c": "Loving the app, very easy to navigate , great features for additional tips",
+    "d": "2022-10-24",
+    "v": "20.2209.1518"
+   },
+   {
+    "r": 5,
+    "t": "Pikeluxa",
+    "c": "Muito bom",
+    "d": "2022-05-21",
+    "v": "20.2111.2316"
+   },
+   {
+    "r": 5,
+    "t": "Perfeito!!",
+    "c": "Muito bom",
+    "d": "2022-04-18",
+    "v": "20.2111.2316"
+   },
+   {
+    "r": 5,
+    "t": "Maju Costanti",
+    "c": "I love this app ❤️",
+    "d": "2022-02-23",
+    "v": "20.2111.2316"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Esse aplicativo me ajuda muito com o tratamento do meu cabelo 🥰",
+    "d": "2022-02-16",
+    "v": "20.2111.2316"
+   },
+   {
+    "r": 5,
+    "t": "Me gusta esta app",
+    "c": "Esta app me ayuda a mantener un horario definido para llevar mi cronograma a la perfección. Me gusta & gracias a ella he podido ver resultados",
+    "d": "2022-02-01",
+    "v": "20.2111.2316"
+   },
+   {
+    "r": 5,
+    "t": "Maravilhoso  amei",
+    "c": "Amei",
+    "d": "2022-01-20",
+    "v": "20.2111.2316"
+   },
+   {
+    "r": 5,
+    "t": "I love it",
+    "c": "It’s working",
+    "d": "2022-01-19",
+    "v": "20.2111.2316"
+   },
+   {
+    "r": 5,
+    "t": "Excelente",
+    "c": "Me está ayudando mucho con la disciplina y el consejo de que tratamiento devo utilizar cada semana.",
+    "d": "2021-12-20",
+    "v": "20.2111.2316"
+   },
+   {
+    "r": 5,
+    "t": "Pâmela Karollina",
+    "c": "Booom de mais",
+    "d": "2021-12-03",
+    "v": "20.2111.2316"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Super recomendo, aplicativo te mostra oq fazer e como fazer com vídeos e dicas. Amo ter opção de ter fotos pra comparar e poder fazer várias coisas em um mesmo app tudo organizado, recomendo muito pra quem faz principalmente transição capilar!",
+    "d": "2021-10-20",
+    "v": "20.2105.3118"
+   },
+   {
+    "r": 5,
+    "t": "Super helpful",
+    "c": "I’ve gotten great results from this app. It has helped me transition my hair.",
+    "d": "2021-10-02",
+    "v": "20.2105.3118"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Perfeito",
+    "d": "2021-07-12",
+    "v": "20.2105.3118"
+   },
+   {
+    "r": 5,
+    "t": "Melhoro aplicativo",
+    "c": "Meninas melhor app que já usei na vida, \nSuper prático, tem como comparar fotos, então sempre tire fotos pra comparar depois, amei de vdd, mesmo que tenha que assistir alguns anúncios vale muito a pena",
+    "d": "2021-06-17",
+    "v": "20.2105.3118"
+   },
+   {
+    "r": 5,
+    "t": "Help me to stay focus!",
+    "c": "Very good for those who are trying to have a healthy hair",
+    "d": "2021-05-25",
+    "v": "20.2103.1919"
+   },
+   {
+    "r": 5,
+    "t": "Very good app!",
+    "c": "Very helpful.",
+    "d": "2021-05-03",
+    "v": "20.2103.1919"
+   },
+   {
+    "r": 5,
+    "t": "Adorando",
+    "c": "Adorando ser orientada por este app. Muito bom!",
+    "d": "2021-04-24",
+    "v": "20.2103.1919"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom!",
+    "c": "Várias dicas!",
+    "d": "2021-04-15",
+    "v": "20.2103.1919"
+   },
+   {
+    "r": 5,
+    "t": "Great",
+    "c": "I love how the app plans out my hair treatments and sends me notifications to remind of it. The fact that the app is free is definitely a plus. I love the little homemade recipes they teach you. I’ve been consistent with the routine and I’m loving the results.",
+    "d": "2021-04-10",
+    "v": "20.2103.1919"
+   },
+   {
+    "r": 5,
+    "t": "I love this app !",
+    "c": "So helpful ! I love it",
+    "d": "2021-04-06",
+    "v": "20.2103.1919"
+   },
+   {
+    "r": 5,
+    "t": "Excelente",
+    "c": "Tem me ajudado muito. Meu cabelo cresceu, ficou forte e macio. Estou amando usar este App.",
+    "d": "2021-04-03",
+    "v": "20.2103.1919"
+   },
+   {
+    "r": 5,
+    "t": "Very good",
+    "c": "Helps a lot!",
+    "d": "2021-03-20",
+    "v": "20.2101.1518"
+   },
+   {
+    "r": 5,
+    "t": "Good",
+    "c": "I loved",
+    "d": "2021-02-23",
+    "v": "20.2101.1518"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Eu gosto mto do app me ajuda a manter meu cronograma em dia e certinho",
+    "d": "2021-01-23",
+    "v": "20.2101.1518"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom!",
+    "c": "⭐️⭐️⭐️⭐️⭐️",
+    "d": "2021-01-16",
+    "v": "20.1234.0004"
+   },
+   {
+    "r": 5,
+    "t": "Great app.",
+    "c": "Very easy to follow and includes home made recipes",
+    "d": "2021-01-05",
+    "v": "20.1234.0004"
+   },
+   {
+    "r": 4,
+    "t": "Aplicativo muito interessante",
+    "c": "Aplicativo muito interessante com muitas dicas pra quem está querendo cuidar mais das madeixas, porém trava muito e deixa o celular um pouco lento. Mas é top, ajudou muito",
+    "d": "2021-01-04",
+    "v": "20.1234.0004"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo . Tá ajudando demais ❤️❤️❤️ to amando",
+    "c": "Muito bom",
+    "d": "2020-12-02",
+    "v": "20.1234.0004"
+   },
+   {
+    "r": 5,
+    "t": "Good app",
+    "c": "Love the homemade hair mask",
+    "d": "2020-11-18",
+    "v": "20.1234.0002"
+   },
+   {
+    "r": 5,
+    "t": "Excelente!",
+    "c": "O app tem ajudado muito a cuidar do meu cabelo! Amo as receitinhas caseiras, super fáceis de fazer...😁",
+    "d": "2020-11-06",
+    "v": "20.1234.0002"
+   },
+   {
+    "r": 5,
+    "t": "very helpful",
+    "c": "Helps to keep me on schedule and remember recipes... have seen great inscrese in health and growth !! Definitely recommend",
+    "d": "2020-10-30",
+    "v": "20.1234.0002"
+   },
+   {
+    "r": 4,
+    "t": "Meu Cronograma Capilar",
+    "c": "This app is amazing! This year a big focus in my life is to grow out my hair and to maintain it in a healthy state. This app has really helped me know what my hair needs when I need to wash it. My only critique is that I wish they made this app in English version since I don’t know Portuguese :( . Other than that it’s amazing and I really recommend it! Although it’s in another language some of it is in English so it isn’t complicate and it’s easy to use .",
+    "d": "2020-10-11",
+    "v": "20.1234.0002"
+   },
+   {
+    "r": 5,
+    "t": "Helping a lot",
+    "c": "My hair was completely dry and I was without hope . I started to use the app and in one week I can see the difference!!!! Really good tips",
+    "d": "2020-10-07",
+    "v": "20.1234.0002"
+   },
+   {
+    "r": 5,
+    "t": "maravilhoso",
+    "c": "esse app é perfeito!!! depois da atualização tá todo completinho. me ajudou a ter noção de como cuidar do meu cabelo e organizar minha agenda pros dias certos de realizar o cronograma. eu amo ♥️",
+    "d": "2020-09-22",
+    "v": "20.1234.0002"
+   },
+   {
+    "r": 5,
+    "t": "Gostei muito!",
+    "c": "Ótimo aplicativo",
+    "d": "2020-09-18",
+    "v": "20.1234.0002"
+   },
+   {
+    "r": 5,
+    "t": "ótimo app",
+    "c": "muito bom",
+    "d": "2020-09-14",
+    "v": "20.1234.0002"
+   },
+   {
+    "r": 5,
+    "t": "Awesome",
+    "c": "This app is great!",
+    "d": "2020-08-29",
+    "v": "20.1234.0002"
+   },
+   {
+    "r": 5,
+    "t": "Good app",
+    "c": "Love the homemade recipes and me hair has grown using this app.",
+    "d": "2020-08-24",
+    "v": "20.1233.0100"
+   },
+   {
+    "r": 1,
+    "t": "No english setting",
+    "c": "After the update the app went back to Brazilian language and no setting to change it back to english. Im having a hard time navigating plus the recipes in english helped a lot. If this problem doesn’t get solved i will be deleting the app cause it’s useless :(",
+    "d": "2020-08-21",
+    "v": "20.1231.2200"
+   },
+   {
+    "r": 5,
+    "t": "15/10",
+    "c": "Love this app! Have honestly felt such a difference with my hair thanks to this app! The reminders keep me on track and the recipes make it easy for me to know what kind of mask to make.",
+    "d": "2020-08-01",
+    "v": "20.0708.0013"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom, estou amando",
+    "c": "Ótimo",
+    "d": "2020-07-31",
+    "v": "20.0708.0013"
+   },
+   {
+    "r": 5,
+    "t": "Capillary schedule",
+    "c": "Been using the app for two weeks now, my hair looks great.....it’s soft, shiny, and bouncy. I’m following the exact type of hair mask according to what the app is telling me to use.",
+    "d": "2020-07-17",
+    "v": "20.0708.0013"
+   },
+   {
+    "r": 5,
+    "t": "Muito Útil",
+    "c": "Adoro alguma coisa me lembrar das minhas hidratações",
+    "d": "2020-07-16",
+    "v": "20.0708.0013"
+   },
+   {
+    "r": 3,
+    "t": "Good but needs some modifications",
+    "c": "Really helpful",
+    "d": "2020-07-12",
+    "v": "20.0523.2240"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Ajuda demais a lembrar do que fazer de acordo com o seu cabelo",
+    "d": "2020-07-11",
+    "v": "20.0523.2240"
+   },
+   {
+    "r": 5,
+    "t": "melhor app sobre cabelo",
+    "c": "muito bom, melhorou meu cabelo demais.",
+    "d": "2020-07-03",
+    "v": "20.0523.2240"
+   },
+   {
+    "r": 4,
+    "t": "Narkius",
+    "c": "Narkius",
+    "d": "2020-06-30",
+    "v": "20.0523.2240"
+   },
+   {
+    "r": 5,
+    "t": "Love it",
+    "c": "It’s really good",
+    "d": "2020-06-17",
+    "v": "20.0523.2240"
+   },
+   {
+    "r": 5,
+    "t": "Very good",
+    "c": "Very good help me a lot",
+    "d": "2020-06-08",
+    "v": "20.0523.2240"
+   },
+   {
+    "r": 5,
+    "t": "Cabelo",
+    "c": "Otimo app e tem várias receitas, muito criativo",
+    "d": "2020-06-07",
+    "v": "20.0523.2240"
+   },
+   {
+    "r": 5,
+    "t": "Great as a way to start on the journey",
+    "c": "Great as a way to start on the journey",
+    "d": "2020-06-05",
+    "v": "20.0523.2240"
+   },
+   {
+    "r": 5,
+    "t": "Cuidados com o cabelo",
+    "c": "Tem me ajudado muito, eu nunca tive e nem nunca soube fazer um cronograma capilar, aliás eu nunca cuidei do meu cabelo, mas este me ajuda a ter controle de tudo que coloco no meu cabelo e quais os dias melhores para cuidar do meu cabelo.\nRecomendo!!!!",
+    "d": "2020-06-01",
+    "v": "20.0523.2240"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom!!",
+    "c": "O aplicativo é muito bom e ajuda muito na organização do cronograma alem de dar receitinhas e o modo de fazer elas!!",
+    "d": "2020-05-29",
+    "v": "20.0523.2240"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "O aplicativo em si é muito bom. Já estou no 2mes e até agr foi maravilhoso.",
+    "d": "2020-05-23",
+    "v": "20.0511.1301"
+   },
+   {
+    "r": 5,
+    "t": "Maravilha de Dicas",
+    "c": "Comecei a usar esse app para ver se consigo salvar meu cabelo, que está muito melhor agora eu seguindo o cronograma. Porém o melhor de tudo são as dicas e receitas ! Amam-nos muito esse app! Vcs estão de parabéns ♥️👏🏻😍",
+    "d": "2020-05-23",
+    "v": "20.0511.1301"
+   },
+   {
+    "r": 5,
+    "t": "LIBA23",
+    "c": "Toppppp",
+    "d": "2020-05-22",
+    "v": "20.0511.1301"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Muito bom, me instruiu bastante. Amei",
+    "d": "2020-05-19",
+    "v": "20.0511.1301"
+   },
+   {
+    "r": 5,
+    "t": "Love this app",
+    "c": "It’s been helping me a lot following my capillary schedule",
+    "d": "2020-05-12",
+    "v": "20.0511.1301"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom porém",
+    "c": "Muito bom porém o meu só avisa um dia antes da etapa e não no mesmo dia! E fora os anúncios que temos que assistir, é muito bom e vale a pena seguir!",
+    "d": "2020-05-08",
+    "v": "20.0401.0200"
+   },
+   {
+    "r": 5,
+    "t": "App muito bom!",
+    "c": "Auxilia a prática de cuidado capilar dizendo quando devemos hidratar, nutrir e reconstruir o cabelo, de acordo com seu tipo de cabelo",
+    "d": "2020-05-08",
+    "v": "20.0401.0200"
+   },
+   {
+    "r": 5,
+    "t": "It helps a lot",
+    "c": "I like using the app, because it reminds me the next step for my hair schedule. It’s very helpful",
+    "d": "2020-05-04",
+    "v": "20.0401.0200"
+   },
+   {
+    "r": 4,
+    "t": "Grom",
+    "c": "Good!",
+    "d": "2020-04-29",
+    "v": "20.0401.0200"
+   },
+   {
+    "r": 5,
+    "t": "Amando",
+    "c": "Muito bom esse aplicativo, fez 1 mês hoje que comecei o cronograma e sinto que meu cabelo cresceu bastante, está seco ainda mas acredito que tudo é um processo, estou amando🥰",
+    "d": "2020-04-27",
+    "v": "20.0401.0200"
+   },
+   {
+    "r": 5,
+    "t": "Awesome",
+    "c": "Very helpful!!",
+    "d": "2020-04-22",
+    "v": "20.0401.0200"
+   },
+   {
+    "r": 5,
+    "t": "Amei!",
+    "c": "Adorei! Principalmente por poder comparar fotos antes e depois!",
+    "d": "2020-04-20",
+    "v": "20.0401.0200"
+   },
+   {
+    "r": 5,
+    "t": "Love it",
+    "c": "Amo esse app.",
+    "d": "2020-04-16",
+    "v": "20.0401.0200"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Está me ajudando muito",
+    "d": "2020-04-03",
+    "v": "20.0319.1730"
+   },
+   {
+    "r": 4,
+    "t": "Its helpful!!",
+    "c": "I like having the schedule on hand but the actule forum and articles i don’t understand since theyre in portugese. I had to do separate research to find good masks.",
+    "d": "2020-03-30",
+    "v": "20.0319.1730"
+   },
+   {
+    "r": 5,
+    "t": "Nota cronograma capitar",
+    "c": "App mto bom",
+    "d": "2020-03-27",
+    "v": "20.0319.1730"
+   }
+  ]
+ },
+ "6736712385_br": {
+  "name": "Hair Snap Health & Style Scan",
+  "n": 33,
+  "avg": 4.24,
+  "price": "Grátis",
+  "ver": "1.310.4",
+  "released": "2024-10-22",
+  "updated": "2026-10-26",
+  "genre": "Lifestyle",
+  "desc": "Our AI-powered hair scanner analyzes all your hair attributes and provides personalized ratings with actionable recommendations based on your goals.\n\nKEY FEATURES:\n\nAI Hair Analysis: Get instant ratings on attributes like density, texture, volume, and more.\nRecession Detection: Identify early signs of a receding hairline or thinning areas.\nPersonalized Protocols: Receive tailored recommendations to improve hair health based on your specific goals.\nTrack Progress Over Time: Monitor how your hair improves and adjust routines accordingly.\nGoal-Oriented Plans: Whether you want to boost thickness, combat recession, or maintain healthy hair, we’ve got a plan for you.\n\nCatching hair recession early allows you to take control before it progresses. It’s much easier to prevent recession and regrow hair that is just starting to thin or recede, rather than addressing advanced loss. With personalized insights and routines, you’ll have the tools you need to slow down hair loss, restore health, and build a sustainable care routine\n\n\nNote*: We do not offer medical advice. Any and all recommendations should be viewed as suggestions. Please consult with your doctor before making any medical decisions.\n\nNote**: Analysis results require a subscription. Additional scans require an additional purchase.\n\nSubscription information:\nPayment is charged to your App Store Account upon purchase confirmation. Manage and cancel subscriptions in Account Settings; canceled subscriptions remain active until the end of the period. Subscriptions auto-renew 24 hours before the current period ends, and your account will be charged within 24 hours prior. You can manage subscriptions and turn off auto-renewal in Account Settings. Unused portions of free trials, if offered, are forfeited upon subscription purchase.\n\nPrivacy policy: https://www.2shineapps.com/PrivacyPolicy.html\nTerms of service: https://www.2shineapps.com/TermsOfUse.html\nContact us: apps@2shineapps.com",
+  "iaps": [
+   [
+    "HairMax subscription 1 week",
+    "R$ 24,90"
+   ],
+   [
+    "HairMax subscription",
+    "R$ 19,90"
+   ],
+   [
+    "HairMax subscription 1 month",
+    "R$ 69,90"
+   ],
+   [
+    "Subscription 1 month discount",
+    "R$ 39,90"
+   ],
+   [
+    "HairMax subscription 1 month",
+    "R$ 79,90"
+   ],
+   [
+    "HairMax subscription 1 year",
+    "R$ 99,90"
+   ],
+   [
+    "HairMax 1 month discount",
+    "R$ 24,90"
+   ],
+   [
+    "HairMax subscription 1 year",
+    "R$ 249,90"
+   ],
+   [
+    "HairMax subscription 1 month",
+    "R$ 49,90"
+   ],
+   [
+    "Supercharge",
+    "R$ 29,90"
+   ]
+  ],
+  "page_bytes": 667200,
+  "subtitle": "Estilo de vida",
+  "reviews": [
+   {
+    "r": 1,
+    "t": "Propaganda enganosa",
+    "c": "Fala que dá pra ver vc com outros cabelos com ia, mas não tem como mudar de cabelo, é só uma análise do seu cabelo",
+    "d": "2025-07-30",
+    "v": "1.8.3"
+   },
+   {
+    "r": 1,
+    "t": "Enganoso",
+    "c": "Fazem você passar por todo o processo pra tirar as fotos para realizar a analise pra só depois avisar que você precisa pagar para ver os resultados",
+    "d": "2025-04-12",
+    "v": "1.6.7"
+   },
+   {
+    "r": 1,
+    "t": "garbage",
+    "c": "podiam avisar antes que tem que pagar para ver os resultados né bando de corno mal amado, faz a gnt fazer todos os scans pra nada",
+    "d": "2025-04-05",
+    "v": "1.6.7"
+   },
+   {
+    "r": 5,
+    "t": "top",
+    "c": "top",
+    "d": "2025-02-10",
+    "v": "1.4.0"
+   },
+   {
+    "r": 1,
+    "t": "WORST APP",
+    "c": "worst app ever to exist, literally u need to pay to see the result like whaaa.. so stupid, dont get this stupid app",
+    "d": "2025-01-06",
+    "v": "1.0.9"
+   }
+  ]
+ },
+ "6736712385_us": {
+  "name": "Hair Snap Health & Style Scan",
+  "n": 9159,
+  "avg": 4.68,
+  "price": "Free",
+  "ver": "1.310.4",
+  "released": "2024-10-22",
+  "updated": "2026-10-26",
+  "genre": "Lifestyle",
+  "desc": "Our AI-powered hair scanner analyzes all your hair attributes and provides personalized ratings with actionable recommendations based on your goals.\n\nKEY FEATURES:\n\nAI Hair Analysis: Get instant ratings on attributes like density, texture, volume, and more.\nRecession Detection: Identify early signs of a receding hairline or thinning areas.\nPersonalized Protocols: Receive tailored recommendations to improve hair health based on your specific goals.\nTrack Progress Over Time: Monitor how your hair improves and adjust routines accordingly.\nGoal-Oriented Plans: Whether you want to boost thickness, combat recession, or maintain healthy hair, we’ve got a plan for you.\n\nCatching hair recession early allows you to take control before it progresses. It’s much easier to prevent recession and regrow hair that is just starting to thin or recede, rather than addressing advanced loss. With personalized insights and routines, you’ll have the tools you need to slow down hair loss, restore health, and build a sustainable care routine\n\n\nNote*: We do not offer medical advice. Any and all recommendations should be viewed as suggestions. Please consult with your doctor before making any medical decisions.\n\nNote**: Analysis results require a subscription. Additional scans require an additional purchase.\n\nSubscription information:\nPayment is charged to your App Store Account upon purchase confirmation. Manage and cancel subscriptions in Account Settings; canceled subscriptions remain active until the end of the period. Subscriptions auto-renew 24 hours before the current period ends, and your account will be charged within 24 hours prior. You can manage subscriptions and turn off auto-renewal in Account Settings. Unused portions of free trials, if offered, are forfeited upon subscription purchase.\n\nPrivacy policy: https://www.2shineapps.com/PrivacyPolicy.html\nTerms of service: https://www.2shineapps.com/TermsOfUse.html\nContact us: apps@2shineapps.com",
+  "iaps": [
+   [
+    "HairMax subscription 1 week",
+    "$4.99"
+   ],
+   [
+    "HairMax subscription",
+    "$3.99"
+   ],
+   [
+    "HairMax subscription 1 month",
+    "$12.99"
+   ],
+   [
+    "Subscription 1 month discount",
+    "$7.49"
+   ],
+   [
+    "Supercharge",
+    "$4.99"
+   ],
+   [
+    "HairMax subscription 1 month",
+    "$9.99"
+   ],
+   [
+    "HairMax 1 month discount",
+    "$4.49"
+   ],
+   [
+    "HairMax subscription 1 year",
+    "$49.99"
+   ],
+   [
+    "HairMax subscription 1 year",
+    "$19.99"
+   ],
+   [
+    "HairMax subscription 1 month",
+    "$14.99"
+   ]
+  ],
+  "page_bytes": 676422,
+  "subtitle": "Growth and product scanner AI",
+  "reviews": [
+   {
+    "r": 1,
+    "t": "Misleading.",
+    "c": "They take all your pics and then charge you to see results.",
+    "d": "2026-10-17",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "Stuck behind a paywall don’t bother downloading",
+    "c": "Won’t show me unless invite 3 friends. This app should be taken off the App Store for false advertisement.",
+    "d": "2026-10-11",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "Does not open",
+    "c": "Every time I open the app it always closes the app does not work",
+    "d": "2026-10-11",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "Way to much",
+    "c": "Ridiculously overpriced",
+    "d": "2026-08-29",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "Хитрые крысеныши",
+    "c": "Тратить время людей на скан и опросник, сразу сохраняя их в своей базе, но ничего не говорить о том, что первичный анализ предполагает оплату подписки, ставя перед фактом - верх гнидства.",
+    "d": "2026-07-21",
+    "v": "1.8.7"
+   },
+   {
+    "r": 5,
+    "t": "Horrible",
+    "c": "It keeps kicking me out the app when I scan",
+    "d": "2026-07-17",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "Only paid version",
+    "c": "I was thinking you'd be able to get some type of free analysis but it's 100% a paid app",
+    "d": "2026-07-02",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "App is bugged",
+    "c": "It won’t let it scan the picture so I can’t see results",
+    "d": "2026-06-28",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "I am not paying for this app",
+    "c": "No I am not paying for this stupid app",
+    "d": "2026-06-06",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "Hair Snap App — 1/5 ⭐",
+    "c": "Overpriced, Underpowered, and Basically Useless",
+    "d": "2026-04-27",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": ".",
+    "c": "There’s literally no way to do this for free.",
+    "d": "2026-04-25",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "Money hungry and greedy",
+    "c": "Can’t do anything without paying",
+    "d": "2026-04-22",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "Why do you have to pay though",
+    "c": "Why",
+    "d": "2026-04-17",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "absolute dogshi",
+    "c": "u have to pay for everything dawg just to see ur own hair type like what dude",
+    "d": "2026-04-09",
+    "v": "1.8.7"
+   },
+   {
+    "r": 5,
+    "t": "Bebe",
+    "c": "Grate app it helped me very much",
+    "d": "2026-04-04",
+    "v": "1.8.7"
+   },
+   {
+    "r": 3,
+    "t": "I don't like having to pay for scanning your hair",
+    "c": "It's okay",
+    "d": "2026-03-24",
+    "v": "1.8.7"
+   },
+   {
+    "r": 1,
+    "t": "Wasted my time",
+    "c": "This told me to scan my hair when I did it asked me to invite three friends then I did it said pay for one month and it won’t give me realists this is the worst app I am ferocious about this don’t do it waste my time",
+    "d": "2026-03-15",
+    "v": "1.8.7"
+   },
+   {
+    "r": 4,
+    "t": "Good",
+    "c": "Very good it helped get my curls looking majestic😛",
+    "d": "2026-02-25",
+    "v": "1.8.6"
+   },
+   {
+    "r": 5,
+    "t": "Nice",
+    "c": "Really really good",
+    "d": "2026-02-21",
+    "v": "1.8.6"
+   },
+   {
+    "r": 1,
+    "t": "Not letting me do anything",
+    "c": "When I open the app it tell me I need to improve but it’s only on the screen. I CANT GET OUT OF IT",
+    "d": "2026-02-19",
+    "v": "1.8.6"
+   },
+   {
+    "r": 5,
+    "t": "Hair snap",
+    "c": "This game is great makes me feel happy again!!",
+    "d": "2026-02-13",
+    "v": "1.8.6"
+   },
+   {
+    "r": 1,
+    "t": "Lair",
+    "c": "Ts not true",
+    "d": "2026-02-12",
+    "v": "1.8.6"
+   },
+   {
+    "r": 5,
+    "t": "hair scan ap",
+    "c": "i love this app is amazing",
+    "d": "2026-02-07",
+    "v": "1.8.6"
+   },
+   {
+    "r": 5,
+    "t": "Dih",
+    "c": "Dih",
+    "d": "2026-01-27",
+    "v": "1.8.6"
+   },
+   {
+    "r": 1,
+    "t": "Completely Useless",
+    "c": "This app is completely useless unless you pay for a subscription. $12.99 a month! They’re essentially just collecting your data… don’t bother.",
+    "d": "2026-01-14",
+    "v": "1.8.6"
+   },
+   {
+    "r": 5,
+    "t": "Download the app now",
+    "c": "Best app ever",
+    "d": "2026-01-09",
+    "v": "1.8.6"
+   },
+   {
+    "r": 1,
+    "t": "Smh",
+    "c": "U gotta pay to see results",
+    "d": "2026-01-05",
+    "v": "1.8.6"
+   },
+   {
+    "r": 5,
+    "t": "How good this app is",
+    "c": "This is so good i cumed everywhere using the app great app",
+    "d": "2025-12-25",
+    "v": "1.8.6"
+   },
+   {
+    "r": 1,
+    "t": "Subscriptions",
+    "c": "You literally have to pay just to see your results or anything on there it’s not worth downloading",
+    "d": "2025-12-05",
+    "v": "1.8.5"
+   },
+   {
+    "r": 1,
+    "t": "so terrible",
+    "c": "when u open the app it seems great it lets u take the pics answer some questions then they blur out ur results unless u pay or invite 3 friends and the rest of these reviews are clearly made js to review the app with 5 start",
+    "d": "2025-11-20",
+    "v": "1.8.5"
+   },
+   {
+    "r": 1,
+    "t": "Super limited for the price. Just use chat gpt for free",
+    "c": "They lock scan results behind a pay wall",
+    "d": "2025-11-19",
+    "v": "1.8.5"
+   },
+   {
+    "r": 1,
+    "t": "It’s not letting me load in the app 😭😭",
+    "c": "I",
+    "d": "2025-11-11",
+    "v": "1.8.5"
+   },
+   {
+    "r": 1,
+    "t": "Does not engage",
+    "c": "How can I rate this app when it does not work. WTD.",
+    "d": "2025-11-09",
+    "v": "1.8.5"
+   },
+   {
+    "r": 3,
+    "t": "I’m a kid who is not allowed to pay",
+    "c": "It’s a good app great concept the only problem I have is to pay now my family can afford it they just think that it’s a scam to have to pay to find the main reason of this app.",
+    "d": "2025-11-08",
+    "v": "1.8.5"
+   },
+   {
+    "r": 3,
+    "t": "Not good for hairstyles or color, maybe good for improving hair quality",
+    "c": "Does nothing to provide information about hairstyle",
+    "d": "2025-11-05",
+    "v": "1.8.5"
+   },
+   {
+    "r": 3,
+    "t": "Hair",
+    "c": "Eh it’s Alr I guess. I wish it got more into detail about my hair, and I wish I did not have to pay. But overall it just tells you the basics",
+    "d": "2025-11-02",
+    "v": "1.8.5"
+   },
+   {
+    "r": 1,
+    "t": "You’re lying",
+    "c": "5 dollars for one scan a week is ridiculous !! Yes it may be helpful but TikTok is more useful and free. Sorry but no",
+    "d": "2025-10-19",
+    "v": "1.8.5"
+   },
+   {
+    "r": 1,
+    "t": "Horrible",
+    "c": "No free trial im not gonna by anything unless I test it I tried inviting 3 friends and it didn’t work",
+    "d": "2025-10-18",
+    "v": "1.8.5"
+   },
+   {
+    "r": 5,
+    "t": "Amazing",
+    "c": "Helped me learn more about hair and helped me mantain it",
+    "d": "2025-10-15",
+    "v": "1.8.5"
+   },
+   {
+    "r": 5,
+    "t": "App",
+    "c": "App is tuff",
+    "d": "2025-10-14",
+    "v": "1.8.5"
+   },
+   {
+    "r": 1,
+    "t": "Stupid",
+    "c": "Have to refer 3 friends (doesn’t work) then have to pay 5 bucks for each scan",
+    "d": "2025-10-04",
+    "v": "1.8.5"
+   },
+   {
+    "r": 1,
+    "t": "It’s ridiculous",
+    "c": "Yeah no I’m not paying 5 or more dollars just to see results it should be 3 day free trial at least",
+    "d": "2025-10-01",
+    "v": "1.8.5"
+   },
+   {
+    "r": 5,
+    "t": "good app",
+    "c": "Ohio 67",
+    "d": "2025-09-13",
+    "v": "1.8.4"
+   },
+   {
+    "r": 3,
+    "t": "Pay to see results",
+    "c": "It’s pretty dumb to be honest to pay just to see your results why can’t they make it free for the first 10 times you use it.",
+    "d": "2025-09-02",
+    "v": "1.8.4"
+   },
+   {
+    "r": 1,
+    "t": "Stop baiting people",
+    "c": "Claims it’s free then tricks me into doing the hair picture procedure, only to be met with a paywall for my results.",
+    "d": "2025-08-16",
+    "v": "1.8.4"
+   },
+   {
+    "r": 5,
+    "t": "Hari",
+    "c": "Love it",
+    "d": "2025-08-02",
+    "v": "1.8.3"
+   },
+   {
+    "r": 1,
+    "t": "Waste of time",
+    "c": "Do not get this app unless you are ready to buy premium or share it with three other people",
+    "d": "2025-08-01",
+    "v": "1.8.3"
+   },
+   {
+    "r": 1,
+    "t": "But just so but",
+    "c": "I did all the things it said to do.then out of nowhere I got hit with you got to pay like what!",
+    "d": "2025-07-07",
+    "v": "1.8.2"
+   },
+   {
+    "r": 1,
+    "t": "Terrible",
+    "c": "Every time I do it it says error one of the pictures are wrong even tho I’m doing exactly what the app tells me to do",
+    "d": "2025-07-04",
+    "v": "1.8.2"
+   },
+   {
+    "r": 5,
+    "t": "It’s so good it’s make my hair curly",
+    "c": "10/10",
+    "d": "2025-06-30",
+    "v": "1.8.2"
+   },
+   {
+    "r": 1,
+    "t": "Ripoff",
+    "c": "I paid for 4 scans! I have to wait 7 days?! I have 2 boys to scan!! What the heck?",
+    "d": "2025-06-25",
+    "v": "1.8.1"
+   },
+   {
+    "r": 1,
+    "t": "wont let you do anything unless you pay",
+    "c": "useless",
+    "d": "2025-06-21",
+    "v": "1.8.1"
+   },
+   {
+    "r": 1,
+    "t": "I want my money back",
+    "c": "I had to pay to see my results of my hair I only wanted to see my hair once not even a free trial I need my $5.34 back I’m broke can I please have my money back I thought I would be able to bye a subscription and cancel it too get my money back but no I need a refund please and thank you",
+    "d": "2025-06-17",
+    "v": "1.8.1"
+   },
+   {
+    "r": 1,
+    "t": "🤦🏽‍♂️🤦🏽‍♂️",
+    "c": "i thought it was free and i shouldn’t have to pay for something about my own hair or at the least just give a free trial.",
+    "d": "2025-06-14",
+    "v": "1.8.1"
+   },
+   {
+    "r": 1,
+    "t": "it won’t show me",
+    "c": "i bought it for 20 something dollars for it to keep telling me to retake my pictures even though they are clear as day and it doesn’t tell me what picture to retake so i have to keep retaking every single one",
+    "d": "2025-06-09",
+    "v": "1.8.1"
+   },
+   {
+    "r": 5,
+    "t": "👍🏽",
+    "c": "Amazing really good",
+    "d": "2025-06-08",
+    "v": "1.8.1"
+   },
+   {
+    "r": 5,
+    "t": "5 star just for you to see",
+    "c": "I don’t know why you guys have to blur everything out and make us pay although it was pretty obvious to see the words",
+    "d": "2025-06-08",
+    "v": "1.8.1"
+   },
+   {
+    "r": 4,
+    "t": "Very Questionable",
+    "c": "ok so I got this app because I wanted to have clear answers for my hair type, but it doesn't show that without paying. My suggestion is that you guys make the hairtype and certain features free an other things not. Overall a decent app",
+    "d": "2025-06-06",
+    "v": "1.8.1"
+   },
+   {
+    "r": 1,
+    "t": "Not a good app",
+    "c": "So I went in the app I saw it on instagram it didn’t even let me see the results without paying them money🤦🏽‍♂️I was trying to see other stuff but I had to pay for it also I would not recommend",
+    "d": "2025-06-04",
+    "v": "1.8.1"
+   },
+   {
+    "r": 5,
+    "t": "yay",
+    "c": "good",
+    "d": "2025-06-03",
+    "v": "1.8.1"
+   },
+   {
+    "r": 1,
+    "t": "hate it",
+    "c": "you gotta pay btw.",
+    "d": "2025-06-02",
+    "v": "1.8.0"
+   },
+   {
+    "r": 1,
+    "t": "HORRIBLE, NEEDS PAYMENT",
+    "c": "it’s not worth it, you have to pay for a simple scan, just stay away and if you can, leave a one star review saying the same thing",
+    "d": "2025-05-31",
+    "v": "1.8.0"
+   },
+   {
+    "r": 1,
+    "t": "$$$$$",
+    "c": "They did not give me my money back when I accidentally submitted my card info I need my money back!",
+    "d": "2025-05-29",
+    "v": "1.8.0"
+   },
+   {
+    "r": 5,
+    "t": "It helps",
+    "c": "Alot",
+    "d": "2025-05-26",
+    "v": "1.8.0"
+   },
+   {
+    "r": 1,
+    "t": "This app is stupid",
+    "c": "Why would you have to pay or share it to three friends just to get your results? I shared it but I didn’t get my results",
+    "d": "2025-05-23",
+    "v": "1.8.0"
+   },
+   {
+    "r": 5,
+    "t": "Goat",
+    "c": "Best app",
+    "d": "2025-05-15",
+    "v": "1.7.0"
+   },
+   {
+    "r": 5,
+    "t": "Idk",
+    "c": "Idk",
+    "d": "2025-05-11",
+    "v": "1.6.9"
+   },
+   {
+    "r": 1,
+    "t": "Do not download this.",
+    "c": "They had me put in my email and send photos and everything but when it was time to see my results they it said to pay or invite 3 friends so I invited 3 friends and it still wouldn’t let me see my results.",
+    "d": "2025-05-10",
+    "v": "1.6.9"
+   },
+   {
+    "r": 1,
+    "t": "Why do i have to pay",
+    "c": "Like bro i have to pay for good results and 6 dollars a week to",
+    "d": "2025-05-06",
+    "v": "1.6.9"
+   },
+   {
+    "r": 1,
+    "t": "Wack app",
+    "c": "Doesn’t offer hairstyles.",
+    "d": "2025-05-05",
+    "v": "1.6.9"
+   },
+   {
+    "r": 1,
+    "t": "Not sure why",
+    "c": "Used the app for not even a week and it made me have to pay 5$ so see my results not sure why this app needs to charge for hair results thought it was free for my life but was just a marketing scam",
+    "d": "2025-05-03",
+    "v": "1.6.9"
+   },
+   {
+    "r": 1,
+    "t": "This is stupid",
+    "c": "The fact that I have to PAY to see how my hair is, is absolutely ridiculous I don’t have the money for a stupid hair review this app is stupid and I do not recommend",
+    "d": "2025-04-26",
+    "v": "1.6.8"
+   },
+   {
+    "r": 5,
+    "t": "It soooo helpful",
+    "c": "I always wanted someone to be my hair and l got this app now",
+    "d": "2025-04-25",
+    "v": "1.6.8"
+   },
+   {
+    "r": 1,
+    "t": "Why",
+    "c": "Why do I have to pay for this they could have done one scan per month or week for free but u don’t even get a free trial 😡",
+    "d": "2025-04-23",
+    "v": "1.6.8"
+   },
+   {
+    "r": 1,
+    "t": "Why do I have to pay",
+    "c": "It says I have to pay to see my hair type and I feel as if that’s not reasonable I should have to pay to help myself fix my hair",
+    "d": "2025-04-12",
+    "v": "1.6.7"
+   },
+   {
+    "r": 1,
+    "t": "Bad",
+    "c": "You have five dollars just to see your results from one picture.",
+    "d": "2025-04-10",
+    "v": "1.6.7"
+   },
+   {
+    "r": 1,
+    "t": "Hair snap/scam",
+    "c": "I have seen the TikTok’s about this app then I decided to try it.it was good until I have to pay for the results. It keep asking and asking I’m not paying for no results on a hair app.",
+    "d": "2025-04-09",
+    "v": "1.6.7"
+   },
+   {
+    "r": 1,
+    "t": "Don’t use",
+    "c": "I tried to try this app for free because I don’t have any money, but once I know how to subscription, I deleted it immediately",
+    "d": "2025-04-01",
+    "v": "1.6.7"
+   },
+   {
+    "r": 1,
+    "t": "Fix invite to 3 friends",
+    "c": "fix it cause i sent it to three friends and still i couldn't see its dumb",
+    "d": "2025-04-01",
+    "v": "1.6.7"
+   },
+   {
+    "r": 1,
+    "t": "hair snap",
+    "c": "the owner touched me",
+    "d": "2025-03-29",
+    "v": "1.6.7"
+   },
+   {
+    "r": 1,
+    "t": "Not good",
+    "c": "It asks for to much things and doesn’t even give you the results.",
+    "d": "2025-03-28",
+    "v": "1.6.7"
+   },
+   {
+    "r": 1,
+    "t": "Bad",
+    "c": "It makes you take the pics a then to get your results you have to pay",
+    "d": "2025-03-26",
+    "v": "1.6.6"
+   },
+   {
+    "r": 1,
+    "t": "Waste of time",
+    "c": "They make you think it's free, allowing you to take pictures and then when you try to see the results they make you pay beforeso",
+    "d": "2025-03-22",
+    "v": "1.6.6"
+   },
+   {
+    "r": 1,
+    "t": "Bad app",
+    "c": "I scanned my hair and couldn’t see my results. You have to ay to see your results, and I think that’s ridiculous. We should be able to see our results without paying. So 1 Star",
+    "d": "2025-03-20",
+    "v": "1.6.6"
+   },
+   {
+    "r": 3,
+    "t": "Price",
+    "c": "I have to pay",
+    "d": "2025-03-16",
+    "v": "1.6.6"
+   },
+   {
+    "r": 1,
+    "t": "They don’t respond",
+    "c": "They won’t respond to my emails.",
+    "d": "2025-03-15",
+    "v": "1.6.5"
+   },
+   {
+    "r": 1,
+    "t": "Terrible",
+    "c": "I really don’t think I should have to pay for ANYTHING\nI just want to figure out my hair style and I can’t do that!\nPlease fix this",
+    "d": "2025-03-14",
+    "v": "1.6.5"
+   },
+   {
+    "r": 5,
+    "t": "Hair snap",
+    "c": "It helped me define my curls and is the best app out there",
+    "d": "2025-03-13",
+    "v": "1.6.5"
+   },
+   {
+    "r": 5,
+    "t": "can’t see my results",
+    "c": "I downloaded this app thinking I could improve my healing health. I followed all the instructions bit everything was just blurred out. found out I had to pay to see my results. I think that’s kind of dumb. Put a 5 star so people can see this please fix this hair snap",
+    "d": "2025-03-11",
+    "v": "1.6.4"
+   },
+   {
+    "r": 1,
+    "t": "App not working",
+    "c": "App isn’t working after taking money out of my account",
+    "d": "2025-03-09",
+    "v": "1.6.3"
+   },
+   {
+    "r": 1,
+    "t": "Waste of money",
+    "c": "It does not let me start my hair journey because the instant I click on the program it kicks me out of the app so I cant do anything.",
+    "d": "2025-03-08",
+    "v": "1.6.3"
+   },
+   {
+    "r": 5,
+    "t": "Doesn’t make sense",
+    "c": "I only put five for you can see this but it seems good but all I. Want to say is why do we have to pay for good results or share it to 3 other friends? Cause I did that it didn’t work so not only I don’t get the help i need you guys also waisted my time so fix whatever you have going on here before you start getting bad reviews…",
+    "d": "2025-03-08",
+    "v": "1.6.3"
+   },
+   {
+    "r": 1,
+    "t": "Scam you have to pay to see don’t waste your time",
+    "c": "Trash",
+    "d": "2025-03-07",
+    "v": "1.6.2"
+   },
+   {
+    "r": 1,
+    "t": "Got scammed",
+    "c": "I bought the pro for a month and it charged me but didn’t give me the pro I want my money back or give me the pro I payed for!",
+    "d": "2025-03-06",
+    "v": "1.6.2"
+   },
+   {
+    "r": 1,
+    "t": "Overpriced and stupid",
+    "c": "Why charge money and 5 dollars a week? i’ll just go get hair growth oil and learn myself 🤦🏽‍♂️",
+    "d": "2025-03-05",
+    "v": "1.6.2"
+   },
+   {
+    "r": 5,
+    "t": "Hair",
+    "c": "Very good",
+    "d": "2025-03-04",
+    "v": "1.6.1"
+   },
+   {
+    "r": 3,
+    "t": "Doesn’t work for iPad",
+    "c": "If only it worked for my iPad. I tried pressing done, and scrolling down but it goes up so fast. Please fix.",
+    "d": "2025-03-03",
+    "v": "1.6"
+   },
+   {
+    "r": 5,
+    "t": "Un-cooked my hair🔥",
+    "c": "Honestly I wasn’t expecting much when I downloaded this from TikTok but this app is actually crazy good. The scan is super detailed it breaks down everything about your hair like density, texture, hair health, frizz and way more. It’s super accurate too like all my scans had the same hair type and stuff and the results just adjusted based on what products I used exactly how the products were meant to work\n\nBut the real game-changer is what it does with that info. It doesn’t just tell you random facts about your hair, it actually gives a full customized hair care program based on your results. And it’s not just basic stuff like don’t use head and shoulders😂 it gives every product specifically chosen for my hair type and goals I set at the beginning. \n\nI’ve been following the program it gave me for a few weeks now and I can already see big difference. My hair feels healthier, is smoother and is way easier to style. Plus I feel like I’m finally understands how certain products affect each attribute of my hair. I rarely write reviews haha but I had too for HairSnap cause this is good stuff Shervin",
+    "d": "2025-03-03",
+    "v": "1.6"
+   },
+   {
+    "r": 1,
+    "t": "Bad",
+    "c": "It said it is free and i had to pay to see my results",
+    "d": "2025-03-02",
+    "v": "1.6"
+   },
+   {
+    "r": 1,
+    "t": "Subscription",
+    "c": "I was given a 50% off for the month and used it and was charged the full amount",
+    "d": "2025-03-02",
+    "v": "1.6"
+   }
+  ]
+ },
+ "1630768985_br": {
+  "name": "OnSkin - Scanner Cosmético",
+  "n": 1973,
+  "avg": 4.74,
+  "price": "Grátis",
+  "ver": "4.6",
+  "released": "2022-12-14",
+  "updated": "2026-11-06",
+  "genre": "Health & Fitness",
+  "desc": "Tem certeza de que o creme \"milagroso\" que você espalha pelo corpo todo dia é seguro para a sua pele? Você sabe mesmo quais ingredientes estão contidos na sua base favorita?\n\nESCÂNER DE SEGURANÇA DE COSMÉTICOS\nCom o OnSkin, você tem um cosmetólogo digital experiente ao seu lado. Escolha entre três maneiras de obter o perfil de segurança de um produto: tire uma foto, digitalize o código de barras ou procure o nome do produto no aplicativo. O OnSkin vai enxergar além do charme e do glamour e decifrar os nomes em latim no rótulo de maneira clara, indicando qualquer componente que possa ser prejudicial. Além disso, o aplicativo recomenda alternativas mais limpas para ajudar você a ficar e se sentir mais saudável por dentro e por fora.\n\nVERIFICADOR DE PRODUTOS DOMÉSTICOS\nSua casa está cheia de produtos que você usa todos os dias — e muitos merecem a mesma atenção que seu skincare. O OnSkin agora analisa produtos domésticos e de limpeza, como detergentes, sabões e sprays, com análises de ingredientes baseadas em ciência, pontuações de segurança e alertas de riscos à saúde.\n\nSCANNER DE PRATELEIRA\nCansou de escanear produtos um por um? O Scanner de Prateleira analisa uma prateleira inteira de uma vez e fornece pontuações de segurança e informações sobre os ingredientes na hora.\n\nA CIÊNCIA É A NOSSA INFLUENCIADORA\nAs classificações dos produtos do OnSkin são 100% imparciais — não fazemos parcerias com nenhuma marca. Nossa equipe interna de biólogos e médicos usou as mais recentes pesquisas científicas sobre toxicologia e dermatologia para avaliar mais de 15 mil ingredientes cosméticos. Utilizando um algoritmo de cálculo com IA e curadoria humana, classificamos os produtos rapidamente sem deixar de preservar a qualidade da análise manual. \n\nDICAS DE CUIDADOS COM A PELE PERSONALIZADAS\nBasta preencher uma breve pesquisa sobre a sua pele para obter os passos de cuidados essenciais e os ingredientes ativos a serem procurados ao pesquisar novos produtos, todos adequados à sua pele única e selecionados por nossos especialistas em pele.\n\nCOMBINAÇÃO COM A PELE \nCom OnSkin, você sempre saberá se um produto é uma combinação perfeita, uma combinação potencial ou não combina com sua pele. Com base nas informações que você insere sobre seu tipo de pele e objetivos de cuidados com a pele, verificamos se um produto é adequado para as necessidades da sua pele.\n\nBUSCAS POPULARES\nVeja quais produtos estão em alta no aplicativo e descubra novos favoritos!\n\nADIVINHE A PONTUAÇÃO\nTeste sua intuição cosmética com este jogo diário rápido e divertido. A pontuação de segurança de um produto está acima ou abaixo de 50? Faça a escolha certa e tenha a chance de ganhar Premium!\n\nAJUDANTE IA DE PELE \nPrecisa de conselhos específicos sobre o seu tipo de pele ou saber mais sobre as últimas tendências de beleza? Digite sua dúvida ou escolha uma das mais populares e obtenha uma consulta profissional do Ajudante IA de Pele em questão de segundos.\n\nLAB CAPILAR\nCom o Lab Capilar, você obtém rapidamente uma análise aprovada por cosmetologistas de qualquer produto para cabelo e verifica se seus componentes provavelmente atendem às suas necessidades capilares. Use o Lab Capilar para construir a rotina dos seus sonhos e desfrutar de um cabelo maravilhoso todos os dias!\n\nANÁLISES SOB DEMANDA DE PRODUTOS DE BELEZA\nSe quiser verificar um produto que ainda não está no OnSkin, adicione-o ao nosso banco de dados — você verá a pontuação de segurança dele em apenas alguns instantes.\n\nASSINATURA PREMIUM\n• Você pode assinar para obter acesso ilimitado a determinados recursos do aplicativo.\n• As assinaturas são cobradas automaticamente no valor correspondente ao plano de assinatura selecionado.\n\nAo utilizar o aplicativo, você concorda com a nossa Política de Privacidade e Termos de Uso:\nhttps://aiby.mobi/cosmetic/terms \nhttps://aiby.mobi/cosmetic/privacy",
+  "iaps": [
+   [
+    "OnSkin PRO (Premium access)",
+    "R$ 39,90"
+   ],
+   [
+    "Weekly premium with free trial",
+    "R$ 39,90"
+   ],
+   [
+    "Weekly Premium Access",
+    "R$ 49,90"
+   ],
+   [
+    "Weekly access",
+    "R$ 29,90"
+   ],
+   [
+    "OnSkin PRO (Premium access)",
+    "R$ 199,90"
+   ],
+   [
+    "Weekly access",
+    "R$ 49,90"
+   ],
+   [
+    "OnSkin PRO (Premium access)",
+    "R$ 24,90"
+   ],
+   [
+    " OnSkin PRO (Premium access)",
+    "R$ 249,90"
+   ],
+   [
+    " Weekly Premium Access",
+    "R$ 39,90"
+   ],
+   [
+    "OnSkin PRO (Premium access)",
+    "R$ 29,90"
+   ]
+  ],
+  "page_bytes": 966878,
+  "subtitle": "Análise de Produtos de Beleza",
+  "reviews": [
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Muito bom",
+    "d": "2026-12-20",
+    "v": "4.6"
+   },
+   {
+    "r": 3,
+    "t": "Pouca diversidade de produtos",
+    "c": "Muitos produtos comuns não estão cadastrados. E o uso do app somente onde o sinal de Wi-Fi é perfeito…só com a rede móvel do celular não funciona as vezes. E nem sempre o local que estamos possui um excelente sinal porém preciso decidir ali e acabo desistindo de usar o app",
+    "d": "2026-11-05",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "muito bom",
+    "c": "o aplicativo é muito bom, dá boas informações, ajudou muito com a minha pele.\neu pesquiso nele antes de comprar os produtos para ter certeza se será bom para mim.",
+    "d": "2026-10-31",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "O melhor",
+    "c": "Esse aplicativo mudou minha vida. Simplesmente maravilhoso.",
+    "d": "2026-10-09",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "Meu novo melhor amigo",
+    "c": "De cara eu já me surpreendi muito positivamente, que aplicativo maravilhoso! Vai se tornar meu bff para sempre",
+    "d": "2026-09-18",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo.",
+    "c": "Esclarecer",
+    "d": "2026-08-24",
+    "v": "4.5"
+   },
+   {
+    "r": 4,
+    "t": "Bom",
+    "c": "Bom só tem que pagar seria melhor se fosse grátis mas até que legalzinho recomendaria instalar",
+    "d": "2026-08-12",
+    "v": "4.5"
+   },
+   {
+    "r": 3,
+    "t": "Interface amigável",
+    "c": "Aplicativo para o auxílio de skincare. O único aspecto negativo é porque traz muitos produtos que são difíceis de encontrar no mercado brasileiro.",
+    "d": "2026-06-16",
+    "v": "4.2"
+   },
+   {
+    "r": 4,
+    "t": "onSkin",
+    "c": "eu amei mas precisa pagar",
+    "d": "2026-05-24",
+    "v": "4.1"
+   },
+   {
+    "r": 3,
+    "t": "Produtos",
+    "c": "Não conheço os produtos que vocês indicam.",
+    "d": "2026-04-20",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "Achei maravilhoso",
+    "c": "Vou poder cuidar melhor da minha pele com as dicas ❤️",
+    "d": "2026-04-15",
+    "v": "4.0"
+   },
+   {
+    "r": 3,
+    "t": "Perfeito, mas nao tem no meu pais",
+    "c": "A ideia do app é genial, gosto com é transparente e traz pesquisas cientificas como fontes de referência, estou usando como fonte de pesquisa para escolher produtos mas o algoritmo nao entende que eu nao sou dos EUA infelizmente, não é muito pratico para usar como base no brasil ja que as referências e indicações de outras opções de produtos sao sempre gringas e nao temos acesso. queria que tivesse como rastrear produtos por região rsrs",
+    "d": "2026-03-18",
+    "v": "3.15"
+   },
+   {
+    "r": 5,
+    "t": "Amo esse app",
+    "c": "Tudo o que compro eu analiso primeiro aqui",
+    "d": "2026-03-16",
+    "v": "3.18"
+   },
+   {
+    "r": 1,
+    "t": "39,90 por semana",
+    "c": "Até q o app seria bacana e continuaria com atualizações, mas por esse preço não vejo como alguém pagaria, só usar o período grátis e mais nada.",
+    "d": "2026-01-29",
+    "v": "3.17"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom !",
+    "c": "Para quem quer começar a cuidar mais da pele , esse app é ótimo , ele sabe qual produto é bom para você usar e qual não é bom , então vc consegue monta uma rotina de skin care ótima para o seu tipo de pele",
+    "d": "2026-01-21",
+    "v": "3.17"
+   },
+   {
+    "r": 1,
+    "t": "Não tem opção grátis",
+    "c": "N gostei pelo fato de n ter opção grátis eu baixei achando que ia amar mas quando eu vi n tinha como sair da pagina do\"onskin pro\"",
+    "d": "2026-01-14",
+    "v": "3.17"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom!!!",
+    "c": "Estou usando a versão gratuita e ele é maravilhoso, estou fazendo tratamento de pele com um medicamento, por isso não posso usar qualquer coisa na pele. Esse app está me ajudando muito nesse processo. Recomendo!!",
+    "d": "2026-01-07",
+    "v": "3.16"
+   },
+   {
+    "r": 1,
+    "t": ".",
+    "c": "tem que pagar literalmente pra entrar no app, palhaçada",
+    "d": "2026-01-05",
+    "v": "3.16"
+   },
+   {
+    "r": 4,
+    "t": "Muito bom, porém…",
+    "c": "Caro!",
+    "d": "2025-12-28",
+    "v": "3.15"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Otimo para ver ingredientes de cosmeticos e ficar ligada nas minhas alergias",
+    "d": "2025-12-09",
+    "v": "3.14"
+   },
+   {
+    "r": 5,
+    "t": "Muito útil",
+    "c": "Excelente. Me ajuda muito a fazer boas escolhas dos cosméticos que uso. E agora me ajuda a escolher os produtos mais seguros para a minha bebê",
+    "d": "2025-12-08",
+    "v": "3.14"
+   },
+   {
+    "r": 5,
+    "t": "Perfect",
+    "c": "I love it",
+    "d": "2025-11-20",
+    "v": "3.13"
+   },
+   {
+    "r": 5,
+    "t": "Excelente!",
+    "c": "Amando",
+    "d": "2025-10-21",
+    "v": "3.11"
+   },
+   {
+    "r": 4,
+    "t": "Adorei",
+    "c": "Bem prático pra avaliar",
+    "d": "2025-10-04",
+    "v": "3.10"
+   },
+   {
+    "r": 5,
+    "t": "Simplesmente perfeito",
+    "c": "Tinha instalado há um tempo mas comecei a usar há uns dias e simplesmente estou amando, sempre que vou comprar um produto eu leio o scanner e ele me mostra tudo que tenho que saber.\n\nSuper recomendo para todos",
+    "d": "2025-09-20",
+    "v": "3.9"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom!",
+    "c": "Amo",
+    "d": "2025-09-17",
+    "v": "3.9"
+   },
+   {
+    "r": 5,
+    "t": "Análise dos produtos",
+    "c": "Muito bom!!!",
+    "d": "2025-09-14",
+    "v": "3.9"
+   },
+   {
+    "r": 5,
+    "t": "Amo",
+    "c": "Show de bola",
+    "d": "2025-09-09",
+    "v": "3.9"
+   },
+   {
+    "r": 5,
+    "t": "Para alérgicos é o melhor",
+    "c": "10",
+    "d": "2025-09-06",
+    "v": "3.9"
+   },
+   {
+    "r": 1,
+    "t": "Roubo",
+    "c": "Aplicativo maldito me roubou 30 reais",
+    "d": "2025-08-30",
+    "v": "3.9"
+   },
+   {
+    "r": 2,
+    "t": "Interessante, mas caro!",
+    "c": "Muito caro para avaliar produtos que muitas vezes nem estão cadastrados ainda. E os produtos indicados não estão disponíveis no Brasil.",
+    "d": "2025-08-30",
+    "v": "3.9"
+   },
+   {
+    "r": 5,
+    "t": "Lindo",
+    "c": "Ele é maravilhoso",
+    "d": "2025-08-26",
+    "v": "3.9"
+   },
+   {
+    "r": 1,
+    "t": "Não tem opção grátis",
+    "c": "Não tem opções grátis",
+    "d": "2025-08-23",
+    "v": "3.9"
+   },
+   {
+    "r": 5,
+    "t": "Filtro",
+    "c": "Adorei! Mas quando usamos a parte de “descobridor”, e mesmo usando filtros, ainda não filtra opções recomendadas pra nossa pele, temos que clicar item por item na lista pra saber se é compatível, e isso pode deixar cansativo com o tempo.",
+    "d": "2025-08-18",
+    "v": "3.9"
+   },
+   {
+    "r": 5,
+    "t": "Nota 10",
+    "c": "Ele é muito bom só que tem que saber usar pq tem gente que estala e não sabe usar e diz que o aplicativo é ruim. 10/10",
+    "d": "2025-08-14",
+    "v": "3.9"
+   },
+   {
+    "r": 3,
+    "t": "Mari",
+    "c": "Estou gostando bastante mas não gostei que tem que pagar depois de 3 dias",
+    "d": "2025-08-08",
+    "v": "3.9"
+   },
+   {
+    "r": 5,
+    "t": "Perfeição❤️",
+    "c": "Aplicativo Super verdadeiro não precisa pagar pra ele funcionar amei❤️❤️",
+    "d": "2025-08-08",
+    "v": "3.8"
+   },
+   {
+    "r": 1,
+    "t": "Fraude!",
+    "c": "Baixei o aplicativo, assinei o teste grátis de 3 dias pra testar! Não me agradou pois achei que o intuito do app seria outro, talvez pra outras pessoas sirva, mas pra mim não, então cancelei a assinatura no mesmo dia e ainda sim fui cobrada, mesmo estando em  período de teste grátis!\nEntrei em contato com a Apple e não resolveram!\nEntão se você assim como eu viu a propaganda do app no Instagram e achou interessante, só baixe se for ter certeza que vai usar!\nNão tive estorno e me mandaram um e-mail que meu caso não era reembolsável!",
+    "d": "2025-07-26",
+    "v": "3.7"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom!",
+    "c": "Me ajudou a escolher novos produtos",
+    "d": "2025-07-20",
+    "v": "3.7"
+   },
+   {
+    "r": 1,
+    "t": "Roubo",
+    "c": "Instalei o aplicativo não usei e o mesmo me cobrou 200 reais, quero meu reembolso",
+    "d": "2025-07-09",
+    "v": "3.5"
+   },
+   {
+    "r": 5,
+    "t": "INDICO DEMAIS",
+    "c": "Perfeito",
+    "d": "2025-07-02",
+    "v": "3.4"
+   },
+   {
+    "r": 1,
+    "t": "Não gostei",
+    "c": "Achei péssimo. Dos 3 produtos que pesquisei, o app não localizou nenhum. Já cancelei.",
+    "d": "2025-07-01",
+    "v": "3.4"
+   },
+   {
+    "r": 5,
+    "t": "Estimulador para o couro cabeludo",
+    "c": "Muito eficaz",
+    "d": "2025-06-29",
+    "v": "3.4"
+   },
+   {
+    "r": 1,
+    "t": "Horrível",
+    "c": "Horrível, o valor da assinatura é muita cara para um aplicativo que não entregada nada, só indica centenas de produtos, não tira foto do rosto pra avaliar",
+    "d": "2025-06-23",
+    "v": "3.4"
+   },
+   {
+    "r": 1,
+    "t": "Despesa recorrente sem assinatura",
+    "c": "Não assinei. Não sei onde cancelar. Não respondem. Toda semana estão cobrando no meu cartão algo que nem consta como assinatura ativa na Apple Store.",
+    "d": "2025-06-04",
+    "v": "3.4"
+   },
+   {
+    "r": 1,
+    "t": "Enganação",
+    "c": "Diz q oferece compras dentro do app, mas exige que a gente compre antes mesmo de entrar!",
+    "d": "2025-06-03",
+    "v": "3.4"
+   },
+   {
+    "r": 1,
+    "t": "Cobrança indevida",
+    "c": "Diversas cobranças indevidas e duplicadas",
+    "d": "2025-06-01",
+    "v": "3.3"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Muito bom",
+    "d": "2025-06-01",
+    "v": "3.3"
+   },
+   {
+    "r": 4,
+    "t": "OnSkin",
+    "c": "Love it pro is a little not worth it at all though",
+    "d": "2025-05-25",
+    "v": "3.3"
+   },
+   {
+    "r": 1,
+    "t": "Só funciona pagando",
+    "c": "Só funciona pagando",
+    "d": "2025-05-20",
+    "v": "3.3"
+   },
+   {
+    "r": 4,
+    "t": "Muito bom!",
+    "c": "eu amei o aplicativo!! mas ele tem escaneamentos limitados",
+    "d": "2025-05-16",
+    "v": "3.3"
+   },
+   {
+    "r": 1,
+    "t": "Péssimo",
+    "c": "O aplicativo é pago e tem limite de ações por dia, não vale a pena!!!",
+    "d": "2025-04-29",
+    "v": "3.3"
+   },
+   {
+    "r": 3,
+    "t": "Primeira avaliação",
+    "c": "Precisa de uma maior interação e visão mais sistêmica.",
+    "d": "2025-04-27",
+    "v": "3.3"
+   },
+   {
+    "r": 5,
+    "t": "É ótimo, mas parou do nada",
+    "c": "Não estou conseguindo acessar o aplicativo. Já reiniciei, apaguei e instalei… e só é esse aplicativo. Já tentei pela internet do meu celular e nada. E o Wi-Fi tbm. Quero saber como faço.",
+    "d": "2025-04-23",
+    "v": "3.3"
+   },
+   {
+    "r": 2,
+    "t": "Só consigo entrar pagando",
+    "c": "Quando vou tentar mexer no app ele abre uma janela sobre pagamento e só deixa eu sair se eu realizar o pagamento. Dessa forma eu não consigo nem mexer no app :(",
+    "d": "2025-04-15",
+    "v": "3.3"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom!",
+    "c": "Estou descobrindo vários produtos que uso errado 😳",
+    "d": "2025-04-14",
+    "v": "3.3"
+   },
+   {
+    "r": 4,
+    "t": "Bom",
+    "c": "Pode melhorar , petrolatos deveriam ser mais pontuados",
+    "d": "2025-04-09",
+    "v": "3.2"
+   },
+   {
+    "r": 5,
+    "t": "Great app",
+    "c": "Always take it with a grain of salt as there is a lot of trend going clean products marketing. App works great tho and helps me filter out products I am sure I don’t want to use.",
+    "d": "2025-04-08",
+    "v": "3.2"
+   },
+   {
+    "r": 5,
+    "t": "Muito útil",
+    "c": "Vou assinar",
+    "d": "2025-04-05",
+    "v": "3.2"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Muito poder avaliar os produtos q consumimos",
+    "d": "2025-04-04",
+    "v": "3.2"
+   },
+   {
+    "r": 5,
+    "t": "OnSkin scanner cosmético análise de ingredientes para a pele e para o corpo",
+    "c": "Muito legal me ajudou muito na hora de fazer meu cabelo me scan Care eu amei 10 de 10",
+    "d": "2025-04-01",
+    "v": "3.2"
+   },
+   {
+    "r": 1,
+    "t": "Reclamação",
+    "c": "Todos os produtos que eu procurei, o app/site não reconhece.",
+    "d": "2025-03-31",
+    "v": "3.2"
+   },
+   {
+    "r": 2,
+    "t": "Cool but too expensive.",
+    "c": "It’s pricey",
+    "d": "2025-03-30",
+    "v": "3.2"
+   },
+   {
+    "r": 3,
+    "t": "Muito bom!",
+    "c": "Achei ele muito bom, adoro as recomendações de produtos dermatológicos",
+    "d": "2025-03-27",
+    "v": "3.2"
+   },
+   {
+    "r": 5,
+    "t": "Extremamente necessário",
+    "c": "Eu sempre busquei produtos que fossem mais saudáveis e procurava por conta os ingredientes. Não sei nem dizer o quanto é necessário esse app ♥️",
+    "d": "2025-03-23",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Bom porque dá para saber o que que vai ser bom ou não para o seu cabelo outras coisas",
+    "d": "2025-03-20",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Estou gostando",
+    "c": "Mas ainda fico com receio se posso realmente confiar nas análises, o famoso “pé atrás”. E me questiono também se a análise que estou vendo no app é de um produto fabricado no mesmo país do produto que tenho em casa… (as vezes o mesmo produto possui fórmula diferente em outro país)",
+    "d": "2025-03-19",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Está me ajudando muito a não usamos químicos pesados escondidos nos cosméticos!",
+    "d": "2025-03-14",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Funcional",
+    "c": "Muito útil",
+    "d": "2025-03-11",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Perfeita",
+    "c": "🎀",
+    "d": "2025-03-02",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Ameiiii",
+    "c": "Eu só não gostei muito porque tem que pagar mas como tem três dias grátis pra testar como que o aplicativo eu acho que eu pago muito bom",
+    "d": "2025-03-02",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Varios cosméticos que se diziam naturais na verdade tem ingredientes com risco!! Muito bom esse app",
+    "d": "2025-02-27",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "👏🏻👏🏻👏🏻",
+    "c": "Muito bom",
+    "d": "2025-02-26",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "O aplicativo é bem útil estou amando",
+    "d": "2025-02-22",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom!",
+    "c": "Nota 10!",
+    "d": "2025-02-19",
+    "v": "3.0"
+   },
+   {
+    "r": 1,
+    "t": "SÓ USA SE PAGAR",
+    "c": "Só usar se pagar, n existe nenhuma versão gratuita",
+    "d": "2025-02-19",
+    "v": "3.0"
+   },
+   {
+    "r": 5,
+    "t": "Maravilhoso",
+    "c": "Estou surpresa com a quantidade de informações muito úteis que já tem no aplicativo. Alguns produtos que pesquisei ainda não fazem parte do banco de dados mas é possível incluir. Achei incrível.",
+    "d": "2025-02-16",
+    "v": "3.0"
+   },
+   {
+    "r": 5,
+    "t": "Amei muitooo",
+    "c": "App maravilhoso e de ótima qualidade",
+    "d": "2025-02-15",
+    "v": "3.0"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "Muito bom funciona já parei de usar vários produtos",
+    "d": "2025-02-15",
+    "v": "3.0"
+   },
+   {
+    "r": 1,
+    "t": "Tudo pago!!",
+    "c": "Se fosse gratuito vcs ganhavam mais.. dei 1 estrela pq não dá pra dar 0",
+    "d": "2025-02-14",
+    "v": "3.0"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Se você gratuito era perfeito",
+    "d": "2025-02-13",
+    "v": "3.0"
+   },
+   {
+    "r": 5,
+    "t": "RECOMENDOOO!!!",
+    "c": "O app é ótimo , já nos primeiros usos me deu dicas de como utilizar os meus produtos corretamente e me deu dicas de como utilizá-los para o MEU tipo de pele !! Adorei e super recomendo !!",
+    "d": "2025-02-13",
+    "v": "3.0"
+   },
+   {
+    "r": 4,
+    "t": "Pode melhorar",
+    "c": "Podia ter mais opções de produtos brasileiros, deviam fazer uma personalização para cada país (principalmente nas sugestões de produtos), podia ter a opção de colocar os ingredientes de um produtos e ver a classificação dele. Na barra de pesquisa ainda aparece muitos produtos com o título em inglês, sendo que o app está em português, podiam corrigir isso. Tem muito a melhorar o valor da assinatura não vale tudo isso",
+    "d": "2025-02-13",
+    "v": "3.0"
+   },
+   {
+    "r": 1,
+    "t": "TUDO PAGO",
+    "c": "Eu usava o app e amava, fui olhar e simplesmente não dá nem pra fazer um login, pq só dá a opção de pagar… Tava muito bom pra ser verdade mesmo",
+    "d": "2025-02-10",
+    "v": "3.0"
+   },
+   {
+    "r": 5,
+    "t": "Maravilhoso",
+    "c": "Ótimo",
+    "d": "2025-02-09",
+    "v": "3.0"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Está me ajudando a nós escolher os produtos errados para meu tipo  de pele",
+    "d": "2025-02-08",
+    "v": "3.0"
+   },
+   {
+    "r": 1,
+    "t": "Propaganda enganosa",
+    "c": "Pessimo por não ter opção gratuita, deveria ter em algum lugar avisando antes de você baixar, que se não paga, não usa.\nPerdi meu tempo baixando isso",
+    "d": "2025-02-07",
+    "v": "3.0"
+   },
+   {
+    "r": 5,
+    "t": "Maravilhoso",
+    "c": "Baixar sem muita expectativa, mas é muito bom mesmo!",
+    "d": "2025-02-04",
+    "v": "3.0"
+   },
+   {
+    "r": 4,
+    "t": "good",
+    "c": "I can’t scan some makeup. When is from other countries. The only thing bad is it!",
+    "d": "2025-02-03",
+    "v": "3.0"
+   },
+   {
+    "r": 1,
+    "t": "Quero cancelar",
+    "c": "Quero cancelar e nao tem opção no app, não autorizo o pagamento",
+    "d": "2025-02-02",
+    "v": "3.0"
+   },
+   {
+    "r": 5,
+    "t": "Poderia ter um lugar pra colocar a nossa rotina.",
+    "c": "Gostei!!",
+    "d": "2025-02-02",
+    "v": "3.0"
+   },
+   {
+    "r": 3,
+    "t": "Testando ainda",
+    "c": "Testando",
+    "d": "2025-02-01",
+    "v": "3.0"
+   },
+   {
+    "r": 5,
+    "t": "Perfeito!!",
+    "c": "App muito bom 💗",
+    "d": "2025-02-01",
+    "v": "3.0"
+   },
+   {
+    "r": 3,
+    "t": "Ótimo!",
+    "c": "Bom, o app realmente ajuda, porém, fica chato por ter que pagar por tudo depois.",
+    "d": "2025-01-29",
+    "v": "3.0"
+   },
+   {
+    "r": 3,
+    "t": "Não tem na minha língua",
+    "c": "Seria bom se o app conseguisse traduzir para outras línguas. Não tem em português, não bao consegui dar sequência no uso, mas parece ser interessante",
+    "d": "2025-01-20",
+    "v": "2.14"
+   },
+   {
+    "r": 5,
+    "t": "Traducao português",
+    "c": "Tradução português",
+    "d": "2025-01-14",
+    "v": "2.14"
+   },
+   {
+    "r": 5,
+    "t": "Perfeitooo!",
+    "c": "10/10",
+    "d": "2025-01-11",
+    "v": "2.14"
+   },
+   {
+    "r": 5,
+    "t": "melhor app",
+    "c": "muito bom esse app",
+    "d": "2024-12-23",
+    "v": "2.14"
+   },
+   {
+    "r": 1,
+    "t": "Tudo é pago!",
+    "c": "No começo era gratuito escanear meus produtos, mais alguns dias depois eu deixei de conseguir escanear… dizia ser pago. Extremamente chateada!",
+    "d": "2024-12-10",
+    "v": "2.13"
+   },
+   {
+    "r": 5,
+    "t": "Onskin",
+    "c": "Perfeito",
+    "d": "2024-12-09",
+    "v": "2.13"
+   }
+  ]
+ },
+ "1630768985_us": {
+  "name": "OnSkin: Beauty Product Scanner",
+  "n": 33536,
+  "avg": 4.69,
+  "price": "Free",
+  "ver": "4.6",
+  "released": "2022-12-14",
+  "updated": "2026-11-06",
+  "genre": "Health & Fitness",
+  "desc": "OnSkin is your science-backed ingredient checker and product scanner for skincare, makeup, hair care, and household products—trusted by over 8 million users.\n\nNot sure what's actually in the products you use every day? OnSkin decodes ingredient labels, so you know which products are made with clean ingredients—whether you're checking what you already own or scanning before you buy. It's backed by a curated database of 2 million products, from viral K-beauty finds to everyday drugstore staples.\n\nINGREDIENT CHECKER\nWondering what’s inside that face cream? Scan it and find out. OnSkin is your cosmetic checker for skincare, makeup, hair care, and more, giving you a clear verdict—Excellent, Good, Not Great, or Bad—plus plain-language notes on every ingredient. If it scores low, OnSkin suggests safer alternatives.\n\nSKINCARE FINDER\nOverwhelmed by choice in the skincare aisle? Answer a short questionnaire about your skin type and goals—think moisturizing, calming, or anti-acne—and OnSkin curates matching beauty products, from face cleansers to sunscreen. Less guessing in the store.\n\nSKINCARE ROUTINE\nWant a routine that actually fits your skin? Complete your Skin Profile, and OnSkin builds a personalized morning and evening skincare routine around your skin type and goals, so every step makes sense.\n\nSHELF SCAN\nTired of scanning products one at a time? Shelf Scan reads your entire bathroom cabinet in one go and delivers safety and quality scores on the spot.\n\nSKIN MATCH\nWondering if a product's right for you? OnSkin skips generic \"clean beauty\" labels and checks it against your skin type, sensitivities, concerns, and goals—then gives you a clear verdict on whether the product is a match.\n\nONSKIN COMMUNITY\nCurious how other people handle the same skin or hair concerns? Join the OnSkin Community to swap tips, ask questions, and get inspired by real skincare journeys.\n\nHAIR LAB\nNot sure if your shampoo or conditioner suits your hair type? OnSkin goes beyond the skincare scanner, checking any hair product against your hair type and goals. Your Hair Match score shows how well it fits, so you can build a hair care routine that works for you.\n\nAI SKIN HELPER\nNeed quick advice on your skin type or the latest beauty trend? Ask your own question or pick a popular one and get personalized guidance from the AI Skin Helper in seconds.\n\nMORE TO EXPLORE\nCheck your local UV Index, browse trending Popular Scans, or test your instincts with the daily Guess the Score game.\n\nWHY TRUST ONSKIN\n–  Independent safety ratings for skincare, hair care, makeup, and household products—no brand deals, no sponsored reviews.\n–  Grounded in toxicology and dermatology research, with 15,000+ ingredients analyzed for safety, quality, and toxicity.\n–  Recommendations and scoring criteria reviewed by our in-house team of certified dermatologists.\n–  No vague \"non-toxic\" claims—just clear, honest ingredient explanations.\n–  Proud partner of the Skin Cancer Foundation.\n\nRECOGNITION\nFeatured in Forbes, CNN, Vogue, and The Independent. Double winner of a 2024 Webby Award and a New York Product Design Award.\n\nFAQ\nQ: Is OnSkin good for acne-prone skin?\nA: Yes—Skin Match flags acne-safe products based on your skin profile.\nQ: What if a product isn't in the database yet?\nA: Request an On-Demand Analysis and get its safety score in just a few hours.\nQ: Can I check household and cleaning products too?\nA: Yes—OnSkin analyzes household and cleaning products with the same expert-reviewed safety ratings.\n\nDownload OnSkin—your all-in-one ingredient checker and product scanner for skincare, makeup, hair care, and household essentials—and stop guessing what’s in your products.\n\nPREMIUM SUBSCRIPTION\n–  You can subscribe to get unlimited access to certain app features.\n–  Subscriptions are billed automatically based on the selected subscription plan.\n\nBy using the app, you agree to our Privacy Policy and Terms of Use:\nhttps://aiby.mobi/cosmetic/terms \nhttps://aiby.mobi/cosmetic/privacy",
+  "iaps": [
+   [
+    "OnSkin PRO (Premium access)",
+    "$5.99"
+   ],
+   [
+    "Weekly premium with free trial",
+    "$6.99"
+   ],
+   [
+    "Weekly access",
+    "$5.99"
+   ],
+   [
+    "Weekly Premium Access",
+    "$7.99"
+   ],
+   [
+    "OnSkin PRO (Premium access)",
+    "$39.99"
+   ],
+   [
+    "OnSkin PRO (Premium access)",
+    "$4.99"
+   ],
+   [
+    "Weekly access with free trial",
+    "$4.99"
+   ],
+   [
+    " Weekly Premium Access",
+    "$6.99"
+   ],
+   [
+    "Weekly access",
+    "$7.99"
+   ],
+   [
+    "OnSkin PRO (Premium access)",
+    "$4.99"
+   ]
+  ],
+  "page_bytes": 975285,
+  "subtitle": "Check skincare &amp; get a routine",
+  "reviews": [
+   {
+    "r": 5,
+    "t": "Fire",
+    "c": "Use it a lot",
+    "d": "2026-12-26",
+    "v": "4.6"
+   },
+   {
+    "r": 4,
+    "t": "This is an app is so good but…",
+    "c": "It doesn’t really know some of my skincare products that I’m using, but overall I love this app and y’all should definitely go download it! Have a great rest of your day!!!",
+    "d": "2026-12-13",
+    "v": "4.6"
+   },
+   {
+    "r": 5,
+    "t": "amazing",
+    "c": "cute",
+    "d": "2026-12-09",
+    "v": "4.6"
+   },
+   {
+    "r": 5,
+    "t": "OnSkin it is so good",
+    "c": "Really good it really helped with my skin cuz  I could see what is good for my skin and I used to have acne",
+    "d": "2026-11-28",
+    "v": "4.6"
+   },
+   {
+    "r": 1,
+    "t": "You have to pay",
+    "c": "Can’t even use the app",
+    "d": "2026-11-23",
+    "v": "4.6"
+   },
+   {
+    "r": 5,
+    "t": "My skin is like glass now",
+    "c": "I have been using all the wrong products for years furthering my scarring.\nI shopped all the Sephora picks and expensive formulas. \nFinally I found on skin, it’s like suddenly I didn’t break out every 2 weeks and my pores looked beautiful. Bonus I didn’t have to pay a lot of money for the products I had on subscription. I love this app so much thank you thank you thank you!",
+    "d": "2026-11-07",
+    "v": "4.6"
+   },
+   {
+    "r": 5,
+    "t": "Best app",
+    "c": "Love it",
+    "d": "2026-11-01",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "I’m in love with this app it’s  really accurate",
+    "c": "❤️❤️❤️❤️",
+    "d": "2026-10-31",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "Great app",
+    "c": "Is easy to use and recognize all the products I have search",
+    "d": "2026-10-30",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "👌🏾👌🏾👌🏾",
+    "c": "I love this",
+    "d": "2026-10-29",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "I love it so much it got rid of my acne",
+    "c": "Five starts",
+    "d": "2026-10-21",
+    "v": "4.5"
+   },
+   {
+    "r": 4,
+    "t": "Free trial is awesome, however…",
+    "c": "We need more purchase options for monthly use! $7.99 a week or $55 a year aren’t a realistic options for price point.",
+    "d": "2026-10-19",
+    "v": "4.5"
+   },
+   {
+    "r": 1,
+    "t": "Sucky app",
+    "c": "This app says it is free but you can’t even use a free trial because you have to pay for the “FREE” trial. You also have to sign in. This app may work but it doesn’t work for me personally.",
+    "d": "2026-10-14",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "I love it",
+    "c": "Very interesting to check what poison we use",
+    "d": "2026-10-13",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "Review",
+    "c": "This app helped Me get me clear skin!!!",
+    "d": "2026-10-12",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "Reseña",
+    "c": "Me gusta mucho esta app porque te ayuda a ver los ingredientes de los productos, te dice cuáles pueden ser buenos para tu piel y también los puedes escanear. Es súper útil y fácil de usar.",
+    "d": "2026-10-10",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "Best App",
+    "c": "I use this app every time I shop.  It tells you the safety of anything that goes on your skin.  Fabulous!",
+    "d": "2026-10-03",
+    "v": "4.5"
+   },
+   {
+    "r": 1,
+    "t": "You have to pay Onskin Pro to use… what?",
+    "c": "Can’t go past “Avoid Toxic Skincare with OnskinPro”. I just want the free option… onskin, why?",
+    "d": "2026-10-03",
+    "v": "4.5"
+   },
+   {
+    "r": 1,
+    "t": "Porq hay q hacer una membresía hay que pagar y eso no es así",
+    "c": "Si va a ser una aplicación, es para ayudar no para estar cobrándole a nadie entiendo perfectamente ,pero no puede haber una sola aplicación que pueda ayudarle a uno y más con el cabello y pelo de las personas.",
+    "d": "2026-09-25",
+    "v": "4.5"
+   },
+   {
+    "r": 2,
+    "t": "Kind of backwards",
+    "c": "I find this app to be very biased, and although I enjoy using it to see what the ingredients are on some of my products, the ratings are almost always incorrect. \nFor example, it labels dimethicone as green - completely safe. Dimethicone is a non-biodegradable chemical that is bad for both your skin and the environment. It can cause dryness, breakouts, and it inhibits your skin’s natural cell turnover process. The app says it’s just fine. \n\nA few examples of incorrect ratings: \n\nApp rated product 97/100 when the first ingredients are parfum and hydrogenated items. \nProduct received excellent rating of 85/100 when it contained PEG, fragrance, and artificial colors. \nYellow rating of 60/100 for an item that was mostly safe in my eyes. It flagged seed oil that was lower in the list. That was basically it. \n\nThe app marks ingredients like salicylic acid, glycolic acid, hypochlorous acid, and hydrocolloid as potentially unsafe. And although scientific research is always attached to support its claims, I don’t particularly think these are concerning  and oftentimes buy products specifically for these ingredients. I don’t think it should negatively affect ratings as greatly.",
+    "d": "2026-09-20",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "Amazing",
+    "c": "Great",
+    "d": "2026-09-18",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "I love it",
+    "c": "I love it",
+    "d": "2026-09-06",
+    "v": "4.5"
+   },
+   {
+    "r": 1,
+    "t": "SCAM",
+    "c": "I just realized that I’ve been paying an auto-renewing WEEKLY subscription fee to this app developer (yes weekly!) after installing this app and unknowingly signing up for a premium version. It must have occurred as a pesky pop up as I was trying to scan my own home products around the house.\n\n As soon as I found out I reported the issue to Apple and filed a claim. \n\nPlease be careful not to fall into the automatically renewing weekly subscription “trap” that I did! 😕",
+    "d": "2026-09-02",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "This help my skin so much",
+    "c": "This actually works so much like a 100% This helped my skin like it’s so clear now",
+    "d": "2026-09-01",
+    "v": "4.5"
+   },
+   {
+    "r": 4,
+    "t": "Muy bien (i think that means very good)",
+    "c": "i love it sm but sometimes it says it doesn’t know if it matches with my skin so it pmo but i love how helpful it is!",
+    "d": "2026-08-28",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "Life saver and daily staple",
+    "c": "It saves me from knowing which products are effective for my skin, what products to avoid and how ingredients can impact you.",
+    "d": "2026-08-24",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "It’s good",
+    "c": "It’s so good",
+    "d": "2026-08-16",
+    "v": "4.5"
+   },
+   {
+    "r": 1,
+    "t": "Not accurate",
+    "c": "How come does it rate a product safe when contains Fragrance in it.",
+    "d": "2026-08-16",
+    "v": "4.5"
+   },
+   {
+    "r": 1,
+    "t": "Doesn’t really do anything",
+    "c": "Does just as much as chat gpt",
+    "d": "2026-08-06",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "Greatness",
+    "c": "I love it !",
+    "d": "2026-08-06",
+    "v": "4.5"
+   },
+   {
+    "r": 2,
+    "t": "Different Rating",
+    "c": "I found at least 3 instances of the same products with different ratings and I only searched ~70 products. Can’t trust the ratings.",
+    "d": "2026-08-05",
+    "v": "4.5"
+   },
+   {
+    "r": 1,
+    "t": "Bad bad bad bad bad bad",
+    "c": "You have to pay for alot of stuff and it doesn’t say if the product that you tat a picture of is good or not it just gives suggestions 🧌",
+    "d": "2026-08-05",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "Best app I’ve tried yet",
+    "c": "I’m ngl I spent the money for the year long premium but it’s so worth it I’ve scanned literally every product I own after my face and it gives you a rating on the product based on your skin analysis its amazing there’s also a spot for hair and I’ve never been happier with a beauty app even the free version is good the premium just gives you a full night and day routine with recommended products THEY GIVE PRICES BY THE PRODUCT THEY RECOMMEND MOST OF THE TIMES",
+    "d": "2026-08-05",
+    "v": "4.5"
+   },
+   {
+    "r": 5,
+    "t": "11/10",
+    "c": "This app has helped my skin so much! \nI had very bad acne before this app and I realized it was because of the products I all of them had bad ingredients. I would just have a 20 out of 10 best app I’ve ever got.",
+    "d": "2026-07-29",
+    "v": "4.4"
+   },
+   {
+    "r": 2,
+    "t": "Very pricey",
+    "c": "No true",
+    "d": "2026-07-26",
+    "v": "4.4"
+   },
+   {
+    "r": 5,
+    "t": "i enjoy using this app really helpfull!!!",
+    "c": "10/10",
+    "d": "2026-07-21",
+    "v": "4.4"
+   },
+   {
+    "r": 5,
+    "t": "I’m actually in love",
+    "c": "I love that this app is actually helpful and doesn’t make me pay for every helpful feature like other apps",
+    "d": "2026-07-19",
+    "v": "4.4"
+   },
+   {
+    "r": 5,
+    "t": "Saved my face🤩",
+    "c": "I had 6 zits and I lost them by using this app",
+    "d": "2026-07-18",
+    "v": "4.4"
+   },
+   {
+    "r": 4,
+    "t": "Overall",
+    "c": "Hay que pagar para ciertas cosas, pero para lo básico y lo que necesitas verificar te lo permite. Esta app está certificada con personas que trabajan con la piel y el cancer. Por otro lado, aún faltan productor por añadir y suele darte marcas que están muy recomendadas, pero estás a veces no resultan las mejores.",
+    "d": "2026-07-16",
+    "v": "4.4"
+   },
+   {
+    "r": 1,
+    "t": "Not worth the subscription",
+    "c": "Too slow to analyze products that aren’t readily available in the system. I have had some scans on here for months and it still says analyzing.",
+    "d": "2026-07-14",
+    "v": "4.3"
+   },
+   {
+    "r": 5,
+    "t": "𝐸𝓈𝓉𝒶𝓇𝑒𝓁𝓁𝒶𝓈𝒶𝓁𝒶𝓏𝒶𝓇",
+    "c": "𝐸𝓈𝓉𝒶𝓇𝑒𝓁𝓁𝒶𝓈𝒶𝓁𝒶𝓏𝒶𝓇",
+    "d": "2026-07-13",
+    "v": "4.3"
+   },
+   {
+    "r": 5,
+    "t": "ꈍ◡ꈍ",
+    "c": "Nice",
+    "d": "2026-07-09",
+    "v": "4.3"
+   },
+   {
+    "r": 5,
+    "t": "App",
+    "c": "The app is really good",
+    "d": "2026-07-09",
+    "v": "4.3"
+   },
+   {
+    "r": 3,
+    "t": "On skin app",
+    "c": "It’s needs to in prove on the free trial if it’s not free don’t say it’s a free trial please that annoying",
+    "d": "2026-07-09",
+    "v": "4.3"
+   },
+   {
+    "r": 4,
+    "t": "Acne",
+    "c": "Acne",
+    "d": "2026-07-07",
+    "v": "4.3"
+   },
+   {
+    "r": 1,
+    "t": "horrible app",
+    "c": "doesn’t work,bad quality and shows up wrong items when scanned i would recommend yuka instead of this",
+    "d": "2026-07-06",
+    "v": "4.3"
+   },
+   {
+    "r": 1,
+    "t": "Disappointed",
+    "c": "Very annoyed with the scanner. I can no longer scan the barcode of a product.",
+    "d": "2026-07-01",
+    "v": "4.3"
+   },
+   {
+    "r": 3,
+    "t": "Useless for K beauty",
+    "c": "Every K beauty product I tried was not found. Making this app essentially useless for me.",
+    "d": "2026-06-21",
+    "v": "4.2"
+   },
+   {
+    "r": 5,
+    "t": "For skin and hair care",
+    "c": "Good app. Doesn't have much of the brand in the USA.",
+    "d": "2026-06-20",
+    "v": "4.2"
+   },
+   {
+    "r": 5,
+    "t": "Amazing",
+    "c": "App so far is amazing, it’s free and I don’t know how many scans I have for skincare but I’ll come back, and it recognizes everything, I tried one app and it didn’t even find the right skincare or even said it’s another one, but this one recognizes everything, and I love one thing about it that nobody seen, when it tells you over all in general is it good, there’s another section where it says if it’s good for you, and there you fill out literally under a minute like 7 questions or something, and then it says if it’s good for your skin type, not others or regular people, yours!",
+    "d": "2026-06-18",
+    "v": "3.15"
+   },
+   {
+    "r": 4,
+    "t": "Nice to have",
+    "c": "It is a great app just you have to pay",
+    "d": "2026-06-15",
+    "v": "4.2"
+   },
+   {
+    "r": 5,
+    "t": "Love it!",
+    "c": "This app helps me sift through so many products. It’s a game changer.",
+    "d": "2026-06-11",
+    "v": "4.2"
+   },
+   {
+    "r": 5,
+    "t": "So good so far",
+    "c": "Best skincare app I’ve ever used but no sure if it’s worth the price of $28/month",
+    "d": "2026-06-11",
+    "v": "4.2"
+   },
+   {
+    "r": 1,
+    "t": "They force you to pay first",
+    "c": "It's an app that forces you to subscribe from the start; frankly, I find it illogical that nowadays there are apps that make you subscribe or don't let you use the app at all.",
+    "d": "2026-06-08",
+    "v": "4.2"
+   },
+   {
+    "r": 5,
+    "t": "Onskin",
+    "c": "I love OnSkin beauty product scanner because it tells me what ingredients are in my skin products",
+    "d": "2026-06-05",
+    "v": "4.2"
+   },
+   {
+    "r": 5,
+    "t": "Great app",
+    "c": "This helped helped me a lot with my skin i don’t buy anything anymore from the market unless it’s OnSkin approved",
+    "d": "2026-06-03",
+    "v": "4.2"
+   },
+   {
+    "r": 5,
+    "t": "Great",
+    "c": "Very great app, it’s finish efficient and reliable",
+    "d": "2026-06-02",
+    "v": "4.2"
+   },
+   {
+    "r": 5,
+    "t": "Love it",
+    "c": "Absolutely love this app!! So much info I could be on  it for days",
+    "d": "2026-06-01",
+    "v": "4.2"
+   },
+   {
+    "r": 5,
+    "t": "This is really nice",
+    "c": "Bestie, you could use to check if it’s if your skin is",
+    "d": "2026-05-31",
+    "v": "4.1"
+   },
+   {
+    "r": 5,
+    "t": "LOVE THIS",
+    "c": "so easy and helpful!!",
+    "d": "2026-05-27",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "no free option",
+    "c": "as developer said there is basic version for free \nyou can’t even pass paying screen \nthere is no free limit version",
+    "d": "2026-05-27",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "!!!",
+    "c": "I’m not paying for a app",
+    "d": "2026-05-25",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "Inaccurate Results and No Refund Support",
+    "c": "This app is not with the money. The skincare finder was inaccurate and didn’t function as advertised. When I requested face wash recommendations, it gave irrelevant results. The app also claims it will identify pore clogging, but it missed several ingredient.\n\nI tried to request a refund within 24 hours of purchasing and it got denied. So, now I’m stuck with an app that isn’t accurate for the next year. \n\nDo not waste your money.",
+    "d": "2026-05-24",
+    "v": "4.1"
+   },
+   {
+    "r": 4,
+    "t": "4 stars",
+    "c": "u can only scan a few products but u can still look them up by name and u also have to pay for a skincare routine.",
+    "d": "2026-05-24",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "Not free anymore",
+    "c": "This app was free for years, if the developers truly cared for users health and helping people get access to clean skin care/body care they would’ve kept a free option. Don’t use this app, they want to keep us sick and broke.",
+    "d": "2026-05-24",
+    "v": "4.1"
+   },
+   {
+    "r": 5,
+    "t": "we ascending",
+    "c": "ascend",
+    "d": "2026-05-22",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "Only option is subscription",
+    "c": "I can’t get past the screen for signing up for a membership to look at anything on the app. Yes there is an option for a free trial, however you still have to give your CC information to then proceed to anything past the welcome screen. I’m someone who wants to see what the app looks like before signing up even for a trial. I have a hard time trusting a company that the first interaction is to immediately get your CC information which is needed even for a “free trial”. \nWhile the developer has responded to others saying to click X when asking you to sign up, there is no X to do this.",
+    "d": "2026-05-21",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "Terrible Money Grab",
+    "c": "This app doesn’t provide a clear way to unsubscribe from its premium membership. Although useful, you only need it to find your go to products. Outside of that, no need to keep paying for the membership.",
+    "d": "2026-05-19",
+    "v": "4.1"
+   },
+   {
+    "r": 5,
+    "t": "Love it",
+    "c": "So gooooood",
+    "d": "2026-05-19",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "Used to be free",
+    "c": "This app used to be free to use for finding out if chemicals in the product are safe or not. Just use AI instead of this garbage.",
+    "d": "2026-05-17",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "NOT free; requires CC before use",
+    "c": "There’s a 3 day free trial but you still have to put in your CC info to use the app in any fashion. There’s no free version like the developer is claiming in response to other reviews mentioning this.\nAdditionally, the privacy & tracking this app does is extremely excessive.",
+    "d": "2026-05-17",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "absolutely horrible",
+    "c": "This app is so bad and horrible. You can’t use without paying the free trial is fake.",
+    "d": "2026-05-16",
+    "v": "4.1"
+   },
+   {
+    "r": 4,
+    "t": "ight",
+    "c": "Good app cost money tho",
+    "d": "2026-05-16",
+    "v": "4.1"
+   },
+   {
+    "r": 5,
+    "t": "Lo amooo",
+    "c": "Lo amo",
+    "d": "2026-05-14",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "NOT free!",
+    "c": "Can’t use without paying! There are better apps out there that are actually free!",
+    "d": "2026-05-11",
+    "v": "4.1"
+   },
+   {
+    "r": 1,
+    "t": "Bad",
+    "c": "Really bad don’t get it",
+    "d": "2026-05-09",
+    "v": "4.1"
+   },
+   {
+    "r": 5,
+    "t": "So goooddd",
+    "c": "Helps me have clear skin",
+    "d": "2026-05-06",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "Great resource",
+    "c": "This app gives me great information what is safe and not safe to use on my skin. Very thankful to have it as a resource for my health.",
+    "d": "2026-05-02",
+    "v": "4.0"
+   },
+   {
+    "r": 3,
+    "t": "Nice so far",
+    "c": "it’s actually been pretty helpful",
+    "d": "2026-04-29",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "Amazing App",
+    "c": "Super helpful for discerning on the spot whether a product is healthy or not.",
+    "d": "2026-04-28",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "Quality",
+    "c": "I really love how it give you product that’s based on your skin type. So far I really love it app.",
+    "d": "2026-04-27",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "WHY I LOVE THIS APP",
+    "c": "I love this app so much it’s really good app for skincare and hair!!<3",
+    "d": "2026-04-26",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "Good",
+    "c": "Very good",
+    "d": "2026-04-25",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "About the App",
+    "c": "It helps me understand what’s good for my skin and what’s not",
+    "d": "2026-04-25",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "So good",
+    "c": "It scans your face and helps you make good choices on what you are using",
+    "d": "2026-04-25",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "App is amazing😍",
+    "c": "Most awesome good greatest app I have ever used so far 10/10 would totally definitely completely recommend for sure!!!🥰😊😁❤️🫶🏻🫶🏻🥰",
+    "d": "2026-04-22",
+    "v": "4.0"
+   },
+   {
+    "r": 1,
+    "t": "Free",
+    "c": "I would like for it to be free because I am 13 years old and I would like a free skin acne app to help me because I’m getting billed for my acne and I don’t know how to fix my acne",
+    "d": "2026-04-14",
+    "v": "4.0"
+   },
+   {
+    "r": 4,
+    "t": "More sign in options",
+    "c": "I can’t use the app because when ever i try to make an account it says “Apple account can’t be used on other apps” so I can’t really use the app",
+    "d": "2026-04-12",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "I love it",
+    "c": "Five stars",
+    "d": "2026-04-11",
+    "v": "4.0"
+   },
+   {
+    "r": 5,
+    "t": "On skin",
+    "c": "Love it",
+    "d": "2026-04-09",
+    "v": "4.0"
+   },
+   {
+    "r": 4,
+    "t": "Very good!",
+    "c": "This is a really good app and I even helped me fix my skin up a bit. Though when I did the face scanner thing, it did get by skin type a bit wrong. So the AI entirely right, but it will definitely help!",
+    "d": "2026-04-09",
+    "v": "4.0"
+   },
+   {
+    "r": 1,
+    "t": "Just why",
+    "c": "I tried to get on the app and it kicked me out I hate this app the last time I tried it worked but it lied to me …..",
+    "d": "2026-04-06",
+    "v": "3.18"
+   },
+   {
+    "r": 4,
+    "t": "(no title)",
+    "c": "i like the information it gives me when I take a picture of the product, but I’d like to have a free version with unlimited product scans.",
+    "d": "2026-04-04",
+    "v": "3.18"
+   },
+   {
+    "r": 3,
+    "t": "My review….",
+    "c": "so this app does help but the only problem is that there isn’t any more song in options beside Sign in with Apple and I can’t Sign in with Apple because every time I try it says your Apple account cannot be used to create accounts for other apps, so please add more sign in options or I’m deleting the app idk what to tell yall.",
+    "d": "2026-04-04",
+    "v": "3.18"
+   },
+   {
+    "r": 5,
+    "t": "Amazing",
+    "c": "Used to use the yuka app but honestly it doesn’t compare to this one I highly recommend",
+    "d": "2026-04-02",
+    "v": "3.18"
+   },
+   {
+    "r": 5,
+    "t": "The best",
+    "c": "I’ve been finding out so much stuff about new products that I have or products that I wanna buy and all I do is scan the barcode easiest way to do anything",
+    "d": "2026-04-01",
+    "v": "3.18"
+   },
+   {
+    "r": 1,
+    "t": "No title",
+    "c": "Bru",
+    "d": "2026-03-31",
+    "v": "3.18"
+   },
+   {
+    "r": 2,
+    "t": "So the only problem is",
+    "c": "The only problem is that you have to pay for it and I don't want to pay for it so I am not a huge fan",
+    "d": "2026-03-30",
+    "v": "3.18"
+   },
+   {
+    "r": 5,
+    "t": "This app is sooooo good",
+    "c": "A woman tricked me in Sephora since she said a oil was really good but the app said it was really bad for my skin",
+    "d": "2026-03-30",
+    "v": "3.18"
+   },
+   {
+    "r": 5,
+    "t": "I love this",
+    "c": "I love this app so much. It’s so much fun to scan the items and see if they’re good or not. And no, I’m not a bot.",
+    "d": "2026-03-29",
+    "v": "3.18"
+   }
+  ]
+ },
+ "6737494490_br": {
+  "name": "Cronograma Capilar Fácil",
+  "n": 1148,
+  "avg": 4.65,
+  "price": "Grátis",
+  "ver": "1.0",
+  "released": "2024-10-30",
+  "updated": "2024-10-30",
+  "genre": "Lifestyle",
+  "desc": "Nosso app de Cronograma Capilar oferece tudo o que você precisa para alcançar um cabelo saudável e bonito. Crie seu cronograma de maneira automática, respondendo a um quiz personalizado, ou monte o seu próprio cronograma manualmente, adicionando e organizando cada etapa de acordo com suas necessidades.\n\nCom nosso app, você pode:\n- Editar e adicionar novas etapas ao cronograma sempre que desejar.\n- Inserir anotações em cada etapa para lembrar de detalhes importantes.\n- Adicionar fotos para acompanhar seu progresso e ver o antes e depois.\n- Receber notificações para nunca esquecer uma etapa do seu tratamento.\n- Acessar dicas exclusivas de cuidados capilares.\n- Revisitar cronogramas antigos para acompanhar sua jornada capilar.\n\nBaixe agora e descubra o poder de um cronograma capilar personalizado. Seu cabelo merece esse cuidado!",
+  "iaps": null,
+  "page_bytes": 731857,
+  "subtitle": "Melhores Cronogramas Capilares",
+  "reviews": [
+   {
+    "r": 5,
+    "t": "Meu cabelinho",
+    "c": "Eu amo cuidar do meu cabelo !!!",
+    "d": "2026-12-17",
+    "v": "1.0"
+   },
+   {
+    "r": 1,
+    "t": "Excesso de anúncios",
+    "c": "Impossível fazer utilização com a quantidade de anúncios dentro desse app.",
+    "d": "2026-11-05",
+    "v": "1.0"
+   },
+   {
+    "r": 3,
+    "t": "Muitos anúncios",
+    "c": "O app parece bom principalmente por ter a opção de inserir o cronograma manualmente, mas a quantidade de anúncios torna inviável… Sugiro a criação de um programa de assinatura “pro”. Tenho certeza de que pessoas assinariam (eu inclusive).",
+    "d": "2026-10-23",
+    "v": "1.0"
+   },
+   {
+    "r": 2,
+    "t": "anuncio",
+    "c": "tem muitooooo anúncio",
+    "d": "2026-10-19",
+    "v": "1.0"
+   },
+   {
+    "r": 5,
+    "t": "Bom fácil de usar",
+    "c": "Bom",
+    "d": "2026-08-06",
+    "v": "1.0"
+   },
+   {
+    "r": 3,
+    "t": "Propagandas",
+    "c": "Cada clique uma propaganda, sei que é necessário mas irrita rs",
+    "d": "2026-07-15",
+    "v": "1.0"
+   },
+   {
+    "r": 5,
+    "t": "Bom",
+    "c": "Ele é bom mas podia ter menos comerciais, e a pessoa poder escolher tipo quando a pessoa quiser lavar mas de resto é muito bom. Recomendo.",
+    "d": "2026-06-09",
+    "v": "1.0"
+   },
+   {
+    "r": 4,
+    "t": "Pessimo",
+    "c": "Cada coisa que vai fazer aparece uma propaganda, vou voltar p meu outro app que tem propaganda mas nem tanta desse jeito.",
+    "d": "2026-05-18",
+    "v": "1.0"
+   },
+   {
+    "r": 1,
+    "t": "PÉSSIMO",
+    "c": "Menos de 1 minuto aparece um monte de anuncio, horrível",
+    "d": "2026-02-10",
+    "v": "1.0"
+   },
+   {
+    "r": 5,
+    "t": "Perfeito",
+    "c": "É muito bom tem uma tabela de hidratação e eu gostei muito maravilhoso gostei demais é muito bom",
+    "d": "2026-01-01",
+    "v": "1.0"
+   },
+   {
+    "r": 5,
+    "t": "❤️",
+    "c": "Muito bommmmm meu cabelo melhorou muito",
+    "d": "2025-12-29",
+    "v": "1.0"
+   },
+   {
+    "r": 2,
+    "t": "muitos anúncios.",
+    "c": "muitos anúncios, sem condição NENHUMA de usar, se fosse só os anúncios no pé da página tudo bem, mas eles ficam em pop up… muito chato",
+    "d": "2025-07-23",
+    "v": "1.0"
+   },
+   {
+    "r": 5,
+    "t": "Perfeito",
+    "c": "Estou amando❤️",
+    "d": "2025-06-16",
+    "v": "1.0"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Estou fazendo a 1 mês e estou vendo resultado.",
+    "d": "2025-06-02",
+    "v": "1.0"
+   },
+   {
+    "r": 2,
+    "t": "Muita propaganda",
+    "c": "O app em si é bom, mais muita propaganda, desinstalando por esse motivo",
+    "d": "2025-05-17",
+    "v": "1.0"
+   },
+   {
+    "r": 1,
+    "t": "Parece legal mas muita propaganda e trava o tempo todo",
+    "c": "Ruim",
+    "d": "2025-04-27",
+    "v": "1.0"
+   },
+   {
+    "r": 5,
+    "t": "Oq eu achei sobre o app",
+    "c": "Muito bom, super indico, fácil de fazer",
+    "d": "2025-02-23",
+    "v": "1.0"
+   },
+   {
+    "r": 2,
+    "t": "Muitos anúncios",
+    "c": "Insuportável. Nunca vi um aplicativo com tantos anúncios, vídeos de joguinhos. Impossibilita usar o conteúdo.",
+    "d": "2025-02-22",
+    "v": "1.0"
+   },
+   {
+    "r": 1,
+    "t": "Muita propaganda",
+    "c": "Você entra no aplicativo e já vem propaganda! Incomoda muitoo",
+    "d": "2024-12-29",
+    "v": "1.0"
+   },
+   {
+    "r": 5,
+    "t": "cabelo",
+    "c": "muito bom,meu cabelo melhorou muito",
+    "d": "2024-12-27",
+    "v": "1.0"
+   },
+   {
+    "r": 5,
+    "t": "Muito bom",
+    "c": "Muito bom e prático amei pode instalar é de confiança \n\nMeu cabelo melhorou bastante depois desse aplicativo indico muito",
+    "d": "2024-12-16",
+    "v": "1.0"
+   },
+   {
+    "r": 5,
+    "t": "Cronograma capilar",
+    "c": "Parece ser um ótimo aplicativo de Hair e estou esperando a hora chegar pra mim ir lavar",
+    "d": "2024-11-08",
+    "v": "1.0"
+   }
+  ]
+ },
+ "6737494490_us": {
+  "name": "Cronograma Capilar Fácil",
+  "n": 20,
+  "avg": 4.6,
+  "price": "Free",
+  "ver": "1.0",
+  "released": "2024-10-30",
+  "updated": "2024-10-30",
+  "genre": "Lifestyle",
+  "desc": "Nosso app de Cronograma Capilar oferece tudo o que você precisa para alcançar um cabelo saudável e bonito. Crie seu cronograma de maneira automática, respondendo a um quiz personalizado, ou monte o seu próprio cronograma manualmente, adicionando e organizando cada etapa de acordo com suas necessidades.\n\nCom nosso app, você pode:\n- Editar e adicionar novas etapas ao cronograma sempre que desejar.\n- Inserir anotações em cada etapa para lembrar de detalhes importantes.\n- Adicionar fotos para acompanhar seu progresso e ver o antes e depois.\n- Receber notificações para nunca esquecer uma etapa do seu tratamento.\n- Acessar dicas exclusivas de cuidados capilares.\n- Revisitar cronogramas antigos para acompanhar sua jornada capilar.\n\nBaixe agora e descubra o poder de um cronograma capilar personalizado. Seu cabelo merece esse cuidado!",
+  "iaps": null,
+  "page_bytes": 661871,
+  "subtitle": "Lifestyle",
+  "reviews": []
+ },
+ "6742663422_br": {
+  "name": "Cronograma Capilar 360",
+  "n": 576,
+  "avg": 4.85,
+  "price": "Grátis",
+  "ver": "1.7.0",
+  "released": "2025-03-07",
+  "updated": "2026-12-11",
+  "genre": "Health & Fitness",
+  "desc": "Cronograma Capilar 360 – Seu guia completo para um cabelo saudável e bem cuidado!\n\nO Cronograma Capilar 360 é um aplicativo de cuidados com o cabelo desenvolvido para ajudar você a manter uma rotina capilar eficiente e personalizada. Seja para recuperar fios danificados, estimular o crescimento ou simplesmente manter a saúde capilar, nosso app oferece tudo o que você precisa em um só lugar!\n\nNão importa se seu cabelo é loiro, moreno ou ruivo, liso, cacheado, encaracolado ou afro — aqui, você encontra orientações específicas para o seu tipo de fio.\n\nFuncionalidades do app:\n* Cronograma capilar personalizado: Descubra a rotina ideal para seu tipo de cabelo, incluindo hidratação, nutrição e reconstrução.\n* Calendário de lavagem de cabelo: Planeje os dias certos para cada etapa do tratamento.\n* Rastreador de cuidados capilares: Registre os produtos usados, frequência de tratamentos e evolução dos seus fios.\n* Diário capilar: Acompanhe seu progresso e registre observações sobre a saúde dos seus cabelos.\n* Acompanhamento do crescimento capilar: Tire fotos e veja a evolução ao longo do tempo.\n* Lista de produtos sugeridos: Sugestões de produtos ideais para cada etapa do cronograma capilar.\n* Lista de receitas caseiras: Opções naturais e acessíveis para manter os fios sempre saudáveis.\n* Dicas para cabelos saudáveis: Aprenda os melhores cuidados diários para manter a vitalidade dos seus fios.\n* Técnicas capilares: Explore métodos como co-wash, low poo, umectação e mais.\n* Lembretes inteligentes: Notificações para manter sua rotina capilar sempre em dia.\n\nO Cronograma Capilar 360 é o seu planejador de rotina capilar, ideal para quem deseja manter cuidados personalizados com o cabelo e conquistar fios saudáveis e bonitos!\n\nBaixe agora e transforme a sua jornada capilar!",
+  "iaps": null,
+  "page_bytes": 656938,
+  "subtitle": "Rotina capilar personalizada",
+  "reviews": [
+   {
+    "r": 5,
+    "t": "Perfeito",
+    "c": "Ameiiiiii",
+    "d": "2026-08-30",
+    "v": "1.4.0"
+   },
+   {
+    "r": 3,
+    "t": "Cronograma",
+    "c": "Bom, mas tem muito anúncio",
+    "d": "2026-04-21",
+    "v": "1.3.1"
+   },
+   {
+    "r": 5,
+    "t": "Me bom",
+    "c": "Adorei",
+    "d": "2026-03-20",
+    "v": "1.3.1"
+   },
+   {
+    "r": 5,
+    "t": "Excelente",
+    "c": "O melhor … Gostei muito",
+    "d": "2026-02-08",
+    "v": "1.3.1"
+   },
+   {
+    "r": 5,
+    "t": "Ótimo",
+    "c": "O melhor que encontrei",
+    "d": "2026-01-12",
+    "v": "1.3.0"
+   },
+   {
+    "r": 5,
+    "t": "Amei",
+    "c": "Amei o app! Eu usava o outro, o rosinha, mas nele praticamente não dava pra fazer nada.\nNesse aqui dá pra reagendar, tirar foto dos produtos usados (registrar)",
+    "d": "2025-10-10",
+    "v": "1.2.6"
+   },
+   {
+    "r": 5,
+    "t": "o melhor da app store!!",
+    "c": "devo ter baixado quase todos os apps de cronograma capilar brasileiros da app store. esse é o melhor em TODOS os sentidos, mas principalmente, no design é por ter poucos anúncios. a experiência de usuário é maravilhosa e a as cores também, é muito bom!",
+    "d": "2025-08-04",
+    "v": "1.2.3"
+   },
+   {
+    "r": 2,
+    "t": "Pode melhorar.",
+    "c": "Poderia melhorar nas alterações de data. Se esquecer de registrar no dia, não tem como selecionar uma data anterior.",
+    "d": "2025-06-30",
+    "v": "1.2.0"
+   },
+   {
+    "r": 4,
+    "t": "As dicas são boas?? Fazem mal???",
+    "c": "Eu achei bom mas não sei se devo confiar nas dicas",
+    "d": "2025-05-13",
+    "v": "1.2.0"
+   },
+   {
+    "r": 5,
+    "t": "muito bom",
+    "c": "muito bom",
+    "d": "2025-04-22",
+    "v": "1.2.0"
+   },
+   {
+    "r": 5,
+    "t": "App muito bom",
+    "c": "App muito detalhado, explica cada detalhe do porquê fazer cada etapa, com muitas dicas… Meus sinceros parabéns aos desenvolvedores!",
+    "d": "2025-04-05",
+    "v": "1.1.0"
+   }
+  ]
+ },
+ "6742663422_us": {
+  "name": "Hair Care Routine 360",
+  "n": 95,
+  "avg": 4.6,
+  "price": "Free",
+  "ver": "1.7.0",
+  "released": "2025-03-07",
+  "updated": "2026-12-11",
+  "genre": "Health & Fitness",
+  "desc": "Hair Care Routine 360 – Your complete guide to healthy, well-cared-for hair!\n\nHair Care Routine 360 is a hair care app designed to help you maintain an efficient and personalized hair routine. Whether you need to restore damaged hair, promote growth, or simply keep your hair healthy, our app offers everything you need in one place!\n\nIt doesn't matter if your hair is blonde, brunette, or red, straight, wavy, curly, or afro-textured — here you'll find specific guidance for your hair type.\n\nApp Features:\n* Personalized hair care schedule: Discover the ideal routine for your hair type, including hydration, nutrition, and reconstruction.\n* Hair washing calendar: Plan the perfect days for each step of your treatment.\n* Hair care tracker: Log the products you use, treatment frequency, and your hair’s progress.\n* Hair journal: Monitor your progress and record observations about your hair’s health.\n* Hair growth tracking: Take pictures and observe your results over time.\n* Suggested products list: Find recommended products for each stage of your hair care routine.\n* Homemade recipes list: Natural, affordable options to keep your hair healthy.\n* Healthy hair tips: Learn the best daily practices to maintain vibrant hair.\n* Hair care techniques: Explore methods like co-wash, low poo, oil treatments, and more.\n* Smart reminders: Get notifications to stay on track with your hair care routine.\n\nHair Care Routine 360 is your hair care planner, perfect for anyone looking to maintain personalized hair care and achieve healthy, beautiful hair!\n\nDownload now and transform your hair journey!",
+  "iaps": null,
+  "page_bytes": 653973,
+  "subtitle": "Hair Care Schedule &amp; Journal",
+  "reviews": [
+   {
+    "r": 5,
+    "t": "Cronograma",
+    "c": "🙏🙏🙏🙏🙏🙏",
+    "d": "2026-10-20",
+    "v": "1.4.0"
+   },
+   {
+    "r": 1,
+    "t": "Not good.",
+    "c": "App is good but having coarse hair or more is not a exact measurement of having damaged hair. at the beginning I put my hair type because I have really curly hair and naturally thick and by those results I have damaged hair. You cannot tell someone if they have damaged hair just by 5 questions. Other than that it’s good I guess but you shouldn’t rely on this app 100% as I just go into this  app and it’s already an inaccurate. Please seek a professional on hair health not a random app to tell your hair is damaged especially for my coily and curly hair girls.",
+    "d": "2026-10-05",
+    "v": "1.4.0"
+   },
+   {
+    "r": 5,
+    "t": "Thank you",
+    "c": "My hair feels so happy",
+    "d": "2026-09-17",
+    "v": "1.4.0"
+   },
+   {
+    "r": 1,
+    "t": "Can note customize anything",
+    "c": "What is the point if I CAN NOT customize my routine",
+    "d": "2026-03-23",
+    "v": "1.3.1"
+   },
+   {
+    "r": 5,
+    "t": "Crograma",
+    "c": "Muy buena",
+    "d": "2025-09-15",
+    "v": "1.2.4"
+   },
+   {
+    "r": 5,
+    "t": "Resultados satisfactorios",
+    "c": "Gracias a una amiga que me recomendó esta aplicación, he podido mejorar mucho el estado de mi pelo, estoy súper encantada con esta aplicación, es muy buena y las opciones de tratamientos que ofrece son excelentes, la recomiendo! 🥰",
+    "d": "2025-05-03",
+    "v": "1.2.0"
+   }
+  ]
+ },
+ "6770809189_br": {
+  "name": "Shea: Hair Growth & Community",
+  "n": 0,
+  "avg": 0,
+  "price": "Grátis",
+  "ver": "9.3",
+  "released": "2026-05-22",
+  "updated": "2026-12-26",
+  "genre": "Lifestyle",
+  "desc": "Shea is the natural hair care app for Black women with Type 3 and Type 4 hair: 4C, 4B, 4A, 3C, 3B and 3A. Join 20,000 girlies who take care of their natural hair with Shea.\n\nCHECK IN ON YOUR HAIR EVERY DAY\nTap a face to say how your hair feels. Then add what you did today: your habits and your hair care. One thing is enough to count your day. Missed a day? Tap it in your week and add it. No internet? Your day is still saved.\n\nWEATHER ADVICE FOR YOUR HAIR\nShea checks today's weather and tells you what to do for your hair when there is rain, humidity, wind or cold. No location permission needed.\n\nSEE IF A PRODUCT FITS YOUR HAIR\nScan the barcode or the ingredient list. Round bottle? Roll it slowly and Shea reads the whole list. Shea checks it against more than 3,400 ingredients and tells you how well it fits your hair: your curl pattern, your porosity and your goals.\n\nKEEP TRACK OF YOUR PRODUCTS\nPut your products on your Shelf and see which ones fit your hair. Save the ones you want to buy in your wishlist. When a product fits you well, Shea shows you where to buy it on Amazon.\n\nPLAN YOUR WASH DAY STEP BY STEP\nSee every step of your wash day and how long it takes, with a timer. Move the steps into the order you like. Wear a hijab? There are steps, habits and hairstyles for you too.\n\nONE CALENDAR FOR EVERYTHING\nYour washes, hairstyles, care, trims, length checks and notes are all in one place. Tap any day to add something or to plan ahead.\n\nTRACK YOUR HAIR GROWTH\nPick up to 3 hair goals. Take progress photos, add your length in inches and compare then and now. Shea can blur your face in your photos.\n\nSAVE YOUR HAIRSTYLES\nAdd the styles you wear, like knotless braids, twist outs, wash and go or faux locs. Save the day you put them in and the day you take them out, with photos and notes.\n\nASK GIRLS WITH HAIR LIKE YOURS\nThe Circle is a community of Black women with natural hair. Ask a question, share your wash day and the routine you used, and get answers from girls whose hair looks like yours.\n\nPLAY HAIR MINIGAMES\nRun your own store in My Beauty Shop, jump and grow her hair in Hair Run, match beads in Bead Drop and give each braid its color in Braid Match.\n\nTAP SHEA TO FIND ANYTHING\nTap Shea in the corner of any tab and search. You get the right page in the app or a guide for your hair question.\n\nLEARN ABOUT YOUR HAIR\nShort cards, articles and videos about wash day, porosity, scalp care and more.\n\nMAKE SHEA YOURS\nPick your color: Red, Sun, Violet, Blush pink, Sky blue or Leaf green. The app, its icon and your share pictures take that color. Works in light and dark mode. Add the widget to your Home Screen and send Shea stickers in Messages.\n\nSHEA PREMIUM\nShea is free to start. Premium unlocks unlimited scans, products, hairstyles and wash days, more product recommendations for your hair, and every article and video. There is no free trial.\n- Lifetime: $49.99, one payment. It never renews.\n- Yearly: $79.99 a year\n- Monthly: $9.99 a month\nPrices are in US dollars and may differ in your country. Yearly and Monthly renew automatically unless you cancel at least 24 hours before the end of the period. Cancel any time in your App Store account settings.\n\nWHO SHEA IS FOR\nBlack women with 4C, 4B, 4A, 3C, 3B and 3A natural hair. Whether you are transitioning, growing out a big chop or keeping a routine you already love, Shea is made for you.\n\nTerms of Use: https://shea.one/terms\nPrivacy Policy: https://shea.one/privacy\nSupport: hello@partnox.com",
+  "iaps": [
+   [
+    "Shea Premium · Lifetime",
+    "R$ 249,90"
+   ],
+   [
+    "Shea Premium · Lifetime",
+    "R$ 199,90"
+   ],
+   [
+    "Shea Premium · Lifetime",
+    "R$ 599,90"
+   ],
+   [
+    "Shea Premium · Lifetime",
+    "R$ 149,90"
+   ],
+   [
+    "Shea Premium Annual — Comeback 50",
+    "R$ 229,90"
+   ],
+   [
+    "Shea Premium Annual — Comeback 35",
+    "R$ 299,90"
+   ],
+   [
+    "Shea Premium Annual — Comeback 25",
+    "R$ 299,90"
+   ],
+   [
+    "Shea Premium Annual — Comeback 15",
+    "R$ 399,90"
+   ],
+   [
+    "Shea · Lifetime (Welcome Offer)",
+    "R$ 129,90"
+   ],
+   [
+    "Shea Premium · Annual",
+    "R$ 499,90"
+   ]
+  ],
+  "page_bytes": 506499,
+  "subtitle": "Estilo de vida",
+  "reviews": []
+ },
+ "6770809189_us": {
+  "name": "Shea: Hair Growth & Community",
+  "n": 829,
+  "avg": 4.91,
+  "price": "Free",
+  "ver": "9.3",
+  "released": "2026-05-22",
+  "updated": "2026-12-26",
+  "genre": "Lifestyle",
+  "desc": "Shea is the natural hair care app for Black women with Type 3 and Type 4 hair: 4C, 4B, 4A, 3C, 3B and 3A. Join 20,000 girlies who take care of their natural hair with Shea.\n\nCHECK IN ON YOUR HAIR EVERY DAY\nTap a face to say how your hair feels. Then add what you did today: your habits and your hair care. One thing is enough to count your day. Missed a day? Tap it in your week and add it. No internet? Your day is still saved.\n\nWEATHER ADVICE FOR YOUR HAIR\nShea checks today's weather and tells you what to do for your hair when there is rain, humidity, wind or cold. No location permission needed.\n\nSEE IF A PRODUCT FITS YOUR HAIR\nScan the barcode or the ingredient list. Round bottle? Roll it slowly and Shea reads the whole list. Shea checks it against more than 3,400 ingredients and tells you how well it fits your hair: your curl pattern, your porosity and your goals.\n\nKEEP TRACK OF YOUR PRODUCTS\nPut your products on your Shelf and see which ones fit your hair. Save the ones you want to buy in your wishlist. When a product fits you well, Shea shows you where to buy it on Amazon.\n\nPLAN YOUR WASH DAY STEP BY STEP\nSee every step of your wash day and how long it takes, with a timer. Move the steps into the order you like. Wear a hijab? There are steps, habits and hairstyles for you too.\n\nONE CALENDAR FOR EVERYTHING\nYour washes, hairstyles, care, trims, length checks and notes are all in one place. Tap any day to add something or to plan ahead.\n\nTRACK YOUR HAIR GROWTH\nPick up to 3 hair goals. Take progress photos, add your length in inches and compare then and now. Shea can blur your face in your photos.\n\nSAVE YOUR HAIRSTYLES\nAdd the styles you wear, like knotless braids, twist outs, wash and go or faux locs. Save the day you put them in and the day you take them out, with photos and notes.\n\nASK GIRLS WITH HAIR LIKE YOURS\nThe Circle is a community of Black women with natural hair. Ask a question, share your wash day and the routine you used, and get answers from girls whose hair looks like yours.\n\nPLAY HAIR MINIGAMES\nRun your own store in My Beauty Shop, jump and grow her hair in Hair Run, match beads in Bead Drop and give each braid its color in Braid Match.\n\nTAP SHEA TO FIND ANYTHING\nTap Shea in the corner of any tab and search. You get the right page in the app or a guide for your hair question.\n\nLEARN ABOUT YOUR HAIR\nShort cards, articles and videos about wash day, porosity, scalp care and more.\n\nMAKE SHEA YOURS\nPick your color: Red, Sun, Violet, Blush pink, Sky blue or Leaf green. The app, its icon and your share pictures take that color. Works in light and dark mode. Add the widget to your Home Screen and send Shea stickers in Messages.\n\nSHEA PREMIUM\nShea is free to start. Premium unlocks unlimited scans, products, hairstyles and wash days, more product recommendations for your hair, and every article and video. There is no free trial.\n- Lifetime: $49.99, one payment. It never renews.\n- Yearly: $79.99 a year\n- Monthly: $9.99 a month\nPrices are in US dollars and may differ in your country. Yearly and Monthly renew automatically unless you cancel at least 24 hours before the end of the period. Cancel any time in your App Store account settings.\n\nWHO SHEA IS FOR\nBlack women with 4C, 4B, 4A, 3C, 3B and 3A natural hair. Whether you are transitioning, growing out a big chop or keeping a routine you already love, Shea is made for you.\n\nTerms of Use: https://shea.one/terms\nPrivacy Policy: https://shea.one/privacy\nSupport: hello@partnox.com",
+  "iaps": [
+   [
+    "Shea · Lifetime (Welcome Offer)",
+    "$49.99"
+   ],
+   [
+    "Shea Premium · Monthly",
+    "$9.99"
+   ],
+   [
+    "Shea Premium · Lifetime",
+    "$59.99"
+   ],
+   [
+    "Shea Premium · Lifetime",
+    "$29.99"
+   ],
+   [
+    "Shea Premium · Lifetime",
+    "$39.99"
+   ],
+   [
+    "Shea Premium · Annual",
+    "$79.99"
+   ],
+   [
+    "Shea Premium · Lifetime",
+    "$99.99"
+   ],
+   [
+    "Shea Premium Annual — Comeback 50",
+    "$34.99"
+   ],
+   [
+    "Shea Premium Annual — Comeback 35",
+    "$44.99"
+   ],
+   [
+    "Shea Premium Annual — Comeback 25",
+    "$49.99"
+   ]
+  ],
+  "page_bytes": 657584,
+  "subtitle": "Join 20,000+ Natural Girlies",
+  "reviews": [
+   {
+    "r": 5,
+    "t": "Great app!",
+    "c": "This is so necessary! Thanks for a space where i can learn my hair 💕",
+    "d": "2026-12-22",
+    "v": "9.1"
+   },
+   {
+    "r": 4,
+    "t": "Love it 💕",
+    "c": "I honestly love this app so far! and this is helping me reach my goals on how to take care of my own hair as black girl, I think the app is pretty great but I think when it comes to the AI to ask questions on what I should do for my hair it’s not really a free response and doesn’t really answer all of my questions. But overall 9.5/10 🩷⭐️",
+    "d": "2026-12-18",
+    "v": "9.0"
+   },
+   {
+    "r": 5,
+    "t": "Necessary",
+    "c": "This is an ideal app for naturals. The tips, community, and steps they take to get to know your hair are phenomenal.",
+    "d": "2026-12-05",
+    "v": "8.1"
+   },
+   {
+    "r": 5,
+    "t": "Made for me",
+    "c": "I love that there is an app for 4c hair care",
+    "d": "2026-11-30",
+    "v": "7.1"
+   },
+   {
+    "r": 5,
+    "t": "I love this for us!!!",
+    "c": "Love this app!!! It keeps me accountable for my hair care and I love that it is run and created by us for us and not by  A.I. It has practical tips for care and the forum is a God send! I really do feel that I’m going to hit my goal of growing back my hair that was lost due to postpartum shedding and then some!",
+    "d": "2026-11-23",
+    "v": "7.0"
+   },
+   {
+    "r": 5,
+    "t": "Naee",
+    "c": "Just Got This App On Thursday Or Friday & Love It",
+    "d": "2026-11-22",
+    "v": "7.0"
+   },
+   {
+    "r": 5,
+    "t": "LOVEEEE this app!",
+    "c": "Best Black girl app! I was depressed for a YEAR and neglected my hair but this app made me EXCITED about my self care right now.",
+    "d": "2026-11-21",
+    "v": "7.0"
+   },
+   {
+    "r": 1,
+    "t": "Expensive",
+    "c": "I’m not paying $50 for a app",
+    "d": "2026-11-10",
+    "v": "6.1"
+   },
+   {
+    "r": 5,
+    "t": "Love love love!",
+    "c": "Helps me manage my hair, keep up with products that work for me, as well as building a likeminded community. Forever a member ❤️",
+    "d": "2026-11-01",
+    "v": "6.0"
+   },
+   {
+    "r": 5,
+    "t": "Great app",
+    "c": "Still learning the ins and outs but so happy with the app!",
+    "d": "2026-10-31",
+    "v": "5.3"
+   },
+   {
+    "r": 3,
+    "t": "Great Concept, but Needs Improvement",
+    "c": "The concept is great, but there really should be a free trial option. Asking consumers to pay for something without being able to fully experience what they’re purchasing can be a hard sell, especially for a newer app.\n\nAs others have mentioned, there are still quite a few flaws that need to be worked out. I’m glad I didn’t give in to the pressure to purchase right away, as the push to upgrade feels a bit like a bait-and-switch tactic when the app still has room for improvement.\n\nAlso, be prepared to invest a significant amount of time setting everything up and entering your information. While I appreciate the idea of having everything organized in one place, the process feels more time-consuming than it needs to be.\n\nUltimately, I ended up putting all my hair care products, routines, and goals into ChatGPT and saving the information there instead. It was easier, more personalized, and didn’t require me to pay upfront just to see whether it would meet my needs.\n\nThere’s definitely potential here, but I think offering a free trial, improving the user experience, and addressing existing issues would go a long way toward building consumer trust and making the subscription feel worthwhile.",
+    "d": "2026-10-27",
+    "v": "5.3"
+   },
+   {
+    "r": 5,
+    "t": "They thought of everything!",
+    "c": "I love that I can add my children, any products that are suggested, they've provided links... thank you for making this easier for me!",
+    "d": "2026-10-24",
+    "v": "5.3"
+   },
+   {
+    "r": 5,
+    "t": "Very good app!",
+    "c": "I’m not used to seeing black womens hair getting commended but this makes me feel good. No membership, one time fee for just $40!",
+    "d": "2026-10-14",
+    "v": "5.2"
+   },
+   {
+    "r": 5,
+    "t": "Loving this app!",
+    "c": "I’m still new to the app but there is nothing better than an app for black women that sets up hair care routines for us and sends us reminders on how to improve our hair length and retention among other things. This is amazing! Not sure if there is an option to before and after pictures but I think that’s needed next.",
+    "d": "2026-10-04",
+    "v": "5.1"
+   },
+   {
+    "r": 3,
+    "t": "Room for improvement.",
+    "c": "The concept is great. I paid for the membership before fully getting the app. The app needs more kinks worked out a a few updated. I don’t like how you can’t scan the barcodes of products you’re looking at in store. (I thought it would be similar to Yuka but for our hair). Also the links to product recommendations for me were inaccurate. \n\nI just wish the app was developed more.",
+    "d": "2026-10-02",
+    "v": "5.0"
+   },
+   {
+    "r": 5,
+    "t": "Very good app",
+    "c": "This app is what you make it, the more you put into it the more you get out of it. Very grateful for this app",
+    "d": "2026-09-26",
+    "v": "4.8.1"
+   },
+   {
+    "r": 3,
+    "t": "Still a ways to go",
+    "c": "Best laser of this app is the community portion that lets you talk to other Natural girlies in a cool club kind of way. The rest needs a lot of work. I don’t like how the wash day portion is set up. I can add a step during but can’t remove a step? I have to do an in the moment wash day but can’t just log that I had a wash day and manually input how long it took? And the scanning portion was frustrating because of the 11 products I scanned only 3 were in the system so I was manually inputting the product names myself. However I appreciate that Shea will still tell you if the ingredients in the product are good for your goals. Also I think my goals should be front and center not just how long I want my hair to be. Not everyone has long hair goals some of us just want fuller hair, or more moisturized hair, or less split ends. Those things also require daily habits. It would be better if the daily habits corresponded to a specific goal you have. It’s an okay app. I love supporting black women but $50 seems like a step price for an app that feels like it’s still in beta. I can do most of the features with a notebook. Essentially you’re just paying for a natural hair Reddit and an ingredients database. Sorry if that’s too harsh",
+    "d": "2026-09-26",
+    "v": "4.8.1"
+   },
+   {
+    "r": 5,
+    "t": "AMAZING",
+    "c": "IT EXPLAINED EVERYTHING ITS FREE AND GIVES YOU LOTS OF THINGS",
+    "d": "2026-09-20",
+    "v": "4.8.1"
+   },
+   {
+    "r": 5,
+    "t": "FINALLY",
+    "c": "I’m so glad I found this app. I’m finally able to track my progress! and i’m being held accountable 🥰",
+    "d": "2026-09-15",
+    "v": "4.8.1"
+   },
+   {
+    "r": 5,
+    "t": "Dope concept",
+    "c": "This is such a dope concept and I can’t wait to start using and see how I can grow my low porosity, fine strands.",
+    "d": "2026-09-14",
+    "v": "4.8.1"
+   },
+   {
+    "r": 5,
+    "t": "Love it",
+    "c": "I love this app. So glad I came across it.",
+    "d": "2026-09-04",
+    "v": "4.7.1"
+   },
+   {
+    "r": 5,
+    "t": "Needed",
+    "c": "Where has this app been all my life? The community aspect and reminders are so needed in this bust world. We have amazing hair, it just needs extra love. So an app that helps us take care of our crown is much appreciated.",
+    "d": "2026-08-21",
+    "v": "4.5.2"
+   },
+   {
+    "r": 5,
+    "t": "The community alone makes this a 5 star app",
+    "c": "No Ai, a community of peers, interactive database, AND you can scan ingredients in products to see the quality of them?! I love this app and so grateful it was made! I’ve never been more excited to track and refine my natural hair journey",
+    "d": "2026-08-19",
+    "v": "4.5.1"
+   },
+   {
+    "r": 5,
+    "t": "10/10",
+    "c": "This app is amazing!!! I’m able to ask all my questions and receive answers that actually help me understand my hair! Keep up the good work shea💕☀️",
+    "d": "2026-08-03",
+    "v": "4.1"
+   },
+   {
+    "r": 5,
+    "t": "Needed this app",
+    "c": "I could say so much but I want to keep it short. This app provides community, accountability, and actual help. On top of that you are able to see how consistent and track how said advice helps with your hair goals. I want everyone with natural hair to be on here!",
+    "d": "2026-07-20",
+    "v": "3.7"
+   },
+   {
+    "r": 5,
+    "t": "I love this app!! 💗💎",
+    "c": "This app is extremely helpful with  my hair care/growth journey. I plan on using this everydayyy. I’ve only had it for 5 days..I am happy.",
+    "d": "2026-07-07",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Love it. Easy as that.",
+    "c": "I love this app. It’s been soo nice to have. Keeping track of all my hair habits and what it needs and learning new methods to help has been a struggle but this app helping me with all of it has lightened the load cuz 4c hair is a challenge to begin with (for me at least lol) but cooperating with it and learning it brings so much more kindness and grace. I saw an ad for this on instagram and got it immediately cuz an app that’s for ME ..and not clickbait ?! Almost unheard of today. I’m a pretty forgetful person but the reminders I get and remembering all my little accomplishments are sweet and just pushes me to take care of my hair more. I’ve literally never done an app review in my entire life so that’s how you know the app is GOODT! I truly have nothing bad to say about this app, I just hope it sticks around!",
+    "d": "2026-07-06",
+    "v": "3.1"
+   },
+   {
+    "r": 5,
+    "t": "Amazing for my hair",
+    "c": "This routine has really helped keep my hair moisturized and easier to manage. My curls feel softer, look healthier, and have less frizz. The steps are easy to follow, and I’ve noticed a big difference in my hair since using it. Definitely recommend!",
+    "d": "2026-06-19",
+    "v": "2.6"
+   }
+  ]
+ },
+ "1528914360_br": {
+  "name": "Meu Diario Capilar",
+  "n": 1309,
+  "avg": 4.27,
+  "price": "Grátis",
+  "ver": "1.2012.0301",
+  "released": "2020-08-25",
+  "updated": "2020-12-04",
+  "genre": "Lifestyle",
+  "desc": "O Meu Diário Capilar cria e gerencia um cronograma capilar especialmente feito para o seu cabelo, baseado em um quiz com perguntas e testes para verificar o estado atual de seu cabelo.\n\nBaseado em suas respostas, um cronograma com etapas de hidratação, nutrição e recuperação será criado para que você possa deixar seu cabelo perfeito.\n\nTermos de uso: http://meucronogramacapilar.code.art.br/Terms.html",
+  "iaps": null,
+  "page_bytes": 570556,
+  "subtitle": "Estilo de vida",
+  "reviews": []
+ },
+ "1528914360_us": {
+  "name": "Meu Diario Capilar",
+  "n": 15,
+  "avg": 4.73,
+  "price": "Free",
+  "ver": "1.2012.0301",
+  "released": "2020-08-25",
+  "updated": "2020-12-04",
+  "genre": "Lifestyle",
+  "desc": "O Meu Diário Capilar cria e gerencia um cronograma capilar especialmente feito para o seu cabelo, baseado em um quiz com perguntas e testes para verificar o estado atual de seu cabelo.\n\nBaseado em suas respostas, um cronograma com etapas de hidratação, nutrição e recuperação será criado para que você possa deixar seu cabelo perfeito.\n\nTermos de uso: http://meucronogramacapilar.code.art.br/Terms.html",
+  "iaps": null,
+  "page_bytes": 502224,
+  "subtitle": "Lifestyle",
+  "reviews": []
+ },
+ "6748912030_br": {
+  "name": "type4hair growth",
+  "n": 4,
+  "avg": 5,
+  "price": "Grátis",
+  "ver": "5.3",
+  "released": "2025-09-03",
+  "updated": "2026-12-27",
+  "genre": "Lifestyle",
+  "desc": "Type4hair is an app made to grow your type4 hair and simplify your natural hair growth journey.  Set your growth goals, get a simple 365 day hair growth routine, and stay on track with friendly reminders and progress photos.\n\nWhat you can do:\ncreate a personal 365 day hair growth plan\nDaily hub: Today’s ritual with clear, step-by-step instructions.\nSmart reminders: 1‑day heads up for wash day and trims, plus on‑time nudges.\nGuided flows: Wash day, deep condition, scalp massage, moisturize, protective styles.\nProgress tracking: Monthly timeline with photo comparisons.\nProduct intel: Community vibes with quick votes and recent reviews.\n\nWhy it works:\nIt’s built for Type 4 hair (4A–4C), focusing on retention over unrealistic timelines.\nGentle, minimal, and consistent—so you actually stick with it.\n\nSubscription: Type4 Premium — $39.99/year after a 3‑day free trial. Auto‑renews until cancelled. Manage/cancel in Settings > Apple ID > Subscriptions at least 24 hours before renewal. Privacy Policy: https://type4hair.app/privacy Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/”",
+  "iaps": [
+   [
+    "type4hair premium",
+    "R$ 149,90"
+   ],
+   [
+    "type4hair premium",
+    "R$ 69,90"
+   ],
+   [
+    "type4hair premium",
+    "R$ 299,90"
+   ],
+   [
+    "type 4 premium",
+    "R$ 299,90"
+   ],
+   [
+    "type4hair premiun",
+    "R$ 99,00"
+   ],
+   [
+    "type 4 premium",
+    "R$ 99,00"
+   ],
+   [
+    "type 4 premium",
+    "R$ 49,90"
+   ],
+   [
+    "type4 pro",
+    "R$ 99,00"
+   ],
+   [
+    "type4 pro",
+    "R$ 59,90"
+   ]
+  ],
+  "page_bytes": 576907,
+  "subtitle": "Estilo de vida",
+  "reviews": []
+ },
+ "6748912030_us": {
+  "name": "type4hair growth",
+  "n": 679,
+  "avg": 4.77,
+  "price": "Free",
+  "ver": "5.3",
+  "released": "2025-09-03",
+  "updated": "2026-12-27",
+  "genre": "Lifestyle",
+  "desc": "Type4hair is an app made to grow your type4 hair and simplify your natural hair growth journey.  Set your growth goals, get a simple 365 day hair growth routine, and stay on track with friendly reminders and progress photos.\n\nWhat you can do:\ncreate a personal 365 day hair growth plan\nDaily hub: Today’s ritual with clear, step-by-step instructions.\nSmart reminders: 1‑day heads up for wash day and trims, plus on‑time nudges.\nGuided flows: Wash day, deep condition, scalp massage, moisturize, protective styles.\nProgress tracking: Monthly timeline with photo comparisons.\nProduct intel: Community vibes with quick votes and recent reviews.\n\nWhy it works:\nIt’s built for Type 4 hair (4A–4C), focusing on retention over unrealistic timelines.\nGentle, minimal, and consistent—so you actually stick with it.\n\nSubscription: Type4 Premium — $39.99/year after a 3‑day free trial. Auto‑renews until cancelled. Manage/cancel in Settings > Apple ID > Subscriptions at least 24 hours before renewal. Privacy Policy: https://type4hair.app/privacy Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/”",
+  "iaps": [
+   [
+    "type 4 premium",
+    "$39.99"
+   ],
+   [
+    "type4hair premiun",
+    "$39.99"
+   ],
+   [
+    "type4 pro",
+    "$39.99"
+   ],
+   [
+    "type4 pro",
+    "$9.99"
+   ],
+   [
+    "type4hair premium",
+    "$24.99"
+   ],
+   [
+    "type4hair premium",
+    "$49.99"
+   ],
+   [
+    "type 4 premium",
+    "$6.99"
+   ],
+   [
+    "type4hair premium",
+    "$10.99"
+   ],
+   [
+    "type 4 premium",
+    "$49.99"
+   ]
+  ],
+  "page_bytes": 641395,
+  "subtitle": "hair routine &amp; hair care",
+  "reviews": []
+ }
+}
