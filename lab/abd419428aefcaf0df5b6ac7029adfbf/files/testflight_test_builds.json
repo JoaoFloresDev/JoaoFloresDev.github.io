@@ -1007,9 +1007,10 @@
       "version": "1.0",
       "commit": "b6838da48b0c1fac7b2125c96daad9c7dbbd434d",
       "card": "627",
-      "state": "uploading",
+      "state": "VALID",
       "channel": "testflight-internal-only",
-      "platform": "MAC_OS"
+      "platform": "MAC_OS",
+      "build_id": "90d178fb-b7f8-41a9-b9c6-45c84d473ff2"
     }
   ]
 }
