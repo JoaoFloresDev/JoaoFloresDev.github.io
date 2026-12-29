@@ -1063,6 +1063,17 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "f21e1683-652d-4b67-b508-7488a8a36fbb"
+    },
+    {
+      "registered_at": "2026-12-29T01:25:26Z",
+      "app_id": "6758321287",
+      "app": "BLW",
+      "bundle_id": "com.bemestar.POC",
+      "build": "36",
+      "version": "1.7.0",
+      "commit": "14565cc3cb9a9926561c2bfd6f2e2559e48e1090",
+      "state": "uploading",
+      "channel": "testflight-internal-only"
     }
   ]
 }
