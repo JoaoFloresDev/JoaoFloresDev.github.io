@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Declaração de devolução, eliminação e encerramento do tratamento · modelo</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>Declaração de devolução, eliminação e encerramento do tratamento · modelo</h1>
+<p>Modelo da declaração formal do TC 15.1 VI, com o conteúdo mínimo do TC 15.4 (categorias, ambientes e repositórios, data de conclusão, método e responsável). Emitida depois do encerramento da PoC, conforme a determinação do CAU/SP entre devolver, eliminar ou anonimizar [TC 15.1 I-III]. Responsável: Gambit Studio.</p>
+<hr>
+<pre><code>DECLARAÇÃO DE DEVOLUÇÃO, ELIMINAÇÃO E ENCERRAMENTO DO TRATAMENTO DE DADOS
+
+Contrato CPSI nº [   ] · Edital CAU/SP nº 001/2026 · Desafio [1 | 2]
+Controlador: Conselho de Arquitetura e Urbanismo de São Paulo (CAU/SP)
+Operadora: Gambit Studio · CNPJ [   ]
+
+A Gambit Studio, na qualidade de operadora, declara que concluiu em [dd/mm/aaaa] o encerramento
+do tratamento dos dados do CAU/SP relacionados à Prova de Conceito, nos termos da cláusula 15 do
+Termo de Confidencialidade e Proteção de Dados, conforme a determinação do CAU/SP de [dd/mm/aaaa]
+([devolução | eliminação | anonimização | combinação, conforme o quadro 2]).
+</code></pre>
+<h2>1. Determinação do CAU/SP</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Determinação</th>
+<th>Data e documento</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dados e documentos fornecidos pelo CAU/SP</td>
+<td>[devolver · eliminar · anonimizar]</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>Casos, evidências e registros produzidos na PoC</td>
+<td>[devolver · eliminar · anonimizar]</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>Dados a conservar por obrigação legal, exercício de direitos ou autorização expressa [TC 15.2]</td>
+<td>[nenhum · listar com fundamento, prazo e forma de bloqueio]</td>
+<td>[ ]</td>
+</tr>
+</tbody></table></div>
+<h2>2. Categorias de dados tratados [TC 15.4 I]</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Categoria</th>
+<th>Exemplos</th>
+<th>Destino aplicado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dados das bases do CAU/SP (profissionais, PJ e vínculos, RRT, denúncias e processos)</td>
+<td>Nome, número de registro, situação, RRT</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>Documentos recebidos (editais, contratos, placas, denúncias e anexos)</td>
+<td>Arquivos e textos extraídos</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>Itens coletados de fontes públicas (anúncios, páginas, publicações)</td>
+<td>Capturas, textos, hashes</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>Casos e evidências produzidos</td>
+<td>Fichas, pontuações, decisões dos fiscais, notas</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>Registros de uso e auditoria</td>
+<td>Acessos, ações, alterações de parâmetro, chamadas ao modelo</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>Dados de acesso dos usuários do CAU/SP</td>
+<td>Nome, e-mail institucional, perfil</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>Credenciais de acesso às bases e sistemas do CAU/SP</td>
+<td>Chaves e tokens</td>
+<td>Revogadas (quadro 4)</td>
+</tr>
+</tbody></table></div>
+<h2>3. Ambientes e repositórios [TC 15.4 II]</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ambiente</th>
+<th>Provedor e local</th>
+<th>Conteúdo</th>
+<th>Ação</th>
+<th>Data</th>
+<th>Método [TC 15.4 IV]</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Banco da plataforma (Cloud Firestore)</td>
+<td>Google Cloud, região São Paulo</td>
+<td>Casos, pedidos, textos, decisões, registros</td>
+<td>[ ]</td>
+<td>[ ]</td>
+<td>Exportação entregue ao CAU/SP (se devolução); exclusão das coleções e do projeto, com conferência por consulta vazia</td>
+</tr>
+<tr>
+<td>Servidor web da plataforma</td>
+<td>Hospedagem da Gambit Studio, [região a confirmar]</td>
+<td>Anexos de denúncias fora da área pública; cache de consultas</td>
+<td>[ ]</td>
+<td>[ ]</td>
+<td>Exclusão dos diretórios e do cache; conferência por listagem</td>
+</tr>
+<tr>
+<td>Caixa de entrada do e-mail encaminhado</td>
+<td>Provedor de e-mail da Gambit Studio, [região a confirmar]</td>
+<td>E-mails e anexos</td>
+<td>[ ]</td>
+<td>[ ]</td>
+<td>Exclusão das mensagens e esvaziamento da lixeira</td>
+</tr>
+<tr>
+<td>Estação de leitura da Gambit Studio</td>
+<td>Equipamento da Gambit Studio, Brasil</td>
+<td>Arquivos temporários de leitura, imagens de página, logs</td>
+<td>[ ]</td>
+<td>[ ]</td>
+<td>Exclusão do diretório de trabalho e dos logs; esvaziamento da lixeira</td>
+</tr>
+<tr>
+<td>Provedor do modelo de linguagem</td>
+<td>[provedor, país]</td>
+<td>Trechos enviados nas chamadas</td>
+<td>[ ]</td>
+<td>[ ]</td>
+<td>Sem retenção para treino nos termos comerciais; [registro da política de retenção do provedor na data]</td>
+</tr>
+<tr>
+<td>Cópias de segurança</td>
+<td>[provedor, local]</td>
+<td>Cópias do banco</td>
+<td>[ ]</td>
+<td>[ ]</td>
+<td>Exclusão ou expiração no prazo de [ ] dias, com data registrada</td>
+</tr>
+<tr>
+<td>Relatórios e planilhas da PoC em posse da Gambit Studio</td>
+<td>Armazenamento da Gambit Studio</td>
+<td>Relatórios entregues ao CAU/SP</td>
+<td>[ ]</td>
+<td>[ ]</td>
+<td>Exclusão ou anonimização</td>
+</tr>
+</tbody></table></div>
+<h2>4. Itens do TC 15.1</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Providência</th>
+<th>Concluído em</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>I. Devolução dos dados, documentos e arquivos</td>
+<td>[formato, meio de entrega, hash do pacote]</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>II. Eliminação de cópias, inclusive em backups, quando tecnicamente possível</td>
+<td>Quadro 3</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>III. Anonimização, quando autorizada</td>
+<td>[o que foi anonimizado e como]</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>IV. Revogação de credenciais, acessos, chaves e integrações</td>
+<td>[lista das credenciais e da integração, com data de revogação]</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>V. Eliminação de arquivos temporários, caches e réplicas</td>
+<td>Quadro 3</td>
+<td>[ ]</td>
+</tr>
+<tr>
+<td>VI. Esta declaração</td>
+<td>—</td>
+<td>[ ]</td>
+</tr>
+</tbody></table></div>
+<h2>5. Dados conservados [TC 15.2-15.3]</h2>
+<p>[Nenhum.] ou [Categoria · fundamento · prazo · forma de bloqueio · data prevista de eliminação]. Os dados conservados ficam bloqueados, sem uso para outra finalidade, e são eliminados ao fim do prazo.</p>
+<h2>6. Transferência internacional</h2>
+<p>Durante a PoC, [houve | não houve] tratamento fora do Brasil, [autorizado pelo CAU/SP em dd/mm/aaaa]. Resumo: o modelo de linguagem é de provedor comercial por API, com inferência que pode ocorrer fora do Brasil; foram enviados só trechos selecionados, sem CPF, telefone, e-mail ou dados das bases do CAU/SP, sem uso para treino, com registro de cada chamada e apagamento dos pedidos em 90 dias [TC 12.2-12.3; LGPD art. 33]. Total de chamadas no período: [n].</p>
+<h2>7. Responsável [TC 15.4 V]</h2>
+<pre><code>[Local], [dd/mm/aaaa]
+
+Gambit Studio
+Responsável pela execução: [cargo/função]
+Contato de proteção de dados: [canal institucional]
+</code></pre>
+<p>Anexos: registro das exclusões (data, ambiente, comando ou procedimento, conferência); comprovante de entrega do pacote devolvido (se houver); lista das credenciais revogadas.</p>
+</main></body></html>

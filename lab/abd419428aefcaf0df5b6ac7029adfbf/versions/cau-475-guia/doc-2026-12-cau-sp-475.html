@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>CAU/SP · InovaCAU/SP · Desafio 2 · Análise e validação de documentos da fiscalização (card #475)</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>CAU/SP · InovaCAU/SP · Desafio 2 · Análise e validação de documentos da fiscalização (card #475)</h1>
+<h2>0. Texto do desafio (literal)</h2>
+<p>Copiado do edital (Licitação 001/2026) e do Termo de Referência 10/2026. Toda entrega começa daqui
+(<code>templates/briefs/licitacao-proposta.md</code>; gate <code>scripts/verify/proposal_alignment_check.py</code>).</p>
+<blockquote>
+<p>Desafio 2: Como organizar, analisar e validar informações provenientes de diferentes fontes, com apoio de tecnologia, inclusive mediante consulta e correlação com bases institucionais disponibilizadas pelo CAU/SP, para ampliar a eficiência, a qualidade e o alcance da fiscalização do exercício profissional da Arquitetura e Urbanismo?</p>
+<p>TR 4.4.1. Para o Desafio 2, a solução deverá demonstrar capacidade para:
+I - coletar, extrair, organizar e estruturar informações provenientes de diferentes fontes autorizadas, incluindo correio eletrônico, ambientes em nuvem, links, documentos e sistemas corporativos;
+II - processar documentos estruturados e não estruturados, incluindo arquivos em formato PDF, imagens e outros formatos pertinentes aos processos de fiscalização;
+III - realizar análises automatizadas ou semiautomatizadas de documentos e informações;
+IV - identificar requisitos obrigatórios e apoiar a verificação da consistência, da validade e da conformidade documental;
+V - identificar lacunas de informação, divergências, inconsistências ou possíveis irregularidades com base em critérios, regras e parâmetros previamente estabelecidos;
+VI - consultar, correlacionar e validar informações extraídas dos documentos em bases institucionais disponibilizadas pelo CAU/SP;
+VII - apoiar a verificação da existência, autenticidade, situação cadastral e validade de registros, documentos, profissionais, empresas e Registros de Responsabilidade Técnica (RRTs), quando aplicável;
+VIII - disponibilizar relatórios estruturados, consolidados e exportáveis para apoio à análise e à tomada de decisão; e
+IX - possibilitar o acompanhamento do fluxo documental e das análises realizadas.</p>
+<p>TR 4.3.2. Os resultados produzidos pela solução terão natureza de apoio à fiscalização e não constituirão, isoladamente, comprovação de infração ou fundamento autônomo para aplicação de sanção administrativa.</p>
+</blockquote>
+<h2>0b. Alinhamento com o desafio</h2>
+<p>Uma linha por requisito do TR 4.4.1. &quot;(a construir)&quot; = ainda não está na POC; entra no reframe do site antes do envio.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Texto do desafio</th>
+<th>O que o fiscal faz hoje</th>
+<th>O que o sistema faz</th>
+<th>Onde no produto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>coletar, extrair, organizar e estruturar informações provenientes de diferentes fontes autorizadas, incluindo correio eletrônico, ambientes em nuvem, links, documentos e sistemas corporativos</td>
+<td>recebe denúncia por e-mail, baixa anexo, abre link, copia dado à mão numa planilha</td>
+<td>uma caixa de entrada única: link, PDF, imagem ou e-mail encaminhado viram um caso com os dados extraídos em campos fixos</td>
+<td>Analisar documento (upload, texto colado, link de PDF, Google Drive, OneDrive/SharePoint e página de edital); e-mail encaminhado para <a>analise@gambitstudiotech.com</a>; canal Denúncias (formulário público com anexos)</td>
+</tr>
+<tr>
+<td>processar documentos estruturados e não estruturados, incluindo arquivos em formato PDF, imagens e outros formatos</td>
+<td>lê o PDF inteiro, foto de placa de obra só no olho</td>
+<td>extrai texto por script (PDF com texto) e por OCR local, sem custo, quando é imagem ou escaneado</td>
+<td>Analisar documento, etapa de extração</td>
+</tr>
+<tr>
+<td>realizar análises automatizadas ou semiautomatizadas de documentos e informações</td>
+<td>análise toda manual, caso a caso</td>
+<td>regras por script primeiro; IA (Claude Haiku) só no trecho que regra não resolve, sempre com o trecho citado</td>
+<td>Analisar documento, resultado por item</td>
+</tr>
+<tr>
+<td>identificar requisitos obrigatórios e apoiar a verificação da consistência, da validade e da conformidade documental</td>
+<td>confere de memória se o documento traz responsável técnico, CAU e RRT</td>
+<td>checklist de requisitos por tipo de documento (edital, contrato, placa, anúncio), marcando o que falta</td>
+<td>Checklist de conformidade (a construir)</td>
+</tr>
+<tr>
+<td>identificar lacunas de informação, divergências, inconsistências ou possíveis irregularidades com base em critérios, regras e parâmetros previamente estabelecidos</td>
+<td>percebe a inconsistência se lembrar de comparar</td>
+<td>regras configuráveis pelo CAU/SP: serviço de arquitetura sem responsável técnico, CAU citado que não existe, RRT ausente, nome divergente</td>
+<td>Painel de inconsistências, com a regra que disparou</td>
+</tr>
+<tr>
+<td>consultar, correlacionar e validar informações extraídas dos documentos em bases institucionais disponibilizadas pelo CAU/SP</td>
+<td>abre o SICCAU em outra aba e busca nome por nome</td>
+<td>confere automaticamente o registro CAU, o RRT e o CNPJ citados no documento na busca pública do CAU; cruza com as bases do CAU/SP depois da autorização</td>
+<td>Conferência automática na busca pública do CAU; validação nas bases (mock)</td>
+</tr>
+<tr>
+<td>apoiar a verificação da existência, autenticidade, situação cadastral e validade de registros, documentos, profissionais, empresas e Registros de Responsabilidade Técnica (RRTs)</td>
+<td>consulta registro e RRT um a um</td>
+<td>mostra por pessoa e empresa: existe, ativo, regular, RRT vigente para aquele serviço</td>
+<td>Conferência automática de registro CAU, RRT e CNPJ (busca pública do CAU); ficha consolidada do profissional / empresa (a construir)</td>
+</tr>
+<tr>
+<td>disponibilizar relatórios estruturados, consolidados e exportáveis para apoio à análise e à tomada de decisão</td>
+<td>monta relatório no Word</td>
+<td>relatório do caso em PDF e CSV com evidência, trecho e regra de cada achado</td>
+<td>Exportar relatório: planilha (CSV) e relatório em PDF, em Achados e no Quadro</td>
+</tr>
+<tr>
+<td>possibilitar o acompanhamento do fluxo documental e das análises realizadas</td>
+<td>controla em planilha quem viu o quê</td>
+<td>cada caso tem estado (novo, em análise, encaminhado, arquivado) e histórico</td>
+<td>Fila de casos (a construir)</td>
+</tr>
+<tr>
+<td>Os resultados produzidos pela solução terão natureza de apoio à fiscalização</td>
+<td>decide sozinho com o que juntou</td>
+<td>sistema aponta indício e evidência; a decisão fica com o fiscal</td>
+<td>Todo achado sai como &quot;indício&quot;, nunca &quot;infração&quot;</td>
+</tr>
+</tbody></table></div>
+<h2>1. O que é</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detalhe</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Órgão</td>
+<td>Conselho de Arquitetura e Urbanismo de São Paulo (CAU/SP), programa InovaCAU/SP</td>
+</tr>
+<tr>
+<td>Edital</td>
+<td>Licitação nº 001/2026, modalidade CPSI (Lei Complementar 182/2021), Termo de Referência 10/2026</td>
+</tr>
+<tr>
+<td>Link oficial</td>
+<td><a href="https://pncp.gov.br/app/editais/15131560000152/2026/86">PNCP, contratação 191/2026</a></td>
+</tr>
+<tr>
+<td>Plataforma de envio</td>
+<td>Solv: <a href="https://inovacau.solv.network/solutions/29371?challenge=843">rascunho da inscrição</a> (status &quot;In filling&quot;)</td>
+</tr>
+<tr>
+<td>Desafio</td>
+<td>Nº 2: organizar, analisar e validar informações de várias fontes (e-mail, links, PDF, imagens), cruzando com as bases do CAU/SP (registro, RRT), pra achar inconsistência e irregularidade no exercício da profissão. Texto literal e alinhamento logo abaixo</td>
+</tr>
+<tr>
+<td>Teto</td>
+<td>R$ 100.000,00 por CPSI</td>
+</tr>
+<tr>
+<td>Nossa proposta</td>
+<td>Sistema de análise e validação de documentos da fiscalização (editais do PNCP entram só como uma das fontes), R$ 95.000,00 com impostos, PoC de 90 dias</td>
+</tr>
+<tr>
+<td>Prazo</td>
+<td><strong>05/01/2027 às 16h</strong> (a Solv mostra 23h59; vale o horário do edital)</td>
+</tr>
+<tr>
+<td>Senha da Solv</td>
+<td>Keychain, item <code>solv-inovacau</code></td>
+</tr>
+</tbody></table></div>
+<p>Como é avaliado: proposta escrita e vídeo juntos, nota de 0 a 100, mínimo 50.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Critério</th>
+<th>Peso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Potencial de resolver o desafio</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Grau de desenvolvimento da solução</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Modelo de negócio</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Viabilidade econômica</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Economia para o CAU/SP</td>
+<td>1</td>
+</tr>
+</tbody></table></div>
+<p>Depois do envio:</p>
+<ul>
+<li>Os 5 melhores de cada desafio vão pra entrevista de até 20 min e Pitch Day de 5 min, entre 28/01 e 22/02/2027. Pitch Day híbrido, remoto permitido.</li>
+<li>Habilitação só do vencedor, em 3 dias úteis: cartão CNPJ, contrato social, documento do administrador, certidão federal e da Dívida Ativa da União, FGTS quando aplicável, CNDT e uma declaração. Não pede atestado, balanço nem certidão de falência.</li>
+<li>PoC de 26/04 a 26/07/2027, quase toda digital. Demo Day em 03/08/2027; o edital não diz se é presencial.</li>
+<li>Contrato sem garantia, pagamento por marcos, até 30% antecipado. Proposta: 30% (R$ 28.500,00) na Ordem de Início, 35% perto do dia 45, 35% no relatório final.</li>
+</ul>
+<h2>2. O que pedem (formulário da Solv)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>O que pede</th>
+<th>O que está lá</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cadastro da empresa</td>
+<td>Dados da empresa na Solv</td>
+<td>&quot;Gambit Studio&quot;, setor Startup, segmento GovTech, porte Micro, 0-1 funcionários, clientes B2C e Governo, início 31/07/2026, termos da Solv aceitos</td>
+</tr>
+<tr>
+<td>1 a 9, 11, 22, 23</td>
+<td>Texto exato das perguntas: não achei</td>
+<td>Respondidos com os textos da <a href="https://claude.ai/artifact/6jutjN3Amy9d8o7pyDXjTx">proposta</a>; texto salvo de cada resposta: não achei</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Anexo</td>
+<td>Cartão CNPJ anexado</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Se já participou de outro programa de inovação aberta</td>
+<td>&quot;Não.&quot;</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Título exato: não achei</td>
+<td>Descrição curta: o fiscal envia PDF, imagem, link ou e-mail; o sistema extrai profissionais, empresas, CAU, RRT e objeto, confere os requisitos do tipo de documento e valida nas bases do CAU/SP; relatório do caso com indícios e evidência (trecho, página, regra)</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Título exato: não achei</td>
+<td>Solução completa: entrada única, extração (script primeiro, IA em imagem/escaneado/texto livre), checklist por tipo de documento, inconsistências por regra configurável, validação nas bases + ficha, relatório PDF/CSV + fila de casos; arquitetura; princípios; PoC em 4 fases; metas; entregáveis; R$ 95.000,00 com a divisão de custos</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Título exato: não achei</td>
+<td>O que precisa do CAU/SP: leitura das bases (profissionais, empresas, RRTs), tipos de documento e requisitos de cada um, amostra de documentos já fiscalizados, caixa de e-mail de entrada, ponto focal e fiscais no uso na rotina; infra por nossa conta</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Título exato: não achei</td>
+<td>Diferenciais: entrada única pra todas as fontes, evidência em cada indício, checklist por tipo, validação direta nas bases, script primeiro e IA onde agrega, regras na mão do CAU/SP, relatório + fila com histórico, indício e não infração, sem amarra</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Se a solução já foi testada em outra organização</td>
+<td>&quot;Não.&quot; A solução completa não foi testada; as peças técnicas já rodam em produção na Gambit Studio</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Estágio da solução</td>
+<td>&quot;Solução em fase intermediária de desenvolvimento, que necessita de desenvolvimento ou adaptações relevantes&quot;</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Título exato: não achei</td>
+<td>LGPD e segurança: CAU/SP controlador, Gambit operadora, login por perfil, registro de acessos e de ações nos casos, dados no Brasil, só o trecho necessário vai ao provedor de IA (sem treino, bases do CAU/SP nunca), descarte no fim da PoC</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Título exato: não achei</td>
+<td>Empresa e responsável técnico: LTDA, CNPJ 68.351.187/0001-01, CNAEs 62.03-1-00 e 62.01-5-01; João, UNICAMP, PicPay, Itaú, Magalu, Instituto Eldorado</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Material extra em PDF (opcional)</td>
+<td>Vazio</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Vídeo de até 3 min, horizontal, sem ruído, link público do Google Drive (YouTube e Vimeo &quot;podem não ser vistos&quot;)</td>
+<td><strong>Falta</strong></td>
+</tr>
+<tr>
+<td>Submit</td>
+<td>Envio final</td>
+<td><strong>Falta (é seu)</strong></td>
+</tr>
+</tbody></table></div>
+<p>Os textos salvos dos itens 12 a 19 estão em <code>reports/licitacoes/CAU-SP/q12.txt</code> a <code>q19.txt</code>.</p>
+<p>Pra conferir antes do Submit:</p>
+<ul>
+<li><strong>Q17</strong>: é a opção honesta hoje (as peças existem, a integração com as bases do CAU/SP não). O vídeo não pode dizer mais que isso.</li>
+<li><strong>Q10</strong>: só você sabe se já se inscreveu em algum programa de inovação aberta.</li>
+<li><strong>Setor</strong>: confirme se &quot;Startup&quot; é como você quer aparecer.</li>
+</ul>
+<h2>3. O que já foi feito</h2>
+<ul>
+<li><strong>14/12/2026</strong>: edital, Termo de Referência 10/2026, minuta do contrato e respostas publicadas pelo CAU/SP lidos. Conclusão: a empresa pode participar e nenhuma etapa exige presença.</li>
+<li><strong>14/12/2026</strong>: proposta escrita no doc <a href="https://claude.ai/artifact/6jutjN3Amy9d8o7pyDXjTx">Proposta para o desafio 2 do CAU-SP</a>, com roteiro de vídeo. Card #475 aberto; decisão registrada na frente Licitações do lab.</li>
+<li><strong>15/12/2026</strong>: repositório <code>radar-editais</code> criado no GitHub (privado, vazio).</li>
+<li><strong>15/12/2026</strong>: conta na Solv criada (senha no Keychain). O open-threads registrou o e-mail de confirmação como pendente.</li>
+<li><strong>15/12/2026, 15:55 a ~16:20</strong>: empresa &quot;Gambit Studio&quot; cadastrada na Solv; itens 1 a 19, 22 e 23 preenchidos; cartão CNPJ no item 6; Desafio 2 escolhido; rascunho salvo. Depois, data de início 31/07/2026 e termos da Solv gravados.</li>
+<li><strong>15/12/2026, 17:15</strong>: doc <a href="https://claude.ai/artifact/WTsmRfgBkeGZoEkTwRrirc">CAU-SP · InovaCAU — tudo pra gravar o vídeo</a> criado, com roteiro, como gravar e como subir no Drive. Card #475 atualizado às 17:28.</li>
+<li><strong>16/12/2026</strong>: esta página; POC construída como Radar de Editais e, no mesmo dia, refeita como sistema de análise e validação de documentos (alinhado ao TR 4.4.1; post-mortem em <code>reports/</code>), seção 4.</li>
+</ul>
+<h2>4. POC (sistema no site público)</h2>
+<p><strong>No ar</strong>: <a href="https://gambitstudiotech.com/fiscalizacao-documentos/">https://gambitstudiotech.com/fiscalizacao-documentos/</a> (noindex, fora do sitemap; abre por link). Nome na interface: &quot;Fiscalização de documentos&quot;. O link antigo <code>/radar-editais/</code> redireciona pra cá. Menu: Sistema · Bases · Documentação. Fonte: <code>sites/gambitstudiotech/static/fiscalizacao-documentos/</code> (páginas geradas por <code>tools/fiscalizacao/build_pages.py</code>, exemplos por <code>make_examples.py</code>). Mapa completo item → tela: <code>reports/licitacoes/2026-12_CAU-SP-475_site-map.md</code>.</p>
+<p>O sistema tem duas seções, separadas em toda tela, nas bases e na documentação:</p>
+<ul>
+<li><strong>Funciona hoje</strong>: tudo que roda só com fonte pública e com o documento que o fiscal traz.</li>
+<li><strong>Com as bases do CAU/SP</strong>: o que passa a funcionar quando o CAU/SP liberar as bases internas. Hoje aparece com &quot;dado de exemplo&quot;.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Endereço</th>
+<th>O que é</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>#casos</code></td>
+<td>Os 12 casos reais já analisados, com órgão, link do PNCP, trecho e página de cada evidência, regra que disparou e próximo passo. Nome e evidência aparecem abertos na POC (decisão do João para este certame)</td>
+</tr>
+<tr>
+<td><code>#fila</code></td>
+<td>Fila do PNCP, lida uma vez ao dia: contratações de SP no escopo (projeto, reforma, restauro, fiscalização de obra), com prioridade calculada; lidas e novas separadas</td>
+</tr>
+<tr>
+<td><code>#novo</code></td>
+<td>Analisar documento avulso: link, PDF, texto ou imagem vira um caso, fora da fila</td>
+</tr>
+<tr>
+<td><code>#caso/&lt;id&gt;</code></td>
+<td>Caso aberto: extração por script (IA só em imagem ou escaneado), checklist por tipo, inconsistências com a regra, consulta às fontes, relatório PDF/CSV</td>
+</tr>
+<tr>
+<td><code>#regras</code></td>
+<td>As regras D2 (TR 4.4.1), cada uma marcada &quot;Funciona hoje&quot; ou &quot;Com as bases do CAU/SP&quot;</td>
+</tr>
+<tr>
+<td><code>/bases/</code></td>
+<td>As 5 bases internas do CAU/SP com &quot;dado de exemplo&quot; e o que cada uma destrava; fontes públicas consultadas ao vivo</td>
+</tr>
+<tr>
+<td><code>/docs/</code></td>
+<td>Documentação do produto: fluxogramas, arquitetura, uso de IA, cronograma, TR 4.4.1 I-IX ligado a cada tela</td>
+</tr>
+<tr>
+<td><code>/api/ia.php</code></td>
+<td>IA (Claude Haiku 5.5). Sem chave no servidor responde &quot;indisponível no momento&quot; e o fluxo por regras segue (card #531)</td>
+</tr>
+</tbody></table></div>
+<p><strong>Casos ao vivo</strong> (certame aberto, prazo correndo): Mairiporã CE 021/2026 (até 18/02/2027) e SEME São Paulo CE 9/13/14 (27/01, 01/02 e 09/02/2027). Entram no relatório de achados, no vídeo e no pitch como &quot;indício a verificar pela fiscalização&quot;.</p>
+<p><strong>Caso com contratada (D2-04, caso-04 no site)</strong>: Fundação Florestal, concorrência 143 (PNCP 56089790000188/2026/318), restauro da Igreja Santo Antônio dos Eucaliptos, bem tombado. O TR (8.28, p. 32) pede registro só no CREA ou no CRT, enquanto o edital (14.2.1.5.3) aceita CREA ou CAU: os documentos se contradizem. A contratada, CHG Engenharia e Construções Ltda (CNPJ 08.698.415/0001-92), não aparece na busca pública do CAU como pessoa jurídica. Isso é indício a verificar, não infração: empresa com registro no CREA pode executar obra, e o ponto do CAU é o projeto e a responsabilidade técnica pelo restauro (RRT).</p>
+<p><strong>Base legal usada nos casos</strong>: a Res. CAU/BR 51 está vigente, mas desde a Res. 210/2021 não fala mais em atribuições &quot;privativas&quot; (art. 2º passou a &quot;da competência e habilidade do arquiteto e urbanista&quot;; art. 3º lista as áreas compartilhadas). O STJ (AgInt REsp 1.872.400/PE, 2021) entende que, onde os conselhos se sobrepõem, todos podem exercer. Por isso engenheiro com CREA nunca é indício por si só. Os casos de edital se apoiam na restrição à competição: Lei 14.133, art. 9º, I, a, e art. 67, V. Fontes conferidas em <code>CAU-SP/regras/bases_legais.json</code>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Parte</th>
+<th>Real ou exemplo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fila do PNCP, casos, extração por script, checklist, regras, relatório, consultas públicas</td>
+<td><strong>Real</strong>, seção &quot;Funciona hoje&quot;</td>
+</tr>
+<tr>
+<td>IA dentro do caso (resumo, requisitos, rascunho de notificação, perguntar ao documento)</td>
+<td><strong>Real</strong> quando a chave estiver no servidor; sem ela, &quot;indisponível no momento&quot;</td>
+</tr>
+<tr>
+<td>Profissionais, empresas, RRTs e as outras bases internas do CAU/SP</td>
+<td><strong>Dado de exemplo</strong>, seção &quot;Com as bases do CAU/SP&quot;</td>
+</tr>
+</tbody></table></div>
+<p>Todo achado é &quot;indício&quot;, nunca &quot;infração&quot;. Custo de referência, só aqui no lab: Haiku 5.5 a US$ 0,10 / 0,50 por 1M tokens. Conferido no ar: 0 &quot;Radar de Editais&quot;, 0 &quot;R$&quot;, 0 &quot;protótipo&quot;.</p>
+<h2>5. A ou B</h2>
+<p><strong>B, feito.</strong> O sistema funcionando substitui os slides de demonstração: você grava a tela dele no bloco 2. Os slides (título, como o fiscal usa, segurança, metas, quem faz, preço) ficam em <code>reports/versions/radar-editais-slides/</code> (pasta com o nome antigo; no site do lab, botão no card #475) e estão sendo reenquadrados pra análise e validação de documentos. O sistema não promete mais que a Q17: as bases do CAU/SP aparecem com &quot;dado de exemplo&quot; na seção &quot;Com as bases do CAU/SP&quot;, e a IA ao vivo depende da chave no servidor.</p>
+<h2>6. Roteiro do vídeo e como gravar/subir</h2>
+<p><strong>O roteiro que vale está no guia <code>reports/versions/cau-475-guia/</code> (30/12/2026).</strong> O texto abaixo é o antigo: login, pagamento, número dos slides e o caso do Desafio 1 mudaram.</p>
+<p>Pitch de até 3 min, horizontal, você falando; telas = slides (um por critério de avaliação, na ordem do edital) + o sistema ao vivo no bloco 2. Cerca de 425 palavras, ~2min52s. Mire em 2min55s no máximo. Os números são estimativas e estão nos slides 8 a 10 com a fonte.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Bloco</th>
+<th>Tempo</th>
+<th>Na tela</th>
+<th>Fala</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Abertura com um caso real e potencial</td>
+<td>0:00-0:30</td>
+<td>O sistema ao vivo em <code>#caso/caso-02</code> (trecho do edital marcado e a regra que disparou), depois o slide 1 (título)</td>
+<td>&quot;Este edital da Secretaria de Esportes de São Paulo está aberto agora. Ele exige que a visita técnica seja feita por engenheiro civil com registro no CREA, e a visita é condição pra participar: o arquiteto fica de fora. Quem apontou isso foi o sistema, lendo o PNCP uma vez ao dia. Eu sou o João Flores, e este é o sistema de análise e validação de documentos da fiscalização. Hoje o fiscal lê cada documento, consulta cada nome no cadastro e escreve o relatório. O sistema faz essa parte e entrega o relatório pronto pro fiscal decidir.&quot;</td>
+</tr>
+<tr>
+<td>2. O sistema funcionando</td>
+<td>0:30-1:15</td>
+<td>Slide 3 (onde a IA entra), depois o sistema ao vivo, ~45 s: Analisar documento (#novo) &gt; um exemplo pronto &gt; Extração (campos e trecho de origem) &gt; Checklist &gt; Inconsistências (regra que disparou) &gt; Bases e ficha do profissional &gt; Relatório (PDF) &gt; Fila (mudar o estado do caso)</td>
+<td>&quot;Aqui é o sistema no ar. O fiscal envia um link, um PDF ou a foto de uma placa. Texto de PDF sai por script, sem custo; só imagem e documento escaneado passam pela IA, o Claude Haiku 5.5. Os campos aparecem com o trecho de onde vieram, e o checklist do tipo de documento é conferido sozinho. As inconsistências vêm com a regra que disparou: serviço sem responsável técnico, registro que não existe, RRT ausente. Cada nome é validado nas bases, com a ficha do profissional ao lado. O relatório sai em PDF, e o caso segue na fila até ser encaminhado ou arquivado.&quot;</td>
+</tr>
+<tr>
+<td>3. Grau de desenvolvimento</td>
+<td>1:15-1:32</td>
+<td>Slide 6</td>
+<td>&quot;Isso já funciona hoje: extração, checklists por tipo de documento, regras configuráveis, fila com histórico e relatório em PDF e planilha. Na PoC entram a integração com as bases do CAU/SP, mediante autorização, e o login de cada fiscal.&quot;</td>
+</tr>
+<tr>
+<td>4. Modelo de negócio</td>
+<td>1:32-1:48</td>
+<td>Slide 7</td>
+<td>&quot;O modelo é simples: uma prova de conceito com preço fechado e, depois, uma assinatura mensal do mesmo sistema, sem refazer nada, com hospedagem no Brasil, suporte e evolução das regras. Os dados são exportáveis, o modelo de IA é trocável e o mesmo sistema serve aos outros CAU/UF, com as regras de cada um.&quot;</td>
+</tr>
+<tr>
+<td>5. Viabilidade: requisitos e investimento</td>
+<td>1:48-2:18</td>
+<td>Slide 8 (requisitos e custo por mês), depois slide 9 (R$ 95.000 e disponibilidade)</td>
+<td>&quot;Rodar custa pouco: a IA lê só os trechos filtrados, até uns 170 reais por mês. Com servidor, banco no Brasil, login e backup, até uns 560 reais por mês, estimado. O investimento é de 95 mil reais com impostos: 72 mil de desenvolvimento e integração, 8 mil de nuvem e IA, 10 mil de treinamento, acompanhamento e relatório e 5 mil de reserva. Os fiscais usam o sistema de junho até 26 de julho de 2027.&quot;</td>
+</tr>
+<tr>
+<td>6. Economia para o CAU/SP</td>
+<td>2:18-2:35</td>
+<td>Slide 10</td>
+<td>&quot;A economia, medida no sistema: ele lê cada documento em cerca de dez segundos, de treze minutos a uma hora a menos por documento pro fiscal, todo documento conferido pelo mesmo checklist e o relatório pronto pra anexar ao processo, com a evidência de cada achado.&quot;</td>
+</tr>
+<tr>
+<td>7. Quem sou e obrigado</td>
+<td>2:35-2:52</td>
+<td>Slide 11, depois slide 12</td>
+<td>&quot;Sou engenheiro de software há mais de sete anos, formado na UNICAMP, com passagem por PicPay, Itaú e Magalu, e eu mesmo construo e acompanho o sistema com a fiscalização. Obrigado.&quot;</td>
+</tr>
+</tbody></table></div>
+<p>Passou de 2min55s? No bloco 2, corte a última frase e pule a pergunta e o Analisar documento na tela.</p>
+<p>Gravar (Mac, QuickTime, um take só):</p>
+<ol>
+<li>Abra os slides (<code>reports/versions/radar-editais-slides/index.html</code>, ou pelo botão do card #475) numa aba do Chrome e o sistema (<code>https://gambitstudiotech.com/fiscalizacao-documentos/</code>) em outra, as duas em tela cheia (Cmd+Ctrl+F). Nos slides: setas ou clique trocam, F = tela cheia. Antes de gravar, deixe o sistema aberto em <code>#caso/caso-02</code> (abertura); no bloco 2 clique em &quot;Analisar documento&quot;.</li>
+<li>QuickTime: Arquivo &gt; Nova Gravação de Filme; deixe a janela da câmera pequena no canto inferior direito.</li>
+<li>Cmd+Shift+5 &gt; Gravar Tela Inteira &gt; Opções &gt; Microfone: AirPods ou o do Mac.</li>
+<li>Gravar, falar passando os slides com a seta, parar com Cmd+Ctrl+Esc. Sai um .mov horizontal na Mesa.</li>
+<li>Errou: grave do zero. Em partes: QuickTime &gt; Editar &gt; Adicionar Clipe ao Final.</li>
+</ol>
+<p>Antes de gravar: quarto fechado sem ventilador, luz na frente do rosto, Mac em Não Perturbe, 10 s de teste ouvido no fone, um ensaio com cronômetro. Roteiro no celular logo abaixo da câmera.</p>
+<p>Arquivo final: até 2min55s, horizontal, rosto visível, voz audível, o sistema aparece no bloco 2, nenhum e-mail, telefone ou documento pessoal na tela.</p>
+<p>Subir no Drive:</p>
+<ol>
+<li>drive.google.com &gt; Novo &gt; Upload de arquivo &gt; o .mov; espere terminar.</li>
+<li>Botão direito &gt; Compartilhar &gt; &quot;Acesso geral&quot;: <strong>Qualquer pessoa com o link</strong>, papel <strong>Leitor</strong> &gt; Copiar link.</li>
+<li>Teste numa janela anônima (Cmd+Shift+N): tem que abrir sem login.</li>
+<li>Mande o link (<code>https://drive.google.com/file/d/.../view?usp=sharing</code>) no chat; eu colo no item 21 e salvo.</li>
+<li>Não apague nem mova o arquivo até o fim da seleção (fevereiro de 2027).</li>
+</ol>
+<p>A proposta de 14/12 dizia &quot;YouTube não listado&quot;; o formulário pede Google Drive. Vale o Drive.</p>
+<h2>7. O que falta pro João</h2>
+<ol>
+<li>Abrir a POC no site e ver se o painel conta a história que você quer (B escolhido; a POC está pronta).</li>
+<li>Conferir Q17, Q10 e o setor &quot;Startup&quot; (seção 2).</li>
+<li>Revisar o valor de R$ 95.000,00 e a divisão de custos (a proposta marca &quot;valores sugeridos para revisão antes do envio&quot;).</li>
+<li>Confirmar que dá pra tocar a PoC de 26/04 a 26/07/2027 junto com o emprego atual.</li>
+<li>Gravar o vídeo (seção 6): slides + POC no bloco 2.</li>
+<li>Subir no Drive com link público e me mandar o link.</li>
+<li>Depois que eu colar no item 21: conferir o formulário e clicar em <strong>Submit até 05/01/2027 às 16h</strong>.</li>
+</ol>
+<p>Riscos:</p>
+<ul>
+<li>Prazo: a Solv mostra 23h59, o edital diz 16h. Feriados de fim de ano no meio.</li>
+<li>Q17 (fase intermediária): no bloco 2, dizer que a integração com a base do CAU/SP entra na PoC, mediante autorização; a tela já mostra a base com &quot;dado de exemplo&quot;.</li>
+<li>Link do Drive restrito ou arquivo movido: o avaliador não vê o vídeo.</li>
+<li>Item 21 vazio no Submit: não achei se a Solv bloqueia o envio ou aceita incompleto.</li>
+<li>Habilitação em 3 dias úteis se vencer. Em <code>Licitacoes/documentos-empresa</code>: CND federal e CNDT válidas até 28/04/2027, estadual até 25/02/2027, municipal até 28/03/2027, cartão CNPJ e contrato social. Certificado do FGTS e documento do administrador: não achei na pasta.</li>
+<li>Demo Day em 03/08/2027: o edital não diz se é presencial.</li>
+</ul>
+</main></body></html>

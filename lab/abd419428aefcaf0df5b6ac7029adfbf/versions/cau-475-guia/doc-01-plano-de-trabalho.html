@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Plano de Trabalho da Prova de Conceito · Monitor do Exercício Profissional</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>Plano de Trabalho da Prova de Conceito · Monitor do Exercício Profissional</h1>
+<p>Rascunho para consolidação no Welcome Aboard (22 e 23/04/2027) e aprovação pelo CAU/SP antes da Ordem de Início [TR 6.4.1; ETP 6.2; Ed. Anexo I].
+Cada CPSI tem o seu Plano [Ed. 1.2.1-1.2.2]. Este rascunho serve aos dois desafios: onde há diferença, a seção traz uma linha para o Desafio 1 (D1, ambientes digitais) e outra para o Desafio 2 (D2, documentos). Na consolidação, separa-se em dois documentos.
+Campos entre colchetes com &quot;a medir na PoC&quot; dependem de medição na semana 1; campos com &quot;CONFIRMAR&quot; dependem de decisão na negociação.</p>
+<p>Contratada: Gambit Studio. Contratante: CAU/SP, Coordenadoria Técnica de Fiscalização.</p>
+<hr>
+<h2>1. Identificação do desafio e descrição da solução [TR 6.4.2 I; Min. 1.2 I; ETP 6.1 I]</h2>
+<p><strong>Desafio 1:</strong> identificar, em ambientes digitais públicos, indícios de atuação irregular em Arquitetura e Urbanismo, reunir evidências, cruzar com as bases do CAU/SP e apontar possíveis responsáveis [TR 1.1.1 I; TR 4.3.1].
+<strong>Desafio 2:</strong> organizar, analisar e validar documentos de várias fontes, conferindo os dados nas bases do CAU/SP (profissionais, empresas, RRT) [TR 1.1.1 II; TR 4.4.1].</p>
+<p><strong>Solução:</strong> o Monitor do Exercício Profissional, plataforma de fiscalização preexistente, de titularidade da Gambit Studio, cedida ao CAU/SP por licença de uso durante a PoC [Min. 15.1; Ed. 4.3.9]. Cada documento, anúncio, publicação ou página vira um caso, que passa por seis etapas:</p>
+<ol>
+<li><strong>Entrada.</strong> D2: arquivo (PDF, imagem, ZIP, HTML), texto colado, link (PDF, Google Drive, OneDrive/SharePoint, página de edital), e-mail encaminhado com anexos, formulário público de denúncias com anexos e coleta diária do PNCP e dos diários oficiais municipais. D1: coleta diária de Meta Ads (busca pública da Biblioteca de Anúncios), Sites (páginas públicas de prestadores e marketplaces) e Publicações (Instagram, pela API oficial com a conta do CAU/SP), além das mesmas entradas sob demanda do D2.</li>
+<li><strong>Leitura.</strong> Texto extraído por página; PDF escaneado e foto lidos por OCR local; cada dado extraído guarda página e trecho.</li>
+<li><strong>Regras.</strong> Catálogo de 41 regras (20 do D2 e 21 do D1), cada uma com gatilho, forma de leitura (script, IA, ou IA que extrai e script que decide), peso e base legal.</li>
+<li><strong>Pontuação.</strong> A soma dos pesos define a prioridade: 70 pontos ou mais = alta; 45 a 69 = média; abaixo de 45 = baixa. Pesos e limites ajustáveis pelo CAU/SP.</li>
+<li><strong>Consultas e integrações.</strong> Consultas públicas (busca do CAU/BR, autenticação de RRT, Receita Federal, Registro.br, PNCP) com três estados registrados: encontrado, não encontrado, não verificado. Na PoC, integração de leitura com as bases do CAU/SP.</li>
+<li><strong>Achados e quadro.</strong> Ficha com evidência, regras, pontuação, consultas e próximo passo; quadro compartilhado (Backlog, Em verificação, Contato, Concluído) com histórico de cada mudança; exportação em CSV e relatório em PDF.</li>
+</ol>
+<p>Todo resultado é indício a verificar pela fiscalização: apoio à atividade fiscalizatória, sem valor de prova isolada [TR 4.3.2; TC 8.4; Min. 1.1.3].</p>
+<h2>2. Delimitação do escopo da experimentação [TR 6.4.2 II; Min. 1.2 II; ETP 6.1 II]</h2>
+<p><strong>Dentro do escopo:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>D1</th>
+<th>D2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Canais</td>
+<td>Meta Ads, Sites e Publicações, coletados todos os dias no estado de São Paulo</td>
+<td>PNCP (contratações de SP) e Diários oficiais (municípios de SP), coletados todos os dias</td>
+</tr>
+<tr>
+<td>Entradas sob demanda</td>
+<td>Analisar documento, e-mail encaminhado, Denúncias, lista fornecida pelo CAU/SP</td>
+<td>Analisar documento, e-mail encaminhado, Denúncias</td>
+</tr>
+<tr>
+<td>Tipos de documento ou item</td>
+<td>Anúncio, publicação, página de prestador, perfil de marketplace; termos de busca definidos com a fiscalização</td>
+<td>Os tipos escolhidos com a fiscalização nos dias 1 a 15 (candidatos: edital e termo de referência, contrato, RRT, placa de obra, denúncia com anexos)</td>
+</tr>
+<tr>
+<td>Regras ativas</td>
+<td>21 regras D1 (15 com consultas públicas; 6 com as bases do CAU/SP)</td>
+<td>20 regras D2 (17 com consultas públicas; 3 com as bases do CAU/SP)</td>
+</tr>
+<tr>
+<td>Bases do CAU/SP</td>
+<td>Cadastro de profissionais; cadastro de PJ com vínculos de responsável técnico e nome fantasia; RRTs; denúncias, notificações e processos</td>
+<td>Cadastro de profissionais; cadastro de PJ com vínculos de responsável técnico; RRTs; denúncias</td>
+</tr>
+<tr>
+<td>Usuários</td>
+<td>Fiscais indicados pelo CAU/SP e ponto focal</td>
+<td>Fiscais indicados pelo CAU/SP e ponto focal</td>
+</tr>
+</tbody></table></div>
+<p><strong>Fora do escopo:</strong> decisão sobre o mérito de qualquer caso (é da fiscalização); envio de notificação ou comunicação a terceiros em nome do CAU/SP; escrita nas bases do CAU/SP (só leitura); uso de dados do CAU/SP para treino de modelos [TR 4.6.7; TC 8.2]; teste de invasão não previsto [TC 4.4 VII]; canais por convênio ainda não firmado, que ficam em Integrações (por exemplo, triagem das denúncias do SICCAU, cruzamento de alvará com RRT).</p>
+<h2>3. Objetivos e resultados esperados [ETP 6.1 III]</h2>
+<ol>
+<li>Fiscais do CAU/SP usando a plataforma na rotina, com os casos dos canais e das entradas sob demanda no quadro compartilhado.</li>
+<li>Bases do CAU/SP integradas em modo de leitura, com as regras que dependem delas ativas.</li>
+<li>Os oito indicadores da seção 13 medidos toda semana, comparados com a linha de base da semana 1 e consolidados no Relatório Final.</li>
+<li>Recomendação fundamentada sobre a continuidade, com custos de implantação e operação em escala (seção 15).</li>
+</ol>
+<h2>4. Metas e critérios de aferição [TR 6.4.2 III; Min. 1.2 III; ETP 6.1 IV]</h2>
+<p>Metas propostas, a ajustar e aprovar pelo CAU/SP antes da Ordem de Início [TR 6.4.2.3]. Cada meta tem resultado esperado, forma de medição, fonte de evidência e parâmetro mínimo [TR 6.4.2.2]; o detalhe por indicador está na seção 13.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Meta</th>
+<th>D1</th>
+<th>D2</th>
+<th>Parâmetro mínimo proposto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>M1. Cobertura dos canais</td>
+<td>Três canais coletados todos os dias no estado de SP</td>
+<td>PNCP e Diários oficiais coletados todos os dias</td>
+<td>100% dos dias úteis da fase de uso na rotina</td>
+</tr>
+<tr>
+<td>M2. Processamento sem digitação</td>
+<td>Itens coletados e enviados viram caso sem digitação</td>
+<td>Documentos recebidos dos tipos escolhidos processados sem digitação manual</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td>M3. Qualidade da extração</td>
+<td>Campos da ficha (nome exibido, CNPJ, número CAU, cidade, serviço)</td>
+<td>Dados extraídos (registro CAU, RRT, CNPJ, nomes, datas, cláusulas)</td>
+<td>90% ou mais corretos na amostra conferida</td>
+</tr>
+<tr>
+<td>M4. Precisão dos indícios</td>
+<td>Indícios confirmados pelos fiscais</td>
+<td>Indícios confirmados pelos fiscais</td>
+<td>50% ou mais dos revisados</td>
+</tr>
+<tr>
+<td>M5. Possível responsável</td>
+<td>Casos de prioridade alta com possível responsável indicado</td>
+<td>—</td>
+<td>80% ou mais</td>
+</tr>
+<tr>
+<td>M6. Tempo do fiscal</td>
+<td>Tempo por caso</td>
+<td>Tempo por documento</td>
+<td>Menos da metade da linha de base</td>
+</tr>
+<tr>
+<td>M7. Tempo de máquina</td>
+<td>Do envio até a leitura pronta</td>
+<td>Do envio até a leitura pronta</td>
+<td>Até 2 minutos</td>
+</tr>
+<tr>
+<td>M8. Integração</td>
+<td>Bases do CAU/SP conectadas e regras dependentes ativas</td>
+<td>Idem</td>
+<td>Todas as bases acordadas na seção 6, até o dia 45</td>
+</tr>
+</tbody></table></div>
+<p>Critérios de aceite: recebimento provisório pelos fiscais do contrato, ao verificar a entrega e as evidências; recebimento definitivo após a análise das entregas, a oitiva dos fiscais e da avaliação técnica e a conferência das correções [TR 7.8.1-7.8.4; Min. 14.1-14.3]. Só se usam critérios escritos no TR, no contrato e neste Plano [TR 7.4.3 e 7.4.5].</p>
+<h2>5. Etapas, atividades, marcos, responsáveis e cronograma [TR 6.4.2 IV; Min. 1.2 IV; ETP 6.1 VI]</h2>
+<p>Execução de 90 dias a partir da Ordem de Início (estimativa do Anexo I: 26/04 a 26/07/2027) [TR 6.3.1; Ed. Anexo I].</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Etapa</th>
+<th>Dias</th>
+<th>Atividades</th>
+<th>Marco</th>
+<th>Responsável</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E1. Implantação e integração</td>
+<td>1 a 45</td>
+<td>Dias 1 a 15, alinhamento: escolha dos tipos de documento (D2), termos de busca (D1), regras e pesos da PoC; definição do acesso às bases e da forma de restringir o acesso à equipe; ligação da conta Business do CAU/SP no Instagram (D1); medição da linha de base (semana 1). Dias 16 a 45, integração: conexão com as bases do CAU/SP, ativação das regras dependentes, quadro compartilhado da equipe, treinamento dos fiscais</td>
+<td>M1 (dia 15): parâmetros da PoC aprovados e linha de base registrada. M2 (dia 45): bases integradas e primeiros casos analisados com as bases (entrega parcial)</td>
+<td>Gambit Studio; ponto focal da fiscalização; TI do CAU/SP (acesso às bases)</td>
+</tr>
+<tr>
+<td>E2. Operação assistida</td>
+<td>46 a 80</td>
+<td>Fiscais tratam pela plataforma os casos em andamento; ajuste semanal de regras, termos e pesos com o que os fiscais apontarem; relatórios semanais</td>
+<td>M3 (dia 80): fim do uso na rotina, com os indicadores das semanas 7 a 12</td>
+<td>Fiscais indicados pelo CAU/SP; Gambit Studio</td>
+</tr>
+<tr>
+<td>E3. Avaliação e Demo Day</td>
+<td>81 a 90, e Demo Day</td>
+<td>Consolidação dos indicadores, comparação meta × resultado, preparação e apresentação no Demo Day (03/08/2027)</td>
+<td>M4: Demo Day realizado</td>
+<td>Gambit Studio; equipe de avaliação técnica do CAU/SP</td>
+</tr>
+<tr>
+<td>E4. Relatório Final</td>
+<td>até 10/08/2027</td>
+<td>Relatório Final, declaração de eliminação ou devolução dos dados, entrega da base de casos</td>
+<td>M5: Relatório Final entregue</td>
+<td>Gambit Studio</td>
+</tr>
+</tbody></table></div>
+<p>Preposto da Gambit Studio: [indicar na assinatura] [TR 7.6; Min. 4.1 III]. Responsável técnico, responsável por segurança da informação e contato de proteção de dados: [indicar na ficha do TC 19].</p>
+<h2>6. Fontes de dados, documentos, bases, sistemas, ambientes e acessos [TR 6.4.2 V; Min. 1.2 VI; ETP 6.1 VIII]</h2>
+<p><strong>Do CAU/SP (somente leitura, por API, exportação periódica em CSV ou cópia de leitura, no formato que a TI do CAU/SP definir):</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Base</th>
+<th>Uso</th>
+<th>Regras que habilita</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cadastro de profissionais</td>
+<td>Conferir nome, número e situação</td>
+<td>Torna mais precisas D1-02, D1-04, D1-05, D2-12</td>
+</tr>
+<tr>
+<td>Cadastro de PJ com vínculos de responsável técnico e nome fantasia</td>
+<td>Conferir empresa, RT e nome fantasia</td>
+<td>D1-07, D1-08 (voltam a pontuar), D1-18, D1-21, D2-17</td>
+</tr>
+<tr>
+<td>RRTs por profissional, PJ, endereço, contrato e data</td>
+<td>Conferir RRT da obra ou do contrato</td>
+<td>D1-19, D2-15</td>
+</tr>
+<tr>
+<td>Denúncias, notificações e processos de fiscalização</td>
+<td>Reincidência e casos relacionados</td>
+<td>D1-20, D2-16</td>
+</tr>
+</tbody></table></div>
+<p>Também do CAU/SP: tipos de documento e requisitos obrigatórios de cada um (D2); termos de busca, tipos de serviço e regras prioritárias (D1); amostra de casos já fiscalizados, com o resultado, para calibrar as regras e medir a precisão; conta Business do CAU/SP no Instagram (D1); ponto focal e fiscais na fase de uso na rotina.</p>
+<p><strong>Fontes públicas, sem custo:</strong> PNCP; Querido Diário (diários oficiais municipais); Biblioteca de Anúncios da Meta; páginas públicas de prestadores e marketplaces; busca pública do CAU/BR; autenticação de RRT no SICCAU; Receita Federal (por BrasilAPI); Registro.br (RDAP).</p>
+<p><strong>Para os fiscais:</strong> navegador e internet, no computador ou no celular. Nada a instalar nos computadores do CAU/SP.</p>
+<p><strong>Ambientes:</strong> descritos na seção 10 (local de processamento) e na declaração de eliminação (06).</p>
+<h2>7. Condições e cenários de teste [TR 6.4.2 VI; Min. 1.2 V; ETP 6.1 VII]</h2>
+<p>Ambiente real e controlado, com dados e bases reais do CAU/SP, dentro dos perfis de acesso [TR 6.5.1].</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Cenário</th>
+<th>Desafio</th>
+<th>Entrada</th>
+<th>Resultado esperado</th>
+<th>Evidência</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>C1. Edital com exigência restrita ao CREA</td>
+<td>D2</td>
+<td>Edital do PNCP com cláusula de habilitação só no CREA</td>
+<td>Regra D2-01 a D2-03 acionada, com página e trecho; prazo de impugnação calculado (D2-07)</td>
+<td>Ficha do caso; relatório PDF</td>
+</tr>
+<tr>
+<td>C2. Edital que diz sim e não no mesmo certame</td>
+<td>D2</td>
+<td>Edital que aceita CAU na empresa e restringe o RT ao engenheiro civil (modelo do caso CRECI/SP)</td>
+<td>D2-05 separa as cláusulas</td>
+<td>Ficha com as duas cláusulas citadas</td>
+</tr>
+<tr>
+<td>C3. Modelo de edital repetido</td>
+<td>D2</td>
+<td>Três editais do mesmo órgão com o mesmo bloco de qualificação</td>
+<td>Um caso só, com os três documentos</td>
+<td>Ficha agrupada</td>
+</tr>
+<tr>
+<td>C4. Cargo público de arquiteto</td>
+<td>D2</td>
+<td>Lei ou convocação de concurso nos diários oficiais</td>
+<td>D2-19 e D2-20; registro das pessoas convocadas conferido</td>
+<td>Ficha com trecho e consulta</td>
+</tr>
+<tr>
+<td>C5. RRT citado em documento</td>
+<td>D2</td>
+<td>Contrato ou placa com número e código de RRT</td>
+<td>Autenticação consultada; D2-10, D2-11 ou D2-18 quando aplicável</td>
+<td>Estado da consulta registrado</td>
+</tr>
+<tr>
+<td>C6. Documento escaneado e foto</td>
+<td>D2</td>
+<td>PDF sem camada de texto; foto de placa de obra</td>
+<td>OCR local; campos com página</td>
+<td>Texto extraído e campos</td>
+</tr>
+<tr>
+<td>C7. Entrada por e-mail e por link</td>
+<td>D1, D2</td>
+<td>E-mail encaminhado com anexo; link do Google Drive e do OneDrive/SharePoint</td>
+<td>Um caso por envio, com origem e data</td>
+<td>Registro do pedido e do caso</td>
+</tr>
+<tr>
+<td>C8. Denúncia pelo formulário público</td>
+<td>D1, D2</td>
+<td>Denúncia com anexos</td>
+<td>Caso no canal Denúncias</td>
+<td>Registro do pedido e do caso</td>
+</tr>
+<tr>
+<td>C9. Anúncio sem profissional identificável</td>
+<td>D1</td>
+<td>Anúncio de projeto ou regularização sem nome, número CAU ou CNPJ</td>
+<td>D1-01 e D1-09</td>
+<td>Captura com dados pessoais ocultos, hash SHA-256</td>
+</tr>
+<tr>
+<td>C10. Número CAU citado</td>
+<td>D1</td>
+<td>Anúncio com número CAU inexistente ou de outra pessoa</td>
+<td>D1-04 ou D1-05</td>
+<td>Consulta registrada</td>
+</tr>
+<tr>
+<td>C11. Empresa com CNAE de arquitetura</td>
+<td>D1</td>
+<td>CNPJ com CNAE 7111-1/00</td>
+<td>D1-08 com a base de PJ do CAU/SP</td>
+<td>Consulta à base registrada</td>
+</tr>
+<tr>
+<td>C12. Lista reativa do CAU/SP</td>
+<td>D1</td>
+<td>Lista de perfis ou links fornecida pela fiscalização</td>
+<td>Todos analisados pelas mesmas regras</td>
+<td>Lote no quadro</td>
+</tr>
+<tr>
+<td>C13. Item fora do escopo</td>
+<td>D1</td>
+<td>Anúncio só de engenharia com CREA, decoração ou móveis</td>
+<td>D1-17 reduz a prioridade; item em Descartados, com o motivo</td>
+<td>Lista de descartados</td>
+</tr>
+<tr>
+<td>C14. Fonte fora do ar</td>
+<td>D1, D2</td>
+<td>Busca pública ou PNCP sem resposta</td>
+<td>Estado &quot;não verificado&quot;, nunca &quot;não encontrado&quot;</td>
+<td>Registro da consulta</td>
+</tr>
+<tr>
+<td>C15. Modelo de linguagem indisponível</td>
+<td>D1, D2</td>
+<td>Sem resposta do provedor</td>
+<td>Fluxo por regras de script segue</td>
+<td>Caso analisado com as regras de script</td>
+</tr>
+<tr>
+<td>C16. Ajuste de peso</td>
+<td>D1, D2</td>
+<td>Fiscal altera um peso</td>
+<td>Pontuação recalculada; alteração registrada</td>
+<td>Histórico de parâmetros</td>
+</tr>
+</tbody></table></div>
+<h2>8. Entregáveis, relatórios, demonstrações e evidências [TR 6.4.2 VII; Min. 1.2 VII; ETP 6.1 IX]</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Entregável</th>
+<th>Quando</th>
+<th>Formato</th>
+<th>Detalhe</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Plano de Trabalho</td>
+<td>Antes da Ordem de Início</td>
+<td>PDF</td>
+<td>Este documento</td>
+</tr>
+<tr>
+<td>Plataforma em nuvem com o quadro compartilhado, canais, regras e pesos configurados</td>
+<td>Dia 15 (parâmetros) e dia 45 (integrada)</td>
+<td>Acesso web</td>
+<td>Licença de uso durante a PoC</td>
+</tr>
+<tr>
+<td>Integrações com as bases do CAU/SP</td>
+<td>Dia 45</td>
+<td>Conector de leitura</td>
+<td>Seção 6</td>
+</tr>
+<tr>
+<td>Relatórios semanais e mensais</td>
+<td>Toda semana; dias 30, 60 e 90</td>
+<td>PDF e CSV</td>
+<td><code>02_relatorios-e-evidencias.md</code></td>
+</tr>
+<tr>
+<td>Documentação de uso</td>
+<td>Dia 45</td>
+<td>PDF e página na plataforma</td>
+<td>Guia do fiscal</td>
+</tr>
+<tr>
+<td>Documentação técnica e da IA</td>
+<td>Dia 45, atualizada no dia 90</td>
+<td>PDF</td>
+<td><code>05_documentacao-ia.md</code></td>
+</tr>
+<tr>
+<td>Demo Day</td>
+<td>03/08/2027</td>
+<td>Apresentação ao vivo</td>
+<td><code>03_demo-day.md</code></td>
+</tr>
+<tr>
+<td>Relatório Final</td>
+<td>Até 10/08/2027</td>
+<td>PDF e planilha dos indicadores</td>
+<td><code>04_relatorio-final.md</code></td>
+</tr>
+<tr>
+<td>Base de casos exportável</td>
+<td>Até 10/08/2027</td>
+<td>CSV e JSON, com as evidências</td>
+<td>Dados de titularidade do CAU/SP</td>
+</tr>
+<tr>
+<td>Depósito do código-fonte em garantia (escrow)</td>
+<td>Na assinatura e a cada versão entregue, no mínimo trimestral</td>
+<td>Cartório de Registro de Títulos e Documentos</td>
+<td><code>10_proposta-anexo-iv-titularidade.md</code></td>
+</tr>
+<tr>
+<td>Declaração de eliminação ou devolução dos dados</td>
+<td>Conforme determinação do CAU/SP, após o encerramento</td>
+<td>PDF assinado</td>
+<td><code>06_declaracao-eliminacao-dados.md</code></td>
+</tr>
+</tbody></table></div>
+<h2>9. Riscos, premissas, restrições, limitações e dependências [TR 6.4.2 VIII; Min. 1.2 VIII; ETP 6.1 XI]</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Risco ou dependência</th>
+<th>Efeito</th>
+<th>Mitigação</th>
+<th>Responsável</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Acesso às bases do CAU/SP depois do dia 45</td>
+<td>Regras dependentes inativas; M8 não atingida</td>
+<td>Exportação periódica em CSV como alternativa à API; regras públicas seguem ativas; atraso registrado como risco do ambiente [TR 8.6.2; Min. 10.6.2 III]</td>
+<td>TI do CAU/SP; Gambit Studio</td>
+</tr>
+<tr>
+<td>Fonte pública muda de formato (Biblioteca de Anúncios, marketplace, PNCP)</td>
+<td>Canal sem coleta por alguns dias</td>
+<td>Alerta de coleta vazia; ajuste do coletor em até 1 dia útil</td>
+<td>Gambit Studio</td>
+</tr>
+<tr>
+<td>Revisão do aplicativo pela Meta para o canal Publicações</td>
+<td>Canal Publicações sem dados até a aprovação</td>
+<td>Conduzida pela Gambit Studio desde o dia 1; Meta Ads e Sites seguem</td>
+<td>Gambit Studio; CAU/SP (conta Business)</td>
+</tr>
+<tr>
+<td>Autorização da transferência internacional negada</td>
+<td>Leitura por IA indisponível para dados do CAU/SP</td>
+<td>Processamento só por regras e OCR locais nos itens marcados (seção 10)</td>
+<td>CAU/SP decide; Gambit Studio executa</td>
+</tr>
+<tr>
+<td>Disponibilidade dos fiscais na fase de uso</td>
+<td>Volume menor e indicadores com n baixo</td>
+<td>Agenda semanal acordada no dia 15; meta mínima de casos revisados por semana [CONFIRMAR com a fiscalização]</td>
+<td>Ponto focal</td>
+</tr>
+<tr>
+<td>Linha de base sem número publicado</td>
+<td>Comparação de tempo frágil</td>
+<td>Cronometragem com os fiscais na semana 1, em amostra (seção 14)</td>
+<td>Gambit Studio; fiscais</td>
+</tr>
+<tr>
+<td>Homônimos e nomes parecidos</td>
+<td>Possível responsável incorreto</td>
+<td>O sistema não afirma identidade: lista possíveis responsáveis com a fonte de cada ligação; D1-16 reduz a prioridade</td>
+<td>Gambit Studio</td>
+</tr>
+<tr>
+<td>Incidente de segurança</td>
+<td>Exposição de dados</td>
+<td>Comunicação imediata ao CAU/SP [TC 10.1-10.5]; seção 11</td>
+<td>Gambit Studio</td>
+</tr>
+</tbody></table></div>
+<p><strong>Premissas:</strong> o CAU/SP indica o ponto focal até o dia 1 e os fiscais até o dia 15; os tipos de documento e os termos de busca são definidos até o dia 15. <strong>Restrições:</strong> somente leitura nas bases; nenhum dado do CAU/SP em e-mail ou nuvem pessoal [TC 4.4 V]. <strong>Limitações conhecidas:</strong> a busca pública do CAU não traz todas as PJ registradas (por isso D1-07 e D1-08 valem 0 ponto até a base de PJ); a autenticação pública de RRT exige o código de 10 dígitos; a API oficial da Biblioteca de Anúncios não cobre anúncios de serviços no Brasil, por isso a coleta usa a busca pública.</p>
+<h2>10. Local de processamento dos dados e transferência internacional [TC 12.1-12.3; TC 6.5 IV]</h2>
+<p>Os dados e documentos do CAU/SP são armazenados e processados somente nos ambientes abaixo [TC 12.1]:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ambiente</th>
+<th>Provedor</th>
+<th>País ou região</th>
+<th>Dados</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Banco do quadro, dos pedidos e dos casos (Cloud Firestore)</td>
+<td>Google Cloud</td>
+<td>Brasil, região São Paulo</td>
+<td>Casos, pedidos, textos extraídos, decisões, histórico</td>
+</tr>
+<tr>
+<td>Servidor web da plataforma (consultas públicas, recepção de anexos de denúncia, ponte com o modelo de linguagem)</td>
+<td>Hospedagem contratada pela Gambit Studio</td>
+<td>[CONFIRMAR região do servidor; na PoC, migrar para a região São Paulo se não for]</td>
+<td>Anexos de denúncia (fora da área pública), trechos em trânsito</td>
+</tr>
+<tr>
+<td>Caixa de entrada de e-mail encaminhado</td>
+<td>Provedor de e-mail da Gambit Studio</td>
+<td>[CONFIRMAR região]</td>
+<td>E-mails e anexos até a leitura</td>
+</tr>
+<tr>
+<td>Estação de leitura da Gambit Studio (OCR local e orquestração da leitura)</td>
+<td>Equipamento da Gambit Studio, com disco criptografado [CONFIRMAR]</td>
+<td>Brasil</td>
+<td>Arquivos temporários durante a leitura</td>
+</tr>
+<tr>
+<td>Modelo de linguagem</td>
+<td>Provedor comercial por API (hoje Anthropic)</td>
+<td>Inferência que pode ocorrer fora do Brasil (por exemplo, Estados Unidos) [CONFIRMAR países com o provedor]</td>
+<td>Somente trechos selecionados pelas regras</td>
+</tr>
+</tbody></table></div>
+<p><strong>Pedido expresso de autorização ao CAU/SP [TC 12.2-12.3; LGPD art. 33].</strong> O modelo de linguagem é de provedor comercial por API, cuja inferência pode ocorrer fora do Brasil. Por isso, antes da Ordem de Início, a Gambit Studio pede autorização prévia e expressa ao CAU/SP para esse tratamento, com as informações do TC 12.3:</p>
+<ul>
+<li>I. Países: [CONFIRMAR com o provedor; previsão: Estados Unidos].</li>
+<li>II. Provedores: Google Cloud (armazenamento, Brasil); provedor do modelo de linguagem (inferência).</li>
+<li>III. Categorias de dados: trechos de texto de documentos e anúncios (nome, número de registro, cláusulas, descrição de serviço). Sem CPF, telefone ou e-mail de pessoas; sem dados das bases do CAU/SP.</li>
+<li>IV. Finalidade: leitura de texto livre que a regra de script não resolve, com citação obrigatória do trecho.</li>
+<li>V. Salvaguardas: só os trechos necessários, selecionados por script, nunca o documento inteiro; CPF, telefone e e-mail retirados antes do envio; sem uso dos dados para treino de modelos e sem retenção pelo provedor para esse fim, nos termos comerciais da API; credenciais no servidor, fora do navegador; apagamento dos pedidos e textos 90 dias após o envio; registro de cada chamada (caso, data, trecho enviado); hipóteses do art. 33 da LGPD a definir pelo CAU/SP como controlador.</li>
+<li>VI. Mecanismos de cumprimento: lista dos itens marcados como &quot;sem IA&quot; respeitada pelo servidor; relatório mensal com o número de chamadas ao modelo; troca de provedor sem refazer o sistema, se o CAU/SP determinar.</li>
+</ul>
+<p><strong>Se o CAU/SP negar a autorização:</strong> os itens marcados pelo CAU/SP são processados só por regras de script e OCR local, sem envio ao provedor do modelo. Ficam fora, nesses itens, as leituras por IA (regras de leitura &quot;IA&quot; e &quot;IA que extrai e script que decide&quot;); o efeito sobre as metas M3 e M4 é registrado como limitação do ambiente.</p>
+<h2>11. Segurança da informação, sigilo, governança de dados e LGPD [TR 6.4.2 IX; Min. 1.2 IX; ETP 6.1 XII]</h2>
+<ul>
+<li><strong>Papéis:</strong> CAU/SP controlador; Gambit Studio operadora [TC 6.2]. A Gambit Studio assina o Termo de Confidencialidade e não decide sozinha sobre nova finalidade, mais dados, compartilhamento, transferência internacional, retenção ou uso comercial [TC 6.5].</li>
+<li><strong>Finalidade:</strong> fiscalização do exercício profissional (Lei 13.709/2018, art. 7º, III, e art. 23).</li>
+<li><strong>Acesso:</strong> quadro restrito à equipe indicada pelo CAU/SP; forma de restrição (rede do CAU/SP ou acesso institucional) definida com a TI até o dia 15. Lista atualizada das pessoas com acesso (nome, função, perfil, datas) [TC 4.2].</li>
+<li><strong>Rastreabilidade:</strong> registro de cada ação (verificação, mudança de coluna, nota, contato, conclusão) com data e horário, guardado no banco da plataforma; todo indício guarda origem, regra, peso e consulta; hash SHA-256 do texto lido em cada evidência [TR 4.2.1 V].</li>
+<li><strong>Proteção:</strong> criptografia em trânsito (conexões HTTPS) e em repouso (padrão do Cloud Firestore); credenciais das bases e chaves de serviço no servidor, fora do código e do navegador; menor privilégio; somente leitura nas bases [TC 9.2]. Logs protegidos contra alteração [TC 9.4]: [CONFIRMAR mecanismo na consolidação].</li>
+<li><strong>Minimização:</strong> telefone, e-mail e CPF de pessoas não aparecem nos casos; imagens publicadas com esses dados ocultos.</li>
+<li><strong>Retenção:</strong> pedidos e textos enviados são apagados 90 dias após o envio; ao fim, devolução, eliminação ou anonimização conforme o CAU/SP determinar [TC 15.1].</li>
+<li><strong>Incidentes:</strong> comunicação imediata ao ponto focal do CAU/SP, mesmo sem todas as informações; a comunicação à ANPD é decisão do CAU/SP [TC 10.1-10.5].</li>
+<li><strong>Titulares:</strong> pedidos encaminhados ao CAU/SP, sem resposta de mérito [TC 7.1].</li>
+<li><strong>Registro das operações de tratamento:</strong> categorias, finalidade, sistemas, acessos e prazos [TC 6.7], mantido pela Gambit Studio e entregue com o Relatório Final.</li>
+<li><strong>Subcontratação:</strong> não há subcontratados com acesso às bases do CAU/SP; suboperadores (nuvem, provedor do modelo) listados na seção 10 [TC 11.1-11.3].</li>
+<li><strong>Sigilo dos resultados:</strong> relatórios, evidências, logs e resultados da PoC não são divulgados sem autorização prévia e expressa do CAU/SP [TC 3.1 VIII-IX; TC 5.2].</li>
+</ul>
+<h2>12. Critérios de medição, recebimento e pagamento [ETP 6.1 XIII]</h2>
+<p>Remuneração por escopo: paga por etapa, marco e entrega comprovados, não por hora nem por chamado [TR 8.3, 8.5.1; Min. 10.1-10.2]. Cada parcela é liberada após o recebimento da entrega da etapa, com pagamento em até 10 dias úteis da liquidação [TR 8.8.2; Min. 10.5]. Se o resultado não vier por limitação técnica, do ambiente de testes ou do próprio CAU/SP, o trabalho feito é pago, sem glosa [TR 8.6-8.7.1; Min. 10.6].</p>
+<h2>13. Indicadores de desempenho [TR 6.4.2 XI e 6.4.2.1-6.4.2.3; Min. 1.2 X; ETP 6.1 IV e X]</h2>
+<p>Os oito indicadores do TR 6.4.2.1, com metodologia objetiva. Onde o sistema já registra cada dado e o que falta para exibir no painel de indicadores: <code>08_matriz-indicadores.md</code>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Indicador</th>
+<th>Definição</th>
+<th>Fórmula</th>
+<th>Unidade</th>
+<th>Linha de base</th>
+<th>Meta proposta</th>
+<th>Como e onde o sistema mede</th>
+<th>Periodicidade</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Precisão</td>
+<td>Parcela dos indícios apontados pelo sistema que a fiscalização confirma</td>
+<td>indícios confirmados ÷ indícios revisados pelos fiscais</td>
+<td>%</td>
+<td>Antes da leitura por IA, só com scripts: 5 de 56 indícios D1 mantidos (8,9%) e precisão bruta do detector D2 perto de 13% (amostra do lab, 16 e 17/12/2026). Com a fiscalização: [a medir na PoC]</td>
+<td>50% ou mais dos revisados (M4)</td>
+<td>Decisão do fiscal no quadro (procedente ou não, com motivo); contagem por semana e por canal</td>
+<td>Semanal</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Confiabilidade</td>
+<td>Capacidade de produzir resultado correto e estável: consultas respondidas, reprodutibilidade e disponibilidade</td>
+<td>(a) consultas com estado encontrado ou não encontrado ÷ consultas feitas; (b) reprocessamentos com o mesmo resultado de regras de script ÷ reprocessamentos; (c) horas de serviço disponível ÷ horas do período</td>
+<td>%</td>
+<td>[a medir na PoC]</td>
+<td>(a) [definir com o CAU/SP após a semana 1]; (b) 100% nas regras de script; (c) restabelecimento em até 1 dia útil</td>
+<td>Estado de cada consulta registrado no caso; reprocessamento de amostra semanal; registro de indisponibilidade</td>
+<td>Semanal</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Volume processado</td>
+<td>Documentos, itens e casos que entram e são processados, por canal</td>
+<td>contagem de itens recebidos, processados, em fila e descartados (com motivo), por canal</td>
+<td>itens por semana</td>
+<td>CAU/SP 2025: 1.016 demandas reativas, 113 delas do tipo &quot;Edital&quot;, 500 denúncias processadas (Relatório de Gestão Integrado 2025). Fonte pública: ~734 concorrências eletrônicas por mês em SP no PNCP. Coleta D1 de 16/12/2026: 101 itens lidos, 17 indícios</td>
+<td>Todos os documentos recebidos dos tipos escolhidos (M2); canais diários (M1)</td>
+<td>Contadores por canal na fila e em Descartados</td>
+<td>Semanal</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Integração</td>
+<td>Grau de conexão com as bases do CAU/SP e com as fontes públicas</td>
+<td>(a) bases conectadas ÷ bases acordadas; (b) regras dependentes ativas ÷ regras dependentes; (c) registros CAU, RRT e CNPJ citados e conferidos automaticamente ÷ citados</td>
+<td>%</td>
+<td>Hoje: 0 bases internas; 5 fontes públicas consultadas; 0 de 7 regras novas ativas</td>
+<td>(a) e (b) 100% até o dia 45 (M8); (c) 100%</td>
+<td>Registro de cada consulta com fonte e estado; configuração das bases</td>
+<td>Semanal</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tempo de processamento</td>
+<td>(a) Tempo de máquina, do envio até a leitura pronta; (b) tempo do fiscal por caso</td>
+<td>(a) mediana e p90 de (leitura pronta − envio); (b) mediana do tempo do fiscal com o sistema ÷ linha de base</td>
+<td>segundos; minutos; %</td>
+<td>(a) Medido no lab: edital de 48 páginas em 82 s; documento do PNCP em 10,7 s de mediana (n=5); ~6 s por indício D1. (b) Estimativa do lab sobre etapas medidas: 14,1 min por documento em busca dirigida e ~64 min em leitura integral; ~11 min por indício D1. Linha de base do CAU/SP: [a medir na PoC]</td>
+<td>(a) até 2 min (M7); (b) menos da metade da linha de base (M6)</td>
+<td>(a) Horário de envio e de conclusão de cada pedido; (b) cronometragem em amostra com os fiscais, antes e depois</td>
+<td>Semanal</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Percentual de automação</td>
+<td>Parcela do trabalho feita sem digitação ou leitura manual</td>
+<td>(a) documentos processados sem digitação ÷ documentos recebidos; (b) regras resolvidas por script ÷ regras acionadas</td>
+<td>%</td>
+<td>Catálogo hoje: 24 de 41 regras só por script, 16 com IA que extrai e script que decide, 1 só por IA</td>
+<td>(a) todos (M2); (b) [registrar; sem meta mínima]</td>
+<td>Forma de leitura de cada regra acionada; origem de cada campo (extraído ou digitado)</td>
+<td>Semanal</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Qualidade</td>
+<td>Correção dos dados extraídos e completude da evidência</td>
+<td>(a) campos corretos ÷ campos conferidos, em amostra; (b) indícios com trecho, página (ou imagem) e regra ÷ indícios</td>
+<td>%</td>
+<td>(a) [a medir na PoC]; (b) hoje o leitor só aceita resultado em que cada regra acionada cita o documento</td>
+<td>(a) 90% ou mais (M3); (b) 100%</td>
+<td>Conferência de amostra pelos fiscais, registrada no caso; validação do resultado da leitura</td>
+<td>Semanal (amostra) e mensal (consolidação)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Aderência</td>
+<td>Cobertura do que o CAU/SP definiu como requisito do desafio e de cada tipo de documento</td>
+<td>(a) requisitos obrigatórios dos tipos escolhidos cobertos por checklist ou regra ÷ requisitos definidos; (b) itens do TR 4.3.1 (D1) ou 4.4.1 (D2) demonstrados ÷ itens</td>
+<td>%</td>
+<td>Hoje: matriz de cobertura do TR liga os itens I a X (D1) e I a IX (D2) a recursos e regras</td>
+<td>(a) 100% até o dia 15; (b) 100% até o Demo Day</td>
+<td>Checklists por tipo de documento; matriz de cobertura atualizada no relatório mensal</td>
+<td>Mensal</td>
+</tr>
+</tbody></table></div>
+<p>Os indicadores e as metas finais são definidos e aprovados pelo CAU/SP antes da Ordem de Início [TR 6.4.2.3], ficam no Anexo II do contrato [Min. 1.3] e são validados pela equipe de avaliação técnica [TR 8.5.3].</p>
+<h2>14. Linha de base e metodologia de comparação [ETP 6.1 V]</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Indicador</th>
+<th>Número publicado ou medido</th>
+<th>Fonte</th>
+<th>Onde não há número: método na semana 1</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Volume de demandas</td>
+<td>2.658 ações em 2025 (79% proativas); 1.016 demandas reativas (55% de exercício profissional); 113 demandas &quot;Edital&quot;; 500 denúncias processadas; mais de 2,5 mil relatórios; 728 notificações preventivas</td>
+<td>CAU/SP, Relatório de Gestão Integrado 2025 (pp. 6, 21, 41-44, 87), em <code>pesquisa-fiscalizacao/2026-12-17_canais.md</code></td>
+<td>Contagem das entradas da semana 1 por canal, no sistema</td>
+</tr>
+<tr>
+<td>Tempo até o início da apuração</td>
+<td>12 dias em média (2025)</td>
+<td>Idem</td>
+<td>Do recebimento ao primeiro registro no quadro</td>
+</tr>
+<tr>
+<td>Editais publicados em SP</td>
+<td>2.201 concorrências eletrônicas em 90 dias (~734 por mês); ~10% com objeto de arquitetura na janela medida (6 de 61)</td>
+<td>PNCP, <code>d2-casos/padroes.md</code>; <code>pitch-kit/economia.md</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Tempo do fiscal por documento (D2)</td>
+<td>Sem número publicado. Estimativa do lab sobre etapas medidas: 14,1 min (busca dirigida) a ~64 min (leitura integral)</td>
+<td><code>pitch-kit/economia.md</code> §1.2</td>
+<td>Cronometragem com 2 a 3 fiscais em amostra de [a medir na PoC: n] documentos reais dos tipos escolhidos, pelo processo atual</td>
+</tr>
+<tr>
+<td>Tempo do fiscal por indício (D1)</td>
+<td>Sem número publicado. Estimativa do lab: ~11 min</td>
+<td><code>pitch-kit/economia.md</code> §2.2</td>
+<td>Cronometragem com os fiscais em amostra de [a medir na PoC: n] anúncios, do achado ao registro</td>
+</tr>
+<tr>
+<td>Precisão</td>
+<td>Sem número publicado</td>
+<td>—</td>
+<td>Rodar a amostra de casos já fiscalizados, fornecida pelo CAU/SP, e comparar com o resultado a que a fiscalização chegou</td>
+</tr>
+<tr>
+<td>Qualidade da extração</td>
+<td>Sem número publicado</td>
+<td>—</td>
+<td>Conferência campo a campo de amostra de [a medir na PoC: n] documentos</td>
+</tr>
+<tr>
+<td>Automação</td>
+<td>Hoje: análise manual, caso a caso; nenhuma fonte descreve automação em uso na fiscalização do CAU/SP além do IGEO</td>
+<td><code>pesquisa-fiscalizacao/2026-12-17_canais.md</code> §3</td>
+<td>Registro das etapas manuais do processo atual na semana 1</td>
+</tr>
+</tbody></table></div>
+<p>Comparação: mesma amostra antes e depois, quando possível; senão, mediana da semana 1 contra a mediana das semanas 7 a 12.</p>
+<h2>15. Custos da PoC e estimativa de implantação em escala [ETP 6.1 XV-XVI]</h2>
+<p><strong>Custos da PoC (R$ 95.000,00, impostos inclusos)</strong> [TR 8.2; Min. 7.1.1]:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Desenvolvimento e integração com as bases do CAU/SP</td>
+<td>R$ 72.000,00</td>
+</tr>
+<tr>
+<td>Nuvem e uso de modelos de IA durante os 90 dias</td>
+<td>R$ 8.000,00</td>
+</tr>
+<tr>
+<td>Acompanhamento dos fiscais, treinamento e relatório final</td>
+<td>R$ 10.000,00</td>
+</tr>
+<tr>
+<td>Reserva técnica para ajustes pedidos na PoC</td>
+<td>R$ 5.000,00</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>R$ 95.000,00</strong></td>
+</tr>
+</tbody></table></div>
+<p><strong>Estimativa em escala, depois da PoC</strong> (contratação facultativa do CAU/SP [Ed. 10.4-10.4.1; Min. 19]):</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Componente</th>
+<th>Estimativa</th>
+<th>Base</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Implantação</td>
+<td>Sem nova implantação: integração e regras já feitas na PoC</td>
+<td><code>pitch-kit/modelo-negocio.md</code> §4</td>
+</tr>
+<tr>
+<td>Infraestrutura e IA por mês</td>
+<td>D1 até ~R$ 500 (IA até R$ 120); D2 até ~R$ 560 (IA até R$ 170); pacote D1 + D2 ~R$ 760</td>
+<td>Estimativa, <code>modelo-negocio.md</code> §3</td>
+</tr>
+<tr>
+<td>Assinatura mensal (licença, hospedagem na região São Paulo, backup diário por 30 dias, coleta e leitura diárias, IA dentro da franquia, ajuste de regras, suporte em dias úteis com resposta em até 1 dia útil, relatório mensal)</td>
+<td>[CONFIRMAR na negociação; referência interna em <code>modelo-negocio.md</code> §3]</td>
+<td>Valor fixo por 12 meses, reajuste anual pelo IPCA</td>
+</tr>
+<tr>
+<td>Franquias</td>
+<td>D2 até 1.000 documentos por mês; D1 franquia de trechos lidos por dia; ajuste de regras até 8 h (D2) e 10 h (D1) por mês</td>
+<td>Solv D1 e D2 q13</td>
+</tr>
+<tr>
+<td>Capacitação</td>
+<td>Treinamento de novos fiscais incluído no suporte</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Volume em escala</td>
+<td>[a medir na PoC]: volume real por canal nas semanas 7 a 12, base da franquia</td>
+<td>Seção 14</td>
+</tr>
+</tbody></table></div>
+<h2>16. Cronograma físico-financeiro [TR 6.4.2 X; TR 11.5; Min. 1.2 XI; ETP 6.1 XIV]</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Etapa</th>
+<th>Período</th>
+<th>Entregável</th>
+<th>Critério de aceite</th>
+<th>Parcela</th>
+<th>%</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E1. Implantação e integração</td>
+<td>Dias 1 a 45</td>
+<td>Parâmetros da PoC aprovados e linha de base (dia 15); plataforma integrada às bases, regras dependentes ativas, quadro da equipe e documentação de uso (dia 45); relatório do mês 1</td>
+<td>Bases acordadas conectadas, cenários C1 a C16 executados uma vez com registro, linha de base registrada</td>
+<td>R$ 42.750,00</td>
+<td>45%</td>
+</tr>
+<tr>
+<td>E2. Operação assistida</td>
+<td>Dias 46 a 80</td>
+<td>Uso na rotina com relatórios semanais; relatório do mês 2</td>
+<td>Relatórios semanais entregues com os oito indicadores; ajustes de regras registrados</td>
+<td>R$ 28.500,00</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>E3. Avaliação e Demo Day</td>
+<td>Dias 81 a 90 e Demo Day</td>
+<td>Consolidação dos indicadores; apresentação no Demo Day</td>
+<td>Demo Day realizado com os indicadores medidos</td>
+<td>R$ 14.250,00</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>E4. Relatório Final</td>
+<td>Até 10/08/2027</td>
+<td>Relatório Final; base de casos exportável; declaração de eliminação ou devolução</td>
+<td>Relatório com todas as seções do TR 5.2.17 e 6.6.6 e do Min. 14.4 II</td>
+<td>R$ 9.500,00</td>
+<td>10%</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>R$ 95.000,00</strong></td>
+<td><strong>100%</strong></td>
+</tr>
+</tbody></table></div>
+<p>Antecipação, se negociada: até 30% (R$ 28.500,00), dentro da parcela de E1, depois da assinatura e da aprovação deste Plano, com registro do uso [Ed. 1.5; TR 8.4-8.4.4; Min. 11]. O saldo de E1 é pago no aceite do marco M2.</p>
+<h2>17. Elementos para a avaliação da vantajosidade de contratação posterior [ETP 6.1 XVI]</h2>
+<ul>
+<li>Os oito indicadores medidos (seção 13) e a comparação com a linha de base (seção 14).</li>
+<li>Custo mensal estimado em escala (seção 15) contra as horas de fiscal economizadas, calculadas com o tempo medido na PoC e o volume real por canal.</li>
+<li>Portabilidade: dados, regras, pesos, evidências e resultados do CAU/SP exportáveis a qualquer momento em CSV e JSON; modelo de linguagem trocável; código-fonte em escrow (<code>10_proposta-anexo-iv-titularidade.md</code>).</li>
+<li>Limitações e riscos observados na PoC, registrados no Relatório Final.</li>
+</ul>
+</main></body></html>

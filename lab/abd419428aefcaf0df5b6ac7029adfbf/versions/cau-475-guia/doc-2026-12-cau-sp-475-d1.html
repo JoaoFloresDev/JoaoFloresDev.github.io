@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>CAU/SP · InovaCAU/SP · Desafio 1 · Exercício irregular em ambientes digitais (card #475)</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>CAU/SP · InovaCAU/SP · Desafio 1 · Exercício irregular em ambientes digitais (card #475)</h1>
+<p>Inscrição própria, separada do Desafio 2 (edital 4.2.6/4.2.8): formulário, vídeo (≤ 3 min) e avaliação próprios.
+Mesma régua de nota (Potencial 4, Grau de desenvolvimento 2, Modelo de negócio 2, Viabilidade 1, Economia 1; mínimo 50)
+e mesmo teto (R$ 100.000). Prazo do envio: 05/01/2027, 16h.</p>
+<h2>0. Texto do desafio (literal)</h2>
+<p>Copiado do edital (Licitação 001/2026) e do Termo de Referência 10/2026. Toda entrega começa daqui
+(<code>templates/briefs/licitacao-proposta.md</code>; gate <code>scripts/verify/proposal_alignment_check.py</code>).</p>
+<blockquote>
+<p>Desafio 1: Como utilizar tecnologia, dados públicos e informações institucionais autorizadas para identificar possíveis irregularidades relacionadas ao exercício da Arquitetura e Urbanismo em ambientes digitais?</p>
+<p>TR 1.1.1 I: utilização de tecnologia, dados públicos e informações institucionais autorizadas para identificação de possíveis irregularidades relacionadas ao exercício da Arquitetura e Urbanismo em ambientes digitais, incluindo a coleta e a organização de evidências, a correlação de informações e o apoio à identificação de possíveis responsáveis e à priorização das ações fiscalizatórias do CAU/SP</p>
+<p>TR 4.3.1. Para o Desafio 1, a solução deverá demonstrar capacidade para:
+I - identificar, de forma automatizada ou semiautomatizada, conteúdos disponíveis em ambientes digitais públicos que possam indicar possíveis irregularidades relacionadas ao exercício da Arquitetura e Urbanismo;
+II - identificar possíveis indícios de exercício ilegal da profissão, uso indevido de título profissional, divulgação de serviços sem a correspondente responsabilidade técnica ou outras situações relacionadas ao desafio;
+III - coletar, organizar e estruturar as informações relevantes em formato padronizado;
+IV - consolidar evidências e elementos necessários à análise pelos agentes do CAU/SP;
+V - classificar e priorizar os indícios identificados de acordo com critérios ou parâmetros definidos ou validados pelo CAU/SP;
+VI - disponibilizar filtros, relatórios, visualizações e outros mecanismos de apoio à análise e à tomada de decisão;
+VII - realizar o monitoramento de ambientes digitais públicos, de forma proativa, e a análise de listas, bases ou conjuntos de informações fornecidos pelo CAU/SP, de forma reativa;
+VIII - correlacionar informações obtidas em ambientes digitais públicos com bases institucionais disponibilizadas pelo CAU/SP, incluindo registros de profissionais, empresas e demais informações autorizadas;
+IX - apoiar a identificação de possíveis responsáveis por conteúdos, anúncios, perfis, páginas ou sítios eletrônicos que apresentem indícios de irregularidades; e
+X - registrar e acompanhar o histórico dos indícios, das evidências e das correlações realizadas.</p>
+<p>TR 4.3.2. Os resultados produzidos pela solução terão natureza de apoio à fiscalização e não constituirão, isoladamente, comprovação de infração ou fundamento autônomo para aplicação de sanção administrativa.</p>
+</blockquote>
+<h2>0b. Alinhamento com o desafio</h2>
+<p>Uma linha por requisito do TR 4.3.1, mais a 4.3.2. &quot;(a construir)&quot; = ainda não está no site; entra no módulo D1 antes do envio.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Texto do desafio</th>
+<th>O que o fiscal faz hoje</th>
+<th>O que o sistema faz</th>
+<th>Onde no produto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>identificar, de forma automatizada ou semiautomatizada, conteúdos disponíveis em ambientes digitais públicos que possam indicar possíveis irregularidades relacionadas ao exercício da Arquitetura e Urbanismo</td>
+<td>procura no Google e no Instagram quando chega denúncia, um perfil por vez</td>
+<td>varre uma vez ao dia buscadores, sites, classificados (OLX, GetNinjas e similares), perfis e páginas públicas de Instagram/Facebook e a Biblioteca de Anúncios da Meta por termos do ofício (&quot;projeto arquitetônico&quot;, &quot;arquiteta&quot;, &quot;RRT&quot;, &quot;planta para prefeitura&quot;) em SP</td>
+<td>Monitor, fila de achados novos (a construir)</td>
+</tr>
+<tr>
+<td>identificar possíveis indícios de exercício ilegal da profissão, uso indevido de título profissional, divulgação de serviços sem a correspondente responsabilidade técnica ou outras situações relacionadas ao desafio</td>
+<td>percebe o indício lendo o anúncio, sem critério escrito</td>
+<td>regras por script marcam cada achado: título &quot;arquiteto(a)&quot; sem registro ativo, serviço de arquitetura oferecido por quem não tem registro, anúncio de projeto sem CAU/RRT citado, CAU citado que não existe ou é de outra pessoa; IA (Claude Haiku) só lê o texto e a imagem do anúncio para dizer qual serviço é oferecido e com que trecho</td>
+<td>Achado, etiqueta do indício com a regra</td>
+</tr>
+<tr>
+<td>coletar, organizar e estruturar as informações relevantes em formato padronizado</td>
+<td>copia print e link numa planilha</td>
+<td>cada achado vira uma ficha fixa: fonte, link, data, captura da tela, texto, nome exibido, @, telefone/site/CNPJ que o próprio anúncio mostra, cidade, serviço oferecido</td>
+<td>Ficha do achado</td>
+</tr>
+<tr>
+<td>consolidar evidências e elementos necessários à análise pelos agentes do CAU/SP</td>
+<td>junta print, link e anotação em pasta do computador</td>
+<td>evidência guardada no momento da coleta: captura da página inteira, HTML, hash SHA-256 e carimbo de data, para o achado não sumir se o post for apagado</td>
+<td>Ficha do achado, aba Evidências</td>
+</tr>
+<tr>
+<td>classificar e priorizar os indícios identificados de acordo com critérios ou parâmetros definidos ou validados pelo CAU/SP</td>
+<td>atende por ordem de chegada da denúncia</td>
+<td>nota de prioridade por pesos que o CAU/SP edita: tipo de indício, alcance (seguidores, anúncio pago ativo), reincidência, risco do serviço (obra, estrutura, regularização), região</td>
+<td>Fila priorizada + tela Critérios (a construir)</td>
+</tr>
+<tr>
+<td>disponibilizar filtros, relatórios, visualizações e outros mecanismos de apoio à análise e à tomada de decisão</td>
+<td>não tem visão de conjunto</td>
+<td>filtros por indício, fonte, cidade, prioridade e estado; mapa por município; painel com contagens; relatório do caso em PDF e CSV</td>
+<td>Painel e Exportar</td>
+</tr>
+<tr>
+<td>realizar o monitoramento de ambientes digitais públicos, de forma proativa, e a análise de listas, bases ou conjuntos de informações fornecidos pelo CAU/SP, de forma reativa</td>
+<td>só reage a denúncia</td>
+<td>proativo: a varredura diária acima; reativo: o fiscal cola um link, um @ ou sobe uma planilha de denúncias e o sistema analisa cada linha do mesmo jeito</td>
+<td>Monitor (proativo) e Analisar lista (reativo)</td>
+</tr>
+<tr>
+<td>correlacionar informações obtidas em ambientes digitais públicos com bases institucionais disponibilizadas pelo CAU/SP, incluindo registros de profissionais, empresas e demais informações autorizadas</td>
+<td>abre o SICCAU em outra aba e busca nome por nome</td>
+<td>cruza nome, número CAU, CNPJ e site extraídos com o registro de profissionais e empresas do CAU/SP (mock até a autorização) e com o CNPJ público da Receita</td>
+<td>Correlação na ficha (bases do CAU/SP em mock)</td>
+</tr>
+<tr>
+<td>apoiar a identificação de possíveis responsáveis por conteúdos, anúncios, perfis, páginas ou sítios eletrônicos que apresentem indícios de irregularidades</td>
+<td>tenta descobrir quem é o dono do perfil pelo que aparece no post</td>
+<td>junta o que é público e foi publicado pelo próprio anunciante: CNPJ do site ou da bio, titular do domínio no Registro.br, razão social e CNAE na Receita, mesmo telefone ou @ em outros achados; mostra a ligação e a fonte de cada uma, sem afirmar identidade</td>
+<td>Ficha, bloco Possível responsável</td>
+</tr>
+<tr>
+<td>registrar e acompanhar o histórico dos indícios, das evidências e das correlações realizadas</td>
+<td>controla em planilha</td>
+<td>cada achado tem estado (novo, em análise, notificado, regularizado, arquivado), linha do tempo com quem fez o quê, e recoleta semanal para ver se o anúncio saiu do ar ou mudou</td>
+<td>Linha do tempo do achado</td>
+</tr>
+<tr>
+<td>Os resultados produzidos pela solução terão natureza de apoio à fiscalização</td>
+<td>decide sozinho com o que juntou</td>
+<td>todo achado sai como &quot;indício&quot; com a regra e a evidência; a decisão e a notificação ficam com o fiscal</td>
+<td>Texto de todos os achados</td>
+</tr>
+</tbody></table></div>
+<h2>1. O que é</h2>
+<p>Um monitor que acha na internet quem oferece serviço de arquitetura sem poder, junta a prova e entrega ao fiscal uma fila
+já ordenada. Mesmo sistema do Desafio 2 (mesmo login, banco e fila de casos): o D2 analisa o documento que chega; o D1
+vai buscar o anúncio que ninguém denunciou. Um achado do D1 pode virar caso do D2 com um clique.</p>
+<p>Fluxo:</p>
+<ol>
+<li>Coleta, uma vez ao dia: buscador (API paga de busca, sem raspar o Google pelo IP do lab, LEARNINGS #138), sites e
+classificados com termos do ofício, perfis e páginas públicas de Instagram/Facebook achados pela busca, Biblioteca de
+Anúncios da Meta (anúncios ativos por termo e região). Só conteúdo público; nada atrás de login de terceiro.</li>
+<li>Filtro por script (sem IA): descarta o que não é oferta de serviço em SP e o que já foi visto (hash do texto).</li>
+<li>Leitura por IA só no que passou: que serviço é, quem diz ser, que número CAU/CNPJ/telefone aparece, com o trecho.</li>
+<li>Correlação por script: registro do CAU/SP (mock), CNPJ na Receita (BrasilAPI), domínio no Registro.br.</li>
+<li>Regras e prioridade por script, com pesos editáveis pelo CAU/SP.</li>
+<li>Fila do fiscal, ficha com evidência congelada, relatório, histórico e recoleta.</li>
+</ol>
+<p>Custo de IA estimado: 1.000 achados novos/dia filtrados para ~150 lidos pelo Haiku 5.5 (US$ 0,10 / 0,50 por MTok),
+~2k tokens de entrada e 300 de saída cada = ~US$ 1/mês. Busca paga é o custo maior (estimar na tabela de custos dos slides).</p>
+<h2>2. Limites e ética (vai no vídeo e no formulário)</h2>
+<ul>
+<li>Só ambiente público. A amostra de pesquisa pode usar a sessão do João no Facebook/Instagram pelo meu navegador headless,
+em amostragem pequena, sem raspagem em massa; o produto em si usa só o que é público ou API oficial.</li>
+<li>LGPD: dado pessoal tratado só para a finalidade pública de fiscalização (art. 7º, III e art. 23), mínimo necessário,
+sem perfil de pessoa fora do contexto do anúncio, retenção definida pelo CAU/SP, log de acesso.</li>
+<li>O sistema nunca afirma infração nem identidade: aponta indício, regra e fonte (TR 4.3.2).</li>
+<li>Nada de nome real, @ real, rosto ou telefone real na POC, nos slides ou no vídeo: exemplos reais da pesquisa entram
+anonimizados (nome trocado, @ trocado, imagem borrada).</li>
+</ul>
+<h2>3. Pesquisa de exemplos reais (amostra)</h2>
+<p>Objetivo: provar que o problema existe e calibrar as regras com casos de verdade. Saída em
+<code>reports/licitacoes/CAU-SP/d1-amostra/</code> (ficha por achado, já anonimizada; original com captura fica fora do repo).</p>
+<ul>
+<li>Busca: &quot;projeto arquitetônico&quot; + cidade SP, &quot;planta para aprovação na prefeitura&quot;, &quot;faço projeto de casa&quot;, &quot;regularização
+de imóvel planta&quot;, &quot;arquiteta&quot; + &quot;orçamento&quot; em classificados e Google; Instagram por hashtag (#projetoarquitetonico,
+#plantabaixa, #arquiteturasp) e perfis que a busca trouxer; Biblioteca de Anúncios da Meta por termo, Brasil.</li>
+<li>Por achado: tipo de indício, fonte, se cita CAU/RRT, se o CAU citado confere na consulta pública do CAU/BR.</li>
+<li>Meta: 30-50 achados, contar quantos têm indício, por tipo. O número entra no slide de potencial como &quot;amostra de dez/2026&quot;.</li>
+</ul>
+<h2>4. POC (módulo D1 no site público)</h2>
+<p>No mesmo site do D2, aba &quot;Monitor&quot; (a construir depois que a raia do site público liberar):</p>
+<ul>
+<li>Fila de achados com prioridade e etiqueta do indício (dados da amostra anonimizada + gerados).</li>
+<li>Ficha do achado: captura, trecho, regra, correlação com a base (mock), possível responsável com fonte, linha do tempo.</li>
+<li>Analisar lista: colar link/@ ou subir CSV; roda a mesma esteira.</li>
+<li>Tela Critérios: pesos editáveis e a nota mudando ao vivo.</li>
+<li>Painel e mapa por município; exportar PDF/CSV.</li>
+<li>Docs com fluxograma e timeline, no mesmo padrão do D2, sem data nem &quot;protótipo&quot;.</li>
+</ul>
+<h2>5. Formulário da Solv (D1)</h2>
+<p>Inscrição nova da mesma conta, desafio 1. Respostas reescritas a partir deste dossiê, em
+<code>reports/licitacoes/CAU-SP/d1/</code> (rascunho; o João clica Submit). Valor proposto: mesmo racional do D2, ≤ R$ 100.000.</p>
+<h2>6. Roteiro do vídeo (D1)</h2>
+<p><strong>O roteiro que vale está no guia <code>reports/versions/cau-475-guia/</code> (30/12/2026).</strong> O texto abaixo é o antigo: login, pagamento, número dos slides e o caso do Desafio 1 mudaram.</p>
+<p>Mesmo formato do D2: horizontal, você falando, um bloco por critério na ordem do edital, o Monitor ao vivo no bloco 2.
+Cerca de 420 palavras, ~2min50s; mire em 2min55s no máximo. Gravar e subir no Drive: mesmos passos da §6 do dossiê do D2
+(<code>2026-12_CAU-SP-475.md</code>), com o Monitor (<code>https://gambitstudiotech.com/fiscalizacao-documentos/monitor/</code>) na segunda aba.
+Os valores dos blocos 5 e 6 são os mesmos do D2 e têm que bater com os slides do D1.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Bloco</th>
+<th>Tempo</th>
+<th>Na tela</th>
+<th>Fala</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Abertura com um caso real e potencial</td>
+<td>0:00-0:30</td>
+<td>Monitor em <code>#/i/M-20261216-001</code> (anúncio, trecho, regras D1-01/07/09/15 e a consulta ao cadastro), depois o slide 1</td>
+<td>&quot;Este anúncio está no ar agora, na Biblioteca de Anúncios da Meta: uma empresa com &#39;arquitetura&#39; no nome oferece regularização de imóveis em São Paulo, e nenhum arquiteto aparece no anúncio. Na busca pública do CAU, o nome não confere com nenhum registro. Quem achou foi o sistema, que varre a internet todo dia. Eu sou o João Flores, e este é o Monitor do exercício profissional em ambientes digitais. Hoje a fiscalização depende de denúncia; o Monitor traz os indícios até o fiscal, cada um com a evidência.&quot;</td>
+</tr>
+<tr>
+<td>2. O sistema funcionando</td>
+<td>0:30-1:15</td>
+<td>Slide de &quot;onde a IA entra&quot;, depois o Monitor ao vivo, ~45 s: Fila (prioridade) &gt; um achado &gt; Evidência (captura e hash) &gt; Regras que dispararam &gt; Consultas às bases &gt; Próximo passo &gt; Analisar lista (colar um @ ou link) &gt; Critérios e pesos (mexer num peso e a nota mudar) &gt; Painel</td>
+<td>&quot;Uma vez ao dia o sistema lê buscadores, sites, classificados, perfis públicos e a Biblioteca de Anúncios. Filtro por palavra e cruzamento com as bases são script; a IA, o Claude Haiku 5.5, só lê o trecho que sobrou e diz se é oferta de serviço de arquitetura. Cada achado vira uma ficha: a captura com a data e a impressão digital do arquivo, as regras que dispararam, a consulta ao cadastro e quem parece ser o responsável. A fila sai ordenada por prioridade, e os pesos são do CAU/SP. O fiscal também cola uma lista de perfis ou links e o sistema analisa na hora.&quot;</td>
+</tr>
+<tr>
+<td>3. Grau de desenvolvimento</td>
+<td>1:15-1:32</td>
+<td>Slide de grau</td>
+<td>&quot;Isso já funciona hoje: coleta diária, vinte e uma regras ligadas à legislação, evidência guardada, fila priorizada, painel e exportação. A fila já tem mais de cinquenta indícios reais. Na PoC entram as bases internas do CAU/SP, mediante autorização, e o login de cada fiscal.&quot;</td>
+</tr>
+<tr>
+<td>4. Modelo de negócio</td>
+<td>1:32-1:48</td>
+<td>Slide de modelo</td>
+<td>&quot;O modelo é uma prova de conceito com preço fechado e, depois, uma assinatura mensal do mesmo sistema, com hospedagem no Brasil, suporte e regras novas quando a fiscalização pedir. Os dados são exportáveis, o modelo de IA é trocável e o mesmo sistema serve aos outros CAU/UF.&quot;</td>
+</tr>
+<tr>
+<td>5. Viabilidade: requisitos e investimento</td>
+<td>1:48-2:18</td>
+<td>Slide de requisitos e custo por mês, depois o de investimento e disponibilidade</td>
+<td>&quot;Rodar custa pouco: a IA lê só os trechos filtrados, até uns 120 reais por mês. Com servidor, banco no Brasil, login e backup, até uns 500 reais por mês, estimado. O investimento é de 95 mil reais com impostos: 72 mil de desenvolvimento e integração, 8 mil de nuvem e IA, 10 mil de treinamento, acompanhamento e relatório e 5 mil de reserva. Os fiscais usam o sistema de junho até 26 de julho de 2027.&quot;</td>
+</tr>
+<tr>
+<td>6. Economia para o CAU/SP</td>
+<td>2:18-2:35</td>
+<td>Slide de economia</td>
+<td>&quot;A economia: a busca que hoje é feita à mão, perfil por perfil, vira uma fila diária já priorizada, e cada indício chega com a evidência e a consulta ao cadastro prontas pra abrir o processo.&quot;</td>
+</tr>
+<tr>
+<td>7. Quem sou e obrigado</td>
+<td>2:35-2:50</td>
+<td>Slide &quot;quem sou&quot;, depois o de obrigado</td>
+<td>&quot;Sou engenheiro de software há mais de sete anos, formado na UNICAMP, com passagem por PicPay, Itaú e Magalu, e eu mesmo construo e acompanho o sistema com a fiscalização. Obrigado.&quot;</td>
+</tr>
+</tbody></table></div>
+<p>Passou de 2min55s? No bloco 2, pule o Painel e a frase da lista colada.</p>
+<p>Antes de gravar: abrir o Monitor e conferir que o anúncio do bloco 1 ainda está na fila (se saiu do ar, trocar pelo
+primeiro achado de prioridade alta com a mesma fala adaptada). Nenhum e-mail, telefone ou documento pessoal na tela.</p>
+<h2>7. O que falta</h2>
+<ol>
+<li>Slides do D1 no site do lab (um por critério, com os valores dos blocos 5 e 6 da §6).</li>
+<li>Revisar os rascunhos da Solv (<code>CAU-SP/d1/</code>) contra o Monitor no ar.</li>
+<li>João: gravar o vídeo D1, subir no Drive, conferir e clicar Submit até 05/01/2027 às 16h.</li>
+</ol>
+</main></body></html>

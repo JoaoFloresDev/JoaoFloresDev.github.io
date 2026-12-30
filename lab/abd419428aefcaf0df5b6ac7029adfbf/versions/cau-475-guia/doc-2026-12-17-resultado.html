@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>CAU-SP #475: leitura por IA à mão, 17/12/2026</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>CAU-SP #475: leitura por IA à mão, 17/12/2026</h1>
+<p>Modo: leitura assistida por IA feita à mão (sem API, sem crédito).</p>
+<h2>Contagem nas páginas públicas</h2>
+<ul>
+<li>D2 /fiscalizacao-documentos/achados/: antes 12 casos + 9 itens de triagem -&gt; depois 8 casos (6 da re-auditoria + 2 novos da varredura: CRECI/SP e Campos do Jordão)</li>
+<li>D1 /fiscalizacao-documentos/monitor/achados/: antes 12 grupos de anunciantes + tabela de 56 indícios -&gt; depois 5 casos</li>
+</ul>
+<h2>D2 mantidos (mais forte primeiro)</h2>
+<ol>
+<li><strong>Mairiporã</strong> (caso-01, confiança alta). Projeto executivo e obra de parque público com habilitação que pede CREA para a empresa, para o responsável técnico e para o acervo, sem CAU.<ul>
+<li>Registro da empresa no CAU: ausente, p. 15: &quot;Certidão de registro no CREA em nome da licitante&quot;</li>
+<li>Registro do responsável técnico no CAU: duvida, p. 15: &quot;9.8.1 pede CREA; 9.8.2 aceita (CAU/SP ou CREA/SP)&quot;</li>
+<li>Acervo técnico emitido pelo CAU: ausente, p. 15: &quot;Certidões de Acervo Operacionais – CAO emitida pelo CREA&quot;</li>
+<li>Registro do contrato no conselho: ausente, p. 28: &quot;registro do Contrato junto ao CREA/SP&quot;</li>
+<li>Situação: ABERTO: propostas de 16/12/2026 a 23/02/2027 (janela de impugnação aberta). Próximo passo: Certame aberto: pedido de esclarecimento ou impugnação (art. 164) pedindo que 9.8.1 e 9.8.4 aceitem CAU/RRT e certidões do CAU, coerente com 9.8.2. Depois, na execução, conferir o RRT/ART do projeto executivo do parque.</li>
+<li>Fonte: <a href="https://pncp.gov.br/app/editais/46523163000150/2026/257">https://pncp.gov.br/app/editais/46523163000150/2026/257</a></li>
+</ul>
+</li>
+<li><strong>São Paulo</strong> (caso-13, confiança alta). Certame aberto de reforma e retrofit com requalificação de fachada: a empresa pode ser do CAU, mas o responsável técnico tem de ser engenheiro civil com acervo no CREA, em três pontos do edital.<ul>
+<li>Registro da empresa no CAU aceito: presente, p. 54: &quot;9.31: CREA-SP ou no Conselho de Arquitetura e Urbanismo de São Paulo – CAU/SP&quot;</li>
+<li>Arquiteto aceito como responsável técnico: ausente, p. 54: &quot;9.33: Engenheiro civil, devidamente registrado no CREA com certidão de acervo técnico - CAT&quot;</li>
+<li>Acervo técnico do CAU aceito: ausente, p. 54: &quot;9.33: certidão de acervo técnico - CAT (CREA)&quot;</li>
+<li>Arquiteto aceito na execução e no contrato: ausente, p. 133: &quot;9.3: manter Engenheiro Civil responsável técnico registrado no CREA&quot;</li>
+<li>Arquiteto na equipe técnica pontuada: ausente, p. 98: &quot;Equipe pontuada: engenheiro civil, engenheiro eletricista, engenheiro e técnico de segurança&quot;</li>
+<li>Situação: Certame aberto: abertura em 04/01/2027; impugnação até 3 dias úteis antes da abertura (edital 10.1). Próximo passo: Antes do prazo de impugnação (até 3 dias úteis antes de 04/01/2027, por volta de 29/12/2026; conferir expediente de fim de ano): pedido de esclarecimento ou ofício orientativo para que o 9.33, o 3.6.4 e o contrato aceitem também arquiteto com registro e acervo no CAU como responsável técnico, coerente com o 9.31.</li>
+<li>Fonte: <a href="https://pncp.gov.br/app/editais/62655246000159/2026/64">https://pncp.gov.br/app/editais/62655246000159/2026/64</a></li>
+</ul>
+</li>
+<li><strong>São Paulo (FEENA, Rio Claro)</strong> (caso-04, confiança alta). Restauro de igreja tombada pelo CONDEPHAAT: o Termo de Referência pede registro da empresa no CREA ou no CRT, e a vencedora não aparece no CAU.<ul>
+<li>Registro da empresa no CAU: ausente, p. 32: &quot;registro ou inscrição da EMPRESA LICITANTE junto ao CREA (...) ou CRT&quot;</li>
+<li>Registro no CAU aceito em outra peça: presente, p. 9: &quot;Edital 14.2.1.5.3: CREA ou CAU&quot;</li>
+<li>Situação: Propostas abertas desde 14/10/2026; sessão provavelmente já realizada (conferir no PNCP). Próximo passo: Ofício à Fundação Florestal pedindo alinhar o TR ao edital; na execução, exigir arquiteto com RRT de restauro (bem tombado).</li>
+<li>Fonte: <a href="https://pncp.gov.br/app/editais/56089790000188/2026/318">https://pncp.gov.br/app/editais/56089790000188/2026/318</a></li>
+</ul>
+</li>
+<li><strong>São José dos Campos</strong> (caso-05, confiança alta). Restauro de igreja em que o memorial põe laudos, projetos e supervisão só a cargo de engenheiro civil com ART.<ul>
+<li>Autoria de laudos e projetos aberta a arquiteto (RRT): ausente, p. 82: &quot;deverão ser emitidos por engenheiro civil registrado no CREA, com a devida ART&quot;</li>
+<li>Supervisão aberta a arquiteto: ausente, p. 69: &quot;deverá estar sempre a cargo de um engenheiro civil&quot;</li>
+<li>Registro no CAU aceito na habilitação: presente, p. 19: &quot;Edital 12.2.4.1: CREA ou CAU&quot;</li>
+<li>Situação: Propostas abertas desde 19/10/2026; sessão provavelmente já realizada (conferir no PNCP). Próximo passo: Ofício ao município sobre a contradição; na execução do restauro, verificar quem assina projetos e laudos e se há RRT.</li>
+<li>Fonte: <a href="https://pncp.gov.br/app/editais/46643466000106/2026/1171">https://pncp.gov.br/app/editais/46643466000106/2026/1171</a></li>
+</ul>
+</li>
+<li><strong>São Paulo</strong> (caso-02, confiança média). Projeto executivo e obra em três centros esportivos: a visita técnica, condição para participar, é só do engenheiro civil com registro da empresa no CREA.<ul>
+<li>Visita técnica aberta a arquiteto: ausente, p. 7: &quot;na pessoa do responsável técnico da empresa (ENGENHEIRO CIVIL)&quot;</li>
+<li>Registro da empresa no CAU na declaração de visita: ausente, p. 8: &quot;Registro de Pessoa Jurídica no CREA&quot;</li>
+<li>Conselho na habilitação: presente, p. 12: &quot;conselho profissional competente&quot;</li>
+<li>Situação: ABERTO: três concorrências com propostas até 01/02, 04/02 e 12/02/2027. Próximo passo: Certames abertos: ofício/esclarecimento à SEME para aceitar arquiteto com registro no CAU na visita técnica (o objeto tem projeto executivo de edificação). Um pedido cobre os três editais, que usam o mesmo modelo.</li>
+<li>Fonte: <a href="https://pncp.gov.br/app/editais/46392122000171/2027/14">https://pncp.gov.br/app/editais/46392122000171/2027/14</a></li>
+</ul>
+</li>
+<li><strong>Jacareí</strong> (caso-06, confiança média-alta). Projetos executivos e obra de creche: o registro aceita CAU, mas a capacidade técnica só vale com CAT averbada no CREA. Certame aberto até 14/01/2027.<ul>
+<li>Acervo técnico emitido pelo CAU: ausente, p. 101: &quot;Certidão expedida pelo CREA constando a CAT devidamente averbada&quot;</li>
+<li>Registro no CAU aceito: presente, p. None: &quot;9.6.1: CREA ou CAU&quot;</li>
+<li>Situação: Certame aberto: abertura em 14/01/2027, impugnação até 11/01/2027 (edital, item 13.1). Próximo passo: Ofício orientativo ao município (modelo de edital); conferir se a CE 012 repete a 9.6.4; na execução da creche, verificar RRT/ART do projeto executivo.</li>
+<li>Fonte: <a href="https://pncp.gov.br/app/editais/46694139000183/2026/1010">https://pncp.gov.br/app/editais/46694139000183/2026/1010</a></li>
+</ul>
+</li>
+<li><strong>Campos do Jordão</strong> (caso-14, confiança alta). Modelo de edital repetido em três certames do município: empresa e responsável técnico só no CREA, com o nome antigo do conselho que ainda inclui &quot;Arquitetura&quot;; a suspensão para revisão não mudou essas cláusulas.<ul>
+<li>empresa registrada no CAU aceita: ausente, p. 59: &quot;Registro ou Inscrição do licitante no Conselho Regional de Engenharia, Agronomia e Arquitetura – CREA&quot;</li>
+<li>arquiteto aceito como responsável técnico: ausente, p. 59: &quot;Registro ou Inscrição do responsável técnico indicado no Conselho Regional de Engenharia, Agronomia e Arquitetura – CREA&quot;</li>
+<li>CAT do CAU aceita: ausente, p. 60: &quot;profissional devidamente reconhecido pelo CREA [...] detentor de no mínimo 1 (uma) Certidão de Acervo Técnico&quot;</li>
+<li>qualquer menção ao CAU no edital: ausente, p. None: &quot;nenhuma ocorrência de &quot;CAU&quot; ou &quot;Conselho de Arquitetura&quot; nos três editais&quot;</li>
+<li>Situação: Certames encerrados: pista de skate aberta em 11/11/2026, suspensa &quot;para revisão do Edital&quot; e reaberta em 19/11/2026 com as mesmas cláusulas; escadão aberto em 07/12/2026. Próximo passo: Ofício orientativo à Secretaria de Obras de Campos do Jordão para atualizar o modelo de qualificação técnica (registro no CREA ou no CAU, acervo do conselho competente) antes dos próximos certames de obras e espaços públicos.</li>
+<li>Fonte: <a href="https://pncp.gov.br/app/editais/45699626000176/2026/580">https://pncp.gov.br/app/editais/45699626000176/2026/580</a></li>
+</ul>
+</li>
+<li><strong>Iguape</strong> (caso-03, confiança media). Restauro de praça em centro histórico: o edital pede registro só no CREA, enquanto o Termo de Referência do mesmo processo aceita CREA ou CAU e o projeto foi assinado por arquiteto.<ul>
+<li>Registro da empresa no CAU: ausente, p. 19: &quot;Registro ou inscrição da empresa, no Conselho Regional de Engenharia e Agronomia - CREA da região&quot;</li>
+<li>Registro do profissional no CAU: ausente, p. 19: &quot;Registro ou inscrição do profissional, no Conselho Regional de Engenharia e Agronomia - CREA&quot;</li>
+<li>Registro no CAU aceito no Termo de Referência: presente, p. 26: &quot;registrada ou inscrita no Conselho Regional de Engenharia e Agronomia – CREA ou no Conselho de Arquitetura e Urbanismo – CAU&quot;</li>
+<li>Situação: Propostas abertas desde 26/10/2026; sessão provavelmente já realizada (conferir no PNCP). Próximo passo: Ofício orientativo ao município apontando a divergência entre o edital (só CREA) e o Termo de Referência (CREA ou CAU); na execução, verificar a RRT do restauro.</li>
+<li>Fonte: <a href="https://pncp.gov.br/app/editais/45550167000164/2026/805">https://pncp.gov.br/app/editais/45550167000164/2026/805</a></li>
+</ul>
+</li>
+</ol>
+<h2>D1 mantidos</h2>
+<ol>
+<li><strong>M-20261216-030</strong>. O próprio anúncio vende projeto arquitetônico completo e avisa que não inclui RRT nem responsável técnico.<ul>
+<li>Busca pública do CAU por &quot;Caik Arquiteto&quot;: nenhum registro com esse nome.</li>
+<li>Busca por &quot;Caik&quot;: há um arquiteto com registro ativo (Caik Arraes Neves do Carmo, A229115-0); não dá para afirmar que é o anunciante. Se for, o ponto é o projeto vendido sem RRT; se não for, é oferta de projeto sem profissional registrado.</li>
+</ul>
+</li>
+<li><strong>M-20261216-001</strong>. Venda de projeto de arquitetura completo, com pacote que inclui a aprovação na prefeitura, sem nome de profissional nem número CAU.<ul>
+<li>Busca pública do CAU por &quot;VilarK&quot;, &quot;Vilark&quot; e &quot;VilarK - Arquitetura e Interiores&quot;: nenhum registro.</li>
+<li>Busca por &quot;Vilar&quot;: só pessoas físicas com sobrenome parecido e empresas de outros ramos; nenhuma ligada a Limeira ou ao nome do anúncio.</li>
+</ul>
+</li>
+<li><strong>M-20261216-012</strong>. Escritório com &quot;Arquitetura&quot; no nome e endereço em Itaquaquecetuba anuncia que faz o projeto e a regularização até o Habite-se, sem responsável à vista.<ul>
+<li>Busca pública do CAU por &quot;Realize Engenharia &amp; Arquitetura&quot; e &quot;Realize Engenharia&quot;: nenhum registro.</li>
+<li>Busca por &quot;Realize&quot;: só duas empresas de outro ramo; a REALIZE EMPREENDIMENTOS LTDA é de Florianópolis/SC (Receita Federal, CNAE incorporação imobiliária), não o escritório de Itaquaquecetuba.</li>
+</ul>
+</li>
+<li><strong>D1-001</strong>. Construtora sem nome de profissional anuncia projetos arquitetônicos e aprovação na prefeitura em três anúncios iguais.<ul>
+<li>Busca pública do CAU pelo nome do perfil: nenhum registro de empresa ou responsável técnico correspondente.</li>
+<li>Nenhum CNPJ, nome de arquiteto ou número CAU nos três anúncios.</li>
+</ul>
+</li>
+<li><strong>M-20261216-040</strong>. Projeto arquitetônico &quot;padrão prefeitura&quot; pronto para aprovação, vendido por perfil sem nome de pessoa, empresa ou registro.<ul>
+<li>O anúncio não traz nome de pessoa, CNPJ nem número CAU, então a busca pública do CAU não tem por onde começar.</li>
+<li>Busca por &quot;Projeto Acessivel&quot;: dois registros de pessoas sem relação com o nome do perfil.</li>
+</ul>
+</li>
+</ol>
+<h2>Removidos (só aqui, motivo em 1 linha)</h2>
+<ul>
+<li>[D2] caso-07 Caraguatatuba (Câmara): escopo ambíguo, com peso estrutural; o CREA para a empresa tem justificativa técnica possível</li>
+<li>[D2] caso-08 São Paulo, UBS (Subprefeitura São Mateus): o edital aceita CREA/CONFEA/CAU (3.3.6.1); o achado era de modelo de anexo</li>
+<li>[D2] caso-09 Ribeirão Preto (Câmara): sem prova em documento: o termo de referência não está no PNCP</li>
+<li>[D2] caso-10 Mauá: sem prova em documento: o termo de referência não está no PNCP</li>
+<li>[D2] caso-11 Serra Negra: o edital aceita CAU</li>
+<li>[D2] caso-12 Guaratinguetá: o edital aceita CAU; só o modelo de prancha cita o CREA</li>
+<li>[D2] 9 itens da triagem: só acerto de palavra-chave, sem leitura que sustente</li>
+<li>[D1] Ficotto: o próprio anúncio mostra registro no CAU (PJ e profissional)</li>
+<li>[D1] Carol Castro: diz ser arquiteta; ambíguo sem nome completo para conferir</li>
+<li>[D1] Prumo: a PJ está ATIVA no CAU</li>
+<li>[D1] Aries Reformas: reforma sem oferta de projeto; não é atividade de arquitetura no anúncio</li>
+<li>[D1] Progetto Di Arte: decoração/marcenaria sem oferta de projeto</li>
+<li>[D1] Gr Decor, Suna, Casa B, Arquiteto Agora, Islany: conteúdo de marketing, sem venda de serviço identificável</li>
+<li>[D1] Crialt (Cuiabá), Rande (Natal): fora de SP</li>
+<li>[D1] marketplaces de arquitetos autodeclarados: o anunciante é a plataforma, os profissionais têm registro a conferir um a um</li>
+<li>[D1] consultorias de regularização (KL, Tag, Vallarta, Aurea, Avante, Spaco, M Arquitetura, aireslicenciamento, Arqanc, Presalino): escopo vago (licença, alvará, documentação), sem projeto claro no anúncio</li>
+<li>[D1] D1-013 Ana Santos: alcance nacional e nome comum; sem como conferir</li>
+<li>[D1] D1-012 Hotmart: a própria página diz que só profissional habilitado pode assinar</li>
+<li>[D1] D1-010: anúncio sem descrição</li>
+<li>[D1] D1-003 Mundial Quality: oferta vaga</li>
+<li>[D1] D1-011, D1-007: anúncios genéricos</li>
+</ul>
+<h2>Varredura D2 de 60 dias</h2>
+<ul>
+<li>PNCP SP, 18/10 a 17/12/2026: 1.637 compras listadas, 152 candidatas por objeto (arquitetura, projeto, reforma, restauro, praça, parque), ordenadas por pontuação.</li>
+<li>Lidos no corte (15:25): 147 de 152 candidatas com todos os documentos, 14.926 páginas de texto; 5 ficaram sem texto (Itaquaquecetuba x2, Guarulhos, viveiro SP, Mairiporã 257). Documentos brutos em d2-casos/_privado/.</li>
+<li>Novo forte: CRECI/SP, Concorrência Eletrônica 54/2026 (retrofit com fachada preservada), aberta, abertura 04/01/2027: empresa pode ser do CAU (9.31), mas o responsável técnico tem de ser engenheiro civil com CAT do CREA (9.33, 3.6.4, contrato 9.3). Publicado como caso-13, 2º da página.</li>
+<li>Novo médio (só no lab): São Luiz do Paraitinga, EMEI João Batista Cardoso, CE 9/2026 semi-integrada: edital 11.5 aceita CREA/CAU, o termo de referência pede só CREA (5.4, p. 46; habilitação p. 48). Abertura 21/12/2026, prazo de impugnação já passou.</li>
+<li>O resto ou já estava no painel (SJC, Iguape, UBS, Guaratinguetá, Caraguatatuba, Jacareí, Serra Negra) ou aceita CAU em algum ponto do edital: Carapicuíba (CREA &#39;ou entidade competente&#39;), parques da SVMA (CREA e CAU, arquiteto como RT), subprefeituras de SP (CREA; CAU), Lupércio, Hortolândia, Ibaté, Embu-Guaçu (engenheiro civil é o fiscal da própria Prefeitura), Campo Limpo (engenheiro civil só para fundações e estruturas).</li>
+<li>Novo forte: Campos do Jordão, 3 editais do mesmo modelo (pista de skate CE 016/2026 e reabertura, escadão CE 015/2026): empresa e RT só no &#39;Conselho Regional de Engenharia, Agronomia e Arquitetura – CREA&#39; (nome anterior à Lei 12.378/2010), CAT só do CREA, nenhuma menção ao CAU; suspenso &#39;para revisão do Edital&#39; e reaberto igual. Encerrados. Publicado como caso-14, 7º da página (ofício orientativo ao modelo).</li>
+<li>Novos médios (só no lab): Santo Expedito CE (estádio, edital 14.1 aceita CAU x TR p47 &#39;engenheiro registrado no CREA/SP&#39;, encerrado 14/12); São Paulo 51174001000193/374 (reforma geral, habilitação 14.1.5 aceita CAU x 8.5.2.1 assinatura do contrato só com registro no CREA/SP, abertura 15/01/2027: cabe esclarecimento).</li>
+<li>Descartados na re-triagem: objetos de engenharia (canalização, elevadores, poda, solar, contenção, controle de inundação, ETA), editais que aceitam CAU, e SEME 9/14-2027 (já no caso-02).</li>
+</ul>
+<h2>O que a IA acrescenta (medido nesta sessão)</h2>
+<ul>
+<li>Só scripts: 12 casos D2 + 9 de triagem e os 56 indícios D1 iam ao ar. Com a leitura: 7 casos D2 (6 dos 12 + 1 novo) e 5 de 56 no D1. A leitura derrubou 50% dos casos D2 e 91% dos indícios D1.</li>
+<li>Correção que só a leitura do processo inteiro pegou: Iguape. Script e uma leitura parcial (2 de 5 documentos) diziam &#39;nenhuma menção ao CAU&#39;; o termo de referência (p. 26) aceita CREA ou CAU e o projeto tem RRT de arquiteto. O caso virou divergência edital x termo de referência, confiança média, último da página.</li>
+<li>Achado que o script não ranqueia: o CRECI/SP aceita CAU na empresa (o script contaria como &#39;aceita CAU&#39;) e trava o arquiteto no responsável técnico. Só a leitura das cláusulas 9.31 x 9.33 separa as duas coisas.</li>
+<li>Contrapontos de SJC e Jacareí estavam parafraseados; viraram citação literal com página.</li>
+<li>Tempo: re-auditoria e publicação curada das duas páginas em ~13 min (13:59-14:12); leitura de cada processo novo da varredura de 1 a 4 min, por triagem de cláusula + leitura das páginas de habilitação e de execução. É leitura do modelo, não de fiscal: cada caso traz a página para conferência.</li>
+<li>Achado que só aparece lendo vários editais juntos: Campos do Jordão repete o mesmo bloco de qualificação em três certames e a revisão após a suspensão não mexeu nele. Script de um edital por vez dá 3 alertas soltos; a leitura mostra um modelo de edital a corrigir com um ofício só.</li>
+</ul>
+<h2>Fortes o bastante para mudar uma resposta do Solv ou o roteiro do vídeo</h2>
+<ul>
+<li>Mairiporã CE 021/2026 (aberta, impugnação até 18/02/2027): projeto executivo + obra de parque com CREA para empresa, RT e acervo.</li>
+<li>CRECI/SP CE 54/2026 (aberta, impugnação até 3 dias úteis antes de 04/01/2027, ~29/12/2026): CAU aceito na empresa e recusado no responsável técnico de um retrofit com fachada preservada. O mais didático para o vídeo: o mesmo edital diz sim e não.</li>
+<li>Campos do Jordão (3 editais, modelo com o nome antigo do CREA que ainda inclui &#39;Arquitetura&#39;; suspenso para revisão e reaberto igual): bom para o vídeo como &#39;modelo de edital parado em 2010&#39;.</li>
+<li>SEME SP CE 9/13/14 (aberta, 09/02/2027).</li>
+<li>FEENA (Rio Claro), CE 143: vencedora sem registro no CAU e sem CNAE de arquitetura.</li>
+<li>Jacareí CE 008 (aberta, impugnação até 11/01/2027).</li>
+<li>D1: anúncio da Caik que vende projeto arquitetônico e avisa &#39;Não inclui ART/RRT&#39;.</li>
+</ul>
+<h2>João decide</h2>
+<ul>
+<li>Se manda pedido de esclarecimento ou ofício orientativo nos certames abertos, CRECI/SP primeiro (prazo ~29/12/2026, conferir expediente de fim de ano).</li>
+<li>Se atualiza o Solv e o roteiro do vídeo com o CRECI/SP (não mexi no Solv).</li>
+</ul>
+</main></body></html>

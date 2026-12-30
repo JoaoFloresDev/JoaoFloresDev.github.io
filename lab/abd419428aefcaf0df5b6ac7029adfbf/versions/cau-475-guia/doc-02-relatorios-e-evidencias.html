@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Relatórios, registros, demonstrações e evidências da PoC</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>Relatórios, registros, demonstrações e evidências da PoC</h1>
+<p>Anexo do Plano de Trabalho. Define o que a Contratada entrega como relatório, registro, demonstração e evidência, com periodicidade e formato [TR 6.4.2 VII; TR 6.6.2; Min. 1.2 VII; Min. 4.1 VI], e traz o modelo do relatório periódico.</p>
+<h2>1. Definições</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Termo</th>
+<th>O que é na PoC</th>
+<th>Onde fica</th>
+<th>Formato</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Relatório</td>
+<td>Documento datado com os indicadores do período, o que mudou e os pontos de atenção</td>
+<td>Enviado ao ponto focal e disponível na plataforma</td>
+<td>PDF + planilha (CSV)</td>
+</tr>
+<tr>
+<td>Registro</td>
+<td>Lançamento automático e datado feito pela plataforma: pedido recebido, leitura, consulta, regra acionada, pontuação, decisão do fiscal, mudança de coluna, nota, alteração de parâmetro</td>
+<td>Banco da plataforma (Cloud Firestore, região São Paulo)</td>
+<td>Exportável em CSV e JSON</td>
+</tr>
+<tr>
+<td>Demonstração</td>
+<td>Uso da plataforma ao vivo diante do CAU/SP, com casos reais</td>
+<td>Reunião, entrega parcial do dia 45, Demo Day</td>
+<td>Sessão ao vivo; roteiro em <code>03_demo-day.md</code></td>
+</tr>
+<tr>
+<td>Evidência</td>
+<td>Material que prova cada indício e cada resultado: captura ou trecho do documento com página, hash SHA-256 do texto lido, origem e data, consulta com estado</td>
+<td>Ficha do caso</td>
+<td>PDF do caso; arquivos anexos</td>
+</tr>
+</tbody></table></div>
+<p>Todo indício é apoio à fiscalização e não prova isolada [TC 8.4]; a evidência existe para que o fiscal confira na fonte.</p>
+<h2>2. Calendário de entregas</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Entrega</th>
+<th>Periodicidade</th>
+<th>Dia aproximado (Ordem de Início em 26/04/2027)</th>
+<th>Formato</th>
+<th>Destinatário</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Registro de linha de base</td>
+<td>Uma vez</td>
+<td>Dia 7 (03/05/2027)</td>
+<td>PDF + CSV da amostra</td>
+<td>Ponto focal</td>
+</tr>
+<tr>
+<td>Relatório semanal</td>
+<td>Semanal, toda segunda-feira, a partir da semana 2</td>
+<td>10/05/2027 em diante</td>
+<td>PDF de 1 página + CSV</td>
+<td>Ponto focal e fiscais do contrato</td>
+</tr>
+<tr>
+<td>Relatório mensal</td>
+<td>Mensal</td>
+<td>Dia 30 (26/05), dia 60 (25/06), dia 90 (24/07/2027)</td>
+<td>PDF + CSV</td>
+<td>Ponto focal, fiscais do contrato, avaliação técnica</td>
+</tr>
+<tr>
+<td>Entrega parcial (marco M2)</td>
+<td>Uma vez</td>
+<td>Dia 45 (10/06/2027)</td>
+<td>Demonstração + relatório</td>
+<td>Ponto focal e avaliação técnica</td>
+</tr>
+<tr>
+<td>Registro de alteração de parâmetro</td>
+<td>A cada alteração</td>
+<td>Contínuo</td>
+<td>Lançamento na plataforma + linha no relatório semanal</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Comunicação de incidente</td>
+<td>Imediata</td>
+<td>Quando ocorrer</td>
+<td>E-mail institucional ao ponto focal</td>
+<td>Ponto focal [TC 10.1]</td>
+</tr>
+<tr>
+<td>Demo Day</td>
+<td>Uma vez</td>
+<td>03/08/2027</td>
+<td>Apresentação ao vivo</td>
+<td>Comissão do CAU/SP</td>
+</tr>
+<tr>
+<td>Relatório Final</td>
+<td>Uma vez</td>
+<td>Até 10/08/2027</td>
+<td>PDF + planilha dos indicadores + base de casos</td>
+<td>CAU/SP</td>
+</tr>
+<tr>
+<td>Declaração de eliminação ou devolução</td>
+<td>Uma vez</td>
+<td>Após o encerramento, no prazo que o CAU/SP definir</td>
+<td>PDF assinado</td>
+<td>CAU/SP</td>
+</tr>
+</tbody></table></div>
+<h2>3. O que cada relatório traz</h2>
+<p><strong>Semanal (1 página):</strong> os oito indicadores da semana com a semana anterior ao lado, cada número com o denominador; casos novos por canal; casos revisados e decisão; alterações de regras, pesos ou termos (o que, quem pediu, efeito); falhas de coleta ou consulta e o tempo até a correção; pontos de atenção para a semana seguinte.</p>
+<p><strong>Mensal:</strong> tudo do semanal, acumulado no mês, mais: comparação com a linha de base; meta × resultado parcial; matriz de cobertura do TR 4.3.1 (D1) ou 4.4.1 (D2) atualizada; número de chamadas ao modelo de linguagem e de itens processados só por regras (seção 10 do Plano); acessos à plataforma (quem, perfil); riscos e dependências abertos.</p>
+<p><strong>Final:</strong> modelo em <code>04_relatorio-final.md</code>.</p>
+<h2>4. Regras de medição</h2>
+<ul>
+<li>Todo percentual sai com o numerador e o denominador ao lado (&quot;8 de 14, 57%&quot;).</li>
+<li>Amostra com menos de 30 itens é registrada como indicativa.</li>
+<li>Indicador sem dado no período aparece como &quot;sem dado no período&quot; com o motivo, nunca como zero.</li>
+<li>Consulta sem resposta é &quot;não verificado&quot;, nunca &quot;não encontrado&quot;.</li>
+<li>A fonte de cada número é a plataforma (registro) ou a conferência dos fiscais (amostra); a planilha anexa permite refazer a conta.</li>
+</ul>
+<h2>5. Modelo do relatório semanal</h2>
+<pre><code>RELATÓRIO SEMANAL · PoC Monitor do Exercício Profissional · Desafio [1|2]
+Semana [n] · [dd/mm/aaaa] a [dd/mm/aaaa] · Contrato CPSI nº [   ]
+
+1. Indicadores
+| # | Indicador              | Semana anterior | Esta semana        | Meta     |
+|---|------------------------|-----------------|--------------------|----------|
+| 1 | Precisão               | [x de y, z%]    | [x de y, z%]       | ≥ 50%    |
+| 2 | Confiabilidade         | [a / b / c]     | [a / b / c]        | [   ]    |
+| 3 | Volume processado      | [por canal]     | [por canal]        | todos    |
+| 4 | Integração             | [bases, regras] | [bases, regras]    | 100%     |
+| 5 | Tempo de processamento | [mediana, p90]  | [mediana, p90]     | ≤ 2 min  |
+| 6 | Percentual de automação| [%]             | [%]                | todos    |
+| 7 | Qualidade              | [amostra]       | [amostra]          | ≥ 90%    |
+| 8 | Aderência              | [%]             | [%]                | 100%     |
+
+2. Casos da semana
+Canal | recebidos | processados | descartados (motivo) | revisados | confirmados
+
+3. Alterações de parâmetros
+Data | parâmetro | antes → depois | quem pediu | efeito observado
+
+4. Falhas e correções
+Data | o que falhou | efeito | tempo até corrigir
+
+5. Pontos de atenção para a próxima semana
+</code></pre>
+<h2>6. Modelo do relatório mensal</h2>
+<pre><code>RELATÓRIO MENSAL · Mês [1|2|3] · Desafio [1|2]
+1. Resumo do mês (até 5 linhas)
+2. Indicadores: mês × linha de base × meta (tabela dos oito, com n)
+3. Volume por canal e por semana
+4. Meta × resultado parcial
+5. Cobertura do TR [4.3.1 | 4.4.1]: item · como a plataforma atende · evidência
+6. Uso do modelo de linguagem: chamadas, itens só por regras, itens marcados &quot;sem IA&quot;
+7. Acessos: pessoas, perfis, entradas e saídas no período
+8. Alterações de regras, pesos e modelo, com data e motivo
+9. Riscos e dependências abertos (responsável, prazo)
+10. Próximos passos
+Anexos: CSV dos indicadores semanais; CSV dos casos do mês
+</code></pre>
+</main></body></html>

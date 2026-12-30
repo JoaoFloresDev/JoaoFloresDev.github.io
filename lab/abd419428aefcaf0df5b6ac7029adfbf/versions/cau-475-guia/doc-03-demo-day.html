@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Roteiro do Demo Day</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>Roteiro do Demo Day</h1>
+<p>Demo Day previsto para 03/08/2027 [Ed. Anexo I]. Apresentação dos resultados da PoC a partir das evidências, dos indicadores e das metas aprovadas no Plano [TR 6.6.5; Min. 4.1 VII; Min. 14.4 I]. Duração proposta: 20 minutos de apresentação + 10 minutos de perguntas [CONFIRMAR o formato com a comissão do CAU/SP].</p>
+<p>Regras do roteiro:</p>
+<ul>
+<li>Tudo é mostrado na plataforma em uso, com os casos reais tratados pelos fiscais na PoC; slides só para os números consolidados.</li>
+<li>Cada número vem com o denominador e a fonte (registro da plataforma ou amostra conferida pelos fiscais).</li>
+<li>Casos identificados pelo número interno; nome de pessoa física não aparece; CPF, telefone e e-mail ocultos.</li>
+<li>Os resultados da PoC são sigilosos [TC 3.1 VIII-IX]: o roteiro final e o material exibido passam pelo ponto focal antes do evento.</li>
+</ul>
+<h2>1. Sequência</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Bloco</th>
+<th>Tempo</th>
+<th>O que se mostra</th>
+<th>Na tela</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. O problema medido</td>
+<td>2 min</td>
+<td>Linha de base registrada na semana 1: volume por canal e tempo do fiscal por caso ou documento</td>
+<td>Tabela da linha de base, com a fonte de cada número</td>
+</tr>
+<tr>
+<td>2. O que a plataforma fez em 90 dias</td>
+<td>2 min</td>
+<td>Itens recebidos e processados por canal; casos levados ao quadro; casos revisados pelos fiscais</td>
+<td>Painel de indicadores (volume) e quadro compartilhado</td>
+</tr>
+<tr>
+<td>3. Caso D2 ao vivo</td>
+<td>4 min</td>
+<td>Um documento real recebido na PoC é enviado na hora (arquivo ou e-mail encaminhado); leitura em menos de 2 minutos; regras acionadas com página e trecho; registros conferidos nas bases do CAU/SP; ficha e relatório em PDF</td>
+<td>Tela Analisar → ficha do caso → relatório PDF; cronômetro visível</td>
+</tr>
+<tr>
+<td>4. Caso D1 ao vivo</td>
+<td>4 min</td>
+<td>Um item real de Meta Ads, Sites ou Publicações tratado na PoC: evidência com hash, possível responsável cruzado com o cadastro de PJ e de profissionais, pontuação, decisão do fiscal</td>
+<td>Ficha do caso no quadro, histórico de colunas</td>
+</tr>
+<tr>
+<td>5. Os oito indicadores</td>
+<td>4 min</td>
+<td>Meta × resultado de cada indicador, com n e fonte</td>
+<td>Tabela meta × resultado (a mesma do Relatório Final)</td>
+</tr>
+<tr>
+<td>6. O que não funcionou e o que mudou</td>
+<td>2 min</td>
+<td>Limitações e falhas da PoC, ajustes de regras e pesos feitos com os fiscais e o efeito de cada um</td>
+<td>Lista do registro de alterações</td>
+</tr>
+<tr>
+<td>7. Continuidade</td>
+<td>2 min</td>
+<td>Custo mensal em escala contra horas de fiscal economizadas (com o tempo medido); portabilidade dos dados</td>
+<td>Uma tabela</td>
+</tr>
+</tbody></table></div>
+<h2>2. Escolha dos casos</h2>
+<ul>
+<li>Escolhidos com o ponto focal na semana anterior ao Demo Day, entre os casos que os fiscais trataram e confirmaram na PoC.</li>
+<li>Critério: um caso de cada desafio com prioridade alta e um com prioridade média, que mostrem as bases do CAU/SP em uso.</li>
+<li>Se o CAU/SP não autorizar a exibição de casos reais: os mesmos fluxos com documentos públicos do PNCP e dos diários oficiais, que são dados públicos.</li>
+</ul>
+<p><strong>Casos de referência já tratados no laboratório (antes da PoC, só para ensaio e plano B):</strong></p>
+<ul>
+<li>D2: caso-01 (edital do município de Mairiporã, 110 pontos, prioridade alta) e qd-3504503 (publicação do diário oficial de Avaré, 70 pontos).</li>
+<li>D1: D1-007 (70 pontos) e M-20261216-001 (60 pontos).
+Pontuações conforme os pesos atuais; serão recalculadas com os pesos aprovados na PoC.</li>
+</ul>
+<h2>3. Indicadores na tela</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Indicador</th>
+<th>Como aparece</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Precisão</td>
+<td>&quot;x de y indícios confirmados pelos fiscais (z%) · meta 50%&quot;</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Confiabilidade</td>
+<td>Consultas respondidas (%), reprocessamento idêntico (%), dias com coleta</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Volume processado</td>
+<td>Itens por canal nos 90 dias, em barras por semana</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Integração</td>
+<td>Bases do CAU/SP conectadas e regras dependentes ativas</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tempo de processamento</td>
+<td>Mediana e p90 da leitura; tempo do fiscal antes × depois</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Percentual de automação</td>
+<td>Documentos sem digitação (%); regras resolvidas por script (%)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Qualidade</td>
+<td>Campos corretos na amostra conferida (%); indícios com trecho e página (%)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Aderência</td>
+<td>Requisitos cobertos (%); itens do TR demonstrados</td>
+</tr>
+</tbody></table></div>
+<h2>4. Plano B</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Falha</th>
+<th>Resposta</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Internet ou plataforma fora do ar</td>
+<td>Gravação em vídeo do mesmo roteiro, feita na véspera, e PDFs dos casos</td>
+</tr>
+<tr>
+<td>Leitura demora mais de 2 minutos ao vivo</td>
+<td>Seguir com o caso já lido da mesma natureza; registrar o tempo real no relatório</td>
+</tr>
+<tr>
+<td>Base do CAU/SP indisponível</td>
+<td>Mostrar o estado &quot;não verificado&quot; (é o comportamento correto) e a consulta já registrada do mesmo caso</td>
+</tr>
+</tbody></table></div>
+<h2>5. Checklist da véspera</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Roteiro e material aprovados pelo ponto focal</li>
+<li><input disabled="" type="checkbox"> Casos escolhidos, com dados pessoais ocultos</li>
+<li><input disabled="" type="checkbox"> Indicadores atualizados até o dia 90, conferidos com a planilha</li>
+<li><input disabled="" type="checkbox"> Gravação de reserva e PDFs no computador da apresentação</li>
+<li><input disabled="" type="checkbox"> Acesso à plataforma testado na rede do local</li>
+</ul>
+</main></body></html>

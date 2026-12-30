@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Ajustes no Solv (D1 e D2)</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>Ajustes no Solv (D1 e D2)</h1>
+<p>Textos novos dos campos q13, q15 e q18 dos dois desafios, com as correções da seção 3 do arquivo 09 (pagamento por etapa, colunas atuais do quadro, local de processamento da IA). Não foram lançados no Solv; o lançamento é manual, campo a campo, a partir da seção 3 deste arquivo.</p>
+<p>Fonte dos textos atuais: <code>reports/licitacoes/CAU-SP/solv-update/{d1,d2}_2026-12-18/</code>. Limite do Solv: 9.999 caracteres por campo, medidos com <code>len()</code> do Python.</p>
+<h2>1. Tamanho dos campos</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Antes</th>
+<th>Depois</th>
+<th>Com quebras CRLF</th>
+<th>Limite</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>D1 q13</td>
+<td>9766</td>
+<td>9919</td>
+<td>9977</td>
+<td>9999</td>
+</tr>
+<tr>
+<td>D1 q15</td>
+<td>2215</td>
+<td>2199</td>
+<td>2210</td>
+<td>9999</td>
+</tr>
+<tr>
+<td>D1 q18</td>
+<td>2967</td>
+<td>3493</td>
+<td>3511</td>
+<td>9999</td>
+</tr>
+<tr>
+<td>D2 q13</td>
+<td>8160</td>
+<td>8422</td>
+<td>8464</td>
+<td>9999</td>
+</tr>
+<tr>
+<td>D2 q15</td>
+<td>2012</td>
+<td>1996</td>
+<td>2005</td>
+<td>9999</td>
+</tr>
+<tr>
+<td>D2 q18</td>
+<td>2643</td>
+<td>3169</td>
+<td>3185</td>
+<td>9999</td>
+</tr>
+</tbody></table></div>
+<h2>2. Antes e depois, por campo</h2>
+<h3>D2 q18 — Segurança e uso de IA</h3>
+<p><strong>Uso de IA: local de processamento (acréscimo)</strong></p>
+<p>Antes:</p>
+<blockquote>
+<p>PDF escaneado e foto são lidos por OCR local, sem envio da imagem a serviço externo.</p>
+</blockquote>
+<p>Depois:</p>
+<blockquote>
+<p>PDF escaneado e foto são lidos por OCR local, sem envio da imagem a serviço externo. Local de processamento: o banco fica no Brasil (São Paulo) e o OCR roda na estação de leitura, no Brasil; a inferência do modelo ocorre na infraestrutura do provedor (Anthropic, pela API comercial), que pode estar fora do Brasil. Como isso é transferência internacional, o Plano de Trabalho traz o pedido de autorização prévia ao CAU/SP, com países, provedor, dados enviados e salvaguardas (Termo de Confidencialidade, cláusulas 6.5 e 12.2 a 12.3). Sem a autorização, os itens indicados pelo CAU/SP são lidos só por regras e OCR local.</p>
+</blockquote>
+<p><strong>Rastreabilidade</strong></p>
+<p>Antes:</p>
+<blockquote>
+<p>Rastreabilidade: registro de cada ação sobre os casos (verificação, mudança de coluna no quadro, nota, encaminhamento, arquivamento), com data e horário.</p>
+</blockquote>
+<p>Depois:</p>
+<blockquote>
+<p>Rastreabilidade: registro de cada ação sobre os casos (verificação, mudança de coluna no quadro, nota, contato, conclusão), com data e horário.</p>
+</blockquote>
+<h3>D2 q13 — Descrição técnica</h3>
+<p><strong>Pagamento por etapa (acréscimo; soma R$ 95.000,00)</strong></p>
+<p>Antes:</p>
+<blockquote>
+<p>Valor proposto: R$ 95.000,00 (impostos inclusos), abaixo do teto de R$ 100.000,00 por CPSI: desenvolvimento e integração com as bases do CAU/SP (R$ 72.000,00), nuvem e uso de modelos de IA durante os 90 dias (R$ 8.000,00), acompanhamento dos fiscais, treinamento e relatório final (R$ 10.000,00) e reserva técnica para ajustes pedidos na PoC (R$ 5.000,00).</p>
+</blockquote>
+<p>Depois:</p>
+<blockquote>
+<p>Valor proposto: R$ 95.000,00 (impostos inclusos), abaixo do teto de R$ 100.000,00 por CPSI: desenvolvimento e integração com as bases do CAU/SP (R$ 72.000,00), nuvem e uso de modelos de IA durante os 90 dias (R$ 8.000,00), acompanhamento dos fiscais, treinamento e relatório final (R$ 10.000,00) e reserva técnica para ajustes pedidos na PoC (R$ 5.000,00). Pagamento por etapa (cronograma do Plano de Trabalho): implantação e integração, dias 1 a 45, R$ 42.750,00, com antecipação de até R$ 28.500,00 na Ordem de Início; operação assistida, dias 46 a 80, R$ 28.500,00; avaliação e Demo Day, R$ 14.250,00; relatório final, R$ 9.500,00.</p>
+</blockquote>
+<p><strong>Colunas do quadro</strong></p>
+<p>Antes:</p>
+<blockquote>
+<p>O quadro de acompanhamento tem as colunas Backlog, Em verificação, Notificado, Encaminhado e Arquivado, com nota, responsável e histórico de cada ação.</p>
+</blockquote>
+<p>Depois:</p>
+<blockquote>
+<p>O quadro de acompanhamento tem as colunas Backlog, Em verificação, Contato e Concluído, com nota, responsável e histórico de cada ação.</p>
+</blockquote>
+<h3>D2 q15 — Solução inovadora</h3>
+<p><strong>Colunas do quadro</strong></p>
+<p>Antes:</p>
+<blockquote>
+<ul>
+<li>Quadro compartilhado pela equipe de fiscalização, sem cadastro: Backlog, Em verificação, Notificado, Encaminhado e Arquivado, com histórico de cada ação e exportação.</li>
+</ul>
+</blockquote>
+<p>Depois:</p>
+<blockquote>
+<ul>
+<li>Quadro compartilhado pela equipe de fiscalização, sem cadastro: Backlog, Em verificação, Contato e Concluído, com histórico de cada ação e exportação.</li>
+</ul>
+</blockquote>
+<h3>D1 q18 — Segurança e uso de IA</h3>
+<p><strong>Uso de IA: local de processamento (acréscimo)</strong></p>
+<p>Antes:</p>
+<blockquote>
+<p>PDF escaneado e foto são lidos por OCR local, sem envio da imagem a serviço externo.</p>
+</blockquote>
+<p>Depois:</p>
+<blockquote>
+<p>PDF escaneado e foto são lidos por OCR local, sem envio da imagem a serviço externo. Local de processamento: o banco fica no Brasil (São Paulo) e o OCR roda na estação de leitura, no Brasil; a inferência do modelo ocorre na infraestrutura do provedor (Anthropic, pela API comercial), que pode estar fora do Brasil. Como isso é transferência internacional, o Plano de Trabalho traz o pedido de autorização prévia ao CAU/SP, com países, provedor, dados enviados e salvaguardas (Termo de Confidencialidade, cláusulas 6.5 e 12.2 a 12.3). Sem a autorização, os itens indicados pelo CAU/SP são lidos só por regras e OCR local.</p>
+</blockquote>
+<p><strong>Rastreabilidade</strong></p>
+<p>Antes:</p>
+<blockquote>
+<p>Rastreabilidade: registro de cada ação sobre os casos (verificação, mudança de coluna no quadro, nota, encaminhamento, arquivamento), com data e horário.</p>
+</blockquote>
+<p>Depois:</p>
+<blockquote>
+<p>Rastreabilidade: registro de cada ação sobre os casos (verificação, mudança de coluna no quadro, nota, contato, conclusão), com data e horário.</p>
+</blockquote>
+<h3>D1 q13 — Descrição técnica</h3>
+<p><strong>Pagamento por etapa (acréscimo; soma R$ 95.000,00)</strong></p>
+<p>Antes:</p>
+<blockquote>
+<p>Valor proposto: R$ 95.000,00 (impostos inclusos), abaixo do teto de R$ 100.000,00 por CPSI: desenvolvimento e integração com as bases do CAU/SP (R$ 72.000,00), nuvem e uso de modelos de IA durante os 90 dias (R$ 8.000,00), acompanhamento dos fiscais, treinamento e relatório final (R$ 10.000,00) e reserva técnica para ajustes pedidos na PoC (R$ 5.000,00).</p>
+</blockquote>
+<p>Depois:</p>
+<blockquote>
+<p>Valor proposto: R$ 95.000,00 (impostos inclusos), abaixo do teto de R$ 100.000,00 por CPSI: desenvolvimento e integração com as bases do CAU/SP (R$ 72.000,00), nuvem e uso de modelos de IA durante os 90 dias (R$ 8.000,00), acompanhamento dos fiscais, treinamento e relatório final (R$ 10.000,00) e reserva técnica para ajustes pedidos na PoC (R$ 5.000,00). Pagamento por etapa (cronograma do Plano de Trabalho): implantação e integração, dias 1 a 45, R$ 42.750,00, com antecipação de até R$ 28.500,00 na Ordem de Início; operação assistida, dias 46 a 80, R$ 28.500,00; avaliação e Demo Day, R$ 14.250,00; relatório final, R$ 9.500,00.</p>
+</blockquote>
+<p><strong>Colunas do quadro</strong></p>
+<p>Antes:</p>
+<blockquote>
+<p>O quadro de acompanhamento tem as colunas Backlog, Em verificação, Notificado, Encaminhado e Arquivado, com nota, responsável e histórico de cada ação.</p>
+</blockquote>
+<p>Depois:</p>
+<blockquote>
+<p>O quadro de acompanhamento tem as colunas Backlog, Em verificação, Contato e Concluído, com nota, responsável e histórico de cada ação.</p>
+</blockquote>
+<p><strong>Cortes para caber no limite</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Antes</th>
+<th>Depois</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>O Monitor do Exercício Profissional atende o Desafio 1 e o Desafio 2.</td>
+<td>Atende o Desafio 1 e o Desafio 2.</td>
+</tr>
+<tr>
+<td>(902 do Instagram, em 22 hashtags e 719 autores, e 45 do Facebook)</td>
+<td>(902 do Instagram e 45 do Facebook)</td>
+</tr>
+<tr>
+<td>foi lida: 152 foram separadas pela triagem de texto e 26 perfis</td>
+<td>foi lida, e 26 perfis</td>
+</tr>
+</tbody></table></div>
+<p>Com os três cortes, a contagem por hashtag e autor e o número da triagem de texto saem do campo; os totais (947 publicações, 902 do Instagram, 45 do Facebook, 26 perfis) ficam.</p>
+<h3>D1 q15 — Solução inovadora</h3>
+<p><strong>Colunas do quadro</strong></p>
+<p>Antes:</p>
+<blockquote>
+<ul>
+<li>Quadro compartilhado pela equipe de fiscalização, sem cadastro: Backlog, Em verificação, Notificado, Encaminhado e Arquivado, com histórico de cada ação e exportação.</li>
+</ul>
+</blockquote>
+<p>Depois:</p>
+<blockquote>
+<ul>
+<li>Quadro compartilhado pela equipe de fiscalização, sem cadastro: Backlog, Em verificação, Contato e Concluído, com histórico de cada ação e exportação.</li>
+</ul>
+</blockquote>
+<h2>3. Textos completos para colar</h2>
+<h3>D2 q13 (8422 caracteres)</h3>
+<pre><code class="language-text">O Monitor do Exercício Profissional reúne, em um só lugar, o caminho que hoje o fiscal percorre entre o documento, a planilha e as bases do CAU/SP. O Monitor do Exercício Profissional atende o Desafio 1 e o Desafio 2. Cada documento ou anúncio vira um caso, e cada caso passa por seis etapas:
+
+1. Entrada: em &quot;Analisar documento&quot;, o fiscal envia o arquivo (PDF, imagem, ZIP ou HTML), o texto colado ou o link (PDF, Google Drive, OneDrive/SharePoint ou página de edital). Também pode encaminhar o e-mail recebido, com anexos, para analise@gambitstudiotech.com, e o canal Denúncias recebe, por formulário público, denúncias com anexos. Cada envio vira um pedido de leitura e um caso, com origem e data registradas, e a leitura fica pronta em até 2 minutos após o envio. Além disso, cinco canais são coletados todos os dias: PNCP (contratações de São Paulo, com edital, termo de referência e anexos), Diários oficiais (leis, editais de concurso e convocações dos municípios de São Paulo, pela API pública do Querido Diário, com o registro das pessoas convocadas conferido na busca pública do CAU), Meta Ads (busca pública da Biblioteca de Anúncios), Sites (páginas públicas de prestadores e marketplaces) e Publicações (Instagram, pela API oficial com a conta do CAU/SP, na implantação). Uma seleção automática por regras monta a fila de cada canal e envia o restante para Descartados, com o motivo.
+
+2. Leitura: o texto é extraído por página. PDF com texto é lido por script; PDF escaneado e foto são lidos por OCR local (framework Vision), sem custo e sem envio da imagem a serviço externo. Cada dado extraído guarda a página e o trecho de onde saiu. Medição: um edital de 48 páginas foi lido em 82 segundos, com 6 regras acionadas, cada uma com página e trecho.
+
+3. Regras: o catálogo tem 41 regras (20 para documentos e 21 para anúncios, publicações e sites), cada uma com gatilho, forma de leitura (script, IA ou IA que extrai e script que decide), peso e base legal. Exemplos no Desafio 2: habilitação que exige registro só no CREA, responsável técnico restrito a engenheiro civil, acervo técnico aceito só por CAT do CREA, RRT que diverge do documento analisado, vencedora de contrato de projeto sem registro no CAU, cargo público de arquiteto com registro exigido só no CREA (D2-19, +45) e requisito ainda em vigor, em lei ou em concurso com convocação nos últimos 12 meses (D2-20, +25).
+
+4. Pontuação: a soma dos pesos das regras acionadas define a prioridade do caso: 70 pontos ou mais = alta, 45 a 69 = média, abaixo de 45 = baixa. O CAU/SP pode ajustar os pesos e os limites.
+
+5. Consultas e integrações: hoje rodam as consultas públicas (busca do CAU/BR por nome, registro ou CNPJ, autenticação de RRT no SICCAU, Receita Federal, Registro.br e PNCP), e cada resposta é registrada como encontrado, não encontrado ou não verificado. Todo registro CAU, RRT e CNPJ citado no documento é conferido automaticamente na busca pública do CAU, e o resultado entra na ficha do caso. A integração com as bases do CAU/SP (cadastro de profissionais e empresas com vínculos de responsável técnico, RRTs por profissional, empresa, endereço e contrato, e denúncias) habilita 7 regras novas e torna mais precisas as que hoje dependem do nome ou do número escrito no documento.
+
+6. Achados e quadro: cada caso traz evidência, regras, pontuação, verificação e próximo passo, com filtros por canal, prioridade, município e prazo aberto, exportação em planilha (CSV) e relatório em PDF, em Achados e no Quadro, e histórico exportável. O quadro de acompanhamento tem as colunas Backlog, Em verificação, Contato e Concluído, com nota, responsável e histórico de cada ação.
+
+Casos reais já analisados: no Desafio 2, o edital do CRECI/SP (certame aberto, com abertura em 04/01/2027), que aceita empresa registrada no CAU (item 9.31) e restringe o responsável técnico a engenheiro civil com acervo no CREA (item 9.33), e três editais de Campos do Jordão com o mesmo modelo de qualificação técnica restrito ao CREA, suspensos para revisão e reabertos sem alteração nessas cláusulas. No Desafio 1, cinco casos de anúncios, cada um com link e imagem com dados pessoais ocultos.
+
+Quadro compartilhado: a equipe de fiscalização trabalha em um quadro único, em que todos veem e movem os mesmos casos, sem cadastro. Quadro, decisões e pedidos ficam no Cloud Firestore (Google Cloud, região São Paulo).
+
+Arquitetura: interface web em HTML, CSS e JavaScript, para celular e computador; coletores diários em Python; servidor com as consultas públicas e a leitura por IA, sem chave no navegador; Cloud Firestore; modelo de linguagem de provedor comercial por API, trocável sem refazer o sistema; bibliotecas de código aberto com licenças permissivas (MIT, Apache 2.0 e BSD).
+
+Princípios:
+- Rastreável: todo indício mostra o trecho, a página, a regra que o gerou e o peso.
+- Regras na mão do CAU/SP: pesos e limites ajustáveis com a fiscalização.
+- LGPD: registro de cada ação e somente leitura nas bases.
+- Sem amarra: dados, regras, pesos, evidências e resultados são do CAU/SP, exportáveis a qualquer momento em formato aberto; integração por API ou exportação (CSV).
+
+Prova de conceito em 90 dias:
+- Dias 1 a 15, alinhamento: com a fiscalização, escolha dos tipos de documento, das regras e dos pesos da PoC e acesso às bases do CAU/SP.
+- Dias 16 a 45, integração: conexão com as bases do CAU/SP, ativação das regras que dependem delas e quadro compartilhado da equipe. Entrega parcial com os primeiros casos analisados com as bases.
+- Dias 46 a 80, uso na rotina: os fiscais analisam pela plataforma os documentos dos casos em andamento, e as regras e os pesos são ajustados toda semana com o que eles apontarem.
+- Dias 81 a 90, avaliação: relatório final com os resultados medidos e o plano para uso contínuo.
+
+Metas propostas, a ajustar com a fiscalização no início:
+- Documentos recebidos processados sem digitação manual: todos os dos tipos escolhidos.
+- Dados extraídos corretamente (amostra conferida): 90% ou mais.
+- Indícios confirmados pelos fiscais: 50% ou mais dos revisados.
+- Tempo do fiscal por documento: menos da metade do processo atual.
+
+Entregáveis: plataforma em nuvem com o quadro compartilhado pela equipe de fiscalização, regras e pesos configurados, integrações com as bases do CAU/SP, documentação de uso, documentação técnica completa, depósito do código-fonte em garantia (escrow), base de casos exportável e relatório final.
+
+Titularidade e continuidade: solução preexistente, de titularidade da Gambit Studio. O CAU/SP recebe licença de uso durante a Prova de Conceito e, depois, por assinatura mensal. Dados, regras, pesos, evidências e resultados são do CAU/SP, exportáveis a qualquer momento em formato aberto. Para a continuidade, a Gambit Studio entrega a documentação técnica completa e deposita o código-fonte em garantia (escrow), em cartório de Registro de Títulos e Documentos, atualizado a cada versão entregue e, no mínimo, a cada três meses, com liberação ao CAU/SP somente se a empresa encerrar as atividades ou deixar de prestar o serviço.
+
+Valor proposto: R$ 95.000,00 (impostos inclusos), abaixo do teto de R$ 100.000,00 por CPSI: desenvolvimento e integração com as bases do CAU/SP (R$ 72.000,00), nuvem e uso de modelos de IA durante os 90 dias (R$ 8.000,00), acompanhamento dos fiscais, treinamento e relatório final (R$ 10.000,00) e reserva técnica para ajustes pedidos na PoC (R$ 5.000,00). Pagamento por etapa (cronograma do Plano de Trabalho): implantação e integração, dias 1 a 45, R$ 42.750,00, com antecipação de até R$ 28.500,00 na Ordem de Início; operação assistida, dias 46 a 80, R$ 28.500,00; avaliação e Demo Day, R$ 14.250,00; relatório final, R$ 9.500,00. Depois da PoC, o CAU/SP pode seguir com uma assinatura mensal, sem nova implantação, com valor fixo por 12 meses e reajuste anual pelo IPCA. A assinatura inclui hospedagem na região São Paulo com backup diário guardado por 30 dias, leitura diária do PNCP e manutenção das entradas por link, arquivo, foto e e-mail, uso de IA dentro de uma franquia de até 1.000 documentos por mês, até 8 horas por mês de ajuste de pesos e termos e de regras novas pedidas pela fiscalização, suporte aos fiscais em dias úteis com resposta em até 1 dia útil e restabelecimento do serviço em até 1 dia útil, e relatório mensal de volume, indícios e tempo por item. Os dois desafios podem ser contratados em pacote, sobre uma infraestrutura única.
+</code></pre>
+<h3>D2 q15 (1996 caracteres)</h3>
+<pre><code class="language-text">- Uma plataforma para os dois desafios, o Monitor do Exercício Profissional: documentos, anúncios, publicações e sites passam pelo mesmo motor de regras e pelo mesmo quadro.
+- Regras com pontuação como núcleo: cada documento é conferido regra a regra, cada regra tem peso e base legal, e a soma define a prioridade (alta, média ou baixa). O fiscal sabe o que olhar primeiro e por quê.
+- Evidência em cada indício: trecho, página, regra que o gerou, peso e resultado da consulta. O fiscal confere em segundos, sem reabrir o documento.
+- Integrações que ampliam as regras: as bases do CAU/SP habilitam regras novas (vínculo de responsável técnico, RRT da obra, histórico de denúncias) e tornam mais precisas as que hoje dependem do nome ou do número escrito no documento.
+- Leitura de cláusula a cláusula: a plataforma separa, no mesmo edital, o que aceita o CAU e o que restringe ao CREA, como no edital do CRECI/SP (item 9.31 aceita a empresa registrada no CAU; item 9.33 restringe o responsável técnico a engenheiro civil).
+- Leitura de vários editais juntos: modelos de edital repetidos aparecem como um caso só, como nos três editais de Campos do Jordão, tratados com um único ofício orientativo.
+- Entrada por qualquer caminho que a fiscalização já usa: arquivo, texto, link de PDF, Google Drive, OneDrive/SharePoint ou página de edital, e-mail encaminhado e formulário público de denúncias com anexos, com a leitura pronta em até 2 minutos. Registro CAU, RRT e CNPJ citados são conferidos automaticamente na busca pública do CAU.
+- Script primeiro, IA onde agrega: o que é regra objetiva roda por script (rápido, barato e previsível); PDF escaneado e foto são lidos por OCR local, sem custo; a IA lê o texto livre e sempre cita o trecho.
+- Regras na mão do CAU/SP: pesos e limites configuráveis e ajustados com os fiscais ao longo da PoC.
+- Quadro compartilhado pela equipe de fiscalização, sem cadastro: Backlog, Em verificação, Contato e Concluído, com histórico de cada ação e exportação.
+</code></pre>
+<h3>D2 q18 (3169 caracteres)</h3>
+<pre><code class="language-text">Papéis: o CAU/SP é o controlador dos dados e a Gambit Studio a operadora, nos termos da LGPD. A Gambit Studio assina o termo de confidencialidade do edital.
+
+Acesso: o quadro é compartilhado pela equipe de fiscalização indicada pelo CAU/SP, sem cadastro individual. A forma de restringir o acesso à equipe (rede do CAU/SP ou acesso institucional) é definida com a TI do CAU/SP no Plano de Trabalho.
+
+Rastreabilidade: registro de cada ação sobre os casos (verificação, mudança de coluna no quadro, nota, contato, conclusão), com data e horário. Todo indício guarda a origem (documento, página e trecho), a regra que o gerou, o peso e a consulta à base. Cada evidência publicada leva o hash SHA-256 do texto lido.
+
+Armazenamento e transmissão: banco (Cloud Firestore) na região Brasil, São Paulo. Comunicação por conexões criptografadas. Credenciais de acesso às bases do CAU/SP e chaves de serviço guardadas no servidor, fora do código e fora do navegador, com acesso restrito.
+
+Uso de IA: só o trecho necessário do documento é enviado ao provedor do modelo de linguagem, sem uso dos dados para treinar modelos. O que regra resolve não passa pela IA. Os dados das bases do CAU/SP não são enviados ao provedor. PDF escaneado e foto são lidos por OCR local, sem envio da imagem a serviço externo. Local de processamento: o banco fica no Brasil (São Paulo) e o OCR roda na estação de leitura, no Brasil; a inferência do modelo ocorre na infraestrutura do provedor (Anthropic, pela API comercial), que pode estar fora do Brasil. Como isso é transferência internacional, o Plano de Trabalho traz o pedido de autorização prévia ao CAU/SP, com países, provedor, dados enviados e salvaguardas (Termo de Confidencialidade, cláusulas 6.5 e 12.2 a 12.3). Sem a autorização, os itens indicados pelo CAU/SP são lidos só por regras e OCR local.
+
+Dados pessoais: os documentos enviados pela fiscalização, os e-mails encaminhados e as denúncias recebidas pelo formulário público podem conter dados pessoais; eles são tratados apenas para a finalidade de fiscalização (Lei 13.709/2018, art. 7º, III, e art. 23), com acesso mínimo necessário e somente leitura nas bases, no formato definido pela TI do CAU/SP. Telefone, e-mail e CPF de pessoas não aparecem nos casos. Pedidos e textos enviados são apagados 90 dias após o envio.
+
+Parceiros e subcontratados: não há subcontratados com acesso às bases do CAU/SP. Os componentes de terceiros são a infraestrutura de nuvem (Google Cloud), o provedor do modelo de linguagem e bibliotecas de código aberto com licenças permissivas, listadas com as condições na resposta de requisitos (edital 4.3.4).
+
+Incidentes: qualquer incidente de segurança é comunicado ao ponto focal do CAU/SP assim que identificado, com a descrição do ocorrido e das medidas tomadas.
+
+Fim da PoC: dados, regras, pesos, evidências e resultados são do CAU/SP e podem ser exportados a qualquer momento em formato aberto (CSV e JSON), com as evidências. Se o CAU/SP não seguir com a assinatura, a plataforma fica 30 dias em modo de leitura para a exportação e, depois, os documentos e os dados das bases do CAU/SP são descartados com termo, salvo outra orientação do CAU/SP.
+</code></pre>
+<h3>D1 q13 (9919 caracteres)</h3>
+<pre><code class="language-text">O Monitor do Exercício Profissional reúne, em um só lugar, o caminho que hoje o fiscal percorre entre a busca na internet, o print, a planilha e as bases do CAU/SP. Atende o Desafio 1 e o Desafio 2. Cada anúncio, publicação ou página vira um caso, e cada caso passa por seis etapas:
+
+1. Coleta (monitoramento proativo): três canais são coletados todos os dias no estado de São Paulo.
+- Meta Ads: busca pública da Biblioteca de Anúncios da Meta, sem login e sem token, por termos do ofício (&quot;projeto arquitetônico&quot;, &quot;planta para prefeitura&quot;, &quot;regularização de obra&quot;, &quot;arquiteta&quot;, &quot;RRT&quot; e variações). A API oficial da Biblioteca exige token verificado e, no Brasil, cobre apenas anúncios políticos; por isso a coleta usa a busca pública.
+- Sites: páginas públicas de prestadores de serviço e de marketplaces de serviços, coletadas todos os dias e também sob demanda.
+- Publicações: Instagram pela API oficial da Meta (busca por hashtag, 30 hashtags a cada 7 dias), com a conta Business do CAU/SP, ativada na implantação. Para calibrar este canal, uma amostra de 947 publicações orgânicas (902 do Instagram e 45 do Facebook) foi lida, e 26 perfis foram conferidos um a um. A amostra mostrou que, em São Paulo, os casos com indício se concentram nos anúncios pagos; nas publicações orgânicas predominam profissionais com registro e engenheiros com ART, o que orienta os pesos do canal.
+Uma seleção automática por regras monta a fila de cada canal e envia o restante para Descartados, com o motivo.
+
+2. Análise sob demanda (reativa): em &quot;Analisar documento&quot;, o fiscal envia um arquivo (PDF, imagem, ZIP ou HTML), um texto colado ou um link (PDF, Google Drive, OneDrive/SharePoint ou página de edital). Também pode encaminhar o e-mail recebido, com anexos, para analise@gambitstudiotech.com, e o canal Denúncias recebe, por formulário público, denúncias com anexos. Todo envio passa pelas mesmas regras, com a leitura pronta em até 2 minutos após o envio. PDF escaneado e foto são lidos por OCR local (framework Vision), sem custo e sem envio da imagem a serviço externo. Listas e bases fornecidas pelo CAU/SP entram pela integração.
+
+3. Ficha padronizada e evidência: cada caso guarda fonte, link, data da coleta, imagem do anúncio com dados pessoais ocultos, texto, nome exibido, perfil, cidade, serviço oferecido e o hash SHA-256 do texto lido, para que a evidência continue disponível mesmo se o anúncio sair do ar.
+
+4. Regras e pontuação: o Desafio 1 tem 21 regras, cada uma com gatilho, forma de leitura (script, IA ou IA que extrai e script que decide) e peso. Exemplos:
+- D1-09 Serviço de arquitetura sem profissional responsável (+30)
+- D1-01 Título de arquiteto sem pessoa identificável (+25)
+- D1-04 Número CAU citado que não existe (+25)
+- D1-05 Número CAU de outra pessoa (+25)
+- D1-02 Pessoa nomeada como arquiteto sem registro na busca pública (+20)
+- D1-08 CNPJ com atividade de arquitetura (CNAE 7111-1/00) sem registro no CAU (+20, com a base de pessoas jurídicas do CAU/SP)
+- D1-11 Projeto ou planta pronta à venda sem autoria (+15)
+- D1-13 Site .br cujo titular PJ não tem registro (+15)
+- D1-14 Alcance alto (+10) e D1-15 Atua no estado de São Paulo (+5)
+- D1-16 Profissional nomeado com registro ativo (−20) e D1-17 Escopo fora da fiscalização do CAU (−30), que reduzem a prioridade.
+A soma dos pesos define a prioridade: 70 pontos ou mais = alta, 45 a 69 = média, abaixo de 45 = baixa. O CAU/SP ajusta os pesos e os limites.
+
+5. Consultas e possível responsável: hoje rodam as consultas públicas (busca do CAU/BR por nome, número de registro ou CNPJ; Receita Federal, com razão social e CNAE; Registro.br, com o titular do domínio), e cada resposta é registrada como encontrado, não encontrado ou não verificado. Todo registro CAU, RRT e CNPJ citado no documento é conferido automaticamente na busca pública do CAU, e o resultado entra na ficha do caso. A ficha reúne o que o próprio anunciante publicou (CNPJ do site ou do perfil, titular do domínio) e mostra a fonte de cada ligação. A integração com as bases do CAU/SP habilita 4 regras novas (D1-18 Empresa registrada sem responsável técnico ativo, D1-19 Profissional ativo sem RRT da obra anunciada, D1-20 Reincidência e D1-21 Empresa por nome fantasia) e torna mais precisas as regras D1-02, D1-04, D1-05, D1-07, D1-08 e D1-13. Até essa integração, a empresa não encontrada na busca pública (D1-07 e D1-08) vale 0 ponto e o caso mostra &quot;A confirmar na base do CAU&quot;: a busca pública não basta para afirmar a falta de registro de uma pessoa jurídica. Das 21 regras, 15 já rodam com as consultas públicas.
+
+6. Achados e quadro: cada caso traz evidência, regras, pontuação, consultas e próximo passo, com filtros por canal, prioridade e município, exportação em planilha (CSV) e relatório em PDF, em Achados e no Quadro, e histórico exportável. O quadro de acompanhamento tem as colunas Backlog, Em verificação, Contato e Concluído, com nota, responsável e histórico de cada ação.
+
+Casos reais já analisados: a revisão por IA dos 56 indícios marcados pelas regras de script na coleta de anúncios manteve 5 casos, cada um com link e imagem: uma oferta de projeto arquitetônico completo que informa que a RRT não está incluída; um projeto completo com aprovação na prefeitura em Limeira, sem profissional nem número CAU; projeto e regularização até o Habite-se em Itaquaquecetuba, sem registro encontrado; uma construtora que anuncia projetos arquitetônicos e aprovação na prefeitura em três anúncios iguais; e um projeto &quot;padrão prefeitura&quot; vendido por perfil sem nome, CNPJ ou CAU.
+
+Quadro compartilhado: a equipe de fiscalização trabalha em um quadro único, em que todos veem e movem os mesmos casos, sem cadastro. Quadro, decisões e pedidos ficam no Cloud Firestore (Google Cloud, região São Paulo).
+
+Arquitetura: interface web em HTML, CSS e JavaScript, para celular e computador; coletores diários em Python; servidor com as consultas públicas e a leitura por IA, sem chave no navegador; Cloud Firestore; modelo de linguagem de provedor comercial por API, trocável sem refazer o sistema; bibliotecas de código aberto com licenças permissivas (MIT, Apache 2.0 e BSD).
+
+Princípios:
+- Rastreável: todo indício mostra o trecho, a imagem, a regra que o gerou e o peso.
+- Regras na mão do CAU/SP: termos de busca, pesos e limites ajustáveis com a fiscalização.
+- LGPD: coleta apenas de conteúdo público, registro de cada ação e somente leitura nas bases.
+- Sem amarra: dados, regras, pesos, evidências e resultados são do CAU/SP, exportáveis a qualquer momento em formato aberto; integração por API ou exportação (CSV).
+
+Prova de conceito em 90 dias:
+- Dias 1 a 15, alinhamento: com a fiscalização, escolha dos termos de busca, das regras e dos pesos da PoC, acesso às bases do CAU/SP e ligação da conta Business do CAU/SP no Instagram.
+- Dias 16 a 45, integração: conexão com as bases do CAU/SP, ativação das regras D1-18 a D1-21, canal Publicações pela API oficial e quadro compartilhado da equipe. Entrega parcial com os primeiros casos cruzados com as bases.
+- Dias 46 a 80, uso na rotina: os fiscais tratam pela plataforma os casos dos três canais, e as regras, os termos e os pesos são ajustados toda semana com o que eles apontarem.
+- Dias 81 a 90, avaliação: relatório final com os resultados medidos e o plano para uso contínuo.
+
+Metas propostas, a ajustar com a fiscalização no início:
+- Canais coletados todos os dias no estado de São Paulo: os três.
+- Indícios confirmados pelos fiscais: 50% ou mais dos revisados.
+- Casos de prioridade alta com possível responsável indicado: 80% ou mais.
+- Tempo do fiscal por caso: menos da metade do processo atual.
+
+Entregáveis: plataforma em nuvem com o quadro compartilhado pela equipe de fiscalização, canais, regras e pesos configurados, integrações com as bases do CAU/SP, documentação de uso, documentação técnica completa, depósito do código-fonte em garantia (escrow), base de casos exportável e relatório final.
+
+Titularidade e continuidade: solução preexistente, de titularidade da Gambit Studio. O CAU/SP recebe licença de uso durante a Prova de Conceito e, depois, por assinatura mensal. Dados, regras, pesos, evidências e resultados são do CAU/SP, exportáveis a qualquer momento em formato aberto. Para a continuidade, a Gambit Studio entrega a documentação técnica completa e deposita o código-fonte em garantia (escrow), em cartório de Registro de Títulos e Documentos, atualizado a cada versão entregue e, no mínimo, a cada três meses, com liberação ao CAU/SP somente se a empresa encerrar as atividades ou deixar de prestar o serviço.
+
+Valor proposto: R$ 95.000,00 (impostos inclusos), abaixo do teto de R$ 100.000,00 por CPSI: desenvolvimento e integração com as bases do CAU/SP (R$ 72.000,00), nuvem e uso de modelos de IA durante os 90 dias (R$ 8.000,00), acompanhamento dos fiscais, treinamento e relatório final (R$ 10.000,00) e reserva técnica para ajustes pedidos na PoC (R$ 5.000,00). Pagamento por etapa (cronograma do Plano de Trabalho): implantação e integração, dias 1 a 45, R$ 42.750,00, com antecipação de até R$ 28.500,00 na Ordem de Início; operação assistida, dias 46 a 80, R$ 28.500,00; avaliação e Demo Day, R$ 14.250,00; relatório final, R$ 9.500,00. Depois da PoC, o CAU/SP pode seguir com uma assinatura mensal, sem nova implantação, com valor fixo por 12 meses e reajuste anual pelo IPCA. A assinatura inclui hospedagem na região São Paulo com backup diário guardado por 30 dias, coleta diária e manutenção dos coletores quando as fontes mudam de formato, uso de IA dentro de uma franquia de trechos lidos por dia, até 10 horas por mês de ajuste de pesos e termos e de regras novas pedidas pela fiscalização, suporte aos fiscais em dias úteis com resposta em até 1 dia útil e restabelecimento do serviço em até 1 dia útil, e relatório mensal de volume, indícios e tempo por item. Os dois desafios podem ser contratados em pacote, sobre uma infraestrutura única.
+</code></pre>
+<h3>D1 q15 (2199 caracteres)</h3>
+<pre><code class="language-text">- Monitoramento diário, não só reação à denúncia: Meta Ads, Sites e Publicações são coletados todos os dias no estado de São Paulo, e a fila já chega priorizada.
+- Coleta de anúncios que funciona hoje: a busca pública da Biblioteca de Anúncios da Meta, sem login e sem token, alcança os anúncios de serviços que a API oficial não cobre no Brasil.
+- Regras com pontuação como núcleo: 21 regras do Desafio 1, cada uma com peso, incluindo regras que reduzem a prioridade (profissional com registro ativo, escopo fora da fiscalização do CAU). O fiscal sabe o que olhar primeiro e por quê.
+- Evidência em cada indício: imagem do anúncio, trecho, regra que o gerou, peso, resultado da consulta e hash SHA-256 do texto lido. O caso continua documentado mesmo se o anúncio sair do ar.
+- Possível responsável com a fonte de cada ligação: CNPJ publicado no site ou no perfil, titular do domínio no Registro.br, razão social e CNAE na Receita Federal e situação na busca do CAU/BR.
+- Integrações que ampliam as regras: as bases do CAU/SP habilitam regras novas (responsável técnico ativo, RRT da obra anunciada, reincidência, nome fantasia) e tornam mais precisas as que hoje dependem da busca pública.
+- Calibrado com dados reais: a amostra de 947 publicações orgânicas e a revisão de 56 indícios de anúncios, dos quais 5 casos foram mantidos, definiram onde estão os casos e como pesar cada canal.
+- Entrada por qualquer caminho que a fiscalização já usa: arquivo, texto, link de PDF, Google Drive, OneDrive/SharePoint ou página, e-mail encaminhado e formulário público de denúncias com anexos, com a leitura pronta em até 2 minutos. Registro CAU, RRT e CNPJ citados são conferidos automaticamente na busca pública do CAU.
+- Script primeiro, IA onde agrega: o que é regra objetiva roda por script (rápido, barato e previsível); a IA lê imagem e texto livre e sempre cita o trecho.
+- Uma plataforma para os dois desafios, o Monitor do Exercício Profissional: anúncios, publicações, sites e documentos passam pelo mesmo motor de regras e pelo mesmo quadro.
+- Quadro compartilhado pela equipe de fiscalização, sem cadastro: Backlog, Em verificação, Contato e Concluído, com histórico de cada ação e exportação.
+</code></pre>
+<h3>D1 q18 (3493 caracteres)</h3>
+<pre><code class="language-text">Papéis: o CAU/SP é o controlador dos dados e a Gambit Studio a operadora, nos termos da LGPD. A Gambit Studio assina o termo de confidencialidade do edital.
+
+Acesso: o quadro é compartilhado pela equipe de fiscalização indicada pelo CAU/SP, sem cadastro individual. A forma de restringir o acesso à equipe (rede do CAU/SP ou acesso institucional) é definida com a TI do CAU/SP no Plano de Trabalho.
+
+Rastreabilidade: registro de cada ação sobre os casos (verificação, mudança de coluna no quadro, nota, contato, conclusão), com data e horário. Todo indício guarda a origem (link, data da coleta, imagem e trecho), a regra que o gerou, o peso e a consulta à base. Cada evidência leva o hash SHA-256 do texto lido.
+
+Armazenamento e transmissão: banco (Cloud Firestore) na região Brasil, São Paulo. Comunicação por conexões criptografadas. Credenciais de acesso às bases do CAU/SP e chaves de serviço guardadas no servidor, fora do código e fora do navegador, com acesso restrito.
+
+Coleta: apenas conteúdo publicado em ambientes digitais públicos (Biblioteca de Anúncios da Meta, páginas públicas de prestadores e marketplaces) e, no Instagram, pela API oficial da Meta com a conta do CAU/SP, dentro dos termos de uso de cada plataforma.
+
+Uso de IA: só o trecho necessário do anúncio ou do documento é enviado ao provedor do modelo de linguagem, sem uso dos dados para treinar modelos. O que regra resolve não passa pela IA. Os dados das bases do CAU/SP não são enviados ao provedor. PDF escaneado e foto são lidos por OCR local, sem envio da imagem a serviço externo. Local de processamento: o banco fica no Brasil (São Paulo) e o OCR roda na estação de leitura, no Brasil; a inferência do modelo ocorre na infraestrutura do provedor (Anthropic, pela API comercial), que pode estar fora do Brasil. Como isso é transferência internacional, o Plano de Trabalho traz o pedido de autorização prévia ao CAU/SP, com países, provedor, dados enviados e salvaguardas (Termo de Confidencialidade, cláusulas 6.5 e 12.2 a 12.3). Sem a autorização, os itens indicados pelo CAU/SP são lidos só por regras e OCR local.
+
+Dados pessoais: anúncios, publicações, documentos, e-mails encaminhados e denúncias recebidas pelo formulário público podem conter dados pessoais; eles são tratados apenas para a finalidade de fiscalização (Lei 13.709/2018, art. 7º, III, e art. 23), com acesso mínimo necessário e somente leitura nas bases, no formato definido pela TI do CAU/SP. Telefone, e-mail e CPF de pessoas não aparecem nos casos, e as imagens são publicadas com esses dados ocultos. Pedidos e textos enviados são apagados 90 dias após o envio.
+
+Parceiros e subcontratados: não há subcontratados com acesso às bases do CAU/SP. Os componentes de terceiros são a infraestrutura de nuvem (Google Cloud), o provedor do modelo de linguagem e bibliotecas de código aberto com licenças permissivas, listadas com as condições na resposta de requisitos (edital 4.3.4).
+
+Incidentes: qualquer incidente de segurança é comunicado ao ponto focal do CAU/SP assim que identificado, com a descrição do ocorrido e das medidas tomadas.
+
+Fim da PoC: dados, regras, pesos, evidências e resultados são do CAU/SP e podem ser exportados a qualquer momento em formato aberto (CSV e JSON), com as evidências. Se o CAU/SP não seguir com a assinatura, a plataforma fica 30 dias em modo de leitura para a exportação e, depois, as coletas, os documentos e os dados das bases do CAU/SP são descartados com termo, salvo outra orientação do CAU/SP.
+</code></pre>
+<h2>4. Conferência antes de colar</h2>
+<ul>
+<li>O pagamento por etapa só vale se o Plano de Trabalho (arquivo 01, §16) seguir com a mesma divisão; se a divisão mudar, ajustar o acréscimo do q13 nos dois desafios.</li>
+<li>O acréscimo do q18 cita o pedido de autorização de transferência internacional do arquivo 01, §10. Se a hospedagem do banco não for em São Paulo, trocar &quot;o banco fica no Brasil (São Paulo)&quot; pela região real [CONFIRMAR região da hospedagem].</li>
+<li>Depois de colar, conferir no Solv se o contador aceita o D1 q13 (9.919 caracteres; 9.977 se o Solv contar cada quebra de linha como dois).</li>
+</ul>
+</main></body></html>

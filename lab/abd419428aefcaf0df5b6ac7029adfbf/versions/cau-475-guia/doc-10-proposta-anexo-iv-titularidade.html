@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>10 — Proposta para o Anexo IV · titularidade, licença e continuidade</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>10 — Proposta para o Anexo IV · titularidade, licença e continuidade</h1>
+<p>Minuta de cláusulas para a negociação do contrato (CPSI), a apresentar ao CAU/SP na fase de negociação [Ed. 7.2 VI-VII; Min. 15.2; TR 13.2.1 e 13.2.5]. Base: Ed. 4.3.9 (a proposta não transfere direito preexistente), Min. 15.1 a 15.7 e TR 13.2.3 a 13.2.5. Coerente com o texto já salvo na Solv (D2 q13, &quot;Titularidade e continuidade&quot;).</p>
+<h2>1. Partes e objeto</h2>
+<p>1.1. Este Anexo trata da titularidade, do licenciamento e da continuidade de uso da solução &quot;Monitor do Exercício Profissional&quot; (Desafio 1, indícios em ambientes digitais, e Desafio 2, análise de documentos), fornecida pelo Gambit Studio (CONTRATADA) ao Conselho de Arquitetura e Urbanismo de São Paulo (CONTRATANTE) no Contrato Público para Solução Inovadora nº [ ].</p>
+<h2>2. Solução preexistente</h2>
+<p>2.1. A solução é ativo preexistente, desenvolvido pela CONTRATADA antes da proposta, e permanece de sua titularidade exclusiva, incluídos código-fonte e código-objeto, arquitetura, catálogo de regras e método de priorização, instruções aos modelos de IA, bibliotecas próprias, documentação técnica e know-how [Min. 15.1; TR 13.2.3; Ed. 4.3.9].</p>
+<p>2.2. A lista dos componentes preexistentes e dos componentes de terceiros e de código aberto, com as respectivas licenças, é a da proposta (D2 q14; D1 q14) e integra este Anexo [Ed. 4.3.3-4.3.4; Min. 15.5-15.6].</p>
+<p>2.3. Nada neste contrato transfere à CONTRATANTE a titularidade da solução preexistente.</p>
+<h2>3. Licença de uso durante a PoC</h2>
+<p>3.1. Durante a execução da PoC (90 dias, 26/04/2027 a 26/07/2027) e até o Relatório Final, a CONTRATADA concede à CONTRATANTE licença de uso não exclusiva, intransferível e sem custo adicional ao valor do contrato, para uso pelos servidores e colaboradores indicados pela CONTRATANTE, na finalidade de fiscalização do exercício profissional.</p>
+<p>3.2. A licença inclui hospedagem, manutenção corretiva, ajustes de regras e pesos pedidos pela fiscalização, suporte e treinamento previstos no Plano de Trabalho.</p>
+<h2>4. Uso depois da PoC (assinatura)</h2>
+<p>4.1. Se a CONTRATANTE decidir contratar o fornecimento da solução resultante do CPSI [LC 182/2021, art. 15], o uso continua por assinatura mensal, com hospedagem, manutenção, atualização e evolução das regras, nos termos do contrato de fornecimento.</p>
+<p>4.2. Valor da assinatura conforme a proposta comercial do contrato de fornecimento [CONFIRMAR valores e franquia; referência interna em <code>pitch-kit/modelo-negocio.md</code> §3, não vai para o contrato do CPSI].</p>
+<p>4.3. Sem assinatura, a licença termina com o encerramento do CPSI, observado o item 6 (dados) e o item 8 (eliminação).</p>
+<h2>5. Adaptações específicas para o CAU/SP</h2>
+<p>5.1. São adaptações específicas as configurações e os desenvolvimentos feitos na PoC exclusivamente para a CONTRATANTE: parâmetros e pesos definidos pela fiscalização, regras redigidas a partir da normativa do CAU, integrações com as bases e sistemas da CONTRATANTE, modelos de relatório e de ofício, e telas configuradas para o seu fluxo.</p>
+<p>5.2. A CONTRATANTE recebe licença perpétua, irrevogável, não exclusiva e sem custo adicional para usar as adaptações específicas, inclusive depois do contrato e com outro fornecedor, na própria atividade de fiscalização.</p>
+<p>5.3. Melhorias genéricas da plataforma feitas durante a PoC, aplicáveis a qualquer cliente (desempenho, leitura de documentos, segurança, interface, novos tipos de regra), incorporam-se à solução preexistente da CONTRATADA [TR 13.2.5; Min. 15.2].</p>
+<p>5.4. A CONTRATADA não usa em outro cliente nenhuma informação, dado, documento ou resultado da CONTRATANTE (TC 3.1 VIII-IX e 5.2).</p>
+<h2>6. Dados, base de casos e resultados</h2>
+<p>6.1. São de titularidade da CONTRATANTE: os dados que ela fornecer ou que forem coletados em seu nome, a base de casos (indícios, evidências, histórico de ações, encaminhamentos), os relatórios, registros, evidências, indicadores e resultados da PoC [Min. 15.3; TR 13.2.4; TC 13.1].</p>
+<p>6.2. A CONTRATANTE pode exportar a qualquer momento, sem custo, a base de casos e os resultados em formato aberto (CSV e JSON para dados; PDF para relatórios; arquivos originais das evidências), com dicionário de dados.</p>
+<p>6.3. No encerramento, a CONTRATADA entrega a exportação completa em até [10] dias úteis e depois cumpre a determinação da CONTRATANTE entre devolver, eliminar ou anonimizar [TC 15.1], com a declaração do <code>06_declaracao-eliminacao-dados.md</code>.</p>
+<h2>7. Continuidade: depósito do código-fonte (escrow)</h2>
+<p>7.1. A CONTRATADA deposita o código-fonte da versão em uso, com a documentação técnica para compilar, instalar e operar a solução, em depósito de garantia em cartório de Registro de Títulos e Documentos [CONFIRMAR o agente de escrow], atualizado a cada versão entregue e, no mínimo, a cada três meses durante a vigência da assinatura.</p>
+<p>7.2. Gatilhos de liberação à CONTRATANTE:</p>
+<ul>
+<li>I. encerramento das atividades da CONTRATADA, dissolução, falência ou recuperação judicial que impeça o serviço;</li>
+<li>II. descontinuidade da solução sem substituto equivalente oferecido;</li>
+<li>III. interrupção do serviço por mais de [30] dias consecutivos, sem causa atribuível à CONTRATANTE, depois de notificação formal.</li>
+</ul>
+<p>7.3. Liberado o código, a CONTRATANTE recebe licença de uso, não exclusiva e intransferível, para manter e operar a solução na própria fiscalização, diretamente ou por terceiro contratado por ela, sob sigilo. A licença não inclui revenda, sublicenciamento a outros órgãos nem exploração comercial [Min. 15.4].</p>
+<p>7.4. Custo do depósito: por conta da CONTRATADA.</p>
+<h2>8. Marca e divulgação</h2>
+<p>8.1. Nenhuma das partes usa nome, marca ou logotipo da outra sem autorização prévia e escrita [Min. 15.7].</p>
+<p>8.2. A CONTRATADA só cita a CONTRATANTE como cliente, ou divulga casos, números ou resultados da PoC, com autorização prévia e expressa [TC 3.1 VIII-IX; TC 5.2].</p>
+<h2>9. Resumo para a mesa de negociação</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ativo</th>
+<th>Titular</th>
+<th>Direito do CAU/SP</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Plataforma, código, regras-modelo, instruções à IA</td>
+<td>Gambit Studio</td>
+<td>Licença de uso na PoC; depois, por assinatura</td>
+</tr>
+<tr>
+<td>Adaptações específicas do CAU/SP</td>
+<td>Gambit Studio (código)</td>
+<td>Licença perpétua de uso, sem custo adicional</td>
+</tr>
+<tr>
+<td>Melhorias genéricas feitas na PoC</td>
+<td>Gambit Studio</td>
+<td>Incluídas na licença e na assinatura</td>
+</tr>
+<tr>
+<td>Dados, base de casos, evidências, relatórios, indicadores</td>
+<td>CAU/SP</td>
+<td>Plenos; exportáveis a qualquer momento em formato aberto</td>
+</tr>
+<tr>
+<td>Código-fonte em escrow</td>
+<td>Gambit Studio</td>
+<td>Liberação nos gatilhos do item 7.2, só para uso próprio</td>
+</tr>
+</tbody></table></div>
+</main></body></html>

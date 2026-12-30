@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Matriz dos indicadores · onde o sistema já mede e o que falta</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>Matriz dos indicadores · onde o sistema já mede e o que falta</h1>
+<p>Documento interno. Para cada um dos oito indicadores do TR 6.4.2.1: definição e fórmula, onde o sistema registra o dado (tela, arquivo:linha), o valor medido com n e fonte, e o estado de cada item (implementado, com arquivo:linha, ou dependente de terceiro, com a semana). Levantamento em 18/12/2026; implementação em 18/12/2026. Painel publicado em <code>/fiscalizacao-documentos/#/indicadores</code>, gerado de <code>FD data/indicadores.json</code>.</p>
+<p>Prefixos:</p>
+<ul>
+<li><code>FD</code> = <code>sites/gambitstudiotech/static/fiscalizacao-documentos/</code></li>
+<li><code>T</code> = <code>sites/gambitstudiotech/tools/</code></li>
+<li><code>R</code> = <code>_GambitStudio/reports/licitacoes/CAU-SP/</code></li>
+</ul>
+<p>Os valores do painel vêm dos arquivos em disco (<code>T data/cau_runs.jsonl</code>, <code>cau_volume.jsonl</code>, <code>cau_lookups.jsonl</code>, <code>cau_purged.jsonl</code>; as leituras entram no mesmo <code>cau_runs.jsonl</code>) e de uma leitura do Cloud Firestore (coleções <code>requests</code>, <code>items</code>, <code>events</code>) feita pelo gerador <code>T cau_indicadores.py</code> a cada rodada diária.</p>
+<h2>Resumo</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Indicador</th>
+<th>Hoje</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Precisão</td>
+<td>Medido na re-auditoria de 17/12 (D2 6/12; D1 5/56)</td>
+<td>Implementado: decisão por indício e por regra no Firestore (<code>events</code>); painel mede a partir da semana 1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Confiabilidade</td>
+<td>80% (4 de 5 rodadas, 17-18/12)</td>
+<td>Implementado: <code>T data/cau_runs.jsonl</code> por rodada e recusas do <code>validate</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Volume processado</td>
+<td>147 itens em 18/12</td>
+<td>Implementado: série diária append-only por canal</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Integração</td>
+<td>100% (39 de 39 consultas)</td>
+<td>Implementado: total por fonte e estado por dia; bases do CAU/SP dependem do CAU/SP, semana 1</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tempo de processamento</td>
+<td>Medianas por coletor (30 s, 3,1 min, 112 s)</td>
+<td>Implementado: <code>duracaoS</code> por pedido e agregado antes do purge; cronometragem com os fiscais na semana 1</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Percentual de automação</td>
+<td>Catálogo: 24 de 41 regras por script</td>
+<td>Implementado: <code>decidido_por</code> por regra e pedidos sem intervenção humana</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Qualidade</td>
+<td>Validações existem (esquema, citação literal, hash)</td>
+<td>Implementado: aprovação na 1ª validação e gravidade mantida ou alterada pelo fiscal</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Aderência</td>
+<td>68,4% (13 de 19 itens do TR)</td>
+<td>Implementado: resultado do checklist no Firestore; checklists definitivos dependem do CAU/SP, dias 1 a 15</td>
+</tr>
+</tbody></table></div>
+<p><strong>Painel de indicadores.</strong> Implementado: <code>T cau_indicadores.py:464</code> (<code>build</code>) escreve <code>FD data/indicadores.json</code>; <code>T cau_daily.py:83</code> chama o gerador depois dos achados; a tela <code>FD app/indicadores.html</code> sai de <code>T fiscalizacao/build_app.py:322</code> (<code>build_indicadores</code>, frag em :521, menu em :418) com rota em <code>FD assets/main.js:651</code>. Cada cartão traz nome, fórmula, valor com n e período, série curta e fonte. Endereço: <code>/fiscalizacao-documentos/#/indicadores</code>.</p>
+<p><strong>Histórico do quadro em banco.</strong> Implementado: cada inclusão, mudança de coluna, remoção e marcação vai para a coleção <code>events</code> do Firestore com carimbo do servidor (<code>FD assets/store-firebase.js:94</code>, chamadas em :141, :161, :179, :200; regra em <code>firebase/fiscalizacao/firestore.rules:76</code>, só criação, campos fechados); decisão e gravidade por item no <code>items</code> (<code>firestore.rules:67</code>).</p>
+<hr>
+<h2>1. Precisão</h2>
+<ul>
+<li><strong>Definição:</strong> parcela dos indícios apontados que a fiscalização confirma.</li>
+<li><strong>Fórmula:</strong> indícios confirmados ÷ indícios revisados pelos fiscais (por canal, regra e semana).</li>
+<li><strong>Onde mede hoje:</strong><ul>
+<li>Decisão por caso no Firestore: <code>ok</code> (<code>FD assets/main.js:444</code>) e <code>descartado</code> + <code>motivo</code> (<code>main.js:446</code>), gravados em <code>items/</code> por <code>FD assets/store-firebase.js:174-183</code>.</li>
+<li>Decisão confirmado/descartado por indício: <code>FD assets/app.js:364-366</code>, só no localStorage (<code>app.js:41</code>).</li>
+<li>Recusa de resultado cuja citação não está no documento: <code>T cau_worker.py:452-456</code>.</li>
+<li>Comparação &quot;só script&quot; × &quot;script + leitura&quot;: <code>R ia-manual/2026-12-17_resultado.md:118</code>, dados em <code>2026-12-17_resultado.json</code> (chave <code>medicao</code>, l. 547).</li>
+</ul>
+</li>
+<li><strong>Valor hoje:</strong> D2: script 12 casos, leitura manteve 6 (50%) e acrescentou 1. D1: script 56 indícios, leitura manteve 5 (8,9%). Fonte: <code>resultado.md:118</code>. Precisão com decisão de fiscal: não medida (não há fiscal usando).</li>
+<li><strong>Implementado:</strong> (a) <code>T cau_indicadores.py:243</code> (<code>ind_precisao</code>) totaliza <code>items</code> ok/descartado e as decisões por regra; (b) decisão por indício no Firestore: bloco &quot;Avaliação do fiscal&quot; (<code>FD assets/main.js:570</code>, <code>wireReview</code> :583, evento :595) e <code>FD assets/app.js:372</code>, campos <code>dec</code>/<code>sev</code> no <code>items</code> (<code>firebase/fiscalizacao/firestore.rules:67</code>). <strong>Depende de</strong> fiscais do CAU/SP, semana 1: (c) gabarito de extração para a precisão de campo.</li>
+</ul>
+<h2>2. Confiabilidade</h2>
+<ul>
+<li><strong>Definição:</strong> resultado correto e estável; consultas respondidas; disponibilidade.</li>
+<li><strong>Fórmula:</strong> (a) consultas encontrado ou não encontrado ÷ consultas; (b) reprocessamentos com o mesmo resultado de script ÷ reprocessamentos; (c) horas disponível ÷ horas do período.</li>
+<li><strong>Onde mede hoje:</strong><ul>
+<li>Coleta diária: ok/fail(código) e segundos de cada coletor em <code>~/.claude/state/cau-daily.log</code> (<code>T cau_daily.py:56-58</code>).</li>
+<li>Leitor: <code>T cau_reader.sh:19,37,47</code> → <code>~/Library/Logs/cau-reader.log</code> (caminho no plist, l. 20).</li>
+<li>Nova tentativa com espera: <code>R regras/lookups.py:67-89</code>; <code>checked_at</code> por consulta: <code>lookups.py:102</code>.</li>
+<li>Leitura presa há mais de 30 min volta para a fila: <code>T cau_worker.py:390-393</code>; status <code>erro</code>: <code>cau_worker.py:481</code>.</li>
+<li>Queda do Firebase cai para modo local: <code>FD assets/store-firebase.js:33-55</code>.</li>
+</ul>
+</li>
+<li><strong>Valor hoje:</strong> coletores em 17 e 18/12: 4 de 5 rodadas ok (D1 <code>fail(1)</code> em 17/12). Leitor: 10 &quot;analisado&quot;, 0 &quot;erro&quot;, 1 <code>claude exit 1</code>, 1 <code>pending failed</code> por DNS. Fonte: os dois logs. Disponibilidade da página: não medida.</li>
+<li><strong>Implementado:</strong> (a) <code>T cau_indicadores.py:115</code> (<code>log_collector</code>) grava cada rodada em <code>T data/cau_runs.jsonl</code>, chamado em <code>T cau_daily.py:67</code>; (b) recusas do <code>validate</code> gravadas em <code>T cau_worker.py:448</code> (<code>_reject</code>, <code>leitura_recusada</code> + <code>validateRejects</code>); erro de leitura em :527; cálculo em <code>T cau_indicadores.py:269</code>. <strong>Depende de</strong> semana 1 (dados acumulados): (c) reprocessamento de amostra semanal; (d) monitor de disponibilidade da página.</li>
+</ul>
+<h2>3. Volume processado</h2>
+<ul>
+<li><strong>Definição:</strong> itens recebidos, processados, em fila e descartados, por canal.</li>
+<li><strong>Fórmula:</strong> contagem por canal e semana.</li>
+<li><strong>Onde mede hoje:</strong><ul>
+<li>D2: <code>lidos</code>, <code>candidatos</code>, <code>atualizado_em</code> (<code>T cau_d2_collect.py:333-336</code>).</li>
+<li>D1: <code>lidos</code> por fonte (<code>T cau_d1_collect.py:736-737</code>), descartados do dia (<code>:755</code>), motivo (<code>:551</code>).</li>
+<li>Diários: <code>diarios_lidos</code> (<code>T cau_canal_querido_diario.py:228</code>).</li>
+<li>Tela: &quot;X lidos · Y para análise · Z descartados&quot; (<code>FD assets/canais.js:220</code>).</li>
+</ul>
+</li>
+<li><strong>Valor hoje (18/12/2026):</strong><ul>
+<li>D2: 49 editais lidos, 2 candidatos; fila com 14 casos e 10 de triagem (<code>FD data/fila.json</code>).</li>
+<li>D1: 86 anúncios (Meta) + 10 (marketplace) lidos; 57 indícios; 60 descartados no arquivo (42 imobiliário, 8 CREA, 3 interiores, 3 jurídico, 4 outros); o log diz 83.</li>
+<li><code>FD data/achados.json</code>: 68 casos (Meta Ads 29, Sites 24, PNCP 14, Diários 1), 15 curados.</li>
+<li>Varredura PNCP SP de 60 dias: 1.637 compras, 152 candidatas, 147 lidas, 14.926 páginas (<code>R ia-manual/2026-12-17_resultado.md</code>).</li>
+</ul>
+</li>
+<li><strong>Implementado:</strong> série diária append-only em <code>T data/cau_volume.jsonl</code> (<code>T cau_indicadores.py:87</code> <code>parse_collector</code>, com descartados do D1 sem o corte de 60, que segue só na lista exibida em <code>T cau_d1_collect.py:786</code>); <code>resumo()</code> ligado ao <code>main()</code> por <code>write_resumo</code> (<code>T cau_achados.py:1677</code>, :1681), que também grava os casos por canal (:1694); cálculo em <code>T cau_indicadores.py:289</code>.</li>
+</ul>
+<h2>4. Integração</h2>
+<ul>
+<li><strong>Definição:</strong> conexão com as bases do CAU/SP e com as fontes públicas.</li>
+<li><strong>Fórmula:</strong> (a) bases conectadas ÷ acordadas; (b) regras dependentes ativas ÷ dependentes; (c) registros citados e conferidos automaticamente ÷ citados.</li>
+<li><strong>Onde mede hoje:</strong><ul>
+<li>Consultas: CAU por nome, CNPJ e número; RRT; Receita; Registro.br; PNCP (<code>R regras/lookups.py:127-295</code>); estados em <code>:45</code>.</li>
+<li>Conferência automática com cache: <code>T cau_intake.py:324-347</code>.</li>
+<li>Endpoint web: <code>FD monitor/api/consulta.php:60-72</code> (cache em <code>:75-80</code>).</li>
+<li>Totais por fonte e estado: <code>R regras/aplicacao.json</code> (<code>resumo.consultas</code>, gravado por <code>apply_rules.py:281-289</code>).</li>
+</ul>
+</li>
+<li><strong>Valor hoje:</strong> <code>aplicacao.json</code>: <code>ok</code> 18, <code>not_found</code> 21, <code>not_verified</code> 0. D2: 18 ok, 12 <code>not_found</code>. D1 (n=55): 35 <code>to_confirm</code>, 13 <code>not_found</code>, 5 <code>not_verified</code>, 2 ok. Bases do CAU/SP: 0 de 4; regras dependentes ativas: 0 de 7 novas (D1-07 e D1-08 valem 0).</li>
+<li><strong>Implementado:</strong> total por fonte, estado e latência por dia: cada consulta grava <code>{t, source, state, ms}</code> em <code>T data/cau_lookups.jsonl</code> (<code>R regras/lookups.py:112</code>, chamado em :127); cálculo em <code>T cau_indicadores.py:315</code>. <strong>Depende de</strong> CAU/SP, semana 1: conector das bases do CAU/SP (E1).</li>
+</ul>
+<h2>5. Tempo de processamento</h2>
+<ul>
+<li><strong>Definição:</strong> (a) tempo de máquina, do envio até a leitura pronta; (b) tempo do fiscal por caso.</li>
+<li><strong>Fórmula:</strong> (a) mediana e p90 de <code>readAt − createdAt</code>; (b) mediana com o sistema ÷ linha de base.</li>
+<li><strong>Onde mede hoje:</strong><ul>
+<li><code>createdAt</code> (<code>FD assets/store-firebase.js:198</code>), <code>claimedAt</code> (<code>T cau_worker.py:440</code>), <code>readAt</code> (<code>cau_worker.py:461</code> ou <code>:481</code> no erro).</li>
+<li>Tela: &quot;enviado/lido em&quot; (<code>FD assets/main.js:528-529</code>); promessa &quot;até 2 minutos&quot; (<code>main.js:507</code>); leitor a cada 120 s (<code>T com.gambitstudio.cau.reader.plist:13</code>).</li>
+<li>Segundos por etapa da coleta: <code>T cau_daily.py:41-43</code>.</li>
+</ul>
+</li>
+<li><strong>Valor hoje:</strong> coleta 18/12: D2 35 s, D1 186 s, Diários 112 s. Documento de 48 páginas em 82 s; documento do PNCP 10,7 s de mediana (n=5) (<code>pitch-kit/economia.md</code>). Média de <code>readAt − createdAt</code>: não calculada. Tempo do fiscal: não medido (estimativas do lab em <code>economia.md</code>).</li>
+<li><strong>Implementado:</strong> <code>duracaoS = readAt − createdAt</code> e <code>firstPass</code> gravados em <code>cmd_put</code> (<code>T cau_worker.py:474</code> <code>reading_metrics</code>, log em :501); agregado salvo em <code>T data/cau_purged.jsonl</code> antes do <code>cmd_purge</code> (<code>T cau_worker.py:540</code>, <code>T cau_indicadores.py:155</code>); cálculo em <code>T cau_indicadores.py:359</code>. <strong>Depende de</strong> fiscais do CAU/SP, semana 1: cronometragem do tempo do fiscal por caso.</li>
+</ul>
+<h2>6. Percentual de automação</h2>
+<ul>
+<li><strong>Definição:</strong> parcela do trabalho feita sem digitação ou leitura manual.</li>
+<li><strong>Fórmula:</strong> (a) documentos processados sem digitação ÷ recebidos; (b) regras resolvidas por script ÷ regras acionadas.</li>
+<li><strong>Onde mede hoje:</strong><ul>
+<li>Campo <code>leitura</code> (script, script+ia, ia) em <code>R regras/regras.json</code>, <code>FD data/regras_d2.json</code>, <code>FD monitor/data/regras_d1.json</code>; tela em <code>FD assets/fila.js:98</code>.</li>
+<li>Origem de cada página (script, IA, manual): <code>FD assets/app.js:300</code>.</li>
+<li>Páginas que passaram por OCR: <code>T cau_worker.py:346</code>.</li>
+</ul>
+</li>
+<li><strong>Valor hoje:</strong> catálogo de 41 regras: 24 só script (58,5%), 16 script+IA, 1 IA. D2 12 de 20 só script; D1 12 de 21.</li>
+<li><strong>Implementado:</strong> <code>decidido_por</code> (<code>script | ia</code>) por regra no <code>RESULT_SCHEMA</code> (<code>T cau_worker.py:58</code>), checado no <code>validate</code> (:234) e preenchido pelo catálogo quando faltar (<code>decided_by</code>, :461); pedidos fechados sem intervenção humana e regras por script em <code>T cau_indicadores.py:388</code>.</li>
+</ul>
+<h2>7. Qualidade</h2>
+<ul>
+<li><strong>Definição:</strong> correção dos dados extraídos e completude da evidência.</li>
+<li><strong>Fórmula:</strong> (a) campos corretos ÷ conferidos, em amostra; (b) indícios com trecho, página e regra ÷ indícios.</li>
+<li><strong>Onde mede hoje:</strong><ul>
+<li>Validação de esquema, pontos, gravidade e estado de consulta: <code>T cau_worker.py:210-247</code>.</li>
+<li>Bloqueio de termos fora de citação: <code>T cau_achados.py:1662-1666</code>.</li>
+<li>SHA-256 das evidências: <code>T cau_d1_collect.py:145,634</code>, <code>T cau_canal_comum.py:65</code>, <code>T cau_achados.py:631</code>; tela em <code>FD monitor/assets/monitor.js:269</code>.</li>
+<li>Testes: <code>R regras/lookups.py:312</code>, <code>T cau_intake.py:357</code>.</li>
+</ul>
+</li>
+<li><strong>Valor hoje:</strong> não medido como taxa. Distribuição de confiança dos 14 casos D2: alta 5, média 5, baixa 2, média-alta 1, média-baixa 1 (grafias divergentes no arquivo).</li>
+<li><strong>Implementado:</strong> aprovação do <code>validate</code> na 1ª tentativa (<code>firstPass</code>, <code>T cau_worker.py:478</code>) e gravidade mantida ou alterada pelo fiscal (seletor &quot;Gravidade final&quot;, <code>FD assets/main.js:601</code>, campo <code>sev</code> no <code>items</code>); cálculo em <code>T cau_indicadores.py:418</code>. <strong>Depende de</strong> fiscais do CAU/SP, semana 1: conferência de campo por amostra.</li>
+</ul>
+<h2>8. Aderência</h2>
+<ul>
+<li><strong>Definição:</strong> cobertura dos requisitos definidos pelo CAU/SP e dos itens do TR.</li>
+<li><strong>Fórmula:</strong> (a) requisitos dos tipos escolhidos cobertos ÷ definidos; (b) itens do TR 4.3.1 ou 4.4.1 demonstrados ÷ itens.</li>
+<li><strong>Onde mede hoje:</strong><ul>
+<li>Checklists por tipo: <code>FD data/checklists.json</code> (edital 5 itens, contrato 6, placa 6, anúncio 4, denúncia 4).</li>
+<li>Presente/ausente por item: <code>FD assets/engine.js:282-303</code>; &quot;X de N itens&quot; em <code>FD assets/app.js:335-336</code>; CSV em <code>app.js:441</code>.</li>
+<li>Campo <code>itens_tr</code> em cada regra.</li>
+</ul>
+</li>
+<li><strong>Valor hoje:</strong> regras ligadas a 8 itens do TR 4.4.1 (I a VII e IX) no D2 e a 5 do 4.3.1 (II, V, VIII, IX, X) no D1; a matriz de <code>R regras/regras.md</code> cobre I a X e I a IX com recursos além das regras. Resultado do checklist por documento: não medido (só localStorage).</li>
+<li><strong>Implementado:</strong> resultado do checklist no Firestore por documento (<code>FD assets/app.js:339</code>, evento <code>checklist</code>) e total por tipo em <code>T cau_indicadores.py:435</code>. <strong>Depende de</strong> CAU/SP, dias 1 a 15: checklists definitivos dos tipos de documento escolhidos.</li>
+</ul>
+<hr>
+<p><strong>Achado do levantamento:</strong> as colunas do quadro hoje são Backlog, Em verificação, Contato e Concluído (<code>FD assets/store.js:13-25</code>; Notificado e Encaminhado viraram Contato, Arquivado virou Concluído). Os textos do Solv que citam as cinco colunas antigas estão desatualizados.</p>
+</main></body></html>

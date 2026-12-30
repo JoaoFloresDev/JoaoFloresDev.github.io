@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>09 — Faltas da proposta e como ficam atendidas</title><style>
+:root{--bg:#F5F5F7;--card:#FFF;--ink:#1D1D1F;--mut:#6E6E73;--line:rgba(0,0,0,.08);--acc:#0071E3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mut:#98989D;--line:rgba(255,255,255,.12);--acc:#0A84FF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-top:8px;letter-spacing:-.01em;scroll-margin-top:16px}
+h3{font-size:18px;margin:26px 0 8px;scroll-margin-top:16px}
+p,li{overflow-wrap:anywhere}
+ul,ol{padding-left:22px} li{margin:4px 0}
+li.ck{list-style:none;margin-left:-22px} li.ck::before{content:"\2610  ";color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0}
+.toc ul{margin:6px 0 0;padding:0;list-style:none} .toc li{margin:0} .toc a{display:block;padding:6px 0} .toc a{color:var(--acc);text-decoration:none} .toc a:hover{text-decoration:underline}
+.toc b,.docs b{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.docs .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+a.doc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;background:var(--bg);font-size:14px}
+a.doc span{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px}
+.tw{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--bg);font-weight:600} tr:last-child td{border-bottom:0}
+.src{color:var(--mut);font-size:.88em;white-space:nowrap}
+code{font-size:.9em;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+.top{position:fixed;right:16px;bottom:16px;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--acc);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media (max-width:600px){h1{font-size:24px} .src{white-space:normal} .tw{overflow:visible;border:0;background:none} table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:6px 12px} td{border:0;padding:4px 0} td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em} td.e{display:none}}
+
+.todo li{margin:10px 0}main{max-width:820px}h2{margin-top:52px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--acc);text-decoration:none;font-weight:600;font-size:14px}
+main p a:not(.btn),.sc a{color:var(--acc)}.big{font-size:19px;line-height:1.5}.doc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.doc:last-child{border:0}.doc p{margin:2px 0 0;color:var(--mut);font-size:15px}.acts{display:flex;align-items:center;gap:10px;flex-shrink:0}.st{font-size:13px;color:var(--mut);white-space:nowrap}.st.k{color:var(--ink);font-weight:600}.st.w{color:#b25000;font-weight:600}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}.sh{display:flex;justify-content:space-between;gap:12px}.sh span{color:var(--mut);font-size:14px;white-space:nowrap}.tela{color:var(--mut);font-size:14px;margin:6px 0 10px}.fala{font-size:20px;line-height:1.6;margin:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 16px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}.txt{white-space:pre-wrap;padding:0 0 16px;font-size:15px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}.two h3{margin-top:0}
+@media(max-width:600px){.two{grid-template-columns:1fr}.doc{flex-direction:column;align-items:stretch}.acts{justify-content:space-between}.fala{font-size:19px}}.tw{overflow-x:auto!important}@media(max-width:600px){table{display:table!important;min-width:560px}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important}td{display:table-cell!important;padding:8px 10px!important;border-bottom:1px solid var(--line)!important}td::before{display:none!important}}pre{overflow-x:auto}</style></head><body><main><p><a class="btn" href="index.html#docs">Voltar para a página do CAU</a></p><h1>09 — Faltas da proposta e como ficam atendidas</h1>
+<p>Edital CAU/SP 001/2026 (CPSI, LC 182/2021) · Desafios 1 e 2 · base: RESUMO.md §9 e rascunhos da Solv de 18/12/2026 (<code>solv-update/d1_2026-12-18</code>, <code>solv-update/d2_2026-12-18</code>).</p>
+<h2>1. Faltas do RESUMO §9</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Item</th>
+<th>Cláusula</th>
+<th>O que faltava</th>
+<th>Como fica atendido</th>
+<th>Arquivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Transferência internacional de dados</td>
+<td>TC 12.2 e 12.3 I–VI; ETP 6.1 XV</td>
+<td>Dizer onde o modelo de IA processa os dados e pedir autorização no Plano</td>
+<td>Plano de Trabalho §10 lista cada ambiente e o local de processamento, separa o que vai ao provedor do modelo (texto extraído, nunca a imagem) e pede a autorização prévia do CAU/SP com as garantias do TC 12.3; alternativa sem transferência se a autorização for negada. Texto equivalente para o q18 dos dois desafios</td>
+<td><code>01_plano-de-trabalho.md</code> §10; <code>05_documentacao-ia.md</code> §10; <code>solv_ajustes.md</code> (q18)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Valor por etapa</td>
+<td>TR 11.5; Ed. 5.2.10 III; Min. 11</td>
+<td>Distribuição dos R$ 95.000 por etapa</td>
+<td>Quatro etapas com marcos: E1 R$ 42.750 (45%), E2 R$ 28.500 (30%), E3 R$ 14.250 (15%), E4 R$ 9.500 (10%); antecipação de até R$ 28.500 dentro da E1</td>
+<td><code>01_plano-de-trabalho.md</code> §12 e §16; <code>solv_ajustes.md</code> (q13)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Linha de base medida</td>
+<td>ETP 6.1 V; TR 6.4.2</td>
+<td>Linha de base dos indicadores antes da PoC</td>
+<td>Linha de base pública (Relatório de Gestão Integrado 2025 do CAU/SP) já no Plano; os tempos manuais e volumes reais ficam como &quot;[a medir na PoC]&quot; na primeira semana (E1), com método definido</td>
+<td><code>01_plano-de-trabalho.md</code> §14; <code>08_matriz-indicadores.md</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Plano de Trabalho completo</td>
+<td>TR 6.4.2 I–XI; Min. 1.2</td>
+<td>Plano de 90 dias com metas, etapas, riscos e cronograma</td>
+<td>Plano completo, com cronograma físico-financeiro</td>
+<td><code>01_plano-de-trabalho.md</code></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Relatórios e evidências</td>
+<td>TR 6.4.2 VII; TR 6.6.2; Min. 4.1 VI</td>
+<td>Calendário e modelo dos relatórios</td>
+<td>Relatório semanal, mensais nos dias 30/60/90, parcial no dia 45</td>
+<td><code>02_relatorios-e-evidencias.md</code></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Demo Day</td>
+<td>TR 6.6.5; Min. 4.1 VII; Min. 14.4 I</td>
+<td>Roteiro de apresentação</td>
+<td>20 min + 10 de perguntas, casos de ensaio, plano B</td>
+<td><code>03_demo-day.md</code></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Relatório Final</td>
+<td>TR 5.2.17; TR 6.6.6; Min. 14.4 II</td>
+<td>Modelo</td>
+<td>Seções 1–10, meta × resultado dos 8 indicadores</td>
+<td><code>04_relatorio-final.md</code></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Documentação da IA</td>
+<td>TR 4.6.6; TC 8.1 I–VIII; TC 8.3</td>
+<td>Entrega da PoC</td>
+<td>Onde há IA, modelo, entradas e saídas, revisão humana, riscos, validação, rastreabilidade</td>
+<td><code>05_documentacao-ia.md</code></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Eliminação dos dados</td>
+<td>TC 15.1 VI; TC 15.4</td>
+<td>Declaração no encerramento</td>
+<td>Modelo de declaração com itens I–VI</td>
+<td><code>06_declaracao-eliminacao-dados.md</code></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Titularidade</td>
+<td>Ed. 4.3.9; Min. 15</td>
+<td>Proposta para o Anexo IV na negociação</td>
+<td>Solução preexistente do Gambit Studio; licença de uso na PoC e assinatura depois; escrow do código-fonte com gatilhos; dados e base de casos do CAU/SP, exportáveis; adaptações específicas sob licença perpétua de uso</td>
+<td><code>10_proposta-anexo-iv-titularidade.md</code></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Sigilo de trechos</td>
+<td>Ed. 4.4.1–4.4.6</td>
+<td>Opcional: marcar o que é segredo de negócio</td>
+<td>Três trechos com justificativa e versão pública: regras e pesos de priorização, prompts e manual da IA, arquitetura interna</td>
+<td><code>11_sigilo-trechos.md</code></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Declaração ME/EPP</td>
+<td>Ed. 4.5.1</td>
+<td>Declarar, se a empresa for ME/EPP</td>
+<td>Modelo pronto com o campo [CONFIRMAR enquadramento]</td>
+<td><code>12_habilitacao-me-epp.md</code> §1</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Certidões de habilitação</td>
+<td>Ed. 6.2; 6.3.1 I–VIII; 6.5</td>
+<td>Separar as certidões antes de março</td>
+<td>Checklist com órgão emissor, link oficial, validade típica e data de emissão</td>
+<td><code>12_habilitacao-me-epp.md</code> §2–§4</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Economia no vídeo e no pitch</td>
+<td>Critério E (Ed. 5.2)</td>
+<td>Levar os números de economia para o vídeo e o pitch</td>
+<td>Falas exatas do roteiro, slide e resposta curta, com antes → depois</td>
+<td><code>13_economia-no-video-e-pitch.md</code></td>
+</tr>
+<tr>
+<td>15</td>
+<td>Matriz dos indicadores</td>
+<td>TR 6.4.2.1; ETP 6.1 IV e X</td>
+<td>Fórmula, fonte, n e lacuna de cada indicador</td>
+<td>Matriz dos 8 indicadores com arquivo:linha, valor medido hoje e lacunas</td>
+<td><code>08_matriz-indicadores.md</code></td>
+</tr>
+</tbody></table></div>
+<h2>2. Itens já atendidos nos rascunhos de 18/12</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Cláusula</th>
+<th>Situação</th>
+<th>Onde</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Entrada por e-mail encaminhado</td>
+<td>TR 4.4.1 I</td>
+<td>Atendido. O fiscal encaminha o e-mail recebido, com anexos, para a caixa de análise; cada envio vira um pedido de leitura e um caso, com origem e data</td>
+<td>D2 q12 (&quot;um e-mail encaminhado com anexos&quot;); D2 q13 l.3 (item 1. Entrada); D2 q15 (&quot;e-mail encaminhado e formulário público de denúncias com anexos&quot;)</td>
+</tr>
+<tr>
+<td>Entrada por links de nuvem</td>
+<td>TR 4.4.1 I</td>
+<td>Atendido. Link de PDF, Google Drive, OneDrive/SharePoint ou página de edital</td>
+<td>D2 q12; D2 q13 l.3; D2 q15</td>
+</tr>
+<tr>
+<td>Formulário público de denúncias</td>
+<td>TR 4.4.1 I</td>
+<td>Atendido, com anexos</td>
+<td>D2 q12; D2 q13 l.3; D2 q15</td>
+</tr>
+</tbody></table></div>
+<p>O RESUMO §9 pedia &quot;conferir texto final&quot; nesse item: o texto final de 18/12 já traz os três caminhos nos três campos.</p>
+<h2>3. Divergências entre os materiais (corrigir antes do envio)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Divergência</th>
+<th>Onde aparece</th>
+<th>Correção</th>
+<th>Arquivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>D1</td>
+<td>Pagamento 30% / 35% / 35% em três marcos</td>
+<td>Entrevista (<code>pitch-kit/entrevista.md</code> l.90–91); slide de investimento D2 (<code>reports/versions/radar-editais-slides/index.html</code>) e D1 (<code>reports/versions/cau-475-d1-slides/index.html</code>)</td>
+<td>Trocar pela divisão E1–E4 (45/30/15/10)</td>
+<td><code>13_economia-no-video-e-pitch.md</code> §4 e §5; <code>solv_ajustes.md</code></td>
+</tr>
+<tr>
+<td>D2</td>
+<td>Imagem &quot;passa pela IA&quot;</td>
+<td>Vídeo D2, bloco 2 (<code>2026-12_CAU-SP-475.md</code> §6) e tarefa <code>ocr</code> do <code>api/ia.php</code></td>
+<td>O Solv e a entrevista dizem que o OCR é local (Vision, na estação de leitura). Para dados do CAU/SP a tarefa <code>ocr</code> fica desligada e a fala do vídeo passa a &quot;o texto das imagens é lido na própria estação; só o texto extraído vai ao modelo&quot;</td>
+<td><code>13_economia-no-video-e-pitch.md</code> §2; <code>05_documentacao-ia.md</code></td>
+</tr>
+<tr>
+<td>D3</td>
+<td>Colunas antigas do quadro (Notificado, Encaminhado, Arquivado)</td>
+<td>Solv q13 e q15 dos dois desafios; vídeo D2 bloco 2</td>
+<td>Colunas atuais: Backlog, Em verificação, Contato, Concluído (histórico de cada mudança)</td>
+<td><code>solv_ajustes.md</code>; <code>13_economia-no-video-e-pitch.md</code> §2</td>
+</tr>
+<tr>
+<td>D4</td>
+<td>Pesos do D1 diferentes entre a Solv e o catálogo de regras</td>
+<td>Solv D1 (D1-09 +30, D1-01 +25, D1-02 +20, D1-15 +5) × catálogo <code>regras.json</code> (+40, +30, +30, +15)</td>
+<td>Decidir qual vale e alinhar antes do envio [CONFIRMAR]. O texto público não precisa dos pesos se o trecho ficar sob sigilo</td>
+<td><code>11_sigilo-trechos.md</code> §1</td>
+</tr>
+<tr>
+<td>D5</td>
+<td>Contagem datada de indícios no vídeo D1 (&quot;mais de cinquenta indícios reais&quot;)</td>
+<td>Vídeo D1, bloco 3</td>
+<td>Tirar a contagem (recomendação de <code>pitch-kit/economia.md</code> §4)</td>
+<td><code>13_economia-no-video-e-pitch.md</code> §3</td>
+</tr>
+<tr>
+<td>D6</td>
+<td>Período de uso pelos fiscais (&quot;de junho até 26 de julho&quot;)</td>
+<td>Vídeos D1 e D2, bloco 5</td>
+<td>Alinhar com o cronograma: operação assistida a partir do dia 46 da PoC (10/06/2027) até 26/07/2027</td>
+<td><code>13_economia-no-video-e-pitch.md</code> §2 e §3</td>
+</tr>
+</tbody></table></div>
+<h2>4. O que segue sem fonte no disco</h2>
+<ul>
+<li>Região da hospedagem PHP e da caixa de e-mail: [CONFIRMAR] com o provedor antes de fechar o Plano §10.</li>
+<li>Número de fiscais do CAU/SP, volume real de documentos por mês e tempo manual por documento: [a medir na PoC], semana 1.</li>
+<li>Enquadramento ME/EPP da empresa: [CONFIRMAR].</li>
+<li>Matriz de Riscos (Anexo IV do edital): não publicada; a proposta do Anexo IV de titularidade fica para a negociação.</li>
+<li>Credencial dedicada da API do modelo para os dados do CAU/SP: [CONFIRMAR] antes da Ordem de Início (hoje o leitor usa login da equipe).</li>
+</ul>
+</main></body></html>
