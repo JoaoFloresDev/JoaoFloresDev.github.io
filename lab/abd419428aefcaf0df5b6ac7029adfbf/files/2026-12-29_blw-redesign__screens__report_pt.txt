@@ -1,0 +1,81 @@
+pt_home_first_390 ok
+pt_home_noage_390 ok
+pt_home_young_390 ok
+pt_home_next_390 ok
+pt_home_next_bottom_390 ok
+pt_home_logged_390 ok
+pt_home_undone_390 ok
+pt_home_partial_390 ok
+pt_home_done_390 ok
+pt_home_gap_390 ok
+pt_home_week2_390 ok
+pt_home_week2_paywall_390 SMALL paywall.close Size(22.0, 22.0)
+pt_home_premium_390 ok
+pt_home_premium_tag_390 SMALL paywall.close Size(22.0, 22.0)
+pt_home_error_390 ok
+pt_menu_today_390 ok
+pt_menu_today_bottom_390 ok
+pt_menu_future_390 ok
+pt_menu_past_390 ok
+pt_menu_done_390 ok
+pt_menu_noage_390 ok
+pt_menu_young_390 ok
+pt_menu_error_390 ok
+pt_menu_locked_390 SMALL paywall.close Size(22.0, 22.0)
+pt_recipes_390 ok
+pt_recipes_new_390 ok
+pt_recipes_empty_390 ok
+pt_recipe_detail_390 ok
+pt_foods_390 ok
+pt_foods_search_390 ok
+pt_foods_tried_390 ok
+pt_foods_tried_empty_390 ok
+pt_profile_390 ok
+pt_profile_bottom_390 ok
+pt_profile_empty_390 ok
+pt_profile_edit_390 ok
+pt_profile_edit_date_390 ok
+pt_profile_premium_390 SMALL paywall.close Size(22.0, 22.0)
+pt_shopping_390 ok
+pt_diary_history_390 ok
+pt_home_first_375 ok
+pt_home_noage_375 ok
+pt_home_young_375 ok
+pt_home_next_375 ok
+pt_home_next_bottom_375 ok
+pt_home_logged_375 ok
+pt_home_undone_375 ok
+pt_home_partial_375 ok
+pt_home_done_375 ok
+pt_home_gap_375 ok
+pt_home_week2_375 ok
+pt_home_week2_paywall_375 SMALL paywall.close Size(22.0, 22.0)
+pt_home_premium_375 ok
+pt_home_premium_tag_375 SMALL paywall.close Size(22.0, 22.0)
+pt_home_error_375 ok
+pt_menu_today_375 ok
+pt_menu_today_bottom_375 ok
+pt_menu_future_375 ok
+pt_menu_past_375 ok
+pt_menu_done_375 ok
+pt_menu_noage_375 ok
+pt_menu_young_375 ok
+pt_menu_error_375 ok
+pt_menu_locked_375 SMALL paywall.close Size(22.0, 22.0)
+pt_recipes_375 ok
+pt_recipes_new_375 ok
+pt_recipes_empty_375 ok
+pt_recipe_detail_375 ok
+pt_foods_375 ok
+pt_foods_search_375 ok
+pt_foods_tried_375 ok
+pt_foods_tried_empty_375 ok
+pt_profile_375 ok
+pt_profile_bottom_375 ok
+pt_profile_empty_375 ok
+pt_profile_edit_375 ok
+pt_profile_edit_date_375 ok
+pt_profile_premium_375 SMALL paywall.close Size(22.0, 22.0)
+pt_shopping_375 ok
+pt_diary_history_375 ok
+DONE

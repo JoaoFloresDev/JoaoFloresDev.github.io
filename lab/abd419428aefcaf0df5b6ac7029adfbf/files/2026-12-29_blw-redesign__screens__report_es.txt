@@ -1,0 +1,41 @@
+es_home_first_375 ok
+es_home_noage_375 ok
+es_home_young_375 ok
+es_home_next_375 ok
+es_home_next_bottom_375 ok
+es_home_logged_375 ok
+es_home_undone_375 ok
+es_home_partial_375 ok
+es_home_done_375 ok
+es_home_gap_375 ok
+es_home_week2_375 ok
+es_home_week2_paywall_375 SMALL paywall.close Size(22.0, 22.0)
+es_home_premium_375 ok
+es_home_premium_tag_375 SMALL paywall.close Size(22.0, 22.0)
+es_home_error_375 ok
+es_menu_today_375 ok
+es_menu_today_bottom_375 ok
+es_menu_future_375 ok
+es_menu_past_375 ok
+es_menu_done_375 ok
+es_menu_noage_375 ok
+es_menu_young_375 ok
+es_menu_error_375 ok
+es_menu_locked_375 SMALL paywall.close Size(22.0, 22.0)
+es_recipes_375 ok
+es_recipes_new_375 ok
+es_recipes_empty_375 ok
+es_recipe_detail_375 ok
+es_foods_375 ok
+es_foods_search_375 ok
+es_foods_tried_375 ok
+es_foods_tried_empty_375 ok
+es_profile_375 ok
+es_profile_bottom_375 ok
+es_profile_empty_375 ok
+es_profile_edit_375 ok
+es_profile_edit_date_375 ok
+es_profile_premium_375 SMALL paywall.close Size(22.0, 22.0)
+es_shopping_375 ok
+es_diary_history_375 ok
+DONE
