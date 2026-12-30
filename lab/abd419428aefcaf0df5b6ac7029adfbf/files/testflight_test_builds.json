@@ -1179,6 +1179,19 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "9e0940cc-46b4-4254-a574-df65cde539ad"
+    },
+    {
+      "registered_at": "2026-12-30T06:59:57Z",
+      "app_id": "6851043859",
+      "app": "Patita",
+      "bundle_id": "com.gambitstudio.petpuzzle",
+      "build": "19",
+      "version": "1.0.0",
+      "commit": "937d53e73cb5759025f6ff2bcef1d3eced5b1d73",
+      "card": "643",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "2581a617-7c40-47c0-8620-c22029dda66a"
     }
   ]
 }
