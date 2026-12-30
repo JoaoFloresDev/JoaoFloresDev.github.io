@@ -1153,6 +1153,19 @@
       "state": "VALID",
       "channel": "testflight-internal-only",
       "build_id": "f7236d1b-2590-40fb-82e9-3bee628aeef9"
+    },
+    {
+      "registered_at": "2026-12-30T01:35:28Z",
+      "app_id": "6758321287",
+      "app": "BLW",
+      "bundle_id": "com.bemestar.POC",
+      "build": "37",
+      "version": "1.7.0",
+      "commit": "92b73798e7bbaf013ff8a799b416134bcd9d2c30",
+      "card": "new",
+      "state": "VALID",
+      "channel": "testflight-internal-only",
+      "build_id": "d9bd0834-dbd0-4e89-aac7-f708f4cb10b2"
     }
   ]
 }
